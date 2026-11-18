@@ -1,0 +1,212 @@
+.circuit-builder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0 4px;
+  width: 100%;
+}
+
+.circuit-builder__instruction {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--pencil);
+  text-align: center;
+}
+
+.circuit-builder__svg {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  /* Dragging widget: the field captures touch gestures. */
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.circuit-builder__svg--reference {
+  max-width: 420px;
+}
+
+.circuit-builder__title {
+  fill: var(--pencil);
+  font-weight: 600;
+}
+
+.circuit-builder__hit {
+  fill: transparent;
+}
+
+.circuit-builder__frame {
+  fill: var(--surface);
+  stroke: var(--line);
+  stroke-width: 1.5;
+  stroke-dasharray: 5 4;
+}
+
+.circuit-builder__cell--filled .circuit-builder__frame,
+.circuit-builder__tray-tile .circuit-builder__frame,
+.circuit-builder__ghost .circuit-builder__frame {
+  stroke-dasharray: none;
+  stroke: var(--svg-line);
+}
+
+.circuit-builder__cell,
+.circuit-builder__tray-tile {
+  outline: none;
+  cursor: pointer;
+}
+
+.circuit-builder__cell--filled,
+.circuit-builder__tray-tile {
+  cursor: grab;
+}
+
+.circuit-builder__cell--disabled,
+.circuit-builder__tray-tile--disabled {
+  cursor: default;
+}
+
+.circuit-builder__cell:focus-visible .circuit-builder__frame,
+.circuit-builder__tray-tile:focus-visible .circuit-builder__frame {
+  stroke: var(--focus);
+  stroke-width: 3;
+  stroke-dasharray: none;
+}
+
+.circuit-builder__cell--selected .circuit-builder__frame,
+.circuit-builder__tray-tile--selected .circuit-builder__frame {
+  stroke: var(--svg-highlight);
+  stroke-width: 3;
+  stroke-dasharray: none;
+  fill: color-mix(in srgb, var(--marker) 25%, var(--surface));
+}
+
+.circuit-builder__cell--lifted,
+.circuit-builder__tray-tile--lifted {
+  opacity: 0.35;
+}
+
+.circuit-builder__ghost {
+  opacity: 0.85;
+}
+
+.circuit-builder__slot {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 1.5;
+  stroke-dasharray: 2 5;
+}
+
+.circuit-builder__lead,
+.circuit-builder__body,
+.circuit-builder__cross,
+.circuit-builder__blade {
+  fill: none;
+  stroke: var(--graphite);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.circuit-builder__cross {
+  stroke-width: 2.2;
+}
+
+.circuit-builder__body {
+  fill: var(--surface);
+}
+
+.circuit-builder__dot {
+  fill: var(--graphite);
+}
+
+.circuit-builder__text {
+  fill: var(--graphite);
+  font-weight: 700;
+  text-anchor: middle;
+}
+
+.circuit-builder__light {
+  fill: none;
+  stroke: var(--pencil);
+  stroke-width: 1.6;
+}
+
+.circuit-builder__label-bg {
+  fill: var(--surface);
+  opacity: 0.9;
+}
+
+.circuit-builder__tile-label {
+  fill: var(--ink);
+  font-weight: 700;
+}
+
+/* a part that carries current: lamp lights, motor / meter react */
+.circuit-tile--active .circuit-builder__body {
+  fill: color-mix(in srgb, var(--marker) 85%, var(--surface));
+}
+
+.circuit-tile--active .circuit-builder__lead,
+.circuit-tile--active .circuit-builder__blade {
+  stroke: var(--svg-highlight);
+}
+
+.circuit-tile--active .circuit-builder__light {
+  stroke: var(--svg-highlight);
+}
+
+.circuit-tile--battery .circuit-builder__body {
+  fill: none;
+}
+
+.circuit-builder__tools {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.circuit-builder__tool {
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--pencil);
+  background: var(--surface);
+  color: var(--graphite);
+  font: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.circuit-builder__tool:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.circuit-builder__status {
+  margin: 0;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.circuit-builder__status--short {
+  color: var(--correction);
+  font-weight: 600;
+}
+
+.circuit-builder__reference {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+}
+
+.circuit-builder__reference-title {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--pencil);
+}

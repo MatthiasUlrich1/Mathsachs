@@ -28,6 +28,9 @@ import type { SymAxis, SymPoint } from '../lib/symmetryDrawLogic'
 import { TreeDiagram } from './TreeDiagram'
 import type { TreeLevel } from '../lib/treeDiagramLogic'
 import { RulerMeasure } from './RulerMeasure'
+import { MeterRead } from './MeterRead'
+import { RayDiagram } from './RayDiagram'
+import { CircuitBuilder } from './CircuitBuilder'
 import { EquationSteps, keysToOps, opsToKeys } from './EquationSteps'
 import { PairMatch } from './PairMatch'
 import { ClozeMulti } from './ClozeMulti'
@@ -131,6 +134,18 @@ export const initTaskInput = (task: Task): UserInput => {
       length: typeof start === 'number' ? start : null,
       touched: false,
     }
+  }
+  if (task.interactive?.type === 'meterRead') {
+    // Set mode shows the (solution-independent) start position; untouched = not attempted.
+    return { kind: 'meterRead', value: null, touched: false }
+  }
+  if (task.interactive?.type === 'rayDiagram') {
+    // Handles rest on their hit points / the marker is unplaced; untouched = not attempted.
+    return { kind: 'rayDiagram', ends: [], point: null }
+  }
+  if (task.interactive?.type === 'circuitBuild') {
+    // The breadboard starts empty whatever the solution is; untouched = not attempted.
+    return { kind: 'circuitBuild', tiles: [] }
   }
   if (task.interactive?.type === 'fractionModel') {
     // Start with nothing shaded and a number of parts different from the target's.
@@ -522,6 +537,62 @@ export function TaskInteractive({
           onChange={onChange}
           instruction={interactive.props.instruction}
           disabled={disabled}
+        />
+      )}
+      {interactive.type === 'meterRead' && (
+        <MeterRead
+          mode={interactive.props.mode}
+          instrument={interactive.props.instrument}
+          min={interactive.props.min}
+          max={interactive.props.max}
+          majorStep={interactive.props.majorStep}
+          minorStep={interactive.props.minorStep}
+          unit={interactive.props.unit}
+          range={interactive.props.range}
+          otherScale={interactive.props.otherScale}
+          target={interactive.props.target}
+          startValue={interactive.props.startValue}
+          value={
+            value.kind === 'meterRead'
+              ? value
+              : { kind: 'meterRead', value: null, touched: false }
+          }
+          onChange={onChange}
+          instruction={interactive.props.instruction}
+          disabled={disabled}
+        />
+      )}
+      {interactive.type === 'rayDiagram' && (
+        <RayDiagram
+          mode={interactive.props.mode}
+          element={interactive.props.element}
+          objectDistance={interactive.props.objectDistance}
+          objectHeight={interactive.props.objectHeight}
+          focalLength={interactive.props.focalLength}
+          rays={interactive.props.rays ?? []}
+          hits={interactive.props.hits}
+          showNormal={interactive.props.showNormal}
+          value={
+            value.kind === 'rayDiagram'
+              ? value
+              : { kind: 'rayDiagram', ends: [], point: null }
+          }
+          onChange={onChange}
+          instruction={interactive.props.instruction}
+          disabled={disabled}
+        />
+      )}
+      {interactive.type === 'circuitBuild' && (
+        <CircuitBuilder
+          cols={interactive.props.cols}
+          rows={interactive.props.rows}
+          stock={interactive.props.stock}
+          liveSim={interactive.props.liveSim}
+          value={value.kind === 'circuitBuild' ? value : { kind: 'circuitBuild', tiles: [] }}
+          onChange={onChange}
+          instruction={interactive.props.instruction}
+          disabled={disabled}
+          reference={disabled && task.sampleAnswer.kind === 'circuitBuild' ? task.sampleAnswer.tiles : undefined}
         />
       )}
       {interactive.type === 'fractionModel' && (

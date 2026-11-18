@@ -56,8 +56,8 @@ describe('Gymnasium Sachsen Physik pack', () => {
     const manifest = parseManifest(
       JSON.parse(readFileSync(join(curriculaDir, 'manifest.json'), 'utf8')),
     )
-    expect(pack.version).toBe('2.6.0')
-    expect(file?.version).toBe('2.6.0')
+    expect(pack.version).toBe('2.7.0')
+    expect(file?.version).toBe('2.7.0')
     expect(file?.contentHash).toBe(pack.contentHash)
     const lb3 = file?.official
       .find((g) => g.id === 'physik-klasse-6')
@@ -65,7 +65,7 @@ describe('Gymnasium Sachsen Physik pack', () => {
       ?.topics
     expect(
       lb3
-        ?.filter((t) => !isPlaceholderNeuTopic(t.id))
+        ?.filter((t) => !isPlaceholderNeuTopic(t.id) && !t.id.endsWith('__neu'))
         .every((t) => t.released !== false),
     ).toBe(true)
     expect(

@@ -1457,12 +1457,22 @@ export function outlineGenerate(title: string): Topic['generate'] {
 export function topicFromPack(
   topic: PackTopic,
   generate: Topic['generate'] | undefined,
-  opts?: { subject?: string },
+  opts?: {
+    subject?: string
+    /**
+     * Physik K6/K7: von Neu-Dateien verwaltete IDs. `true` = Neu-Generator vorhanden
+     * (spielbar, kein outlineOnly), `false` = noch leer (outlineOnly). Fehlt = alte Logik.
+     */
+    neuFilled?: boolean
+  },
 ): Topic {
   const isPlaceholder = isPlaceholderNeuTopic(topic.id)
   const isNeu = topic.neu === true || isNeuTopic(topic.id)
   // Neu-Badge bleibt bei gefüllten Banken; outlineOnly nur ohne echte Bank.
-  const playable = Boolean(generate) && !isPlaceholder
+  const playable =
+    opts?.neuFilled !== undefined
+      ? opts.neuFilled && Boolean(generate)
+      : Boolean(generate) && !isPlaceholder
   return ensureTopicFachwissen(
     {
       id: topic.id,

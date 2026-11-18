@@ -19,6 +19,9 @@ alwaysApply: false
 Helfer in `src/curriculum/measureTaskHelpers.ts` und `interactionTaskHelpers.ts` (Re-Export über `taskHelpers.ts`).
 - `angleProtractorTask` (`mode: 'measure' | 'draw'`): Winkel mit dem Geodreieck messen oder zeichnen.
 - `rulerMeasureTask` (`mode: 'measure' | 'draw'`): Strecken mit dem Lineal messen oder abtragen.
+- `meterReadTask` (`instrument: 'amperemeter' | 'voltmeter' | 'kraftmesser' | 'thermometer'`, `mode: 'read' | 'set'`): analoges Zeigermessgerät (Bogen-/Federwaage-/Thermometer-Skala) ablesen oder den Zeiger auf einen Wert ziehen; Physik (Strom, Spannung, Kraft, Temperatur), nie als `paramSliderTask` nachbauen.
+- `rayDiagramTask` (`element: 'planeMirror' | 'convexLens' | 'concaveMirror'`, `mode: 'construct' | 'image'`): optische Bank auf dem Raster; Strahlengang vervollständigen (Parallel-/Brennpunkt-/Mittelpunktstrahl, Reflexion) oder den Bildpunkt markieren; Physik Optik (Spiegel, Sammellinse), nie als Zeichnen im Koordinatensystem nachbauen.
+- `circuitBuildTask` (`stock`, `requires`, `reference`, `liveSim?`; Helfer in `circuitTaskHelpers.ts`): Schaltung aus Schaltzeichen-Kacheln (Batterie, Lampe, Schalter, Taster, Umschalter, Widerstand, Amperemeter, Voltmeter, Klingel, Motor, LED, Sicherung, Leitung/Ecke/T) auf dem Steckbrett aufbauen; geprüft über die Netz-Topologie (Reihe, parallel, geschlossener Kreis, Logik UND/ODER/Wechselschaltung, Kurzschluss immer falsch); Physik Elektrik, nie als `dragDropSlotsTask`/Zuordnung nachbauen.
 - `compassArcTask`: Zirkel/Kreis-Werkzeug im Koordinateneditor (Kreise, Bögen, Abstände abtragen).
 - `constructionStepsTask`: geführte Konstruktion mit Planfigur, Schritt für Schritt (z. B. Mittelsenkrechte, Dreieck).
 - `fractionModelTask`: Brüche an Balken/Kreis darstellen (Teile einstellen, Teile färben).

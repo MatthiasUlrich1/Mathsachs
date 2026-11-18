@@ -107,6 +107,38 @@ function defaultPropsFor(type: AuthoringElementType): Record<string, unknown> {
       return { mode: 'measure', angle: 47, startAngle: 0, tolerance: 1 }
     case 'rulerMeasure':
       return { mode: 'measure', lengthCm: 4.3, angle: 0, tolerance: 0.1 }
+    case 'meterRead':
+      return {
+        instrument: 'amperemeter',
+        mode: 'read',
+        min: 0,
+        max: 3,
+        majorStep: 0.5,
+        minorStep: 0.1,
+        unit: 'A',
+        value: 1.4,
+        range: 'Messbereich 0 … 3 A',
+      }
+    case 'rayDiagram':
+      return {
+        element: 'convexLens',
+        mode: 'construct',
+        objectDistance: 4,
+        objectHeight: 2,
+        focalLength: 2,
+        rays: 'parallel, central',
+        hits: '',
+        showNormal: '',
+      }
+    case 'circuitBuild':
+      return {
+        cols: 4,
+        rows: 3,
+        stock: 'battery B\nswitch S S1\nlamp L L1\nlamp D L2\nwire w1\ncorner c1\ncorner c2\ncorner c3\ncorner c4',
+        requires: 'closedLoop L\nseries S L\nswitchControls S L only',
+        reference: 'c1 0 0 1\nB 1 0 0\nS 2 0 0 on\nc2 3 0 2\nc3 3 1 3\nL 2 1 0\nw1 1 1 0\nc4 0 1 0',
+        liveSim: '',
+      }
     case 'fractionWall':
       return { mode: 'equivalent', rows: '1, 2, 3, 4, 6, 8, 12', num: 1, den: 2, aNum: 3, aDen: 4, bNum: 2, bDen: 3 }
     case 'divideTool':
@@ -983,6 +1015,102 @@ function ElementPropsForm({
           {field('lengthCm', 'Länge in cm (0,5–12, Schritt 0,1)')}
           {field('angle', 'Neigung der Strecke in ° (−15 bis 15)')}
           {field('tolerance', 'Toleranz in cm')}
+        </>
+      )
+    case 'meterRead':
+      return (
+        <>
+          <div className="field">
+            <label className="field__label" htmlFor="prop-instrument">
+              Messgerät
+            </label>
+            <select
+              id="prop-instrument"
+              value={propStr(draft, 'instrument', 'amperemeter')}
+              onChange={(e) => setDraft(setProp(draft, 'instrument', e.target.value))}
+            >
+              <option value="amperemeter">Amperemeter (Bogenskala)</option>
+              <option value="voltmeter">Voltmeter (Bogenskala)</option>
+              <option value="kraftmesser">Kraftmesser (Federwaage)</option>
+              <option value="thermometer">Thermometer (Flüssigkeitssäule)</option>
+            </select>
+          </div>
+          <div className="field">
+            <label className="field__label" htmlFor="prop-mode">
+              Modus
+            </label>
+            <select
+              id="prop-mode"
+              value={propStr(draft, 'mode', 'read')}
+              onChange={(e) => setDraft(setProp(draft, 'mode', e.target.value))}
+            >
+              <option value="read">Wert ablesen und eintragen</option>
+              <option value="set">Zeiger auf den Wert ziehen</option>
+            </select>
+          </div>
+          {field('min', 'Skalenanfang (min)')}
+          {field('max', 'Skalenende (max)')}
+          {field('majorStep', 'Hauptstrich-Abstand (beschriftet)')}
+          {field('minorStep', 'Nebenstrich-Abstand (kleinste Teilung)')}
+          {field('unit', 'Einheit auf der Skala (z. B. A, V, N, °C)')}
+          {field('value', 'Wert (Zeigerstand bzw. gesuchter Wert)')}
+          {field('tolerance', 'Toleranz (leer = halbe Teilung)')}
+          {field('range', 'Messbereich-Beschriftung (optional)')}
+          {propStr(draft, 'mode', 'read') === 'set' && field('startValue', 'Startwert (leer = Skalenanfang)')}
+          {field('otherMax', 'Zweite Skala: Ende (optional, nur Bogenskala, Skala startet bei 0)')}
+          {field('otherMajorStep', 'Zweite Skala: Hauptstrich-Abstand')}
+          {field('otherMinorStep', 'Zweite Skala: Nebenstrich-Abstand')}
+        </>
+      )
+    case 'rayDiagram':
+      return (
+        <>
+          <div className="field">
+            <label className="field__label" htmlFor="prop-element">
+              Element
+            </label>
+            <select
+              id="prop-element"
+              value={propStr(draft, 'element', 'convexLens')}
+              onChange={(e) => setDraft(setProp(draft, 'element', e.target.value))}
+            >
+              <option value="convexLens">Sammellinse</option>
+              <option value="planeMirror">Ebener Spiegel</option>
+              <option value="concaveMirror">Hohlspiegel</option>
+            </select>
+          </div>
+          <div className="field">
+            <label className="field__label" htmlFor="prop-mode">
+              Modus
+            </label>
+            <select
+              id="prop-mode"
+              value={propStr(draft, 'mode', 'construct')}
+              onChange={(e) => setDraft(setProp(draft, 'mode', e.target.value))}
+            >
+              <option value="construct">Strahlen vervollständigen</option>
+              <option value="image">Bildpunkt markieren</option>
+            </select>
+          </div>
+          {field('objectDistance', 'Gegenstandsweite in Kästchen (1–10)')}
+          {field('objectHeight', 'Gegenstandshöhe in Kästchen (1–5)')}
+          {field('focalLength', 'Brennweite in Kästchen (nicht beim ebenen Spiegel; nie gleich der Gegenstandsweite)')}
+          {field('rays', 'Strahlen (nur Konstruktion): parallel, focal, central – beim ebenen Spiegel: reflection')}
+          {field('hits', 'Ebener Spiegel: Auftreffhöhen je Strahl, mit Komma getrennt')}
+          {field('showNormal', 'Einfallslot zeigen (ja oder leer, nur ebener Spiegel)')}
+          {field('pointTolerance', 'Toleranz Bildpunkt in Kästchen (leer = 1)')}
+          {field('angleTolerance', 'Toleranz Strahlrichtung in Grad (leer = 6)')}
+        </>
+      )
+    case 'circuitBuild':
+      return (
+        <>
+          {field('cols', 'Steckbrett: Spalten (2–6, leer = 4)')}
+          {field('rows', 'Steckbrett: Zeilen (2–5, leer = 3)')}
+          {field('stock', 'Vorrat, ein Bauteil je Zeile: Art Kennung [Label]. Arten: battery lamp switch button changeover resistor ammeter voltmeter buzzer motor led fuse wire corner tee', true)}
+          {field('requires', 'Prüfregeln, eine je Zeile: closedLoop L1 · series A1 L1 · parallel V1 L1 · logic AND S1 S2 -> L1 · switchControls S1 L2 only · uses S1 · noShortCircuit', true)}
+          {field('reference', 'Referenzlösung, eine Kachel je Zeile: Kennung Spalte Zeile [Drehung 0–3] [on]; Spalte/Zeile ab 0', true)}
+          {field('liveSim', 'Lampen leuchten beim Bauen (leer = ja, „nein“ schaltet ab)')}
         </>
       )
     case 'fractionWall':

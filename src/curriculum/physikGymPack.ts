@@ -19,9 +19,9 @@ export function buildGymSachsenPhysikPack(): CurriculumPack {
     region: 'Sachsen',
     school: 'Gymnasium',
     subject: 'Physik',
-    version: '2.6.0',
+    version: '2.7.0',
     changelog:
-      'Lehrplan-Struktur-Platzhalter aus v0.28.120 (ohne Aufgabenbanken) als „Neu“.',
+      'K6/K7: leere Themen mit handgeschriebenen Aufgaben gefüllt; __neu-Ergänzungen zu allen freigegebenen Themen (gesperrt, nur Prüfer/Entwickler); neue Interaktionen Zeigermessgerät, Strahlengang, Schaltung bauen.',
     official,
     extras: [],
   }

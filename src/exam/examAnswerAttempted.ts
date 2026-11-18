@@ -52,6 +52,15 @@ export function examAnswerAttempted(_task: Task, input: UserInput): boolean {
       return input.touched && input.degrees !== null
     case 'rulerMeasure':
       return input.touched && input.length !== null
+    case 'meterRead':
+      // The resting/start needle alone is not an attempt.
+      return input.touched && input.value !== null
+    case 'rayDiagram':
+      // Resting handles (hit points) and an unplaced marker are not an attempt.
+      return input.ends.some((e) => e !== null) || input.point !== null
+    case 'circuitBuild':
+      // An empty board is not an attempt; switch positions alone cannot exist without a placed part.
+      return input.tiles.length > 0
     case 'fractionModel':
       // Only coloured parts count; the start number of parts alone is not an attempt.
       return input.shaded.length > 0

@@ -7,6 +7,42 @@ import { PHYSIK_J11GK_GENERATORS } from './physik11gk'
 import { PHYSIK_J12GK_GENERATORS } from './physik12gk'
 import { PHYSIK_J11LK_GENERATORS } from './physik11lk'
 import { PHYSIK_J12LK_GENERATORS } from './physik12lk'
+import {
+  PHYSIK_K6_LB1_NEU_GENERATORS,
+  PHYSIK_K6_LB1_NEU_TOPIC_IDS,
+} from './physikK6Lb1NeuTopics'
+import {
+  PHYSIK_K6_LB2_NEU_GENERATORS,
+  PHYSIK_K6_LB2_NEU_TOPIC_IDS,
+} from './physikK6Lb2NeuTopics'
+import {
+  PHYSIK_K6_LB3_NEU_GENERATORS,
+  PHYSIK_K6_LB3_NEU_TOPIC_IDS,
+} from './physikK6Lb3NeuTopics'
+import {
+  PHYSIK_K6_LB4_NEU_GENERATORS,
+  PHYSIK_K6_LB4_NEU_TOPIC_IDS,
+} from './physikK6Lb4NeuTopics'
+import {
+  PHYSIK_K6_LBW_NEU_GENERATORS,
+  PHYSIK_K6_LBW_NEU_TOPIC_IDS,
+} from './physikK6LbwNeuTopics'
+import {
+  PHYSIK_K7_LB1_NEU_GENERATORS,
+  PHYSIK_K7_LB1_NEU_TOPIC_IDS,
+} from './physikK7Lb1NeuTopics'
+import {
+  PHYSIK_K7_LB2_NEU_GENERATORS,
+  PHYSIK_K7_LB2_NEU_TOPIC_IDS,
+} from './physikK7Lb2NeuTopics'
+import {
+  PHYSIK_K7_LB3_NEU_GENERATORS,
+  PHYSIK_K7_LB3_NEU_TOPIC_IDS,
+} from './physikK7Lb3NeuTopics'
+import {
+  PHYSIK_K7_LBW_NEU_GENERATORS,
+  PHYSIK_K7_LBW_NEU_TOPIC_IDS,
+} from './physikK7LbwNeuTopics'
 import { buildGymSachsenPhysikPack } from './physikGymPack'
 import { makePhysikTopicGenerate } from './physikTopicFactory'
 import type { Topic } from './types'
@@ -23,12 +59,58 @@ const HAND_WRITTEN: Record<string, Topic['generate']> = {
   ...PHYSIK_J12LK_GENERATORS,
 }
 
+/**
+ * Neu-/Prüfbanken (K6/K7) je Lernbereich. Sie ergänzen leere Themen und `__neu`-Themen;
+ * HAND_WRITTEN hat bei Überschneidung Vorrang (Test: physikNeuQuality).
+ */
+const NEU_GENERATORS: Record<string, Topic['generate']> = {
+  ...PHYSIK_K6_LB1_NEU_GENERATORS,
+  ...PHYSIK_K6_LB2_NEU_GENERATORS,
+  ...PHYSIK_K6_LB3_NEU_GENERATORS,
+  ...PHYSIK_K6_LB4_NEU_GENERATORS,
+  ...PHYSIK_K6_LBW_NEU_GENERATORS,
+  ...PHYSIK_K7_LB1_NEU_GENERATORS,
+  ...PHYSIK_K7_LB2_NEU_GENERATORS,
+  ...PHYSIK_K7_LB3_NEU_GENERATORS,
+  ...PHYSIK_K7_LBW_NEU_GENERATORS,
+}
+
+/** Alle IDs, die von den Neu-Dateien befüllt werden MÜSSEN (auch wenn noch leer). */
+export const PHYSIK_NEU_MANAGED_IDS: readonly string[] = [
+  ...PHYSIK_K6_LB1_NEU_TOPIC_IDS,
+  ...PHYSIK_K6_LB2_NEU_TOPIC_IDS,
+  ...PHYSIK_K6_LB3_NEU_TOPIC_IDS,
+  ...PHYSIK_K6_LB4_NEU_TOPIC_IDS,
+  ...PHYSIK_K6_LBW_NEU_TOPIC_IDS,
+  ...PHYSIK_K7_LB1_NEU_TOPIC_IDS,
+  ...PHYSIK_K7_LB2_NEU_TOPIC_IDS,
+  ...PHYSIK_K7_LB3_NEU_TOPIC_IDS,
+  ...PHYSIK_K7_LBW_NEU_TOPIC_IDS,
+]
+
+const NEU_MANAGED_SET: ReadonlySet<string> = new Set(PHYSIK_NEU_MANAGED_IDS)
+
+/** true, wenn die ID von einer Neu-Datei verwaltet wird (leeres oder `__neu`-Thema, K6/K7). */
+export function isPhysikNeuManaged(topicId: string): boolean {
+  return NEU_MANAGED_SET.has(topicId)
+}
+
+/** true, wenn für die ID ein Neu-Generator (nicht Fallback) vorhanden ist. */
+export function isPhysikNeuFilled(topicId: string): boolean {
+  return Object.prototype.hasOwnProperty.call(NEU_GENERATORS, topicId)
+}
+
+/** Nur für Tests: Neu-Records und handgeschriebene Generatoren. */
+export const PHYSIK_NEU_GENERATORS: Readonly<Record<string, Topic['generate']>> = NEU_GENERATORS
+export const PHYSIK_HAND_WRITTEN_GENERATORS: Readonly<Record<string, Topic['generate']>> = HAND_WRITTEN
+
 function buildAllPhysikGenerators(): Record<string, Topic['generate']> {
-  const out: Record<string, Topic['generate']> = { ...HAND_WRITTEN }
+  const out: Record<string, Topic['generate']> = { ...NEU_GENERATORS, ...HAND_WRITTEN }
   const pack = buildGymSachsenPhysikPack()
   for (const grade of pack.official) {
     for (const area of grade.areas) {
       for (const t of area.topics) {
+        // Fallback nur für IDs ohne handgeschriebenen oder Neu-Generator.
         if (!out[t.id]) {
           out[t.id] = makePhysikTopicGenerate(t.id, t.title)
         }

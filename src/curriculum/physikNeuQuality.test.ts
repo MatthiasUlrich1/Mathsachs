@@ -1,0 +1,375 @@
+/**
+ * Qualitätstest der Physik-Neu-Banken (K6/K7), je Neu-Datei einzeln prüfbar:
+ *   npx vitest run physikNeuQuality -t "K6 LB1"
+ *
+ * Solange eine Datei nur ein leeres Gerüst ist, sind ihre Tests erwartbar rot.
+ */
+import { beforeAll, describe, expect, it } from 'vitest'
+import { createRng } from '../lib/rng'
+import { gapQualityIssues } from './gapQuality'
+import { hydratePackGrades } from './hydrate'
+import {
+  PHYSIK_HAND_WRITTEN_GENERATORS,
+  PHYSIK_NEU_GENERATORS,
+  PHYSIK_NEU_MANAGED_IDS,
+  isPhysikNeuFilled,
+  resolvePhysikGenerate,
+} from './physikGenerators'
+import { PHYSIK_K6_LB1_NEU_GENERATORS, PHYSIK_K6_LB1_NEU_TOPIC_IDS } from './physikK6Lb1NeuTopics'
+import { PHYSIK_K6_LB2_NEU_GENERATORS, PHYSIK_K6_LB2_NEU_TOPIC_IDS } from './physikK6Lb2NeuTopics'
+import { PHYSIK_K6_LB3_NEU_GENERATORS, PHYSIK_K6_LB3_NEU_TOPIC_IDS } from './physikK6Lb3NeuTopics'
+import { PHYSIK_K6_LB4_NEU_GENERATORS, PHYSIK_K6_LB4_NEU_TOPIC_IDS } from './physikK6Lb4NeuTopics'
+import { PHYSIK_K6_LBW_NEU_GENERATORS, PHYSIK_K6_LBW_NEU_TOPIC_IDS } from './physikK6LbwNeuTopics'
+import { PHYSIK_K7_LB1_NEU_GENERATORS, PHYSIK_K7_LB1_NEU_TOPIC_IDS } from './physikK7Lb1NeuTopics'
+import { PHYSIK_K7_LB2_NEU_GENERATORS, PHYSIK_K7_LB2_NEU_TOPIC_IDS } from './physikK7Lb2NeuTopics'
+import { PHYSIK_K7_LB3_NEU_GENERATORS, PHYSIK_K7_LB3_NEU_TOPIC_IDS } from './physikK7Lb3NeuTopics'
+import { PHYSIK_K7_LBW_NEU_GENERATORS, PHYSIK_K7_LBW_NEU_TOPIC_IDS } from './physikK7LbwNeuTopics'
+import { buildGymSachsenPhysikPack } from './physikGymPack'
+import { buildUniqueTaskRound, normalizeTaskText, taskContentIds, taskFingerprint } from './uniqueRound'
+import type { Task, Topic } from './types'
+
+interface NeuFile {
+  label: string
+  ids: readonly string[]
+  generators: Record<string, Topic['generate']>
+}
+
+const FILES: NeuFile[] = [
+  { label: 'K6 LB1', ids: PHYSIK_K6_LB1_NEU_TOPIC_IDS, generators: PHYSIK_K6_LB1_NEU_GENERATORS },
+  { label: 'K6 LB2', ids: PHYSIK_K6_LB2_NEU_TOPIC_IDS, generators: PHYSIK_K6_LB2_NEU_GENERATORS },
+  { label: 'K6 LB3', ids: PHYSIK_K6_LB3_NEU_TOPIC_IDS, generators: PHYSIK_K6_LB3_NEU_GENERATORS },
+  { label: 'K6 LB4', ids: PHYSIK_K6_LB4_NEU_TOPIC_IDS, generators: PHYSIK_K6_LB4_NEU_GENERATORS },
+  { label: 'K6 LBW', ids: PHYSIK_K6_LBW_NEU_TOPIC_IDS, generators: PHYSIK_K6_LBW_NEU_GENERATORS },
+  { label: 'K7 LB1', ids: PHYSIK_K7_LB1_NEU_TOPIC_IDS, generators: PHYSIK_K7_LB1_NEU_GENERATORS },
+  { label: 'K7 LB2', ids: PHYSIK_K7_LB2_NEU_TOPIC_IDS, generators: PHYSIK_K7_LB2_NEU_GENERATORS },
+  { label: 'K7 LB3', ids: PHYSIK_K7_LB3_NEU_TOPIC_IDS, generators: PHYSIK_K7_LB3_NEU_GENERATORS },
+  { label: 'K7 LBW', ids: PHYSIK_K7_LBW_NEU_TOPIC_IDS, generators: PHYSIK_K7_LBW_NEU_GENERATORS },
+]
+
+const ROUND_SEEDS = [1, 2, 3, 4, 5, 6, 7, 8]
+const POOL_SEEDS = 300
+const DISJOINT_SEEDS = 300
+const MAX_TF_SHARE = 0.2
+const MAX_GAP_SHARE = 0.2
+const MIN_UNIQUE = 10
+
+const TF_LABELS = new Set([
+  'richtig',
+  'falsch',
+  'wahr',
+  'unwahr',
+  'stimmt',
+  'stimmt nicht',
+  'ja',
+  'nein',
+])
+
+/** Generische Fallback-Distraktoren aus physikTopicFactory, die fachlich nicht überall passen. */
+const FOREIGN_DISTRACTORS: Array<{ text: string; allowedIdPattern?: RegExp }> = [
+  { text: 'nur die Farbe des Messgeräts' },
+  { text: 'nur die Gerätefarbe notieren' },
+  { text: 'ob die Formel stimmt' },
+  { text: 'nur den Mittelwert' },
+  { text: 'Formeln ohne Werte raten' },
+  { text: 'Kurzschluss erzeugen', allowedIdPattern: /^ph-k6-lb4-|^ph-k7-lb2-|schaltung|klingel/ },
+  { text: 'Sicherungen überbrücken', allowedIdPattern: /^ph-k6-lb4-|^ph-k7-lb2-|schaltung|klingel/ },
+  { text: 'Dämmung entfernen', allowedIdPattern: /daemm/ },
+]
+
+const META_WORDS = /lehrplan/i
+
+const pickChoices = (task: Task): string[] => {
+  const raw = (task.interactive?.props as { choices?: unknown } | undefined)?.choices
+  if (!Array.isArray(raw)) return []
+  return raw.map((c) =>
+    typeof c === 'string' ? c : String((c as { label?: string; id?: string }).label ?? (c as { id?: string }).id ?? ''),
+  )
+}
+
+const isTrueFalse = (task: Task): boolean => {
+  if (task.interactive?.type !== 'choicePick') return false
+  const choices = pickChoices(task).map((c) => c.trim().toLowerCase())
+  return choices.length > 0 && choices.every((c) => TF_LABELS.has(c))
+}
+
+const isGap = (task: Task): boolean => task.interactive?.type === 'clozeMulti'
+
+const sentenceCount = (text: string): number => (text.match(/[.!?](?:\s|$)/g) ?? []).length
+
+const keyOf = (task: Task): string => {
+  const dk = task.dedupeKey?.trim()
+  if (dk) return `dedupe:${dk}`
+  const ids = (task.contentIds ?? []).map((c) => c.trim()).filter(Boolean)
+  if (ids.length) return `content:${ids.sort().join('+')}`
+  return taskFingerprint(task)
+}
+
+/** Alle fachlich relevanten Texte einer Aufgabe (für Meta-/Distraktor-Prüfung). */
+const textsOf = (task: Task): string[] => {
+  const props = (task.interactive?.props ?? {}) as Record<string, unknown>
+  const segments = Array.isArray(props.segments) ? (props.segments as string[]) : []
+  return [
+    task.question,
+    task.explanation,
+    task.fachwissen?.text ?? '',
+    String(task.solution ?? ''),
+    ...pickChoices(task),
+    ...segments,
+  ]
+}
+
+const sampleCache = new Map<string, Task[]>()
+function sample(id: string, generate: Topic['generate'], seeds: number): Task[] {
+  const cacheKey = `${id}:${seeds}`
+  let out = sampleCache.get(cacheKey)
+  if (!out) {
+    out = Array.from({ length: seeds }, (_, i) => generate(createRng(i + 1)))
+    sampleCache.set(cacheKey, out)
+  }
+  return out
+}
+
+function uniqueTasks(tasks: Task[]): Task[] {
+  const seen = new Set<string>()
+  const out: Task[] = []
+  for (const t of tasks) {
+    const k = keyOf(t)
+    if (seen.has(k)) continue
+    seen.add(k)
+    out.push(t)
+  }
+  return out
+}
+
+/** dedupeKeys/contentIds + normalisierte Fragen einer Aufgabenmenge. */
+function identitySet(tasks: Task[]): Set<string> {
+  const s = new Set<string>()
+  for (const t of tasks) {
+    for (const id of taskContentIds(t)) {
+      if (id.startsWith('dedupe:') || id.startsWith('content:')) s.add(id)
+    }
+    const q = normalizeTaskText(t.question ?? '')
+    if (q) s.add(`q:${q}`)
+  }
+  return s
+}
+
+function intersect(a: Set<string>, b: Set<string>): string[] {
+  const out: string[] = []
+  for (const x of a) if (b.has(x)) out.push(x)
+  return out
+}
+
+describe('Physik Neu-Gerüst (global)', () => {
+  it('Neu-Records überschreiben keinen handgeschriebenen Generator', () => {
+    const clash = Object.keys(PHYSIK_NEU_GENERATORS).filter(
+      (id) => id in PHYSIK_HAND_WRITTEN_GENERATORS,
+    )
+    expect(clash).toEqual([])
+  })
+
+  it('jede Datei liefert nur Generatoren für ihre eigenen IDs, ohne Doppelungen', () => {
+    const seen = new Set<string>()
+    for (const f of FILES) {
+      for (const id of Object.keys(f.generators)) {
+        expect(f.ids, `${f.label}: ${id} nicht in *_NEU_TOPIC_IDS`).toContain(id)
+      }
+      for (const id of f.ids) {
+        expect(seen.has(id), `ID doppelt: ${id}`).toBe(false)
+        seen.add(id)
+      }
+    }
+    expect([...seen].sort()).toEqual([...PHYSIK_NEU_MANAGED_IDS].sort())
+  })
+
+  it('verwaltet alle 63 freigegebenen Themen als __neu und alle leeren K6/K7-Themen', () => {
+    const pack = buildGymSachsenPhysikPack()
+    const topics = pack.official
+      .filter((g) => g.id === 'physik-klasse-6' || g.id === 'physik-klasse-7')
+      .flatMap((g) => g.areas.flatMap((a) => a.topics))
+    const released = topics.filter((t) => t.released === true)
+    expect(released).toHaveLength(63)
+    const managed = new Set(PHYSIK_NEU_MANAGED_IDS)
+    for (const t of released) {
+      expect(managed.has(`${t.id}__neu`), `${t.id}__neu fehlt`).toBe(true)
+    }
+    const neuTopics = topics.filter((t) => t.id.endsWith('__neu'))
+    expect(neuTopics).toHaveLength(63)
+    for (const t of neuTopics) {
+      expect(t.neu).toBe(true)
+      expect(t.released).toBe(false)
+      expect(t.reviewOf).toBe(t.id.replace(/__neu$/, ''))
+      expect(t.title).toMatch(/ · Neu \(Prüfung\)$/)
+    }
+    // Rest der verwalteten IDs = leere, nicht freigegebene Themen (existierende IDs).
+    const emptyIds = PHYSIK_NEU_MANAGED_IDS.filter((id) => !id.endsWith('__neu'))
+    const packIds = new Set(topics.map((t) => t.id))
+    for (const id of emptyIds) {
+      expect(packIds.has(id), id).toBe(true)
+      expect(topics.find((t) => t.id === id)?.released, id).not.toBe(true)
+    }
+  })
+})
+
+describe.each(FILES)('Physik Neu-Qualität $label', ({ label, ids, generators }) => {
+  let hydrated: Map<string, { released?: boolean; neu?: boolean; outlineOnly?: boolean }>
+
+  beforeAll(async () => {
+    const grades = await hydratePackGrades(buildGymSachsenPhysikPack())
+    hydrated = new Map()
+    for (const g of grades) {
+      for (const a of g.areas) for (const t of a.topics) hydrated.set(t.id, t)
+    }
+  })
+
+  it(`${label}: Generator vorhanden (kein Fallback)`, () => {
+    for (const id of ids) {
+      expect(typeof generators[id], `${id}: Generator fehlt`).toBe('function')
+      expect(isPhysikNeuFilled(id), id).toBe(true)
+      expect(resolvePhysikGenerate(id), id).toBe(generators[id])
+    }
+  })
+
+  it(`${label}: Runde mit 10 Aufgaben für mehrere Seeds`, () => {
+    for (const id of ids) {
+      const gen = generators[id]
+      expect(gen, id).toBeTypeOf('function')
+      let ok = 0
+      for (const seed of ROUND_SEEDS) {
+        const round = buildUniqueTaskRound(gen!, createRng(seed), 10)
+        if (round.length === 10) ok++
+      }
+      expect(ok, `${id}: nur ${ok}/${ROUND_SEEDS.length} volle Runden`).toBeGreaterThanOrEqual(5)
+    }
+  })
+
+  it(`${label}: mindestens ${MIN_UNIQUE} unique Aufgaben je Thema`, () => {
+    for (const id of ids) {
+      const gen = generators[id]
+      expect(gen, id).toBeTypeOf('function')
+      const n = uniqueTasks(sample(id, gen!, POOL_SEEDS)).length
+      expect(n, `${id}: nur ${n} unique`).toBeGreaterThanOrEqual(MIN_UNIQUE)
+    }
+  })
+
+  it(`${label}: disjunkt zum Parent-Generator`, () => {
+    for (const id of ids.filter((x) => x.endsWith('__neu'))) {
+      const gen = generators[id]
+      expect(gen, id).toBeTypeOf('function')
+      const parentId = id.replace(/__neu$/, '')
+      const parentGen = resolvePhysikGenerate(parentId)
+      expect(parentGen, parentId).toBeTypeOf('function')
+      const mine = identitySet(sample(id, gen!, DISJOINT_SEEDS))
+      const theirs = identitySet(sample(parentId, parentGen!, DISJOINT_SEEDS))
+      expect(intersect(mine, theirs).slice(0, 5), `${id} überschneidet ${parentId}`).toEqual([])
+    }
+  })
+
+  it(`${label}: disjunkt zu Geschwister-Themen`, () => {
+    const sets = new Map<string, Set<string>>()
+    for (const id of ids) {
+      const gen = generators[id]
+      expect(gen, id).toBeTypeOf('function')
+      sets.set(id, identitySet(sample(id, gen!, DISJOINT_SEEDS)))
+    }
+    for (let i = 0; i < ids.length; i++) {
+      for (let j = i + 1; j < ids.length; j++) {
+        const a = ids[i]!
+        const b = ids[j]!
+        expect(intersect(sets.get(a)!, sets.get(b)!).slice(0, 5), `${a} <-> ${b}`).toEqual([])
+      }
+    }
+  })
+
+  it(`${label}: Choices ohne Duplikate, richtige Antwort enthalten`, () => {
+    for (const id of ids) {
+      const gen = generators[id]
+      expect(gen, id).toBeTypeOf('function')
+      for (const task of uniqueTasks(sample(id, gen!, POOL_SEEDS))) {
+        const choices = pickChoices(task)
+        if (choices.length === 0) continue
+        const norm = choices.map((c) => c.trim().toLowerCase())
+        expect(new Set(norm).size, `${id}: doppelte Choices bei "${task.question}"`).toBe(norm.length)
+        const sa = task.sampleAnswer
+        if (sa.kind === 'choicePick') {
+          expect(choices, `${id}: correct nicht in choices bei "${task.question}"`).toContain(sa.choice)
+        } else if (sa.kind === 'multiSelect') {
+          for (const s of sa.selected) {
+            expect(choices, `${id}: correct nicht in choices bei "${task.question}"`).toContain(s)
+          }
+        }
+      }
+    }
+  })
+
+  it(`${label}: keine Lehrplan-Meta-Wörter, Fachwissen mit mindestens 2 Sätzen`, () => {
+    for (const id of ids) {
+      const gen = generators[id]
+      expect(gen, id).toBeTypeOf('function')
+      for (const task of uniqueTasks(sample(id, gen!, POOL_SEEDS))) {
+        for (const text of [task.question, task.explanation, task.fachwissen?.text ?? '']) {
+          expect(META_WORDS.test(text), `${id}: Meta-Wort in "${text.slice(0, 80)}"`).toBe(false)
+        }
+        if (task.fachwissen) {
+          expect(
+            sentenceCount(task.fachwissen.text),
+            `${id}: Fachwissen < 2 Sätze bei "${task.question}"`,
+          ).toBeGreaterThanOrEqual(2)
+        }
+      }
+    }
+  })
+
+  it(`${label}: Lückentexte bestehen die Gap-Guards`, () => {
+    for (const id of ids) {
+      const gen = generators[id]
+      expect(gen, id).toBeTypeOf('function')
+      for (const task of uniqueTasks(sample(id, gen!, POOL_SEEDS))) {
+        if (!isGap(task)) continue
+        const props = (task.interactive?.props ?? {}) as { segments?: string[] }
+        const gap = (props.segments ?? []).join(' ___ ')
+        const accepted = task.sampleAnswer.kind === 'clozeMulti' ? task.sampleAnswer.blanks : []
+        expect(gapQualityIssues(gap, accepted, task.question), `${id}: ${task.question}`).toEqual([])
+      }
+    }
+  })
+
+  it(`${label}: Anteil Richtig/Falsch und Lücken begrenzt`, () => {
+    for (const id of ids) {
+      const gen = generators[id]
+      expect(gen, id).toBeTypeOf('function')
+      const tasks = uniqueTasks(sample(id, gen!, POOL_SEEDS))
+      expect(tasks.length, id).toBeGreaterThan(0)
+      const tf = tasks.filter(isTrueFalse).length / tasks.length
+      const gap = tasks.filter(isGap).length / tasks.length
+      expect(tf, `${id}: Richtig/Falsch-Anteil ${tf.toFixed(2)}`).toBeLessThanOrEqual(MAX_TF_SHARE)
+      expect(gap, `${id}: Lücken-Anteil ${gap.toFixed(2)}`).toBeLessThanOrEqual(MAX_GAP_SHARE)
+    }
+  })
+
+  it(`${label}: keine fachfremden Fallback-Distraktoren`, () => {
+    for (const id of ids) {
+      const gen = generators[id]
+      expect(gen, id).toBeTypeOf('function')
+      for (const task of uniqueTasks(sample(id, gen!, POOL_SEEDS))) {
+        const blob = textsOf(task).join('\n').toLowerCase()
+        for (const d of FOREIGN_DISTRACTORS) {
+          if (d.allowedIdPattern?.test(id)) continue
+          expect(blob.includes(d.text.toLowerCase()), `${id}: "${d.text}" bei "${task.question}"`).toBe(
+            false,
+          )
+        }
+      }
+    }
+  })
+
+  it(`${label}: nach Hydration gesperrt (neu, released false), gefüllt = spielbar`, () => {
+    for (const id of ids) {
+      const t = hydrated.get(id)
+      expect(t, `${id} fehlt in der Hydration`).toBeTruthy()
+      expect(t!.released, id).toBe(false)
+      expect(t!.neu, id).toBe(true)
+      if (isPhysikNeuFilled(id)) expect(t!.outlineOnly, id).toBeFalsy()
+    }
+  })
+})

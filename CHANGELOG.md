@@ -9,6 +9,12 @@ der [Semantischen Versionierung](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+### Hinzugefügt
+- Lehrplan-Pack Physik Gymnasium Sachsen auf **2.7.0**: K6/K7 leere Themen mit handgeschriebenen Aufgaben gefüllt; __neu-Kopien zu 63 freigegebenen Themen (gesperrt, nur Prüfer/Entwickler sichtbar); neue Widgets `meterReadTask` (Zeigermessgerät), `rayDiagramTask` (Strahlengang) und `circuitBuildTask` (Schaltung bauen).
+
+### Tests
+- Guard-Tests `physikReleasedGuard` und `physikNeuQuality` für die Physik-__neu-Ergänzungen.
+
 ## [0.29.1] – 2026-11-18
 
 ### Geändert

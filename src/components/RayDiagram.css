@@ -1,0 +1,146 @@
+.ray-diagram {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0 4px;
+  width: 100%;
+}
+
+.ray-diagram__instruction {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--pencil);
+  text-align: center;
+}
+
+.ray-diagram__svg {
+  display: block;
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+  /* Dragging widget: the field captures touch gestures. */
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.ray-diagram__grid {
+  fill: none;
+  stroke: var(--graphite);
+  stroke-width: 0.6;
+  opacity: 0.35;
+}
+
+.ray-diagram__axis {
+  stroke: var(--graphite);
+  stroke-width: 1.4;
+}
+
+.ray-diagram__element,
+.ray-diagram__hatch {
+  stroke: var(--svg-line);
+  stroke-width: 2.5;
+  fill: none;
+}
+
+.ray-diagram__element.ray-diagram__filled {
+  fill: var(--svg-line);
+}
+
+.ray-diagram__hatch {
+  stroke-width: 1.2;
+}
+
+.ray-diagram__focus {
+  fill: var(--ink);
+}
+
+.ray-diagram__object {
+  stroke: var(--ink);
+  stroke-width: 3;
+  fill: none;
+}
+
+.ray-diagram__object.ray-diagram__filled {
+  fill: var(--ink);
+}
+
+.ray-diagram__incident {
+  stroke: var(--graphite);
+  stroke-width: 1.8;
+  fill: none;
+}
+
+.ray-diagram__incident.ray-diagram__filled {
+  fill: var(--graphite);
+}
+
+.ray-diagram__normal {
+  stroke: var(--pencil);
+  stroke-width: 1;
+  stroke-dasharray: 5 4;
+}
+
+.ray-diagram__label {
+  fill: var(--graphite);
+  paint-order: stroke;
+  stroke: var(--surface);
+  stroke-width: 3px;
+}
+
+.ray-diagram__student {
+  stroke: var(--svg-highlight);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+
+.ray-diagram__review.ray-diagram__solution {
+  stroke: var(--tick);
+  stroke-width: 2;
+  stroke-dasharray: 6 4;
+  opacity: 0.85;
+}
+
+.ray-diagram__image {
+  stroke: var(--tick);
+  stroke-width: 2;
+  fill: none;
+}
+
+.ray-diagram__handle {
+  outline: none;
+}
+
+.ray-diagram__handle-hit {
+  fill: transparent;
+  cursor: grab;
+}
+
+.ray-diagram__handle-dot {
+  fill: var(--surface);
+  stroke: var(--svg-highlight);
+  stroke-width: 2.5;
+  stroke-dasharray: 3 2;
+}
+
+.ray-diagram__handle--placed .ray-diagram__handle-dot {
+  fill: color-mix(in srgb, var(--svg-highlight) 35%, var(--surface));
+  stroke-dasharray: none;
+}
+
+.ray-diagram__handle:focus-visible .ray-diagram__handle-dot {
+  stroke-width: 4;
+  stroke: var(--ink);
+}
+
+.ray-diagram__handle--disabled .ray-diagram__handle-hit {
+  cursor: default;
+}
+
+.ray-diagram__legend {
+  margin: 0;
+  padding-left: 1.4rem;
+  font-size: 0.9rem;
+  color: var(--pencil);
+}

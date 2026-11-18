@@ -1,0 +1,613 @@
+[
+ {
+  "id": "ph-k6-lb1-lichtquellen",
+  "title": "Lichtquellen und beleuchtete Körper",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Lichtquelle"
+  ]
+ },
+ {
+  "id": "ph-k6-lb1-ausbreitung",
+  "title": "Geradlinige Ausbreitung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Licht",
+   "Strahl"
+  ]
+ },
+ {
+  "id": "ph-k6-lb1-schatten",
+  "title": "Schatten und Lichtquelle",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Licht",
+   "Schatten"
+  ]
+ },
+ {
+  "id": "ph-k6-lb1-kernschatten",
+  "title": "Kern- und Halbschatten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kernschatten",
+   "Halbschatten"
+  ]
+ },
+ {
+  "id": "ph-k6-lb1-lampenposition",
+  "title": "Lampenposition einstellen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Schatten",
+   "Schieberegler"
+  ]
+ },
+ {
+  "id": "ph-k6-lb1-lichtstrahl",
+  "title": "Lichtstrahl tippen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Strahl",
+   "Gitter"
+  ]
+ },
+ {
+  "id": "ph-k6-lb1-spiegel",
+  "title": "Spiegelung am ebenen Spiegel",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Spiegel",
+   "Reflexion"
+  ]
+ },
+ {
+  "id": "ph-k6-lb1-brechung",
+  "title": "Brechung und Prisma",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Brechung",
+   "Prisma"
+  ]
+ },
+ {
+  "id": "ph-k6-lb1-sonne-mond-erde",
+  "title": "Sonne, Mond und Erde",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Sonne",
+   "Mond",
+   "Finsternis"
+  ]
+ },
+ {
+  "id": "ph-k6-lb2-volumen",
+  "title": "Volumen bestimmen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Volumen"
+  ]
+ },
+ {
+  "id": "ph-k6-lb2-dichte",
+  "title": "Dichte berechnen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Dichte",
+   "Masse",
+   "Volumen"
+  ]
+ },
+ {
+  "id": "ph-k6-lb2-dichtestoffe",
+  "title": "Dichte von Stoffen vergleichen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Dichte",
+   "Stoff"
+  ]
+ },
+ {
+  "id": "ph-k6-lb2-masse",
+  "title": "Masse",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Masse",
+   "Einheit",
+   "Körper",
+   "Gramm",
+   "Kilogramm"
+  ]
+ },
+ {
+  "id": "ph-k6-lb2-geschwindigkeit",
+  "title": "Gleichförmige Bewegung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Geschwindigkeit",
+   "Strecke"
+  ]
+ },
+ {
+  "id": "ph-k6-lb2-wegzeit",
+  "title": "Weg-Zeit-Diagramm",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Diagramm",
+   "Bewegung"
+  ]
+ },
+ {
+  "id": "ph-k6-lb2-einheiten",
+  "title": "Einheiten von v, s und t",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Einheit",
+   "Geschwindigkeit"
+  ]
+ },
+ {
+  "id": "ph-k6-lb3-thermometer",
+  "title": "Temperatur ablesen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Temperatur",
+   "Thermometer"
+  ]
+ },
+ {
+  "id": "ph-k6-lb3-kelvin",
+  "title": "Celsius und Kelvin",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kelvin",
+   "Celsius"
+  ]
+ },
+ {
+  "id": "ph-k6-lb3-ausdehnung",
+  "title": "Wärmeausdehnung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Ausdehnung",
+   "Wärme"
+  ]
+ },
+ {
+  "id": "ph-k6-lb3-aggregate",
+  "title": "Aggregatzustände",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Aggregatzustand",
+   "Schmelzen"
+  ]
+ },
+ {
+  "id": "ph-k6-lb3-schmelzen",
+  "title": "Schmelzen und Sieden",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Schmelzen",
+   "Sieden"
+  ]
+ },
+ {
+  "id": "ph-k6-lb3-messreihe",
+  "title": "Temperatur-Messreihe",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Messreihe",
+   "Temperatur"
+  ]
+ },
+ {
+  "id": "ph-k6-lb4-stromkreis",
+  "title": "Offener und geschlossener Stromkreis",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Stromkreis",
+   "Schalter"
+  ]
+ },
+ {
+  "id": "ph-k6-lb4-leiter",
+  "title": "Leiter und Nichtleiter",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Leiter",
+   "Isolator"
+  ]
+ },
+ {
+  "id": "ph-k6-lb4-symbole",
+  "title": "Schaltsymbole",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Schaltbild"
+  ]
+ },
+ {
+  "id": "ph-k6-lb4-widerstand",
+  "title": "Elektrischer Widerstand",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Widerstand",
+   "Ohm"
+  ]
+ },
+ {
+  "id": "ph-k6-lb4-reiheparallel",
+  "title": "Reihe und Parallel (einfach)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Reihe",
+   "Parallel"
+  ]
+ },
+ {
+  "id": "ph-k6-lb4-gefahren",
+  "title": "Gefahren und Kurzschluss",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kurzschluss",
+   "Sicherheit"
+  ]
+ },
+ {
+  "id": "ph-k6-lbw-sehen",
+  "title": "Sehen und Fotografieren",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Sehen",
+   "Fotografie"
+  ]
+ },
+ {
+  "id": "ph-k6-lbw-lochkamera",
+  "title": "Lochkamera",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Lochkamera",
+   "Bild"
+  ]
+ },
+ {
+  "id": "ph-k6-lbw-auge",
+  "title": "Auge und Sehvorgang",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Auge"
+  ]
+ },
+ {
+  "id": "ph-k6-lbw-daemmung",
+  "title": "Wärmedämmung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wärmedämmung"
+  ]
+ },
+ {
+  "id": "ph-k6-lbw-daemmstoff",
+  "title": "Dämmstoffe vergleichen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Dämmstoff"
+  ]
+ },
+ {
+  "id": "ph-k6-lbw-farben",
+  "title": "Farben",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Farben"
+  ]
+ },
+ {
+  "id": "ph-k6-lbw-filter",
+  "title": "Farbfilter",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Filter",
+   "Spektrum"
+  ]
+ },
+ {
+  "id": "ph-k6-lbw-spektrum",
+  "title": "Spektrum und Prisma",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Spektrum",
+   "Prisma"
+  ]
+ },
+ {
+  "id": "ph-k7-lb1-kraftbegriff",
+  "title": "Kraft als physikalische Größe",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kraft",
+   "Newton"
+  ]
+ },
+ {
+  "id": "ph-k7-lb1-gewichtskraft",
+  "title": "Gewichtskraft F = m·g",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gewichtskraft"
+  ]
+ },
+ {
+  "id": "ph-k7-lb1-kraefte",
+  "title": "Kräfte vergleichen und addieren",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kraft",
+   "Gewichtskraft"
+  ]
+ },
+ {
+  "id": "ph-k7-lb1-feder",
+  "title": "Federkraft und Hooke",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Feder",
+   "Hooke"
+  ]
+ },
+ {
+  "id": "ph-k7-lb1-reibung",
+  "title": "Reibung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Reibung"
+  ]
+ },
+ {
+  "id": "ph-k7-lb1-magnet",
+  "title": "Magnetische Kräfte",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Magnet"
+  ]
+ },
+ {
+  "id": "ph-k7-lb1-elektrostatik",
+  "title": "Elektrostatische Kräfte",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Elektrostatik"
+  ]
+ },
+ {
+  "id": "ph-k7-lb2-stromstaerke",
+  "title": "Stromstärke I",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Stromstärke",
+   "Ampere"
+  ]
+ },
+ {
+  "id": "ph-k7-lb2-spannung",
+  "title": "Spannung U",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Spannung",
+   "Volt"
+  ]
+ },
+ {
+  "id": "ph-k7-lb2-strom",
+  "title": "Stromstärke und Spannung in Stromkreisen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Stromstärke",
+   "Spannung"
+  ]
+ },
+ {
+  "id": "ph-k7-lb2-ohm",
+  "title": "Ohmsches Gesetz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Ohm",
+   "Widerstand"
+  ]
+ },
+ {
+  "id": "ph-k7-lb2-reihe",
+  "title": "Reihenschaltung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Reihe"
+  ]
+ },
+ {
+  "id": "ph-k7-lb2-parallel",
+  "title": "Parallelschaltung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Parallel"
+  ]
+ },
+ {
+  "id": "ph-k7-lb2-messen",
+  "title": "Strom und Spannung messen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Amperemeter",
+   "Voltmeter"
+  ]
+ },
+ {
+  "id": "ph-k7-lb3-energieformen",
+  "title": "Energieformen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Energie"
+  ]
+ },
+ {
+  "id": "ph-k7-lb3-energie",
+  "title": "Energiewandler",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Energie",
+   "Wandler"
+  ]
+ },
+ {
+  "id": "ph-k7-lb3-umwandlung",
+  "title": "Energieumwandlungsketten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Umwandlung"
+  ]
+ },
+ {
+  "id": "ph-k7-lb3-wirkungsgrad",
+  "title": "Wirkungsgrad",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wirkungsgrad"
+  ]
+ },
+ {
+  "id": "ph-k7-lb3-leistung",
+  "title": "Leistung P = E/t",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Leistung"
+  ]
+ },
+ {
+  "id": "ph-k7-lb3-sparen",
+  "title": "Energie sparen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Energieeinsparung"
+  ]
+ },
+ {
+  "id": "ph-k7-lbw-kraftwandler",
+  "title": "Kraftwandler – früher und heute",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kraftwandler"
+  ]
+ },
+ {
+  "id": "ph-k7-lbw-hebel",
+  "title": "Hebelgesetz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Hebel"
+  ]
+ },
+ {
+  "id": "ph-k7-lbw-flasche",
+  "title": "Flaschenzug",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Flaschenzug"
+  ]
+ },
+ {
+  "id": "ph-k7-lbw-schaltungen",
+  "title": "Elektrische Schaltungen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Schaltung"
+  ]
+ },
+ {
+  "id": "ph-k7-lbw-klingel",
+  "title": "Klingel und Wechselschaltung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Klingel"
+  ]
+ },
+ {
+  "id": "ph-k7-lbw-fliegen",
+  "title": "Vom Fliegen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fliegen"
+  ]
+ },
+ {
+  "id": "ph-k7-lbw-auftrieb-dyn",
+  "title": "Dynamischer Auftrieb",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Auftrieb",
+   "Tragfläche"
+  ]
+ }
+]

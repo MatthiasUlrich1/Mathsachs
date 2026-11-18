@@ -41,6 +41,10 @@ export function anatomySrcCandidates(src: string): string[] {
   if (!src) return []
   if (/^(https?:|blob:)/i.test(src)) return [src]
 
+  // Physik-Bilder (Commons) liegen unter public/physik, nicht unter public/anatomy.
+  const physik = src.match(/^\.?\/?physik\/(.+)$/i)
+  if (physik) return [`./physik/${physik[1]}`]
+
   const file = anatomyFileName(src)
   if (!file) return [src]
 

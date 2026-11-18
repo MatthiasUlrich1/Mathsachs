@@ -4,8 +4,8 @@
   "region": "Sachsen",
   "school": "Gymnasium",
   "subject": "Physik",
-  "version": "2.6.0",
-  "changelog": "Lehrplan-Struktur-Platzhalter aus v0.28.120 (ohne Aufgabenbanken) als „Neu“.",
+  "version": "2.7.0",
+  "changelog": "K6/K7: leere Themen mit handgeschriebenen Aufgaben gefüllt; __neu-Ergänzungen zu allen freigegebenen Themen (gesperrt, nur Prüfer/Entwickler); neue Interaktionen Zeigermessgerät, Strahlengang, Schaltung bauen.",
   "official": [
     {
       "id": "physik-klasse-6",
@@ -36,6 +36,22 @@
               "keywords": [
                 "Lichtquelle"
               ]
+            },
+            {
+              "id": "ph-k6-lb1-lichtquellen__neu",
+              "title": "Lichtquellen und beleuchtete Körper · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lichtquelle",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb1-lichtquellen"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb1-lichtquellen"
             },
             {
               "id": "ph-k6-lb1-lichtverschmutzung",
@@ -74,6 +90,23 @@
               ]
             },
             {
+              "id": "ph-k6-lb1-ausbreitung__neu",
+              "title": "Geradlinige Ausbreitung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Licht",
+                "Strahl",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb1-ausbreitung"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb1-ausbreitung"
+            },
+            {
               "id": "ph-k6-lb1-schatten",
               "title": "Schatten und Lichtquelle",
               "pointsPerTask": 10,
@@ -84,6 +117,23 @@
                 "Licht",
                 "Schatten"
               ]
+            },
+            {
+              "id": "ph-k6-lb1-schatten__neu",
+              "title": "Schatten und Lichtquelle · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Licht",
+                "Schatten",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb1-schatten"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb1-schatten"
             },
             {
               "id": "ph-k6-lb1-kernschatten",
@@ -98,6 +148,23 @@
               ]
             },
             {
+              "id": "ph-k6-lb1-kernschatten__neu",
+              "title": "Kern- und Halbschatten · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kernschatten",
+                "Halbschatten",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb1-kernschatten"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb1-kernschatten"
+            },
+            {
               "id": "ph-k6-lb1-lampenposition",
               "title": "Lampenposition einstellen",
               "pointsPerTask": 10,
@@ -108,6 +175,23 @@
                 "Schatten",
                 "Schieberegler"
               ]
+            },
+            {
+              "id": "ph-k6-lb1-lampenposition__neu",
+              "title": "Lampenposition einstellen · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schatten",
+                "Schieberegler",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb1-lampenposition"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb1-lampenposition"
             },
             {
               "id": "ph-k6-lb1-lichtstrahl",
@@ -122,6 +206,23 @@
               ]
             },
             {
+              "id": "ph-k6-lb1-lichtstrahl__neu",
+              "title": "Lichtstrahl tippen · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Strahl",
+                "Gitter",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb1-lichtstrahl"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb1-lichtstrahl"
+            },
+            {
               "id": "ph-k6-lb1-spiegel",
               "title": "Spiegelung am ebenen Spiegel",
               "pointsPerTask": 10,
@@ -132,6 +233,23 @@
                 "Spiegel",
                 "Reflexion"
               ]
+            },
+            {
+              "id": "ph-k6-lb1-spiegel__neu",
+              "title": "Spiegelung am ebenen Spiegel · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Spiegel",
+                "Reflexion",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb1-spiegel"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb1-spiegel"
             },
             {
               "id": "ph-k6-lb1-winkelspiegel",
@@ -157,6 +275,23 @@
                 "Brechung",
                 "Prisma"
               ]
+            },
+            {
+              "id": "ph-k6-lb1-brechung__neu",
+              "title": "Brechung und Prisma · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Brechung",
+                "Prisma",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb1-brechung"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb1-brechung"
             },
             {
               "id": "ph-k6-lb1-sammellinse",
@@ -210,6 +345,24 @@
                 "Mond",
                 "Finsternis"
               ]
+            },
+            {
+              "id": "ph-k6-lb1-sonne-mond-erde__neu",
+              "title": "Sonne, Mond und Erde · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sonne",
+                "Mond",
+                "Finsternis",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb1-sonne-mond-erde"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb1-sonne-mond-erde"
             }
           ]
         },
@@ -255,6 +408,22 @@
               ]
             },
             {
+              "id": "ph-k6-lb2-volumen__neu",
+              "title": "Volumen bestimmen · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Volumen",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb2-volumen"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb2-volumen"
+            },
+            {
               "id": "ph-k6-lb2-dichte",
               "title": "Dichte berechnen",
               "pointsPerTask": 10,
@@ -268,6 +437,24 @@
               ]
             },
             {
+              "id": "ph-k6-lb2-dichte__neu",
+              "title": "Dichte berechnen · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Dichte",
+                "Masse",
+                "Volumen",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb2-dichte"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb2-dichte"
+            },
+            {
               "id": "ph-k6-lb2-dichtestoffe",
               "title": "Dichte von Stoffen vergleichen",
               "pointsPerTask": 10,
@@ -278,6 +465,23 @@
                 "Dichte",
                 "Stoff"
               ]
+            },
+            {
+              "id": "ph-k6-lb2-dichtestoffe__neu",
+              "title": "Dichte von Stoffen vergleichen · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Dichte",
+                "Stoff",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb2-dichtestoffe"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb2-dichtestoffe"
             },
             {
               "id": "ph-k6-lb2-masse",
@@ -295,6 +499,26 @@
               ]
             },
             {
+              "id": "ph-k6-lb2-masse__neu",
+              "title": "Masse · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Masse",
+                "Einheit",
+                "Körper",
+                "Gramm",
+                "Kilogramm",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb2-masse"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb2-masse"
+            },
+            {
               "id": "ph-k6-lb2-geschwindigkeit",
               "title": "Gleichförmige Bewegung",
               "pointsPerTask": 10,
@@ -305,6 +529,23 @@
                 "Geschwindigkeit",
                 "Strecke"
               ]
+            },
+            {
+              "id": "ph-k6-lb2-geschwindigkeit__neu",
+              "title": "Gleichförmige Bewegung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Geschwindigkeit",
+                "Strecke",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb2-geschwindigkeit"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb2-geschwindigkeit"
             },
             {
               "id": "ph-k6-lb2-bewegungsarten",
@@ -332,6 +573,23 @@
               ]
             },
             {
+              "id": "ph-k6-lb2-wegzeit__neu",
+              "title": "Weg-Zeit-Diagramm · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Diagramm",
+                "Bewegung",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb2-wegzeit"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb2-wegzeit"
+            },
+            {
               "id": "ph-k6-lb2-einheiten",
               "title": "Einheiten von v, s und t",
               "pointsPerTask": 10,
@@ -342,6 +600,23 @@
                 "Einheit",
                 "Geschwindigkeit"
               ]
+            },
+            {
+              "id": "ph-k6-lb2-einheiten__neu",
+              "title": "Einheiten von v, s und t · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Einheit",
+                "Geschwindigkeit",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb2-einheiten"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb2-einheiten"
             },
             {
               "id": "ph-k6-lb2-lichtgeschwindigkeit",
@@ -375,6 +650,23 @@
               ]
             },
             {
+              "id": "ph-k6-lb3-thermometer__neu",
+              "title": "Temperatur ablesen · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Temperatur",
+                "Thermometer",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb3-thermometer"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb3-thermometer"
+            },
+            {
               "id": "ph-k6-lb3-teilchenbewegung",
               "title": "Temperatur und Teilchenbewegung",
               "pointsPerTask": 10,
@@ -399,6 +691,23 @@
               ]
             },
             {
+              "id": "ph-k6-lb3-kelvin__neu",
+              "title": "Celsius und Kelvin · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kelvin",
+                "Celsius",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb3-kelvin"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb3-kelvin"
+            },
+            {
               "id": "ph-k6-lb3-ausdehnung",
               "title": "Wärmeausdehnung",
               "pointsPerTask": 10,
@@ -409,6 +718,23 @@
                 "Ausdehnung",
                 "Wärme"
               ]
+            },
+            {
+              "id": "ph-k6-lb3-ausdehnung__neu",
+              "title": "Wärmeausdehnung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ausdehnung",
+                "Wärme",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb3-ausdehnung"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb3-ausdehnung"
             },
             {
               "id": "ph-k6-lb3-anomalie",
@@ -435,6 +761,23 @@
               ]
             },
             {
+              "id": "ph-k6-lb3-aggregate__neu",
+              "title": "Aggregatzustände · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Aggregatzustand",
+                "Schmelzen",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb3-aggregate"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb3-aggregate"
+            },
+            {
               "id": "ph-k6-lb3-schmelzen",
               "title": "Schmelzen und Sieden",
               "pointsPerTask": 10,
@@ -447,6 +790,23 @@
               ]
             },
             {
+              "id": "ph-k6-lb3-schmelzen__neu",
+              "title": "Schmelzen und Sieden · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schmelzen",
+                "Sieden",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb3-schmelzen"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb3-schmelzen"
+            },
+            {
               "id": "ph-k6-lb3-messreihe",
               "title": "Temperatur-Messreihe",
               "pointsPerTask": 10,
@@ -457,6 +817,23 @@
                 "Messreihe",
                 "Temperatur"
               ]
+            },
+            {
+              "id": "ph-k6-lb3-messreihe__neu",
+              "title": "Temperatur-Messreihe · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Messreihe",
+                "Temperatur",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb3-messreihe"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb3-messreihe"
             }
           ]
         },
@@ -478,6 +855,23 @@
               ]
             },
             {
+              "id": "ph-k6-lb4-stromkreis__neu",
+              "title": "Offener und geschlossener Stromkreis · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stromkreis",
+                "Schalter",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb4-stromkreis"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb4-stromkreis"
+            },
+            {
               "id": "ph-k6-lb4-leiter",
               "title": "Leiter und Nichtleiter",
               "pointsPerTask": 10,
@@ -490,6 +884,23 @@
               ]
             },
             {
+              "id": "ph-k6-lb4-leiter__neu",
+              "title": "Leiter und Nichtleiter · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Leiter",
+                "Isolator",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb4-leiter"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb4-leiter"
+            },
+            {
               "id": "ph-k6-lb4-symbole",
               "title": "Schaltsymbole",
               "pointsPerTask": 10,
@@ -499,6 +910,22 @@
               "keywords": [
                 "Schaltbild"
               ]
+            },
+            {
+              "id": "ph-k6-lb4-symbole__neu",
+              "title": "Schaltsymbole · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schaltbild",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb4-symbole"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb4-symbole"
             },
             {
               "id": "ph-k6-lb4-widerstand",
@@ -513,6 +940,23 @@
               ]
             },
             {
+              "id": "ph-k6-lb4-widerstand__neu",
+              "title": "Elektrischer Widerstand · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Widerstand",
+                "Ohm",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb4-widerstand"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb4-widerstand"
+            },
+            {
               "id": "ph-k6-lb4-reiheparallel",
               "title": "Reihe und Parallel (einfach)",
               "pointsPerTask": 10,
@@ -523,6 +967,23 @@
                 "Reihe",
                 "Parallel"
               ]
+            },
+            {
+              "id": "ph-k6-lb4-reiheparallel__neu",
+              "title": "Reihe und Parallel (einfach) · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reihe",
+                "Parallel",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb4-reiheparallel"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb4-reiheparallel"
             },
             {
               "id": "ph-k6-lb4-und-oder",
@@ -547,6 +1008,23 @@
                 "Kurzschluss",
                 "Sicherheit"
               ]
+            },
+            {
+              "id": "ph-k6-lb4-gefahren__neu",
+              "title": "Gefahren und Kurzschluss · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kurzschluss",
+                "Sicherheit",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lb4-gefahren"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lb4-gefahren"
             }
           ]
         },
@@ -567,6 +1045,23 @@
               ]
             },
             {
+              "id": "ph-k6-lbw-sehen__neu",
+              "title": "Sehen und Fotografieren · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sehen",
+                "Fotografie",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lbw-sehen"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lbw-sehen"
+            },
+            {
               "id": "ph-k6-lbw-lochkamera",
               "title": "Lochkamera",
               "pointsPerTask": 10,
@@ -577,6 +1072,23 @@
                 "Lochkamera",
                 "Bild"
               ]
+            },
+            {
+              "id": "ph-k6-lbw-lochkamera__neu",
+              "title": "Lochkamera · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lochkamera",
+                "Bild",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lbw-lochkamera"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lbw-lochkamera"
             },
             {
               "id": "ph-k6-lbw-auge",
@@ -590,6 +1102,22 @@
               ]
             },
             {
+              "id": "ph-k6-lbw-auge__neu",
+              "title": "Auge und Sehvorgang · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Auge",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lbw-auge"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lbw-auge"
+            },
+            {
               "id": "ph-k6-lbw-daemmung",
               "title": "Wärmedämmung",
               "pointsPerTask": 10,
@@ -599,6 +1127,22 @@
               "keywords": [
                 "Wärmedämmung"
               ]
+            },
+            {
+              "id": "ph-k6-lbw-daemmung__neu",
+              "title": "Wärmedämmung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wärmedämmung",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lbw-daemmung"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lbw-daemmung"
             },
             {
               "id": "ph-k6-lbw-daemmstoff",
@@ -612,6 +1156,22 @@
               ]
             },
             {
+              "id": "ph-k6-lbw-daemmstoff__neu",
+              "title": "Dämmstoffe vergleichen · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Dämmstoff",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lbw-daemmstoff"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lbw-daemmstoff"
+            },
+            {
               "id": "ph-k6-lbw-farben",
               "title": "Farben",
               "pointsPerTask": 10,
@@ -621,6 +1181,22 @@
               "keywords": [
                 "Farben"
               ]
+            },
+            {
+              "id": "ph-k6-lbw-farben__neu",
+              "title": "Farben · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Farben",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lbw-farben"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lbw-farben"
             },
             {
               "id": "ph-k6-lbw-filter",
@@ -635,6 +1211,23 @@
               ]
             },
             {
+              "id": "ph-k6-lbw-filter__neu",
+              "title": "Farbfilter · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Filter",
+                "Spektrum",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lbw-filter"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lbw-filter"
+            },
+            {
               "id": "ph-k6-lbw-spektrum",
               "title": "Spektrum und Prisma",
               "pointsPerTask": 10,
@@ -645,6 +1238,23 @@
                 "Spektrum",
                 "Prisma"
               ]
+            },
+            {
+              "id": "ph-k6-lbw-spektrum__neu",
+              "title": "Spektrum und Prisma · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Spektrum",
+                "Prisma",
+                "Neu",
+                "Prüfung",
+                "ph-k6-lbw-spektrum"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k6-lbw-spektrum"
             }
           ]
         }
@@ -681,6 +1291,23 @@
               ]
             },
             {
+              "id": "ph-k7-lb1-kraftbegriff__neu",
+              "title": "Kraft als physikalische Größe · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kraft",
+                "Newton",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lb1-kraftbegriff"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lb1-kraftbegriff"
+            },
+            {
               "id": "ph-k7-lb1-gewichtskraft",
               "title": "Gewichtskraft F = m·g",
               "pointsPerTask": 10,
@@ -690,6 +1317,22 @@
               "keywords": [
                 "Gewichtskraft"
               ]
+            },
+            {
+              "id": "ph-k7-lb1-gewichtskraft__neu",
+              "title": "Gewichtskraft F = m·g · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gewichtskraft",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lb1-gewichtskraft"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lb1-gewichtskraft"
             },
             {
               "id": "ph-k7-lb1-kraefte",
@@ -704,6 +1347,23 @@
               ]
             },
             {
+              "id": "ph-k7-lb1-kraefte__neu",
+              "title": "Kräfte vergleichen und addieren · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kraft",
+                "Gewichtskraft",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lb1-kraefte"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lb1-kraefte"
+            },
+            {
               "id": "ph-k7-lb1-feder",
               "title": "Federkraft und Hooke",
               "pointsPerTask": 10,
@@ -714,6 +1374,23 @@
                 "Feder",
                 "Hooke"
               ]
+            },
+            {
+              "id": "ph-k7-lb1-feder__neu",
+              "title": "Federkraft und Hooke · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Feder",
+                "Hooke",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lb1-feder"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lb1-feder"
             },
             {
               "id": "ph-k7-lb1-hebel",
@@ -739,6 +1416,22 @@
               ]
             },
             {
+              "id": "ph-k7-lb1-reibung__neu",
+              "title": "Reibung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reibung",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lb1-reibung"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lb1-reibung"
+            },
+            {
               "id": "ph-k7-lb1-magnet",
               "title": "Magnetische Kräfte",
               "pointsPerTask": 10,
@@ -750,6 +1443,22 @@
               ]
             },
             {
+              "id": "ph-k7-lb1-magnet__neu",
+              "title": "Magnetische Kräfte · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Magnet",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lb1-magnet"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lb1-magnet"
+            },
+            {
               "id": "ph-k7-lb1-elektrostatik",
               "title": "Elektrostatische Kräfte",
               "pointsPerTask": 10,
@@ -759,6 +1468,22 @@
               "keywords": [
                 "Elektrostatik"
               ]
+            },
+            {
+              "id": "ph-k7-lb1-elektrostatik__neu",
+              "title": "Elektrostatische Kräfte · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Elektrostatik",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lb1-elektrostatik"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lb1-elektrostatik"
             },
             {
               "id": "ph-k7-lb1-feldlinien",
@@ -805,6 +1530,23 @@
               ]
             },
             {
+              "id": "ph-k7-lb2-stromstaerke__neu",
+              "title": "Stromstärke I · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stromstärke",
+                "Ampere",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lb2-stromstaerke"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lb2-stromstaerke"
+            },
+            {
               "id": "ph-k7-lb2-spannung",
               "title": "Spannung U",
               "pointsPerTask": 10,
@@ -815,6 +1557,23 @@
                 "Spannung",
                 "Volt"
               ]
+            },
+            {
+              "id": "ph-k7-lb2-spannung__neu",
+              "title": "Spannung U · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Spannung",
+                "Volt",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lb2-spannung"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lb2-spannung"
             },
             {
               "id": "ph-k7-lb2-strom",
@@ -829,6 +1588,23 @@
               ]
             },
             {
+              "id": "ph-k7-lb2-strom__neu",
+              "title": "Stromstärke und Spannung in Stromkreisen · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stromstärke",
+                "Spannung",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lb2-strom"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lb2-strom"
+            },
+            {
               "id": "ph-k7-lb2-ohm",
               "title": "Ohmsches Gesetz",
               "pointsPerTask": 10,
@@ -839,6 +1615,23 @@
                 "Ohm",
                 "Widerstand"
               ]
+            },
+            {
+              "id": "ph-k7-lb2-ohm__neu",
+              "title": "Ohmsches Gesetz · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ohm",
+                "Widerstand",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lb2-ohm"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lb2-ohm"
             },
             {
               "id": "ph-k7-lb2-reihe",
@@ -852,6 +1645,22 @@
               ]
             },
             {
+              "id": "ph-k7-lb2-reihe__neu",
+              "title": "Reihenschaltung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reihe",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lb2-reihe"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lb2-reihe"
+            },
+            {
               "id": "ph-k7-lb2-parallel",
               "title": "Parallelschaltung",
               "pointsPerTask": 10,
@@ -861,6 +1670,22 @@
               "keywords": [
                 "Parallel"
               ]
+            },
+            {
+              "id": "ph-k7-lb2-parallel__neu",
+              "title": "Parallelschaltung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Parallel",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lb2-parallel"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lb2-parallel"
             },
             {
               "id": "ph-k7-lb2-messen",
@@ -873,6 +1698,23 @@
                 "Amperemeter",
                 "Voltmeter"
               ]
+            },
+            {
+              "id": "ph-k7-lb2-messen__neu",
+              "title": "Strom und Spannung messen · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Amperemeter",
+                "Voltmeter",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lb2-messen"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lb2-messen"
             }
           ]
         },
@@ -893,6 +1735,22 @@
               ]
             },
             {
+              "id": "ph-k7-lb3-energieformen__neu",
+              "title": "Energieformen · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Energie",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lb3-energieformen"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lb3-energieformen"
+            },
+            {
               "id": "ph-k7-lb3-energie",
               "title": "Energiewandler",
               "pointsPerTask": 10,
@@ -903,6 +1761,23 @@
                 "Energie",
                 "Wandler"
               ]
+            },
+            {
+              "id": "ph-k7-lb3-energie__neu",
+              "title": "Energiewandler · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Energie",
+                "Wandler",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lb3-energie"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lb3-energie"
             },
             {
               "id": "ph-k7-lb3-umwandlung",
@@ -916,6 +1791,22 @@
               ]
             },
             {
+              "id": "ph-k7-lb3-umwandlung__neu",
+              "title": "Energieumwandlungsketten · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Umwandlung",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lb3-umwandlung"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lb3-umwandlung"
+            },
+            {
               "id": "ph-k7-lb3-wirkungsgrad",
               "title": "Wirkungsgrad",
               "pointsPerTask": 10,
@@ -925,6 +1816,22 @@
               "keywords": [
                 "Wirkungsgrad"
               ]
+            },
+            {
+              "id": "ph-k7-lb3-wirkungsgrad__neu",
+              "title": "Wirkungsgrad · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wirkungsgrad",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lb3-wirkungsgrad"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lb3-wirkungsgrad"
             },
             {
               "id": "ph-k7-lb3-leistung",
@@ -938,6 +1845,22 @@
               ]
             },
             {
+              "id": "ph-k7-lb3-leistung__neu",
+              "title": "Leistung P = E/t · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Leistung",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lb3-leistung"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lb3-leistung"
+            },
+            {
               "id": "ph-k7-lb3-sparen",
               "title": "Energie sparen",
               "pointsPerTask": 10,
@@ -947,6 +1870,22 @@
               "keywords": [
                 "Energieeinsparung"
               ]
+            },
+            {
+              "id": "ph-k7-lb3-sparen__neu",
+              "title": "Energie sparen · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Energieeinsparung",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lb3-sparen"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lb3-sparen"
             }
           ]
         },
@@ -966,6 +1905,22 @@
               ]
             },
             {
+              "id": "ph-k7-lbw-kraftwandler__neu",
+              "title": "Kraftwandler – früher und heute · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kraftwandler",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lbw-kraftwandler"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lbw-kraftwandler"
+            },
+            {
               "id": "ph-k7-lbw-hebel",
               "title": "Hebelgesetz",
               "pointsPerTask": 10,
@@ -975,6 +1930,22 @@
               "keywords": [
                 "Hebel"
               ]
+            },
+            {
+              "id": "ph-k7-lbw-hebel__neu",
+              "title": "Hebelgesetz · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hebel",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lbw-hebel"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lbw-hebel"
             },
             {
               "id": "ph-k7-lbw-flasche",
@@ -988,6 +1959,22 @@
               ]
             },
             {
+              "id": "ph-k7-lbw-flasche__neu",
+              "title": "Flaschenzug · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Flaschenzug",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lbw-flasche"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lbw-flasche"
+            },
+            {
               "id": "ph-k7-lbw-schaltungen",
               "title": "Elektrische Schaltungen",
               "pointsPerTask": 10,
@@ -997,6 +1984,22 @@
               "keywords": [
                 "Schaltung"
               ]
+            },
+            {
+              "id": "ph-k7-lbw-schaltungen__neu",
+              "title": "Elektrische Schaltungen · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schaltung",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lbw-schaltungen"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lbw-schaltungen"
             },
             {
               "id": "ph-k7-lbw-klingel",
@@ -1010,6 +2013,22 @@
               ]
             },
             {
+              "id": "ph-k7-lbw-klingel__neu",
+              "title": "Klingel und Wechselschaltung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Klingel",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lbw-klingel"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lbw-klingel"
+            },
+            {
               "id": "ph-k7-lbw-fliegen",
               "title": "Vom Fliegen",
               "pointsPerTask": 10,
@@ -1019,6 +2038,22 @@
               "keywords": [
                 "Fliegen"
               ]
+            },
+            {
+              "id": "ph-k7-lbw-fliegen__neu",
+              "title": "Vom Fliegen · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fliegen",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lbw-fliegen"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lbw-fliegen"
             },
             {
               "id": "ph-k7-lbw-auftrieb-dyn",
@@ -1031,6 +2066,23 @@
                 "Auftrieb",
                 "Tragfläche"
               ]
+            },
+            {
+              "id": "ph-k7-lbw-auftrieb-dyn__neu",
+              "title": "Dynamischer Auftrieb · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Auftrieb",
+                "Tragfläche",
+                "Neu",
+                "Prüfung",
+                "ph-k7-lbw-auftrieb-dyn"
+              ],
+              "neu": true,
+              "reviewOf": "ph-k7-lbw-auftrieb-dyn"
             }
           ]
         }
@@ -5120,5 +6172,5 @@
     }
   ],
   "extras": [],
-  "contentHash": "6d1533ab"
+  "contentHash": "ac526287"
 }

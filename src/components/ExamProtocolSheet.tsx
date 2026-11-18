@@ -78,6 +78,24 @@ export const formatExamAnswer = (input: UserInput, task?: Task): string => {
   if (input.kind === 'rulerMeasure') {
     return input.touched && input.length !== null ? `${String(input.length).replace('.', ',')} cm` : '—'
   }
+  if (input.kind === 'meterRead') {
+    const unit = task?.unit ? ' ' + task.unit : ''
+    return input.touched && input.value !== null ? String(input.value).replace('.', ',') + unit : '—'
+  }
+  if (input.kind === 'rayDiagram') {
+    const fmtP = (p: { x: number; y: number }) => `(${p.x}|${p.y})`.replace(/-/g, '−')
+    if (input.point) return `Bildpunkt ${fmtP(input.point)}`
+    const set = input.ends.map((e, i) => (e ? `Strahl ${i + 1}: ${fmtP(e)}` : null)).filter(Boolean)
+    return set.length ? set.join(', ') : '—'
+  }
+  if (input.kind === 'circuitBuild') {
+    if (input.tiles.length === 0) return '—'
+    const labelOf = (id: string) => {
+      const item = (task?.interactive?.props.stock as Array<{ id: string; label?: string }> | undefined)?.find((s) => s.id === id)
+      return item?.label ?? id
+    }
+    return `${input.tiles.length} Bauteile: ${input.tiles.map((t) => `${labelOf(t.id)} (${t.col + 1}|${t.row + 1}, ${t.rot * 90}°)`).join(', ')}`
+  }
   if (input.kind === 'fractionModel') {
     return input.shaded.length > 0 ? `${input.shaded.length}/${input.den}` : '—'
   }

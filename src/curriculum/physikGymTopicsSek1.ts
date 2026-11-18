@@ -49,7 +49,7 @@ const grade = (
 })
 
 /** Official outline with Math-like topic density (5–9 practice topics per Lernbereich). */
-export function buildPhysikGymOfficialGrades(): PackGrade[] {
+function buildPhysikGymBaseGrades(): PackGrade[] {
   return [
     grade(
       'physik-klasse-6',
@@ -578,4 +578,40 @@ export function buildPhysikGymOfficialGrades(): PackGrade[] {
       ],
     ),
   ]
+}
+
+/** Klassen, deren freigegebene Themen eine `__neu`-Prüfkopie bekommen. */
+const NEU_SIBLING_GRADES: ReadonlySet<string> = new Set(['physik-klasse-6', 'physik-klasse-7'])
+
+/**
+ * Neu-Kopie (Prüfung) eines freigegebenen Themas; Schema wie `asNeuTopic`.
+ * Bleibt `neu: true` / `released: false` bis zur ausdrücklichen Freigabe.
+ */
+function neuSibling(parent: PackTopic): PackTopic {
+  return {
+    ...parent,
+    id: `${parent.id}__neu`,
+    title: `${parent.title} · Neu (Prüfung)`,
+    released: false,
+    neu: true,
+    reviewOf: parent.id,
+    keywords: [...(parent.keywords ?? []), 'Neu', 'Prüfung', parent.id],
+  }
+}
+
+/** Official outline; K6/K7: je freigegebenem Thema direkt dahinter ein `__neu`-Thema. */
+export function buildPhysikGymOfficialGrades(): PackGrade[] {
+  return buildPhysikGymBaseGrades().map((g) =>
+    NEU_SIBLING_GRADES.has(g.id)
+      ? {
+          ...g,
+          areas: g.areas.map((a) => ({
+            ...a,
+            topics: a.topics.flatMap((t) =>
+              t.released === true && !t.neu ? [t, neuSibling(t)] : [t],
+            ),
+          })),
+        }
+      : g,
+  )
 }

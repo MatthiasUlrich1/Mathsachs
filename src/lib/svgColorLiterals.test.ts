@@ -46,6 +46,9 @@ const ALLOW: Record<string, string> = {
   'src/lib/clockLogic.ts': 'clockPrintSvg',
   'src/lib/numberLineMultiLogic.ts': 'numberLineMultiPrintSvg',
   'src/lib/fractionWallLogic.ts': 'fractionWallPrintSvg',
+  'src/lib/meterSvg.ts': 'meterStaticSvg: pointer instrument for the worksheet print',
+  'src/lib/raySvg.ts': 'raySvgStatic: optical bench for the worksheet print',
+  'src/lib/circuitSvg.ts': 'circuitSvgStatic: breadboard with parts tray for the worksheet print',
   // Generated task illustrations (geometry / physics / graphs): fixed colours, shown on a Heft sheet (.heft-scope).
   'src/lib/geometrySvg.ts': 'task illustrations, also printed',
   'src/lib/physikSvg.ts': 'task illustrations, also printed',

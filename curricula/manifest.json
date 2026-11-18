@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-18T07:23:27.110Z",
+  "updatedAt": "2026-11-18T17:40:26.668Z",
   "packs": [
     {
       "id": "gym-sachsen",
@@ -18,10 +18,10 @@
       "region": "Sachsen",
       "school": "Gymnasium",
       "subject": "Physik",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/gym-sachsen-physik.json",
-      "size": 174451,
-      "changelog": "Lehrplan-Struktur-Platzhalter aus v0.28.120 (ohne Aufgabenbanken) als „Neu“."
+      "size": 212185,
+      "changelog": "K6/K7: leere Themen mit handgeschriebenen Aufgaben gefüllt; __neu-Ergänzungen zu allen freigegebenen Themen (gesperrt, nur Prüfer/Entwickler); neue Interaktionen Zeigermessgerät, Strahlengang, Schaltung bauen."
     },
     {
       "id": "gym-sachsen-geschichte",

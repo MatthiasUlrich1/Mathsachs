@@ -4,6 +4,7 @@ import { emptyInput } from './types'
 import { buildGymSachsenPhysikPack } from './physikGymPack'
 import { hydratePackGrades } from './hydrate'
 import {
+  isPhysikNeuFilled,
   isPlayablePhysikTopic,
   listPhysikGeneratorIds,
   resolvePhysikGenerate,
@@ -29,7 +30,9 @@ describe('Physik Gym generators (all grades)', () => {
     const pack = buildGymSachsenPhysikPack()
     for (const grade of pack.official) {
       for (const area of grade.areas) {
-        const n = area.topics.filter((t) => !isPlaceholderNeuTopic(t.id)).length
+        const n = area.topics.filter(
+          (t) => !isPlaceholderNeuTopic(t.id) && !t.id.endsWith('__neu'),
+        ).length
         // Areas that only hold Neu placeholders may be empty of filled topics.
         if (n === 0) {
           expect(
@@ -71,16 +74,28 @@ describe('Physik Gym generators (all grades)', () => {
         `${grade.id} still has outlineOnly (non-Neu)`,
       ).toBe(true)
       expect(
-        topics.filter((t) => t.neu).every((t) => t.outlineOnly && t.released === false),
-        `${grade.id} Neu placeholders must stay outline-only`,
+        topics
+          .filter((t) => t.neu)
+          .every(
+            (t) =>
+              t.released === false &&
+              (isPhysikNeuFilled(t.id) ? !t.outlineOnly : t.outlineOnly === true),
+          ),
+        `${grade.id} unfilled Neu topics must stay outline-only, filled ones playable but unreleased`,
       ).toBe(true)
     }
     const k6 = grades.find((g) => g.id === 'physik-klasse-6')!
     const lb1 = k6.areas.find((a) => a.id === 'lb1')!.topics
     expect(lb1.filter((t) => !t.neu).every((t) => t.released === true)).toBe(true)
-    expect(lb1.filter((t) => t.neu).every((t) => t.released === false && t.outlineOnly)).toBe(
-      true,
-    )
+    expect(
+      lb1
+        .filter((t) => t.neu)
+        .every(
+          (t) =>
+            t.released === false &&
+            (isPhysikNeuFilled(t.id) ? !t.outlineOnly : t.outlineOnly === true),
+        ),
+    ).toBe(true)
     const lb2 = k6.areas.find((a) => a.id === 'lb2')!.topics
     const releasedLb2 = new Set([
       'ph-k6-lb2-volumen',

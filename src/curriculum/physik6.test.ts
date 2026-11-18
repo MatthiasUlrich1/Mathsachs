@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { createRng } from '../lib/rng'
 import { emptyInput } from './types'
 import { PHYSIK_K6_GENERATORS } from './physik6'
-import { isPlayablePhysikTopic, resolvePhysikGenerate } from './physikGenerators'
+import { isPhysikNeuFilled, isPlayablePhysikTopic, resolvePhysikGenerate } from './physikGenerators'
 import { buildGymSachsenPhysikPack } from './physikGymPack'
 import { hydratePackGrades } from './hydrate'
 
@@ -39,9 +39,17 @@ describe('Physik Klasse 6 generators', () => {
     expect(topics.every((t) => typeof t.contentId === 'number')).toBe(true)
     const lb1 = k6!.areas.find((a) => a.id === 'lb1')!.topics
     expect(lb1.filter((t) => !t.neu).every((t) => t.released === true)).toBe(true)
-    expect(lb1.filter((t) => t.neu).every((t) => t.released === false && t.outlineOnly)).toBe(
-      true,
-    )
+    // Neu-Themen bleiben gesperrt; gefüllte (Neu-Generator vorhanden) sind spielbar,
+    // ungefüllte dürfen outlineOnly bleiben.
+    expect(
+      lb1
+        .filter((t) => t.neu)
+        .every(
+          (t) =>
+            t.released === false &&
+            (isPhysikNeuFilled(t.id) ? !t.outlineOnly : t.outlineOnly === true),
+        ),
+    ).toBe(true)
     expect(lb1.find((t) => t.id === 'ph-k6-lb1-spiegel')?.tasksPerRound).toBe(10)
     expect(lb1.find((t) => t.id === 'ph-k6-lb1-brechung')?.tasksPerRound).toBe(10)
     expect(lb1.find((t) => t.id === 'ph-k6-lb1-sonne-mond-erde')?.released).toBe(true)

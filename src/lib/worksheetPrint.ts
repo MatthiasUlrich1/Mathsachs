@@ -18,6 +18,12 @@ import {
   generateFractionCircleSvg,
 } from './geometrySvg'
 import { lightShadowFromLampParam } from './physikSvg'
+import { meterStaticSvg } from './meterSvg'
+import { raySvgStatic } from './raySvg'
+import { RAY_KIND_NAMES, type RayKind, type RaySpec } from './rayGeometry'
+import { circuitSvgStatic } from './circuitSvg'
+import type { CircuitStockItem } from './circuitLogic'
+import type { MeterSpec } from './meterGeometry'
 import { fractionWallPrintSvg } from './fractionWallLogic'
 import { dividePrintSvg } from './divideToolLogic'
 import { numberLineMultiPrintSvg, nlmDefaultLabelEvery } from './numberLineMultiLogic'
@@ -301,6 +307,71 @@ export function worksheetPrintExtras(task: Task): WorksheetPrintExtras {
             ? 'Miss die Strecke mit dem Lineal und trage die Länge in cm ein.'
             : 'Zeichne die Strecke mit dem Lineal.'),
         answerBlank: '__________ cm',
+      }
+    }
+
+    case 'meterRead': {
+      // Read: scale with the pointer. Set: the empty scale, the learner draws the pointer in.
+      const read = props.mode !== 'set'
+      const unit = String(props.unit ?? '')
+      let visualHtml: string | undefined = fromVisual.visualHtml
+      if (!visualHtml) {
+        try {
+          visualHtml = meterStaticSvg(props as MeterSpec, read ? Number(props.target) : null)
+        } catch {
+          visualHtml = undefined
+        }
+      }
+      return {
+        visualHtml,
+        paperHint:
+          instruction ??
+          (read
+            ? 'Lies den Wert am Messgerät ab und trage ihn ein.'
+            : 'Zeichne den Zeiger (die Markierung) auf den gesuchten Wert.'),
+        answerBlank: read ? `__________ ${unit}` : '',
+      }
+    }
+
+    case 'rayDiagram': {
+      // The bench with element, object, focal points and the given incident rays; never the solution.
+      const construct = props.mode !== 'image'
+      let visualHtml: string | undefined = fromVisual.visualHtml
+      if (!visualHtml) {
+        try {
+          visualHtml = raySvgStatic({ ...(props as RaySpec), rays: construct ? ((props.rays as RayKind[]) ?? []) : [] })
+        } catch {
+          visualHtml = undefined
+        }
+      }
+      const names = construct ? ((props.rays as RayKind[]) ?? []).map((k, i) => `${i + 1} ${RAY_KIND_NAMES[k]}`).join(', ') : ''
+      return {
+        visualHtml,
+        paperHint: construct
+          ? `Zeichne mit dem Lineal den Verlauf der Strahlen hinter dem Element (${names}).`
+          : 'Markiere den Bildpunkt mit einem Kreuz.',
+        answerBlank: '',
+      }
+    }
+
+    case 'circuitBuild': {
+      // Paper: the empty breadboard and the parts as Schaltzeichen to draw with; never the solution.
+      let visualHtml: string | undefined = fromVisual.visualHtml
+      if (!visualHtml) {
+        try {
+          visualHtml = circuitSvgStatic({
+            cols: Number(props.cols),
+            rows: Number(props.rows),
+            stock: (props.stock as CircuitStockItem[]) ?? [],
+          })
+        } catch {
+          visualHtml = undefined
+        }
+      }
+      return {
+        visualHtml,
+        paperHint: 'Zeichne die Schaltung mit den Schaltzeichen aus dem Vorrat in das Raster. Benutze nur Bauteile aus dem Vorrat; jedes Bauteil höchstens einmal.',
+        answerBlank: '',
       }
     }
 

@@ -14,6 +14,9 @@ import {
   numberLineTask,
   angleProtractorTask,
   rulerMeasureTask,
+  meterReadTask,
+  rayDiagramTask,
+  circuitBuildTask,
   fractionModelTask,
   fractionWallTask,
   divideToolTask,
@@ -31,6 +34,10 @@ import {
 } from '../curriculum/taskHelpers'
 import type { ClockTaskInput, SymmetryDrawTaskInput } from '../curriculum/taskHelpers'
 import { symParseCells } from './symmetryDrawLogic'
+import { parseNumber } from './num'
+import type { MeterInstrument, MeterMode } from './meterGeometry'
+import type { RayElement, RayKind, RayMode } from './rayGeometry'
+import { parseCircuitReference, parseCircuitRules, parseCircuitStock } from './circuitLogic'
 import type { Task } from '../curriculum/types'
 import { bundledPackById } from '../curriculum/install'
 import {
@@ -98,6 +105,9 @@ export type AuthoringElementType =
   | 'paramSlider'
   | 'angleProtractor'
   | 'rulerMeasure'
+  | 'meterRead'
+  | 'rayDiagram'
+  | 'circuitBuild'
   | 'fractionModel'
   | 'fractionWall'
   | 'divideTool'
@@ -136,6 +146,9 @@ export const AUTHORING_ELEMENT_OPTIONS: Array<{
   { id: 'paramSlider', label: 'Parameter-Slider (Funktionsgraph)' },
   { id: 'angleProtractor', label: 'Winkelmesser (Geodreieck)' },
   { id: 'rulerMeasure', label: 'Lineal (Strecke messen/abtragen)' },
+  { id: 'meterRead', label: 'Zeigermessgerät (Amperemeter, Voltmeter, Kraftmesser, Thermometer)' },
+  { id: 'rayDiagram', label: 'Strahlengang (Spiegel, Sammellinse, Hohlspiegel)' },
+  { id: 'circuitBuild', label: 'Schaltung aufbauen (Steckbrett mit Bauteilen)' },
   { id: 'fractionModel', label: 'Bruchmodell (Teile färben)' },
   { id: 'fractionWall', label: 'Bruchwand (gleichwertige Brüche / vergleichen)' },
   { id: 'divideTool', label: 'Teilwerkzeug (Ganze gerecht verteilen)' },
@@ -480,6 +493,45 @@ export function validateDraft(draft: DraftAuthoringTask): string[] {
       }
       const tol = Number(p.tolerance ?? 0.1)
       if (!Number.isFinite(tol) || tol < 0) errors.push('Lineal: Toleranz ungültig.')
+      break
+    }
+    case 'meterRead': {
+      try {
+        meterReadTask({
+          question: draft.task.question,
+          solution: draft.task.solution,
+          explanation: draft.display.showExplanation ? draft.task.explanation : draft.task.solution,
+          ...meterInputFromProps(p),
+        })
+      } catch (e) {
+        errors.push(`Messgerät: ${e instanceof Error ? e.message.replace('meterReadTask: ', '') : String(e)}`)
+      }
+      break
+    }
+    case 'rayDiagram': {
+      try {
+        rayDiagramTask({
+          question: draft.task.question,
+          solution: draft.task.solution,
+          explanation: draft.display.showExplanation ? draft.task.explanation : draft.task.solution,
+          ...rayInputFromProps(p),
+        })
+      } catch (e) {
+        errors.push(`Strahlengang: ${e instanceof Error ? e.message.replace('rayDiagramTask: ', '') : String(e)}`)
+      }
+      break
+    }
+    case 'circuitBuild': {
+      try {
+        circuitBuildTask({
+          question: draft.task.question,
+          solution: draft.task.solution,
+          explanation: draft.display.showExplanation ? draft.task.explanation : draft.task.solution,
+          ...circuitInputFromProps(p),
+        })
+      } catch (e) {
+        errors.push(`Schaltung: ${e instanceof Error ? e.message.replace('circuitBuildTask: ', '') : String(e)}`)
+      }
       break
     }
     case 'fractionWall': {
@@ -848,6 +900,33 @@ export function draftToTask(draft: DraftAuthoringTask): Task {
           explanation,
         }),
       )
+    case 'meterRead':
+      return withVisual(
+        meterReadTask({
+          question,
+          solution,
+          explanation: draft.display.showExplanation ? explanation : solution,
+          ...meterInputFromProps(p),
+        }),
+      )
+    case 'rayDiagram':
+      return withVisual(
+        rayDiagramTask({
+          question,
+          solution,
+          explanation: draft.display.showExplanation ? explanation : solution,
+          ...rayInputFromProps(p),
+        }),
+      )
+    case 'circuitBuild':
+      return withVisual(
+        circuitBuildTask({
+          question,
+          solution,
+          explanation: draft.display.showExplanation ? explanation : solution,
+          ...circuitInputFromProps(p),
+        }),
+      )
     case 'fractionWall':
       return withVisual(
         fractionWallTask({ question, solution, explanation, ...wallInputFromProps(p) }),
@@ -1077,6 +1156,84 @@ export function exportGeneratorSnippet(draft: DraftAuthoringTask): string {
   explanation: ${expl},
 })`
       break
+    case 'meterRead': {
+      const m = meterInputFromProps(p)
+      const extra = [
+        m.range ? `  range: ${JSON.stringify(m.range)},
+` : '',
+        m.otherScale ? `  otherScale: ${JSON.stringify(m.otherScale)},
+` : '',
+        m.mode === 'set' && m.startValue !== undefined && m.startValue !== m.min ? `  startValue: ${m.startValue},
+` : '',
+        m.tolerance !== undefined ? `  tolerance: ${m.tolerance},
+` : '',
+      ].join('')
+      call = `meterReadTask({
+  question: ${q},
+  instrument: ${JSON.stringify(m.instrument)},
+  mode: ${JSON.stringify(m.mode)},
+  min: ${m.min},
+  max: ${m.max},
+  majorStep: ${m.majorStep},
+  minorStep: ${m.minorStep},
+  unit: ${JSON.stringify(m.unit)},
+  value: ${m.value},
+${extra}  solution: ${sol},
+  explanation: ${expl},
+})`
+      break
+    }
+    case 'rayDiagram': {
+      const r = rayInputFromProps(p)
+      const extra = [
+        r.focalLength !== undefined ? `  focalLength: ${r.focalLength},
+` : '',
+        r.rays && r.rays.length ? `  rays: ${JSON.stringify(r.rays)},
+` : '',
+        r.hits && r.hits.length ? `  hits: ${JSON.stringify(r.hits)},
+` : '',
+        r.showNormal ? `  showNormal: true,
+` : '',
+        r.pointTolerance !== undefined ? `  pointTolerance: ${r.pointTolerance},
+` : '',
+        r.angleTolerance !== undefined ? `  angleTolerance: ${r.angleTolerance},
+` : '',
+      ].join('')
+      call = `rayDiagramTask({
+  question: ${q},
+  element: ${JSON.stringify(r.element)},
+  mode: ${JSON.stringify(r.mode)},
+  objectDistance: ${r.objectDistance},
+  objectHeight: ${r.objectHeight},
+${extra}  solution: ${sol},
+  explanation: ${expl},
+})`
+      break
+    }
+    case 'circuitBuild': {
+      const c = circuitInputFromProps(p)
+      const NL = String.fromCharCode(10)
+      const lines = (items: unknown[]) => `[
+${items.map((i) => `    ${JSON.stringify(i)},`).join(NL)}
+  ]`
+      const extra = [
+        c.cols !== 4 ? `  cols: ${c.cols},
+` : '',
+        c.rows !== 3 ? `  rows: ${c.rows},
+` : '',
+        c.liveSim === false ? `  liveSim: false,
+` : '',
+      ].join('')
+      call = `circuitBuildTask({
+  question: ${q},
+${extra}  stock: ${lines(c.stock)},
+  requires: ${lines(c.requires)},
+  reference: ${lines(c.reference)},
+  solution: ${sol},
+  explanation: ${expl},
+})`
+      break
+    }
     case 'fractionWall': {
       const w = wallInputFromProps(p)
       const frac = (x: { num: number; den: number }) => `{ num: ${x.num}, den: ${x.den} }`
@@ -1304,6 +1461,63 @@ const parseWallRows = (v: unknown): number[] =>
     .map(Number)
 
 const wallFractionOf = (p: Record<string, unknown>, a: string, b: string) => ({ num: Number(p[a]), den: Number(p[b]) })
+
+/** Builds the meterReadTask input of an authoring draft (everything but question/solution/explanation). */
+const meterInputFromProps = (p: Record<string, unknown>) => {
+  const num = (x: unknown): number => (typeof x === 'number' ? x : (parseNumber(String(x ?? '')) ?? Number.NaN))
+  const filled = (x: unknown) => String(x ?? '').trim() !== ''
+  const range = String(p.range ?? '').trim()
+  return {
+    instrument: String(p.instrument ?? 'amperemeter') as MeterInstrument,
+    mode: (p.mode === 'set' ? 'set' : 'read') as MeterMode,
+    min: num(p.min),
+    max: num(p.max),
+    majorStep: num(p.majorStep),
+    minorStep: num(p.minorStep),
+    unit: String(p.unit ?? '').trim(),
+    value: num(p.value),
+    ...(filled(p.tolerance) ? { tolerance: num(p.tolerance) } : {}),
+    ...(range ? { range } : {}),
+    ...(filled(p.startValue) ? { startValue: num(p.startValue) } : {}),
+    ...(filled(p.otherMax)
+      ? { otherScale: { max: num(p.otherMax), majorStep: num(p.otherMajorStep), minorStep: num(p.otherMinorStep) } }
+      : {}),
+  }
+}
+
+/** Builds the rayDiagramTask input of an authoring draft (everything but question/solution/explanation). */
+const rayInputFromProps = (p: Record<string, unknown>) => {
+  const num = (x: unknown): number => (typeof x === 'number' ? x : (parseNumber(String(x ?? '')) ?? Number.NaN))
+  const filled = (x: unknown) => String(x ?? '').trim() !== ''
+  const words = (x: unknown) => String(x ?? '').split(/[\s,;]+/).filter(Boolean)
+  const rays = words(p.rays) as RayKind[]
+  const hits = words(p.hits).map(num)
+  return {
+    element: String(p.element ?? 'convexLens') as RayElement,
+    mode: (p.mode === 'image' ? 'image' : 'construct') as RayMode,
+    objectDistance: num(p.objectDistance),
+    objectHeight: num(p.objectHeight),
+    ...(filled(p.focalLength) ? { focalLength: num(p.focalLength) } : {}),
+    ...(rays.length ? { rays } : {}),
+    ...(hits.length ? { hits } : {}),
+    ...(p.showNormal === true || p.showNormal === 'true' || String(p.showNormal) === 'ja' ? { showNormal: true } : {}),
+    ...(filled(p.pointTolerance) ? { pointTolerance: num(p.pointTolerance) } : {}),
+    ...(filled(p.angleTolerance) ? { angleTolerance: num(p.angleTolerance) } : {}),
+  }
+}
+
+/** Builds the circuitBuildTask input of an authoring draft (text fields parsed; parse errors throw). */
+const circuitInputFromProps = (p: Record<string, unknown>) => {
+  const num = (x: unknown, fallback: number): number => (String(x ?? '').trim() === '' ? fallback : Number(String(x).trim()))
+  return {
+    cols: num(p.cols, 4),
+    rows: num(p.rows, 3),
+    stock: parseCircuitStock(String(p.stock ?? '')),
+    requires: parseCircuitRules(String(p.requires ?? '')),
+    reference: parseCircuitReference(String(p.reference ?? '')),
+    ...(['nein', 'false', '0'].includes(String(p.liveSim ?? '').trim().toLowerCase()) ? { liveSim: false } : {}),
+  }
+}
 
 /** Builds the fractionWallTask input of an authoring draft (validated beforehand). */
 const wallInputFromProps = (p: Record<string, unknown>) => {

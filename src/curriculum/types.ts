@@ -57,6 +57,12 @@ export type UserInput =
   | { kind: 'angleProtractor'; degrees: number | null; touched: boolean }
   /** Virtual ruler: length in cm measured/drawn; untouched = not attempted. */
   | { kind: 'rulerMeasure'; length: number | null; touched: boolean }
+  /** Pointer instrument (Amperemeter, Voltmeter, Kraftmesser, Thermometer): value read or set; untouched = not attempted. */
+  | { kind: 'meterRead'; value: number | null; touched: boolean }
+  /** Ray diagram: construct mode = end point per requested ray (null = not drawn); image mode = marked image point. */
+  | { kind: 'rayDiagram'; ends: Array<{ x: number; y: number } | null>; point: { x: number; y: number } | null }
+  /** Circuit builder: parts placed on the breadboard (cell, quarter turns, switch position); empty = untouched. */
+  | { kind: 'circuitBuild'; tiles: Array<{ id: string; col: number; row: number; rot: number; on?: boolean }> }
   /** Fraction model: number of parts and the (0-based) indices of the shaded parts. */
   | { kind: 'fractionModel'; den: number; shaded: number[] }
   /** Fraction wall: selected tile runs from the left edge, per row. */
@@ -117,6 +123,9 @@ export const emptyInput = (
   if (kind === 'paramSlider') return { kind: 'paramSlider', values: {} }
   if (kind === 'angleProtractor') return { kind: 'angleProtractor', degrees: null, touched: false }
   if (kind === 'rulerMeasure') return { kind: 'rulerMeasure', length: null, touched: false }
+  if (kind === 'meterRead') return { kind: 'meterRead', value: null, touched: false }
+  if (kind === 'rayDiagram') return { kind: 'rayDiagram', ends: [], point: null }
+  if (kind === 'circuitBuild') return { kind: 'circuitBuild', tiles: [] }
   if (kind === 'fractionModel') return { kind: 'fractionModel', den: 4, shaded: [] }
   if (kind === 'fractionWall') return { kind: 'fractionWall', selected: [] }
   if (kind === 'divideTool') return { kind: 'divideTool', partsPerWhole: 1, assignment: [] }
@@ -153,6 +162,9 @@ export interface InteractiveConfig {
     | 'paramSlider'
     | 'angleProtractor'
     | 'rulerMeasure'
+    | 'meterRead'
+    | 'rayDiagram'
+    | 'circuitBuild'
     | 'fractionModel'
     | 'fractionWall'
     | 'divideTool'

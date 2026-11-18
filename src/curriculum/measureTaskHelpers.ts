@@ -19,6 +19,33 @@ import {
   type CoordinateScene,
   type GraphObject,
 } from '../lib/coordinateScene'
+import {
+  METER_NAMES,
+  formatMeterNumber,
+  meterDefaultTolerance,
+  meterNumberMentioned,
+  meterWithin,
+  validateMeterTask,
+  type MeterInstrument,
+  type MeterMode,
+  type MeterOtherScale,
+  type MeterSpec,
+} from '../lib/meterGeometry'
+import {
+  RAY_DEFAULT_ANGLE_TOL,
+  RAY_DEFAULT_POINT_TOL,
+  RAY_ELEMENT_NAMES,
+  rayConstructCorrect,
+  rayImageCorrect,
+  rayImageDistance,
+  rayImageGrid,
+  raySampleEnd,
+  validateRayTask,
+  type RayElement,
+  type RayKind,
+  type RayMode,
+  type RaySpec,
+} from '../lib/rayGeometry'
 import type { Task, UserInput } from './types'
 
 export interface AngleProtractorTaskInput {
@@ -156,6 +183,220 @@ export const rulerMeasureTask = (input: RulerMeasureTaskInput): Task => {
         return got !== null && within(got)
       }
       return false
+    },
+  }
+}
+
+export interface MeterReadTaskInput {
+  question: string
+  /** amperemeter/voltmeter: arc scale; kraftmesser: vertical spring scale; thermometer: vertical scale with liquid column. */
+  instrument: MeterInstrument
+  /** read: fixed pointer, learner types the value; set: learner drags pointer/marker/column to the value. */
+  mode: MeterMode
+  min: number
+  max: number
+  /** Labelled (numbered) division; (max - min) must be a multiple of it. */
+  majorStep: number
+  /** Smallest division; set mode snaps to it. majorStep must be a multiple of it. */
+  minorStep: number
+  unit: string
+  /** The reading (read: where the pointer stands; set: the value to dial in). On a minor tick (read: half ticks allowed). */
+  value: number
+  /** Accepted deviation (default: half a minor division). */
+  tolerance?: number
+  /** Printed range label, e.g. "Messbereich 0 … 3 A". */
+  range?: string
+  /** Second printed scale of a multi-range instrument (arc only, main scale must start at 0). */
+  otherScale?: MeterOtherScale
+  /** Set mode only: where the instrument starts (default min). Never derived from the solution. */
+  startValue?: number
+  solution: string
+  explanation: string
+  instruction?: string
+  dedupeKey?: string
+}
+
+const meterInstructionFor = (instrument: MeterInstrument, mode: MeterMode): string => {
+  if (mode === 'read') return `Lies den Wert am ${METER_NAMES[instrument]} ab und trage ihn ein:`
+  if (instrument === 'thermometer') return 'Ziehe die Flüssigkeitssäule auf den gesuchten Wert (Pfeiltasten zum Feinjustieren):'
+  if (instrument === 'kraftmesser') return 'Ziehe die Markierung auf den gesuchten Wert (Pfeiltasten zum Feinjustieren):'
+  return 'Ziehe den Zeiger auf den gesuchten Wert (Pfeiltasten zum Feinjustieren):'
+}
+
+/**
+ * Analog pointer instrument (Amperemeter, Voltmeter, Kraftmesser, Thermometer):
+ * read a value off the scale or set the pointer/marker/column to a value.
+ */
+export const meterReadTask = (input: MeterReadTaskInput): Task => {
+  const { instrument, mode, min, max, majorStep, minorStep, unit, value } = input
+  const range = input.range?.trim() || undefined
+  const tolerance = input.tolerance ?? meterDefaultTolerance({ minorStep })
+  const startValue = mode === 'set' ? (input.startValue ?? min) : min
+  const spec: MeterSpec = {
+    instrument,
+    min,
+    max,
+    majorStep,
+    minorStep,
+    unit,
+    ...(range ? { range } : {}),
+    ...(input.otherScale ? { otherScale: input.otherScale } : {}),
+  }
+  const errors = validateMeterTask({ ...spec, mode, value, tolerance, startValue })
+  if (errors.length) throw new Error(`meterReadTask: ${errors.join(' ')}`)
+  const instruction = input.instruction ?? meterInstructionFor(instrument, mode)
+  // Solution and explanation must name the reading and agree with the tolerance.
+  for (const [name, text] of [['solution', input.solution], ['explanation', input.explanation]] as const) {
+    if (!meterNumberMentioned(text, value)) {
+      throw new Error(`meterReadTask: ${name} must name the reading ${formatMeterNumber(value)} ${unit}, got "${text}"`)
+    }
+    for (const m of text.matchAll(/±\s*([\d.,]+)/g)) {
+      const stated = parseNumber(m[1]!.replace(/[.,]$/, ''))
+      if (stated !== null && Math.abs(stated - tolerance) > 1e-9) {
+        throw new Error(`meterReadTask: ${name} states ±${m[1]} but the tolerance is ${tolerance}`)
+      }
+    }
+  }
+  if (mode === 'read') {
+    for (const text of [input.question, instruction]) {
+      if (meterNumberMentioned(text, value, unit)) throw new Error('meterReadTask: the question must not give away the reading')
+    }
+  }
+  const within = (got: number) => meterWithin(got, value, tolerance)
+  return {
+    question: input.question,
+    unit,
+    answerKind: 'decimal',
+    solution: input.solution,
+    explanation: input.explanation,
+    ...(input.dedupeKey?.trim() ? { dedupeKey: input.dedupeKey.trim() } : {}),
+    sampleAnswer: { kind: 'meterRead', value, touched: true },
+    interactive: {
+      type: 'meterRead',
+      props: {
+        ...spec,
+        mode,
+        target: value,
+        tolerance,
+        startValue,
+        initialValue: mode === 'set' ? startValue : null,
+        instruction,
+      },
+    },
+    check: (answer: UserInput) => {
+      if (answer.kind === 'meterRead') {
+        return answer.touched && answer.value !== null && within(answer.value)
+      }
+      if (answer.kind === 'value') {
+        const got = parseNumber(answer.value)
+        return got !== null && within(got)
+      }
+      return false
+    },
+  }
+}
+
+export interface RayDiagramTaskInput {
+  question: string
+  /** Element on the optical bench (the element stands at x = 0 of the grid). */
+  element: RayElement
+  /** construct: complete the outgoing rays; image: mark the image point. */
+  mode: RayMode
+  /** Object distance g in grid cells (1..10); the object foot is at x = -g. */
+  objectDistance: number
+  /** Object height in grid cells (1..5). */
+  objectHeight: number
+  /** Focal length in grid cells (lens and concave mirror; never equal to objectDistance). */
+  focalLength?: number
+  /** construct mode: rays to complete (lens/concave mirror: parallel, focal, central; plane mirror: reflection). */
+  rays?: RayKind[]
+  /** Plane mirror: height of the mirror point each reflection ray hits (same length as rays). */
+  hits?: number[]
+  /** Plane mirror: draw the normal at the hit points. */
+  showNormal?: boolean
+  /** image mode: accepted distance from the image in cells (default 1). */
+  pointTolerance?: number
+  /** construct mode: accepted direction error in degrees (default 6). */
+  angleTolerance?: number
+  solution: string
+  explanation: string
+  instruction?: string
+  dedupeKey?: string
+}
+
+const rayInstructionFor = (element: RayElement, mode: RayMode): string => {
+  if (mode === 'image') return 'Klicke auf den Bildpunkt der Pfeilspitze oder ziehe die Markierung dorthin (Pfeiltasten verschieben um ein Kästchen):'
+  return element === 'planeMirror'
+    ? 'Ziehe den Griff am Spiegel auf einen Rasterpunkt des reflektierten Strahls (Pfeiltasten verschieben, Entf setzt zurück):'
+    : 'Ziehe jeden Griff am Element auf einen Rasterpunkt des Strahls hinter dem Element (Pfeiltasten verschieben, Entf setzt zurück):'
+}
+
+/**
+ * Ray diagram on an optical bench: complete the rays behind a plane mirror, convex lens or
+ * concave mirror (construct) or mark the image point (image). Checked geometrically.
+ */
+export const rayDiagramTask = (input: RayDiagramTaskInput): Task => {
+  const { element, mode } = input
+  const pointTolerance = input.pointTolerance ?? RAY_DEFAULT_POINT_TOL
+  const angleTolerance = input.angleTolerance ?? RAY_DEFAULT_ANGLE_TOL
+  const spec: RaySpec = {
+    element,
+    objectDistance: input.objectDistance,
+    objectHeight: input.objectHeight,
+    ...(input.focalLength !== undefined ? { focalLength: input.focalLength } : {}),
+    rays: [...(input.rays ?? [])],
+    ...(input.hits ? { hits: [...input.hits] } : {}),
+    ...(input.showNormal ? { showNormal: true } : {}),
+  }
+  const errors = validateRayTask({ ...spec, mode, pointTolerance, angleTolerance })
+  if (errors.length) throw new Error(`rayDiagramTask: ${errors.join(' ')}`)
+  const instruction = input.instruction ?? rayInstructionFor(element, mode)
+  const b = rayImageDistance(spec)!
+  const img = rayImageGrid(spec)!
+  const stated = mode === 'image' ? pointTolerance : angleTolerance
+  for (const [name, text] of [['solution', input.solution], ['explanation', input.explanation]] as const) {
+    if (mode === 'image' && !meterNumberMentioned(text, Math.abs(b))) {
+      throw new Error(`rayDiagramTask: ${name} must name the image distance ${formatMeterNumber(Math.abs(b))}, got "${text}"`)
+    }
+    for (const m of text.matchAll(/±\s*([\d.,]+)/g)) {
+      const v = parseNumber(m[1]!.replace(/[.,]$/, ''))
+      if (v !== null && Math.abs(v - stated) > 1e-9) {
+        throw new Error(`rayDiagramTask: ${name} states ±${m[1]} but the tolerance is ${stated}`)
+      }
+    }
+  }
+  if (mode === 'image') {
+    for (const text of [input.question, instruction]) {
+      if (/\(\s*[-−]?\d+\s*\|\s*[-−]?\d+\s*\)/.test(text)) throw new Error('rayDiagramTask: the question must not give away coordinates')
+    }
+  }
+  const sampleEnds = spec.rays.map((_, k) => raySampleEnd(spec, k))
+  return {
+    question: input.question,
+    answerKind: 'text',
+    solution: input.solution,
+    explanation: input.explanation,
+    ...(input.dedupeKey?.trim() ? { dedupeKey: input.dedupeKey.trim() } : {}),
+    sampleAnswer:
+      mode === 'construct'
+        ? { kind: 'rayDiagram', ends: sampleEnds, point: null }
+        : { kind: 'rayDiagram', ends: [], point: img },
+    interactive: {
+      type: 'rayDiagram',
+      props: {
+        ...spec,
+        mode,
+        pointTolerance,
+        angleTolerance,
+        elementName: RAY_ELEMENT_NAMES[element],
+        instruction,
+      },
+    },
+    check: (answer: UserInput) => {
+      if (answer.kind !== 'rayDiagram') return false
+      return mode === 'construct'
+        ? rayConstructCorrect(spec, answer.ends, angleTolerance)
+        : rayImageCorrect(spec, answer.point, pointTolerance)
     },
   }
 }

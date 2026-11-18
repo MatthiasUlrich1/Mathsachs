@@ -10,7 +10,7 @@ import {
 } from './oberschuleGenerators'
 import { resolveBiologieGenerate } from './biologieGenerators'
 import { resolveGeschichteGenerate } from './geschichteGenerators'
-import { resolvePhysikGenerate } from './physikGenerators'
+import { isPhysikNeuFilled, isPhysikNeuManaged, resolvePhysikGenerate } from './physikGenerators'
 import type { CurriculumPack, PackExtra, PackGrade, PackTask, PackTopic } from './pack'
 import { isNeuTopic, isPlaceholderNeuTopic } from './placeholderNeuIds'
 import { fractionTask, textTask, valueTask } from './taskHelpers'
@@ -180,7 +180,10 @@ export async function hydratePackGrades(pack: CurriculumPack): Promise<Grade[]> 
               resolveGeschichteGenerate(topic.id, topic.title) ??
               resolveBiologieGenerate(topic.id, topic.title) ??
               resolveOsGenerate(topic.id, generators!)
-            return topicFromPack(topic, generate, { subject })
+            return topicFromPack(topic, generate, {
+              subject,
+              ...(isPhysikNeuManaged(topic.id) ? { neuFilled: isPhysikNeuFilled(topic.id) } : {}),
+            })
           }),
         })),
       }
