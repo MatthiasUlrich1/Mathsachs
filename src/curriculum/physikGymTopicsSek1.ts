@@ -4,6 +4,16 @@
  * Existing topic IDs are kept; new IDs extend each area.
  */
 import type { PackArea, PackGrade, PackTopic } from './pack'
+import { PHYSIK_K8_LB1_NEU_TOPIC_IDS } from './physikK8Lb1NeuTopics'
+import { PHYSIK_K8_LB2_NEU_TOPIC_IDS } from './physikK8Lb2NeuTopics'
+import { PHYSIK_K8_LB3_NEU_TOPIC_IDS } from './physikK8Lb3NeuTopics'
+import { PHYSIK_K8_LB4_NEU_TOPIC_IDS } from './physikK8Lb4NeuTopics'
+import { PHYSIK_K8_LBW_NEU_TOPIC_IDS } from './physikK8LbwNeuTopics'
+import { PHYSIK_K9_LB1_NEU_TOPIC_IDS } from './physikK9Lb1NeuTopics'
+import { PHYSIK_K9_LB2_NEU_TOPIC_IDS } from './physikK9Lb2NeuTopics'
+import { PHYSIK_K9_LB3_NEU_TOPIC_IDS } from './physikK9Lb3NeuTopics'
+import { PHYSIK_K9_LB4_NEU_TOPIC_IDS } from './physikK9Lb4NeuTopics'
+import { PHYSIK_K9_LBW_NEU_TOPIC_IDS } from './physikK9LbwNeuTopics'
 import { DEFAULT_TASKS_PER_ROUND } from './tasksPerRound'
 
 const topic = (
@@ -599,19 +609,41 @@ function neuSibling(parent: PackTopic): PackTopic {
   }
 }
 
-/** Official outline; K6/K7: je freigegebenem Thema direkt dahinter ein `__neu`-Thema. */
+/**
+ * K8/K9: Themen ohne handgeschriebenen Generator, die von den Neu-Dateien (physikK8…/physikK9…NeuTopics)
+ * befüllt werden. Sie bleiben `neu: true` / `released: false` bis zur ausdrücklichen Freigabe.
+ */
+const NEU_FILL_IDS: ReadonlySet<string> = new Set([
+  ...PHYSIK_K8_LB1_NEU_TOPIC_IDS,
+  ...PHYSIK_K8_LB2_NEU_TOPIC_IDS,
+  ...PHYSIK_K8_LB3_NEU_TOPIC_IDS,
+  ...PHYSIK_K8_LB4_NEU_TOPIC_IDS,
+  ...PHYSIK_K8_LBW_NEU_TOPIC_IDS,
+  ...PHYSIK_K9_LB1_NEU_TOPIC_IDS,
+  ...PHYSIK_K9_LB2_NEU_TOPIC_IDS,
+  ...PHYSIK_K9_LB3_NEU_TOPIC_IDS,
+  ...PHYSIK_K9_LB4_NEU_TOPIC_IDS,
+  ...PHYSIK_K9_LBW_NEU_TOPIC_IDS,
+])
+
+/**
+ * Official outline; K6/K7: je freigegebenem Thema direkt dahinter ein `__neu`-Thema;
+ * K8/K9: Neu-Markierung für alle von Neu-Dateien verwalteten (leeren) Themen.
+ */
 export function buildPhysikGymOfficialGrades(): PackGrade[] {
-  return buildPhysikGymBaseGrades().map((g) =>
-    NEU_SIBLING_GRADES.has(g.id)
-      ? {
-          ...g,
-          areas: g.areas.map((a) => ({
-            ...a,
-            topics: a.topics.flatMap((t) =>
-              t.released === true && !t.neu ? [t, neuSibling(t)] : [t],
-            ),
-          })),
+  return buildPhysikGymBaseGrades().map((g) => ({
+    ...g,
+    areas: g.areas.map((a) => ({
+      ...a,
+      topics: a.topics.flatMap((t) => {
+        if (NEU_SIBLING_GRADES.has(g.id)) {
+          return t.released === true && !t.neu ? [t, neuSibling(t)] : [t]
         }
-      : g,
-  )
+        if (NEU_FILL_IDS.has(t.id)) {
+          return [{ ...t, released: false, neu: true as const }]
+        }
+        return [t]
+      }),
+    })),
+  }))
 }

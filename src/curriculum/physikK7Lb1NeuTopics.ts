@@ -25,21 +25,21 @@
  */
 import type { Rng } from '../lib/rng'
 import { pick } from '../lib/rng'
-import { classifySlotsTask } from './biologieHelpers'
+import { classifySlotsTask as classifySlotsTaskBase } from './biologieHelpers'
 import { meterReadTask } from './measureTaskHelpers'
 import {
   barChartTask,
   causeEffectTask,
   choicePickTask,
   coordinateClickTask,
-  coordinateDrawTask,
-  dragDropSlotsTask,
+  coordinateDrawTask as coordinateDrawTaskBase,
+  dragDropSlotsTask as dragDropSlotsTaskBase,
   dragDropSortTask,
   imageLabelSlotsTask,
   mixedVariants,
   multiSelectTask,
   numberLineMultiTask,
-  numberLineTask,
+  numberLineTask as numberLineTaskBase,
   pairMatchTask,
   valueTask,
 } from './taskHelpers'
@@ -162,6 +162,21 @@ const sceneLine = (x1: number, y1: number, x2: number, y2: number, xMax: number,
 
 /** Widget-Aufgaben (meterReadTask) nehmen kein Fachwissen im Input: hier nachträglich anhängen. */
 const withFw = (t: Task, text: string): Task => ({ ...t, fachwissen: { text } })
+
+/**
+ * Lokale Wrapper: die geteilten Helfer übernehmen `dedupeKey` nicht aus dem Input.
+ * Hier wird er nachträglich an die Aufgabe gehängt (geteilte Helfer bleiben unverändert).
+ */
+type WithKey<T> = T & { dedupeKey?: string }
+const attachKey = (t: Task, dedupeKey?: string): Task => (dedupeKey?.trim() ? { ...t, dedupeKey: dedupeKey.trim() } : t)
+const numberLineTask = (i: WithKey<Parameters<typeof numberLineTaskBase>[0]>): Task =>
+  attachKey(numberLineTaskBase(i), i.dedupeKey)
+const coordinateDrawTask = (i: WithKey<Parameters<typeof coordinateDrawTaskBase>[0]>): Task =>
+  attachKey(coordinateDrawTaskBase(i), i.dedupeKey)
+const dragDropSlotsTask = (i: WithKey<Parameters<typeof dragDropSlotsTaskBase>[0]>): Task =>
+  attachKey(dragDropSlotsTaskBase(i), i.dedupeKey)
+const classifySlotsTask = (rng: Rng, i: WithKey<Parameters<typeof classifySlotsTaskBase>[1]>): Task =>
+  attachKey(classifySlotsTaskBase(rng, i), i.dedupeKey)
 
 // ─── Commons-Fotos (Eisenfeilspäne) für das Thema Feldlinien ───────────────────
 
@@ -669,6 +684,7 @@ const gewichtskraftNeu: Topic['generate'] = mixedVariants(
     }),
   () =>
     numberLineTask({
+      dedupeKey: `${KEY}-gk-mond-zahlenstrahl`,
       question:
         'Ein Körper hat die Masse 10 kg. Markiere auf dem Zahlenstrahl seine Gewichtskraft auf dem Mond (g ≈ 1,6 N/kg) in N.',
       min: 0,
@@ -743,6 +759,7 @@ const gewichtskraftNeu: Topic['generate'] = mixedVariants(
     }),
   (rng) =>
     classifySlotsTask(rng, {
+      dedupeKey: `${KEY}-gk-erde-mond-groessen`,
       question: 'Ein Körper wird von der Erde zum Mond gebracht. Was passiert mit den folgenden Größen?',
       slotLabels: ['bleibt gleich', 'ändert sich'],
       itemLabels: [
@@ -917,6 +934,7 @@ const kraefteNeu: Topic['generate'] = mixedVariants(
   },
   () =>
     numberLineTask({
+      dedupeKey: `${KEY}-kr-resultierende-zahlenstrahl`,
       question:
         'Rechts gilt als positive Richtung. Auf einen Wagen wirkt F₁ = 40 N nach rechts und F₂ = 70 N nach links. Markiere die Resultierende in N auf dem Zahlenstrahl.',
       min: -100,
@@ -1109,6 +1127,7 @@ const federNeu: Topic['generate'] = mixedVariants(
       },
     ])
     return coordinateDrawTask({
+      dedupeKey: `${KEY}-fe-graph-zeichnen-${s.id}`,
       question: s.q,
       solutionScene: sceneLine(0, 0, s.x2, s.y2, s.xMax, s.yMax),
       allowedTools: ['select', 'line', 'delete'],
@@ -1539,6 +1558,7 @@ const hebel: Topic['generate'] = mixedVariants(
   },
   () =>
     numberLineTask({
+      dedupeKey: `${KEY}-hb-kraftarm-zahlenstrahl`,
       question:
         'Eine Last von 600 N wirkt im Abstand 0,2 m vom Drehpunkt eines Hebels. Mit einer Kraft von 150 N soll das Gleichgewicht hergestellt werden. Markiere den nötigen Kraftarm in m auf dem Zahlenstrahl.',
       min: 0,
@@ -1590,6 +1610,7 @@ const hebel: Topic['generate'] = mixedVariants(
   },
   (rng) =>
     classifySlotsTask(rng, {
+      dedupeKey: `${KEY}-hb-hebelart-geraete`,
       question: 'Ordne jedes Gerät der Hebelart zu.',
       slotLabels: ['zweiseitiger Hebel', 'einseitiger Hebel'],
       itemLabels: ['Wippe', 'Zuckerzange', 'Balkenwaage', 'Gartenschaufel beim Anheben', 'Haushaltsschere', 'Türklinke'],
@@ -1622,6 +1643,7 @@ const hebel: Topic['generate'] = mixedVariants(
     }),
   () =>
     dragDropSlotsTask({
+      dedupeKey: `${KEY}-hb-hebelgesetz-bausteine`,
       question:
         'Baue das Hebelgesetz für eine Kraft F_K am Kraftarm l_K und eine Last F_L am Lastarm l_L. Einen Block brauchst du nicht.',
       items: [
@@ -1746,6 +1768,7 @@ const reibungNeu: Topic['generate'] = mixedVariants(
     }),
   (rng) =>
     classifySlotsTask(rng, {
+      dedupeKey: `${KEY}-rb-nuetzlich-unerwuenscht`,
       question: 'Ist die Reibung in diesen Situationen nützlich oder unerwünscht?',
       slotLabels: ['nützlich', 'unerwünscht'],
       itemLabels: [
@@ -2003,6 +2026,7 @@ const magnetNeu: Topic['generate'] = mixedVariants(
     }),
   (rng) =>
     classifySlotsTask(rng, {
+      dedupeKey: `${KEY}-mg-stoffe-angezogen`,
       question: 'Welche Stoffe werden von einem Magneten angezogen und welche nicht?',
       slotLabels: ['wird angezogen', 'wird nicht angezogen'],
       itemLabels: ['Eisen', 'Kupfer', 'Nickel', 'Aluminium', 'Kobalt', 'Glas'],
@@ -2311,6 +2335,7 @@ const elektrostatikNeu: Topic['generate'] = mixedVariants(
     }),
   (rng) =>
     classifySlotsTask(rng, {
+      dedupeKey: `${KEY}-es-vorzeichen-reiben`,
       question: 'Welches Vorzeichen hat die Ladung der Körper nach dem Reiben?',
       slotLabels: ['positiv geladen', 'negativ geladen'],
       itemLabels: [
@@ -2687,6 +2712,7 @@ const feldlinien: Topic['generate'] = mixedVariants(
     }),
   (rng) =>
     classifySlotsTask(rng, {
+      dedupeKey: `${KEY}-fl-magnet-oder-elektrisch`,
       question: 'Gehört die Aussage zum magnetischen Feld oder zum elektrischen Feld?',
       slotLabels: ['magnetisches Feld', 'elektrisches Feld'],
       itemLabels: [

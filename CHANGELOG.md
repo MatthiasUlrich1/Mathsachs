@@ -11,9 +11,15 @@ der [Semantischen Versionierung](https://semver.org/lang/de/).
 
 ### Hinzugefügt
 - Lehrplan-Pack Physik Gymnasium Sachsen auf **2.7.0**: K6/K7 leere Themen mit handgeschriebenen Aufgaben gefüllt; __neu-Kopien zu 63 freigegebenen Themen (gesperrt, nur Prüfer/Entwickler sichtbar); neue Widgets `meterReadTask` (Zeigermessgerät), `rayDiagramTask` (Strahlengang) und `circuitBuildTask` (Schaltung bauen).
+- Physik-Pack **2.8.0**: K8 (28 Themen) und K9 (23 Themen) neu gefüllt, gesperrt (nur Prüfer/Entwickler). Lernbereiche K8: Flüssigkeiten/Gase, Thermische Energie, elektrische Bauelemente, Experimentieren, Wahlbereiche; K9: Elektronik, Energieversorgung, Bewegungsgesetze, Praktikum, Wahlbereiche. Widgets `meterReadTask` und `circuitBuildTask` genutzt.
+- Szenario-Gruppen für Physik-Aufgaben eingeführt (Regel 0c), damit dieselbe Situation in einer Runde nicht wiederholt wird.
+
+### Behoben
+- K7: fehlende `dedupeKey`s in Physik-Aufgaben ergänzt.
 
 ### Tests
 - Guard-Tests `physikReleasedGuard` und `physikNeuQuality` für die Physik-__neu-Ergänzungen.
+- Test „jede Aufgabe hat dedupeKey“ für Physik-Pack.
 
 ## [0.29.1] – 2026-11-18
 

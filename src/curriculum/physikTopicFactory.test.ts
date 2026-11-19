@@ -173,7 +173,8 @@ describe('Physik topic factory — schulische Aufgaben', () => {
       },
     ]
     for (const row of checks) {
-      const generate = resolvePhysikGenerate(row.id) ?? makePhysikTopicGenerate(row.id, row.title)
+      // Prüft die Fallback-Factory selbst; handgeschriebene Neu-Banken prüft physikNeuQuality.test.ts.
+      const generate = makePhysikTopicGenerate(row.id, row.title)
       for (let seed = 1; seed <= 30; seed++) {
         const task = generate(createRng(seed))
         const blob = `${task.question}\n${task.solution}\n${task.explanation}`

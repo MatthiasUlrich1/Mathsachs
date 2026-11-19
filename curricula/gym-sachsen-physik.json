@@ -4,8 +4,8 @@
   "region": "Sachsen",
   "school": "Gymnasium",
   "subject": "Physik",
-  "version": "2.7.0",
-  "changelog": "K6/K7: leere Themen mit handgeschriebenen Aufgaben gefüllt; __neu-Ergänzungen zu allen freigegebenen Themen (gesperrt, nur Prüfer/Entwickler); neue Interaktionen Zeigermessgerät, Strahlengang, Schaltung bauen.",
+  "version": "2.8.0",
+  "changelog": "K8/K9: 51 leere Themen mit handgeschriebenen Aufgaben gefüllt (gesperrt, nur Prüfer/Entwickler); Szenario-Gruppen gegen Wiederholungen in einer Runde; fehlende dedupeKeys in K7 ergänzt.",
   "official": [
     {
       "id": "physik-klasse-6",
@@ -2115,7 +2115,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Druck"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lb1-hydraulik",
@@ -2128,7 +2129,8 @@
                 "Hydraulik",
                 "Pascal",
                 "Presse"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lb1-schweredruck",
@@ -2139,7 +2141,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Schweredruck"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lb1-fluide",
@@ -2163,7 +2166,8 @@
               "keywords": [
                 "Auftrieb",
                 "Archimedes"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lb1-schwimmen",
@@ -2174,7 +2178,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Schwimmen"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lb1-luftdruck",
@@ -2185,7 +2190,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Luftdruck"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lb1-gasdruck",
@@ -2197,7 +2203,8 @@
               "keywords": [
                 "Gasdruck",
                 "Kolbendruck"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -2215,7 +2222,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Wärme"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lb2-thermisch",
@@ -2238,7 +2246,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Wärmekapazität"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lb2-umwandlungswaerme",
@@ -2250,7 +2259,8 @@
               "keywords": [
                 "Umwandlungswärme",
                 "Schmelzwärme"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lb2-leitung",
@@ -2261,7 +2271,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Wärmeleitung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lb2-mischen",
@@ -2272,7 +2283,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Mischung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lb2-klima",
@@ -2283,7 +2295,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Klima"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lb2-treibhaus",
@@ -2296,7 +2309,8 @@
                 "Treibhauseffekt",
                 "Albedo",
                 "Kippelement"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -2314,7 +2328,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Widerstand"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lb3-widerstandgesetz",
@@ -2326,7 +2341,8 @@
               "keywords": [
                 "Widerstandsgesetz",
                 "spezifischer Widerstand"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lb3-bauelemente",
@@ -2349,7 +2365,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Kennlinie"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lb3-ntc-ptc",
@@ -2362,7 +2379,8 @@
                 "NTC",
                 "PTC",
                 "Thermistor"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lb3-ohmgesetz",
@@ -2373,7 +2391,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Ohm"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lb3-reihenschaltung",
@@ -2385,7 +2404,8 @@
               "keywords": [
                 "Reihe",
                 "Widerstand"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lb3-parallelschaltung",
@@ -2397,7 +2417,8 @@
               "keywords": [
                 "Parallel",
                 "Widerstand"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -2415,7 +2436,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Hypothese"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lb4-experiment",
@@ -2438,7 +2460,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Variable"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lb4-messreihe",
@@ -2449,7 +2472,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Messreihe"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lb4-fehler",
@@ -2460,7 +2484,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Messfehler"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -2489,7 +2514,8 @@
               "keywords": [
                 "Dichte",
                 "Ballon"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lbw-kuehlschrank",
@@ -2511,7 +2537,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Wärmepumpe"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k8-lbw-messen",
@@ -2533,7 +2560,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Sensor"
-              ]
+              ],
+              "neu": true
             }
           ]
         }
@@ -2566,7 +2594,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Diode"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k9-lb1-elektronik",
@@ -2589,7 +2618,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Transistor"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k9-lb1-led",
@@ -2600,7 +2630,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "LED"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k9-lb1-digital",
@@ -2611,7 +2642,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Digital"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k9-lb1-halbleiter",
@@ -2624,7 +2656,8 @@
                 "Halbleiter",
                 "Dotierung",
                 "pn-Übergang"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -2665,7 +2698,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Wirkungsgrad"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k9-lb2-generator",
@@ -2676,7 +2710,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Generator"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k9-lb2-induktion",
@@ -2689,7 +2724,8 @@
                 "Induktion",
                 "Faraday",
                 "Spule"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k9-lb2-transformator",
@@ -2702,7 +2738,8 @@
                 "Transformator",
                 "Übersetzungsverhältnis",
                 "Hochspannung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k9-lb2-kernenergie",
@@ -2715,7 +2752,8 @@
                 "Kernspaltung",
                 "Radioaktivität",
                 "Reaktor"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k9-lb2-netz",
@@ -2726,7 +2764,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Netz"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k9-lb2-erneuerbar",
@@ -2737,7 +2776,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Erneuerbar"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -2755,7 +2795,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Geschwindigkeit"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k9-lb3-bewegung",
@@ -2778,7 +2819,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Beschleunigung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k9-lb3-freiefall",
@@ -2789,7 +2831,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Fall"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k9-lb3-diagramme",
@@ -2800,7 +2843,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Diagramm"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k9-lb3-newton",
@@ -2811,7 +2855,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Newton"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -2829,7 +2874,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Versuch"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k9-lb4-praktikum",
@@ -2851,7 +2897,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Protokoll"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k9-lb4-auswertung",
@@ -2862,7 +2909,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Auswertung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k9-lb4-diagramm",
@@ -2873,7 +2921,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Diagramm"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -2901,7 +2950,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Strahlung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k9-lbw-wind-sonne",
@@ -2925,7 +2975,8 @@
               "keywords": [
                 "Solar",
                 "Wind"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k9-lbw-kurven",
@@ -6172,5 +6223,5 @@
     }
   ],
   "extras": [],
-  "contentHash": "ac526287"
+  "contentHash": "dca6d8d3"
 }

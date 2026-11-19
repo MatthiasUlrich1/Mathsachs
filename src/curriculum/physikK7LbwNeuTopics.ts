@@ -463,8 +463,9 @@ const kraftwandlerNeu: Topic['generate'] = mixedVariants(
         'Beim Wellrad verhalten sich die Kräfte umgekehrt wie die Radien. Ein Rad mit vierfachem Radius der Achse braucht nur ein Viertel der Kraft, die Läufer legen aber den vierfachen Weg zurück.',
     }),
   // 13 Formelbaustein
-  (rng) =>
-    dragDropSlotsTask({
+  (rng) => ({
+    // dragDropSlotsTask übernimmt dedupeKey nicht aus dem Input: hier nachträglich setzen.
+    ...dragDropSlotsTask({
       question:
         'Baue die Beziehung für die schiefe Ebene (ohne Reibung): Kraft längs der Rampe mal Rampenlänge ist gleich Gewichtskraft mal Höhe. Einen Block brauchst du nicht.',
       items: [
@@ -485,6 +486,8 @@ const kraftwandlerNeu: Topic['generate'] = mixedVariants(
       },
       rng,
     }),
+    dedupeKey: 'lbw-kw-schiefe-ebene-formel',
+  }),
   // 14 Kraftmesser an der Rampe: ablesen
   (rng) => {
     const s = pick(rng, [

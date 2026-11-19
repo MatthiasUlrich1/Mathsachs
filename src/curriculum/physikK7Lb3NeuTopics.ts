@@ -2286,7 +2286,7 @@ const sparen: Topic['generate'] = mixedVariants(
       },
     ])
     return {
-      ...meterReadTask({ instrument: 'thermometer', min: 0, max: 40, majorStep: 5, minorStep: 1, unit: '°C', ...s }),
+      ...meterReadTask({ instrument: 'thermometer', min: 0, max: 40, majorStep: 5, minorStep: 1, unit: '°C', ...s, dedupeKey: s.key }),
       fachwissen: FW_SP.heizung,
     }
   },

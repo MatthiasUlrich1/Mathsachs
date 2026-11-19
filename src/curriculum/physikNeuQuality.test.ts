@@ -1,6 +1,6 @@
 /**
- * Qualitätstest der Physik-Neu-Banken (K6/K7), je Neu-Datei einzeln prüfbar:
- *   npx vitest run physikNeuQuality -t "K6 LB1"
+ * Qualitätstest der Physik-Neu-Banken (K6/K7 mit __neu, K8/K9 für leere Themen), je Neu-Datei einzeln prüfbar:
+ *   npx vitest run physikNeuQuality -t "K6 LB1"   (Labels: K6/K7 LB1..LB4, LBW; K8/K9 LB1..LB4, LBW)
  *
  * Solange eine Datei nur ein leeres Gerüst ist, sind ihre Tests erwartbar rot.
  */
@@ -24,6 +24,16 @@ import { PHYSIK_K7_LB1_NEU_GENERATORS, PHYSIK_K7_LB1_NEU_TOPIC_IDS } from './phy
 import { PHYSIK_K7_LB2_NEU_GENERATORS, PHYSIK_K7_LB2_NEU_TOPIC_IDS } from './physikK7Lb2NeuTopics'
 import { PHYSIK_K7_LB3_NEU_GENERATORS, PHYSIK_K7_LB3_NEU_TOPIC_IDS } from './physikK7Lb3NeuTopics'
 import { PHYSIK_K7_LBW_NEU_GENERATORS, PHYSIK_K7_LBW_NEU_TOPIC_IDS } from './physikK7LbwNeuTopics'
+import { PHYSIK_K8_LB1_NEU_GENERATORS, PHYSIK_K8_LB1_NEU_TOPIC_IDS } from './physikK8Lb1NeuTopics'
+import { PHYSIK_K8_LB2_NEU_GENERATORS, PHYSIK_K8_LB2_NEU_TOPIC_IDS } from './physikK8Lb2NeuTopics'
+import { PHYSIK_K8_LB3_NEU_GENERATORS, PHYSIK_K8_LB3_NEU_TOPIC_IDS } from './physikK8Lb3NeuTopics'
+import { PHYSIK_K8_LB4_NEU_GENERATORS, PHYSIK_K8_LB4_NEU_TOPIC_IDS } from './physikK8Lb4NeuTopics'
+import { PHYSIK_K8_LBW_NEU_GENERATORS, PHYSIK_K8_LBW_NEU_TOPIC_IDS } from './physikK8LbwNeuTopics'
+import { PHYSIK_K9_LB1_NEU_GENERATORS, PHYSIK_K9_LB1_NEU_TOPIC_IDS } from './physikK9Lb1NeuTopics'
+import { PHYSIK_K9_LB2_NEU_GENERATORS, PHYSIK_K9_LB2_NEU_TOPIC_IDS } from './physikK9Lb2NeuTopics'
+import { PHYSIK_K9_LB3_NEU_GENERATORS, PHYSIK_K9_LB3_NEU_TOPIC_IDS } from './physikK9Lb3NeuTopics'
+import { PHYSIK_K9_LB4_NEU_GENERATORS, PHYSIK_K9_LB4_NEU_TOPIC_IDS } from './physikK9Lb4NeuTopics'
+import { PHYSIK_K9_LBW_NEU_GENERATORS, PHYSIK_K9_LBW_NEU_TOPIC_IDS } from './physikK9LbwNeuTopics'
 import { buildGymSachsenPhysikPack } from './physikGymPack'
 import { buildUniqueTaskRound, normalizeTaskText, taskContentIds, taskFingerprint } from './uniqueRound'
 import type { Task, Topic } from './types'
@@ -44,6 +54,16 @@ const FILES: NeuFile[] = [
   { label: 'K7 LB2', ids: PHYSIK_K7_LB2_NEU_TOPIC_IDS, generators: PHYSIK_K7_LB2_NEU_GENERATORS },
   { label: 'K7 LB3', ids: PHYSIK_K7_LB3_NEU_TOPIC_IDS, generators: PHYSIK_K7_LB3_NEU_GENERATORS },
   { label: 'K7 LBW', ids: PHYSIK_K7_LBW_NEU_TOPIC_IDS, generators: PHYSIK_K7_LBW_NEU_GENERATORS },
+  { label: 'K8 LB1', ids: PHYSIK_K8_LB1_NEU_TOPIC_IDS, generators: PHYSIK_K8_LB1_NEU_GENERATORS },
+  { label: 'K8 LB2', ids: PHYSIK_K8_LB2_NEU_TOPIC_IDS, generators: PHYSIK_K8_LB2_NEU_GENERATORS },
+  { label: 'K8 LB3', ids: PHYSIK_K8_LB3_NEU_TOPIC_IDS, generators: PHYSIK_K8_LB3_NEU_GENERATORS },
+  { label: 'K8 LB4', ids: PHYSIK_K8_LB4_NEU_TOPIC_IDS, generators: PHYSIK_K8_LB4_NEU_GENERATORS },
+  { label: 'K8 LBW', ids: PHYSIK_K8_LBW_NEU_TOPIC_IDS, generators: PHYSIK_K8_LBW_NEU_GENERATORS },
+  { label: 'K9 LB1', ids: PHYSIK_K9_LB1_NEU_TOPIC_IDS, generators: PHYSIK_K9_LB1_NEU_GENERATORS },
+  { label: 'K9 LB2', ids: PHYSIK_K9_LB2_NEU_TOPIC_IDS, generators: PHYSIK_K9_LB2_NEU_GENERATORS },
+  { label: 'K9 LB3', ids: PHYSIK_K9_LB3_NEU_TOPIC_IDS, generators: PHYSIK_K9_LB3_NEU_GENERATORS },
+  { label: 'K9 LB4', ids: PHYSIK_K9_LB4_NEU_TOPIC_IDS, generators: PHYSIK_K9_LB4_NEU_GENERATORS },
+  { label: 'K9 LBW', ids: PHYSIK_K9_LBW_NEU_TOPIC_IDS, generators: PHYSIK_K9_LBW_NEU_GENERATORS },
 ]
 
 const ROUND_SEEDS = [1, 2, 3, 4, 5, 6, 7, 8]
@@ -203,10 +223,46 @@ describe('Physik Neu-Gerüst (global)', () => {
     }
     // Rest der verwalteten IDs = leere, nicht freigegebene Themen (existierende IDs).
     const emptyIds = PHYSIK_NEU_MANAGED_IDS.filter((id) => !id.endsWith('__neu'))
-    const packIds = new Set(topics.map((t) => t.id))
+    const allTopics = pack.official.flatMap((g) => g.areas.flatMap((a) => a.topics))
+    const packIds = new Set(allTopics.map((t) => t.id))
     for (const id of emptyIds) {
       expect(packIds.has(id), id).toBe(true)
-      expect(topics.find((t) => t.id === id)?.released, id).not.toBe(true)
+      expect(allTopics.find((t) => t.id === id)?.released, id).not.toBe(true)
+    }
+  })
+
+  it('K8/K9: 28 + 23 leere Themen, genau die Themen ohne handgeschriebenen Generator, alle gesperrt', () => {
+    const pack = buildGymSachsenPhysikPack()
+    for (const [gradeId, expected, files] of [
+      ['physik-klasse-8', 28, FILES.filter((f) => f.label.startsWith('K8'))],
+      ['physik-klasse-9', 23, FILES.filter((f) => f.label.startsWith('K9'))],
+    ] as const) {
+      const topics = pack.official
+        .filter((g) => g.id === gradeId)
+        .flatMap((g) => g.areas.flatMap((a) => a.topics))
+      const empty = topics.filter((t) => !(t.id in PHYSIK_HAND_WRITTEN_GENERATORS)).map((t) => t.id)
+      const managed = files.flatMap((f) => [...f.ids])
+      expect(empty, gradeId).toHaveLength(expected)
+      expect([...managed].sort(), gradeId).toEqual([...empty].sort())
+      for (const t of topics) {
+        // Kein K8/K9-Thema ist freigegeben; verwaltete (leere) Themen tragen das Neu-Badge.
+        expect(t.released, t.id).not.toBe(true)
+        if (managed.includes(t.id)) expect(t.neu, t.id).toBe(true)
+      }
+    }
+  })
+
+  it('kein Thema einer Neu-Datei ist freigegeben', () => {
+    const pack = buildGymSachsenPhysikPack()
+    const byId = new Map(
+      pack.official.flatMap((g) => g.areas.flatMap((a) => a.topics.map((t) => [t.id, t] as const))),
+    )
+    for (const f of FILES) {
+      for (const id of f.ids) {
+        const t = byId.get(id)
+        expect(t, `${id} fehlt im Pack`).toBeTruthy()
+        expect(t!.released, id).toBe(false)
+      }
     }
   })
 })
@@ -228,6 +284,23 @@ describe.each(FILES)('Physik Neu-Qualität $label', ({ label, ids, generators })
       expect(isPhysikNeuFilled(id), id).toBe(true)
       expect(resolvePhysikGenerate(id), id).toBe(generators[id])
     }
+  })
+
+  it(`${label}: jede Aufgabe hat einen nicht-leeren dedupeKey`, () => {
+    const report: string[] = []
+    for (const id of ids) {
+      const gen = generators[id]
+      expect(gen, id).toBeTypeOf('function')
+      const missing = new Map<string, number>()
+      sample(id, gen!, 200).forEach((t) => {
+        if (!t.dedupeKey?.trim()) {
+          const kind = `${t.interactive?.type ?? 'value'} "${(t.question ?? '').slice(0, 50)}"`
+          missing.set(kind, (missing.get(kind) ?? 0) + 1)
+        }
+      })
+      for (const [kind, n] of missing) report.push(`${id}: ${kind} x${n}`)
+    }
+    expect(report, 'Aufgaben ohne dedupeKey').toEqual([])
   })
 
   it(`${label}: Runde mit 10 Aufgaben für mehrere Seeds`, () => {
@@ -277,6 +350,20 @@ describe.each(FILES)('Physik Neu-Qualität $label', ({ label, ids, generators })
         const a = ids[i]!
         const b = ids[j]!
         expect(intersect(sets.get(a)!, sets.get(b)!).slice(0, 5), `${a} <-> ${b}`).toEqual([])
+      }
+    }
+  })
+
+  it(`${label}: disjunkt zu handgeschriebenen Geschwister-Themen desselben Lernbereichs`, () => {
+    for (const id of ids.filter((x) => !x.endsWith('__neu'))) {
+      const gen = generators[id]
+      expect(gen, id).toBeTypeOf('function')
+      const lbPrefix = id.match(/^ph-k\d+-lb[w\d]+-/)![0]
+      const siblings = Object.keys(PHYSIK_HAND_WRITTEN_GENERATORS).filter((h) => h.startsWith(lbPrefix))
+      const mine = identitySet(sample(id, gen!, DISJOINT_SEEDS))
+      for (const h of siblings) {
+        const theirs = identitySet(sample(h, PHYSIK_HAND_WRITTEN_GENERATORS[h]!, DISJOINT_SEEDS))
+        expect(intersect(mine, theirs).slice(0, 5), `${id} überschneidet ${h}`).toEqual([])
       }
     }
   })
@@ -363,13 +450,14 @@ describe.each(FILES)('Physik Neu-Qualität $label', ({ label, ids, generators })
     }
   })
 
-  it(`${label}: nach Hydration gesperrt (neu, released false), gefüllt = spielbar`, () => {
+  it(`${label}: nach Hydration gesperrt (neu, released false), gefüllt = spielbar, leer = outlineOnly`, () => {
     for (const id of ids) {
       const t = hydrated.get(id)
       expect(t, `${id} fehlt in der Hydration`).toBeTruthy()
       expect(t!.released, id).toBe(false)
       expect(t!.neu, id).toBe(true)
       if (isPhysikNeuFilled(id)) expect(t!.outlineOnly, id).toBeFalsy()
+      else expect(t!.outlineOnly, `${id}: ungefüllt muss outlineOnly sein`).toBe(true)
     }
   })
 })
