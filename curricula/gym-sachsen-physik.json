@@ -4,8 +4,8 @@
   "region": "Sachsen",
   "school": "Gymnasium",
   "subject": "Physik",
-  "version": "2.8.0",
-  "changelog": "K8/K9: 51 leere Themen mit handgeschriebenen Aufgaben gefüllt (gesperrt, nur Prüfer/Entwickler); Szenario-Gruppen gegen Wiederholungen in einer Runde; fehlende dedupeKeys in K7 ergänzt.",
+  "version": "2.9.0",
+  "changelog": "K10: 39 leere Themen mit handgeschriebenen Aufgaben gefüllt (gesperrt, nur Prüfer/Entwickler).",
   "official": [
     {
       "id": "physik-klasse-6",
@@ -3034,7 +3034,8 @@
                 "Newton",
                 "Trägheit",
                 "F=ma"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb1n-traegheit",
@@ -3046,7 +3047,8 @@
               "keywords": [
                 "Trägheit",
                 "Masse"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb1n-fma",
@@ -3058,7 +3060,8 @@
               "keywords": [
                 "Kraft",
                 "Beschleunigung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb1n-verkehr",
@@ -3071,7 +3074,8 @@
                 "Bremsweg",
                 "Gurt",
                 "Knautschzone"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb1n-superposition",
@@ -3083,7 +3087,8 @@
               "keywords": [
                 "Resultierende",
                 "Hangabtrieb"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -3102,7 +3107,8 @@
               "keywords": [
                 "Amplitude",
                 "Periode"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb1-schwingung",
@@ -3125,7 +3131,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Frequenz"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb1-pendel",
@@ -3136,7 +3143,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Pendel"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb1-feder",
@@ -3147,7 +3155,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Feder"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb1-welle",
@@ -3158,7 +3167,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Welle"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -3177,7 +3187,8 @@
               "keywords": [
                 "Planet",
                 "Sonne"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb2-kosmos",
@@ -3201,7 +3212,8 @@
               "keywords": [
                 "Mond",
                 "Finsternis"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb2-jahreszeiten",
@@ -3212,7 +3224,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Jahreszeiten"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb2-lichtjahr",
@@ -3223,7 +3236,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Lichtjahr"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb2-beobachtung",
@@ -3234,7 +3248,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Beobachtung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb2-gravitation",
@@ -3247,7 +3262,8 @@
                 "Gravitation",
                 "Newton",
                 "Anziehung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb2-kepler",
@@ -3259,7 +3275,8 @@
               "keywords": [
                 "Kepler",
                 "Planetenbahn"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb2-weltbild",
@@ -3272,7 +3289,8 @@
                 "Kopernikus",
                 "Galilei",
                 "Weltbild"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb2-hrd",
@@ -3285,7 +3303,8 @@
                 "HRD",
                 "Hauptreihe",
                 "Sternentwicklung"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -3303,7 +3322,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Strahloptik"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb3-licht",
@@ -3326,7 +3346,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Brechung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb3-totalreflexion",
@@ -3339,7 +3360,8 @@
                 "Totalreflexion",
                 "Lichtleitkabel",
                 "Grenzwinkel"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb3-linse",
@@ -3350,7 +3372,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Linse"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb3-interferenz",
@@ -3361,7 +3384,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Interferenz"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb3-beugung",
@@ -3374,7 +3398,8 @@
                 "Beugung",
                 "Doppelspalt",
                 "Gitter"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb3-dispersion",
@@ -3387,7 +3412,8 @@
                 "Dispersion",
                 "Spektrum",
                 "Farbzerlegung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb3-cf",
@@ -3399,7 +3425,8 @@
               "keywords": [
                 "Wellenlänge",
                 "Frequenz"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb3-em-spektrum",
@@ -3413,7 +3440,8 @@
                 "Infrarot",
                 "Röntgen",
                 "Mobilfunk"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -3431,7 +3459,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "EM-Welle"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb4-hertz",
@@ -3453,7 +3482,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Spektrum"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb4-radio",
@@ -3464,7 +3494,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Radio"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb4-antennen",
@@ -3475,7 +3506,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Antenne"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -3493,7 +3525,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Versuch"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb5-praktikum",
@@ -3515,7 +3548,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Messung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb5-auswertung",
@@ -3526,7 +3560,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Auswertung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lb5-fehler",
@@ -3537,7 +3572,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Fehler"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -3565,7 +3601,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Teleskop"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lbw-medien",
@@ -3587,7 +3624,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Digital"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-k10-lbw-fernsehen",
@@ -3609,7 +3647,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Pixel"
-              ]
+              ],
+              "neu": true
             }
           ]
         }
@@ -6223,5 +6262,5 @@
     }
   ],
   "extras": [],
-  "contentHash": "dca6d8d3"
+  "contentHash": "aac7708b"
 }

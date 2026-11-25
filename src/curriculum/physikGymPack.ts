@@ -19,9 +19,9 @@ export function buildGymSachsenPhysikPack(): CurriculumPack {
     region: 'Sachsen',
     school: 'Gymnasium',
     subject: 'Physik',
-    version: '2.8.0',
+    version: '2.9.0',
     changelog:
-      'K8/K9: 51 leere Themen mit handgeschriebenen Aufgaben gefüllt (gesperrt, nur Prüfer/Entwickler); Szenario-Gruppen gegen Wiederholungen in einer Runde; fehlende dedupeKeys in K7 ergänzt.',
+      'K10: 39 leere Themen mit handgeschriebenen Aufgaben gefüllt (gesperrt, nur Prüfer/Entwickler).',
     official,
     extras: [],
   }

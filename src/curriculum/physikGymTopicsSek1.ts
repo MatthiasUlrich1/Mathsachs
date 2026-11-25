@@ -4,6 +4,13 @@
  * Existing topic IDs are kept; new IDs extend each area.
  */
 import type { PackArea, PackGrade, PackTopic } from './pack'
+import { PHYSIK_K10_LB1N_NEU_TOPIC_IDS } from './physikK10Lb1nNeuTopics'
+import { PHYSIK_K10_LB1_NEU_TOPIC_IDS } from './physikK10Lb1NeuTopics'
+import { PHYSIK_K10_LB2_NEU_TOPIC_IDS } from './physikK10Lb2NeuTopics'
+import { PHYSIK_K10_LB3_NEU_TOPIC_IDS } from './physikK10Lb3NeuTopics'
+import { PHYSIK_K10_LB4_NEU_TOPIC_IDS } from './physikK10Lb4NeuTopics'
+import { PHYSIK_K10_LB5_NEU_TOPIC_IDS } from './physikK10Lb5NeuTopics'
+import { PHYSIK_K10_LBW_NEU_TOPIC_IDS } from './physikK10LbwNeuTopics'
 import { PHYSIK_K8_LB1_NEU_TOPIC_IDS } from './physikK8Lb1NeuTopics'
 import { PHYSIK_K8_LB2_NEU_TOPIC_IDS } from './physikK8Lb2NeuTopics'
 import { PHYSIK_K8_LB3_NEU_TOPIC_IDS } from './physikK8Lb3NeuTopics'
@@ -610,7 +617,7 @@ function neuSibling(parent: PackTopic): PackTopic {
 }
 
 /**
- * K8/K9: Themen ohne handgeschriebenen Generator, die von den Neu-Dateien (physikK8…/physikK9…NeuTopics)
+ * K8–K10: Themen ohne handgeschriebenen Generator, die von den Neu-Dateien (physikK8…/physikK9…/physikK10…NeuTopics)
  * befüllt werden. Sie bleiben `neu: true` / `released: false` bis zur ausdrücklichen Freigabe.
  */
 const NEU_FILL_IDS: ReadonlySet<string> = new Set([
@@ -624,11 +631,18 @@ const NEU_FILL_IDS: ReadonlySet<string> = new Set([
   ...PHYSIK_K9_LB3_NEU_TOPIC_IDS,
   ...PHYSIK_K9_LB4_NEU_TOPIC_IDS,
   ...PHYSIK_K9_LBW_NEU_TOPIC_IDS,
+  ...PHYSIK_K10_LB1N_NEU_TOPIC_IDS,
+  ...PHYSIK_K10_LB1_NEU_TOPIC_IDS,
+  ...PHYSIK_K10_LB2_NEU_TOPIC_IDS,
+  ...PHYSIK_K10_LB3_NEU_TOPIC_IDS,
+  ...PHYSIK_K10_LB4_NEU_TOPIC_IDS,
+  ...PHYSIK_K10_LB5_NEU_TOPIC_IDS,
+  ...PHYSIK_K10_LBW_NEU_TOPIC_IDS,
 ])
 
 /**
  * Official outline; K6/K7: je freigegebenem Thema direkt dahinter ein `__neu`-Thema;
- * K8/K9: Neu-Markierung für alle von Neu-Dateien verwalteten (leeren) Themen.
+ * K8–K10: Neu-Markierung für alle von Neu-Dateien verwalteten (leeren) Themen.
  */
 export function buildPhysikGymOfficialGrades(): PackGrade[] {
   return buildPhysikGymBaseGrades().map((g) => ({

@@ -1,6 +1,6 @@
 /**
- * Qualitätstest der Physik-Neu-Banken (K6/K7 mit __neu, K8/K9 für leere Themen), je Neu-Datei einzeln prüfbar:
- *   npx vitest run physikNeuQuality -t "K6 LB1"   (Labels: K6/K7 LB1..LB4, LBW; K8/K9 LB1..LB4, LBW)
+ * Qualitätstest der Physik-Neu-Banken (K6/K7 mit __neu, K8–K10 für leere Themen), je Neu-Datei einzeln prüfbar:
+ *   npx vitest run physikNeuQuality -t "K6 LB1"   (Labels: K6/K7 LB1..LB4, LBW; K8/K9 LB1..LB4, LBW; K10 LB1N, LB1..LB5, LBW)
  *
  * Solange eine Datei nur ein leeres Gerüst ist, sind ihre Tests erwartbar rot.
  */
@@ -34,6 +34,13 @@ import { PHYSIK_K9_LB2_NEU_GENERATORS, PHYSIK_K9_LB2_NEU_TOPIC_IDS } from './phy
 import { PHYSIK_K9_LB3_NEU_GENERATORS, PHYSIK_K9_LB3_NEU_TOPIC_IDS } from './physikK9Lb3NeuTopics'
 import { PHYSIK_K9_LB4_NEU_GENERATORS, PHYSIK_K9_LB4_NEU_TOPIC_IDS } from './physikK9Lb4NeuTopics'
 import { PHYSIK_K9_LBW_NEU_GENERATORS, PHYSIK_K9_LBW_NEU_TOPIC_IDS } from './physikK9LbwNeuTopics'
+import { PHYSIK_K10_LB1N_NEU_GENERATORS, PHYSIK_K10_LB1N_NEU_TOPIC_IDS } from './physikK10Lb1nNeuTopics'
+import { PHYSIK_K10_LB1_NEU_GENERATORS, PHYSIK_K10_LB1_NEU_TOPIC_IDS } from './physikK10Lb1NeuTopics'
+import { PHYSIK_K10_LB2_NEU_GENERATORS, PHYSIK_K10_LB2_NEU_TOPIC_IDS } from './physikK10Lb2NeuTopics'
+import { PHYSIK_K10_LB3_NEU_GENERATORS, PHYSIK_K10_LB3_NEU_TOPIC_IDS } from './physikK10Lb3NeuTopics'
+import { PHYSIK_K10_LB4_NEU_GENERATORS, PHYSIK_K10_LB4_NEU_TOPIC_IDS } from './physikK10Lb4NeuTopics'
+import { PHYSIK_K10_LB5_NEU_GENERATORS, PHYSIK_K10_LB5_NEU_TOPIC_IDS } from './physikK10Lb5NeuTopics'
+import { PHYSIK_K10_LBW_NEU_GENERATORS, PHYSIK_K10_LBW_NEU_TOPIC_IDS } from './physikK10LbwNeuTopics'
 import { buildGymSachsenPhysikPack } from './physikGymPack'
 import { buildUniqueTaskRound, normalizeTaskText, taskContentIds, taskFingerprint } from './uniqueRound'
 import type { Task, Topic } from './types'
@@ -64,6 +71,13 @@ const FILES: NeuFile[] = [
   { label: 'K9 LB3', ids: PHYSIK_K9_LB3_NEU_TOPIC_IDS, generators: PHYSIK_K9_LB3_NEU_GENERATORS },
   { label: 'K9 LB4', ids: PHYSIK_K9_LB4_NEU_TOPIC_IDS, generators: PHYSIK_K9_LB4_NEU_GENERATORS },
   { label: 'K9 LBW', ids: PHYSIK_K9_LBW_NEU_TOPIC_IDS, generators: PHYSIK_K9_LBW_NEU_GENERATORS },
+  { label: 'K10 LB1N', ids: PHYSIK_K10_LB1N_NEU_TOPIC_IDS, generators: PHYSIK_K10_LB1N_NEU_GENERATORS },
+  { label: 'K10 LB1', ids: PHYSIK_K10_LB1_NEU_TOPIC_IDS, generators: PHYSIK_K10_LB1_NEU_GENERATORS },
+  { label: 'K10 LB2', ids: PHYSIK_K10_LB2_NEU_TOPIC_IDS, generators: PHYSIK_K10_LB2_NEU_GENERATORS },
+  { label: 'K10 LB3', ids: PHYSIK_K10_LB3_NEU_TOPIC_IDS, generators: PHYSIK_K10_LB3_NEU_GENERATORS },
+  { label: 'K10 LB4', ids: PHYSIK_K10_LB4_NEU_TOPIC_IDS, generators: PHYSIK_K10_LB4_NEU_GENERATORS },
+  { label: 'K10 LB5', ids: PHYSIK_K10_LB5_NEU_TOPIC_IDS, generators: PHYSIK_K10_LB5_NEU_GENERATORS },
+  { label: 'K10 LBW', ids: PHYSIK_K10_LBW_NEU_TOPIC_IDS, generators: PHYSIK_K10_LBW_NEU_GENERATORS },
 ]
 
 const ROUND_SEEDS = [1, 2, 3, 4, 5, 6, 7, 8]
@@ -231,11 +245,12 @@ describe('Physik Neu-Gerüst (global)', () => {
     }
   })
 
-  it('K8/K9: 28 + 23 leere Themen, genau die Themen ohne handgeschriebenen Generator, alle gesperrt', () => {
+  it('K8/K9/K10: 28 + 23 + 39 leere Themen, genau die Themen ohne handgeschriebenen Generator, alle gesperrt', () => {
     const pack = buildGymSachsenPhysikPack()
     for (const [gradeId, expected, files] of [
       ['physik-klasse-8', 28, FILES.filter((f) => f.label.startsWith('K8'))],
       ['physik-klasse-9', 23, FILES.filter((f) => f.label.startsWith('K9'))],
+      ['physik-klasse-10', 39, FILES.filter((f) => f.label.startsWith('K10'))],
     ] as const) {
       const topics = pack.official
         .filter((g) => g.id === gradeId)
@@ -245,7 +260,7 @@ describe('Physik Neu-Gerüst (global)', () => {
       expect(empty, gradeId).toHaveLength(expected)
       expect([...managed].sort(), gradeId).toEqual([...empty].sort())
       for (const t of topics) {
-        // Kein K8/K9-Thema ist freigegeben; verwaltete (leere) Themen tragen das Neu-Badge.
+        // Kein K8–K10-Thema ist freigegeben; verwaltete (leere) Themen tragen das Neu-Badge.
         expect(t.released, t.id).not.toBe(true)
         if (managed.includes(t.id)) expect(t.neu, t.id).toBe(true)
       }
@@ -358,7 +373,7 @@ describe.each(FILES)('Physik Neu-Qualität $label', ({ label, ids, generators })
     for (const id of ids.filter((x) => !x.endsWith('__neu'))) {
       const gen = generators[id]
       expect(gen, id).toBeTypeOf('function')
-      const lbPrefix = id.match(/^ph-k\d+-lb[w\d]+-/)![0]
+      const lbPrefix = id.match(/^ph-k\d+-lb[wn\d]+-/)![0]
       const siblings = Object.keys(PHYSIK_HAND_WRITTEN_GENERATORS).filter((h) => h.startsWith(lbPrefix))
       const mine = identitySet(sample(id, gen!, DISJOINT_SEEDS))
       for (const h of siblings) {
