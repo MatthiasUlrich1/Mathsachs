@@ -4,8 +4,8 @@
   "region": "Sachsen",
   "school": "Gymnasium",
   "subject": "Physik",
-  "version": "2.9.0",
-  "changelog": "K10: 39 leere Themen mit handgeschriebenen Aufgaben gefüllt (gesperrt, nur Prüfer/Entwickler).",
+  "version": "2.10.0",
+  "changelog": "JGS 11/12 Grundkurs: 60 leere Themen mit handgeschriebenen Aufgaben gefüllt (gesperrt, nur Prüfer/Entwickler).",
   "official": [
     {
       "id": "physik-klasse-6",
@@ -3681,7 +3681,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Ekin"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb1-epot",
@@ -3692,7 +3693,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Epot"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb1-energie",
@@ -3714,7 +3716,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Bilanz"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb1-reibung",
@@ -3725,7 +3728,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Reibung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb1-kreis",
@@ -3738,7 +3742,8 @@
                 "Kreisbewegung",
                 "Radialkraft",
                 "Zentripetal"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -3756,7 +3761,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "v"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb2-mechanik",
@@ -3779,7 +3785,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "a"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb2-kraft",
@@ -3790,7 +3797,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Newton"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb2-diagramme",
@@ -3801,7 +3809,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Diagramm"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb2-wurf",
@@ -3812,7 +3821,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Wurf"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb2-faraday",
@@ -3825,7 +3835,8 @@
                 "Faraday",
                 "Dipolfeld",
                 "Käfig"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -3843,7 +3854,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Kondensator"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb3-praktikum",
@@ -3866,7 +3878,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "RC"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb3-spule",
@@ -3877,7 +3890,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Spule"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb3-messung",
@@ -3888,7 +3902,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Messung"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -3929,7 +3944,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Kraft"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb4-ev",
@@ -3942,7 +3958,8 @@
                 "Elektronenvolt",
                 "eV",
                 "Beschleunigungsspannung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb4-lorentz",
@@ -3953,7 +3970,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Lorentz"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb4-bahn",
@@ -3964,7 +3982,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Bahn"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb4-millikan",
@@ -3976,7 +3995,8 @@
               "keywords": [
                 "Millikan",
                 "Elementarladung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb4-ablenkung",
@@ -3989,7 +4009,8 @@
                 "Querfeld",
                 "Ablenkung",
                 "Teilchenbeschleuniger"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb4-anwendung",
@@ -4000,7 +4021,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Anwendung"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -4022,7 +4044,8 @@
                 "Lenz",
                 "Generator",
                 "Transformator"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb5-selbstinduktion",
@@ -4035,7 +4058,8 @@
                 "Selbstinduktion",
                 "Induktivität",
                 "Henry"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb5-generator",
@@ -4047,7 +4071,8 @@
               "keywords": [
                 "Generatorprinzip",
                 "Transformatorprinzip"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb5-lenz",
@@ -4059,7 +4084,8 @@
               "keywords": [
                 "Lenz",
                 "Wirbelstrom"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lb5-fluss",
@@ -4071,7 +4097,8 @@
               "keywords": [
                 "Fluss",
                 "Induktion"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -4099,7 +4126,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "e"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lbw-exkursion",
@@ -4121,7 +4149,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Sicherheit"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lbw-anwendungen",
@@ -4143,7 +4172,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Filter"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lbw-halbleiter",
@@ -4156,7 +4186,8 @@
                 "Halbleiter",
                 "Dotierung",
                 "pn-Übergang"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lbw-messen-modell",
@@ -4169,7 +4200,8 @@
                 "Videoanalyse",
                 "Messschnittstelle",
                 "Modellvergleich"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j11gk-lbw-relativitaet",
@@ -4226,7 +4258,8 @@
                 "Amplitude",
                 "Periodendauer",
                 "Federpendel"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb1-em-schwing",
@@ -4239,7 +4272,8 @@
                 "Schwingkreis",
                 "Kondensator",
                 "Spule"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb1-wellen",
@@ -4252,7 +4286,8 @@
                 "Transversalwelle",
                 "Interferenz",
                 "Beugung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb1-welle",
@@ -4263,7 +4298,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Lichtwelle"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb1-licht",
@@ -4285,7 +4321,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Interferenz"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb1-beugung",
@@ -4296,7 +4333,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Beugung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb1-cf",
@@ -4307,7 +4345,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Wellenlänge"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -4348,7 +4387,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Brennweite"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb2-bild",
@@ -4359,7 +4399,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Bild"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb2-fehler",
@@ -4370,7 +4411,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Fehler"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -4388,7 +4430,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Photoeffekt"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb3-quanten",
@@ -4411,7 +4454,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Photon"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb3-dualismus",
@@ -4422,7 +4466,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Dualismus"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb3-unschaerfe",
@@ -4434,7 +4479,8 @@
               "keywords": [
                 "Unschärfe",
                 "Heisenberg"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb3-grenze",
@@ -4445,7 +4491,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Klassik"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb3-debroglie",
@@ -4457,7 +4504,8 @@
               "keywords": [
                 "de Broglie",
                 "Materiewelle"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb3-compton",
@@ -4469,7 +4517,8 @@
               "keywords": [
                 "Compton",
                 "Photon"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -4488,7 +4537,8 @@
               "keywords": [
                 "Bohrmodell",
                 "Rutherford"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb4-spektrum",
@@ -4500,7 +4550,8 @@
               "keywords": [
                 "Linienspektrum",
                 "Photon"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb4-kernhuelle",
@@ -4512,7 +4563,8 @@
               "keywords": [
                 "Atomkern",
                 "Elektron"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb4-atomhuelle",
@@ -4523,7 +4575,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Atom"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb4-strahlung",
@@ -4546,7 +4599,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Zerfall"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb4-halbwert",
@@ -4557,7 +4611,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Halbwertszeit"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb4-arten",
@@ -4568,7 +4623,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Strahlung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb4-spaltung",
@@ -4579,7 +4635,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Kernspaltung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lb4-franck-hertz",
@@ -4591,7 +4648,8 @@
               "keywords": [
                 "Franck-Hertz",
                 "Energieniveau"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -4619,7 +4677,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Medizin"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lbw-optik",
@@ -4641,7 +4700,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Regenbogen"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ph-j12gk-lbw-akustik",
@@ -6262,5 +6322,5 @@
     }
   ],
   "extras": [],
-  "contentHash": "aac7708b"
+  "contentHash": "a831eaa1"
 }

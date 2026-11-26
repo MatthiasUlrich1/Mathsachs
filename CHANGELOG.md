@@ -10,6 +10,7 @@ der [Semantischen Versionierung](https://semver.org/lang/de/).
 ## [Unreleased]
 
 ### Hinzugefügt
+- Physik-Pack **2.10.0**: Grundkurs JGS 11 (32 Themen: Energie, Kinematik/Dynamik, Kondensator und Spule, Teilchen in Feldern, elektromagnetische Felder, Wahlbereiche) und JGS 12 (28 Themen: Schwingungen und Wellen, Praktikum Optik, Quantenobjekte, Atomvorstellungen, Wahlbereiche) neu gefüllt; Themen gesperrt (nur Prüfer/Entwickler). Szenario-Gruppen für die Aufgaben genutzt. Der Qualitätstest erkennt Oberstufen-IDs.
 - Lehrplan-Pack Physik Gymnasium Sachsen auf **2.7.0**: K6/K7 leere Themen mit handgeschriebenen Aufgaben gefüllt; __neu-Kopien zu 63 freigegebenen Themen (gesperrt, nur Prüfer/Entwickler sichtbar); neue Widgets `meterReadTask` (Zeigermessgerät), `rayDiagramTask` (Strahlengang) und `circuitBuildTask` (Schaltung bauen).
 - Physik-Pack **2.8.0**: K8 (28 Themen) und K9 (23 Themen) neu gefüllt, gesperrt (nur Prüfer/Entwickler). Lernbereiche K8: Flüssigkeiten/Gase, Thermische Energie, elektrische Bauelemente, Experimentieren, Wahlbereiche; K9: Elektronik, Energieversorgung, Bewegungsgesetze, Praktikum, Wahlbereiche. Widgets `meterReadTask` und `circuitBuildTask` genutzt.
 - Physik-Pack **2.9.0**: K10 (39 Themen) neu gefüllt, gesperrt (nur Prüfer/Entwickler). Lernbereiche K10: Newton'sche Gesetze, Schwingungen und Wellen, Kosmos, Licht, Hertzsche Wellen, Praktikum, Wahlbereiche. Szenario-Gruppen für K10-Aufgaben genutzt. Der Qualitätstest erkennt Lernbereichs-IDs wie `lb1n`.

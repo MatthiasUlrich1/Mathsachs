@@ -111,6 +111,50 @@ import {
   PHYSIK_K10_LBW_NEU_GENERATORS,
   PHYSIK_K10_LBW_NEU_TOPIC_IDS,
 } from './physikK10LbwNeuTopics'
+import {
+  PHYSIK_J11GK_LB1_NEU_GENERATORS,
+  PHYSIK_J11GK_LB1_NEU_TOPIC_IDS,
+} from './physikJ11gkLb1NeuTopics'
+import {
+  PHYSIK_J11GK_LB2_NEU_GENERATORS,
+  PHYSIK_J11GK_LB2_NEU_TOPIC_IDS,
+} from './physikJ11gkLb2NeuTopics'
+import {
+  PHYSIK_J11GK_LB3_NEU_GENERATORS,
+  PHYSIK_J11GK_LB3_NEU_TOPIC_IDS,
+} from './physikJ11gkLb3NeuTopics'
+import {
+  PHYSIK_J11GK_LB4_NEU_GENERATORS,
+  PHYSIK_J11GK_LB4_NEU_TOPIC_IDS,
+} from './physikJ11gkLb4NeuTopics'
+import {
+  PHYSIK_J11GK_LB5_NEU_GENERATORS,
+  PHYSIK_J11GK_LB5_NEU_TOPIC_IDS,
+} from './physikJ11gkLb5NeuTopics'
+import {
+  PHYSIK_J11GK_LBW_NEU_GENERATORS,
+  PHYSIK_J11GK_LBW_NEU_TOPIC_IDS,
+} from './physikJ11gkLbwNeuTopics'
+import {
+  PHYSIK_J12GK_LB1_NEU_GENERATORS,
+  PHYSIK_J12GK_LB1_NEU_TOPIC_IDS,
+} from './physikJ12gkLb1NeuTopics'
+import {
+  PHYSIK_J12GK_LB2_NEU_GENERATORS,
+  PHYSIK_J12GK_LB2_NEU_TOPIC_IDS,
+} from './physikJ12gkLb2NeuTopics'
+import {
+  PHYSIK_J12GK_LB3_NEU_GENERATORS,
+  PHYSIK_J12GK_LB3_NEU_TOPIC_IDS,
+} from './physikJ12gkLb3NeuTopics'
+import {
+  PHYSIK_J12GK_LB4_NEU_GENERATORS,
+  PHYSIK_J12GK_LB4_NEU_TOPIC_IDS,
+} from './physikJ12gkLb4NeuTopics'
+import {
+  PHYSIK_J12GK_LBW_NEU_GENERATORS,
+  PHYSIK_J12GK_LBW_NEU_TOPIC_IDS,
+} from './physikJ12gkLbwNeuTopics'
 import { buildGymSachsenPhysikPack } from './physikGymPack'
 import { makePhysikTopicGenerate } from './physikTopicFactory'
 import type { Topic } from './types'
@@ -128,7 +172,7 @@ const HAND_WRITTEN: Record<string, Topic['generate']> = {
 }
 
 /**
- * Neu-/Prüfbanken (K6/K7 mit __neu, K8–K10 nur für leere Themen) je Lernbereich. Sie ergänzen leere Themen und `__neu`-Themen;
+ * Neu-/Prüfbanken (K6/K7 mit __neu, K8–K10 und JGS 11/12 GK nur für leere Themen) je Lernbereich. Sie ergänzen leere Themen und `__neu`-Themen;
  * HAND_WRITTEN hat bei Überschneidung Vorrang (Test: physikNeuQuality).
  */
 const NEU_GENERATORS: Record<string, Topic['generate']> = {
@@ -158,6 +202,17 @@ const NEU_GENERATORS: Record<string, Topic['generate']> = {
   ...PHYSIK_K10_LB4_NEU_GENERATORS,
   ...PHYSIK_K10_LB5_NEU_GENERATORS,
   ...PHYSIK_K10_LBW_NEU_GENERATORS,
+  ...PHYSIK_J11GK_LB1_NEU_GENERATORS,
+  ...PHYSIK_J11GK_LB2_NEU_GENERATORS,
+  ...PHYSIK_J11GK_LB3_NEU_GENERATORS,
+  ...PHYSIK_J11GK_LB4_NEU_GENERATORS,
+  ...PHYSIK_J11GK_LB5_NEU_GENERATORS,
+  ...PHYSIK_J11GK_LBW_NEU_GENERATORS,
+  ...PHYSIK_J12GK_LB1_NEU_GENERATORS,
+  ...PHYSIK_J12GK_LB2_NEU_GENERATORS,
+  ...PHYSIK_J12GK_LB3_NEU_GENERATORS,
+  ...PHYSIK_J12GK_LB4_NEU_GENERATORS,
+  ...PHYSIK_J12GK_LBW_NEU_GENERATORS,
 }
 
 /** Alle IDs, die von den Neu-Dateien befüllt werden MÜSSEN (auch wenn noch leer). */
@@ -188,6 +243,17 @@ export const PHYSIK_NEU_MANAGED_IDS: readonly string[] = [
   ...PHYSIK_K10_LB4_NEU_TOPIC_IDS,
   ...PHYSIK_K10_LB5_NEU_TOPIC_IDS,
   ...PHYSIK_K10_LBW_NEU_TOPIC_IDS,
+  ...PHYSIK_J11GK_LB1_NEU_TOPIC_IDS,
+  ...PHYSIK_J11GK_LB2_NEU_TOPIC_IDS,
+  ...PHYSIK_J11GK_LB3_NEU_TOPIC_IDS,
+  ...PHYSIK_J11GK_LB4_NEU_TOPIC_IDS,
+  ...PHYSIK_J11GK_LB5_NEU_TOPIC_IDS,
+  ...PHYSIK_J11GK_LBW_NEU_TOPIC_IDS,
+  ...PHYSIK_J12GK_LB1_NEU_TOPIC_IDS,
+  ...PHYSIK_J12GK_LB2_NEU_TOPIC_IDS,
+  ...PHYSIK_J12GK_LB3_NEU_TOPIC_IDS,
+  ...PHYSIK_J12GK_LB4_NEU_TOPIC_IDS,
+  ...PHYSIK_J12GK_LBW_NEU_TOPIC_IDS,
 ]
 
 const NEU_MANAGED_SET: ReadonlySet<string> = new Set(PHYSIK_NEU_MANAGED_IDS)

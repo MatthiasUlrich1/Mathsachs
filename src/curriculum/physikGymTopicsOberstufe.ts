@@ -1,4 +1,15 @@
 import type { PackArea, PackGrade, PackTopic } from './pack'
+import { PHYSIK_J11GK_LB1_NEU_TOPIC_IDS } from './physikJ11gkLb1NeuTopics'
+import { PHYSIK_J11GK_LB2_NEU_TOPIC_IDS } from './physikJ11gkLb2NeuTopics'
+import { PHYSIK_J11GK_LB3_NEU_TOPIC_IDS } from './physikJ11gkLb3NeuTopics'
+import { PHYSIK_J11GK_LB4_NEU_TOPIC_IDS } from './physikJ11gkLb4NeuTopics'
+import { PHYSIK_J11GK_LB5_NEU_TOPIC_IDS } from './physikJ11gkLb5NeuTopics'
+import { PHYSIK_J11GK_LBW_NEU_TOPIC_IDS } from './physikJ11gkLbwNeuTopics'
+import { PHYSIK_J12GK_LB1_NEU_TOPIC_IDS } from './physikJ12gkLb1NeuTopics'
+import { PHYSIK_J12GK_LB2_NEU_TOPIC_IDS } from './physikJ12gkLb2NeuTopics'
+import { PHYSIK_J12GK_LB3_NEU_TOPIC_IDS } from './physikJ12gkLb3NeuTopics'
+import { PHYSIK_J12GK_LB4_NEU_TOPIC_IDS } from './physikJ12gkLb4NeuTopics'
+import { PHYSIK_J12GK_LBW_NEU_TOPIC_IDS } from './physikJ12gkLbwNeuTopics'
 import { DEFAULT_TASKS_PER_ROUND } from './tasksPerRound'
 
 const topic = (id: string, title: string, keywords?: string[]): PackTopic => ({
@@ -36,8 +47,8 @@ const grade = (
   areas,
 })
 
-/** JGS 11/12 Gk/Lk with ~5–7 practice topics per Lernbereich. */
-export function buildPhysikGymOberstufeGrades(): PackGrade[] {
+/** JGS 11/12 Gk/Lk with ~5–7 practice topics per Lernbereich (Gliederung, unverändert). */
+function buildPhysikGymOberstufeBaseGrades(): PackGrade[] {
   return [
     grade(
       'physik-jgs-11-gk',
@@ -418,4 +429,36 @@ export function buildPhysikGymOberstufeGrades(): PackGrade[] {
       ],
     ),
   ]
+}
+
+/**
+ * JGS 11/12 Grundkurs: Themen ohne handgeschriebenen Generator, die von den Neu-Dateien
+ * (physikJ11gk…/physikJ12gk…NeuTopics) befüllt werden. Sie bleiben `neu: true` / `released: false`
+ * bis zur ausdrücklichen Freigabe (gleiches Muster wie NEU_FILL_IDS in physikGymTopicsSek1.ts).
+ */
+const NEU_FILL_IDS: ReadonlySet<string> = new Set([
+  ...PHYSIK_J11GK_LB1_NEU_TOPIC_IDS,
+  ...PHYSIK_J11GK_LB2_NEU_TOPIC_IDS,
+  ...PHYSIK_J11GK_LB3_NEU_TOPIC_IDS,
+  ...PHYSIK_J11GK_LB4_NEU_TOPIC_IDS,
+  ...PHYSIK_J11GK_LB5_NEU_TOPIC_IDS,
+  ...PHYSIK_J11GK_LBW_NEU_TOPIC_IDS,
+  ...PHYSIK_J12GK_LB1_NEU_TOPIC_IDS,
+  ...PHYSIK_J12GK_LB2_NEU_TOPIC_IDS,
+  ...PHYSIK_J12GK_LB3_NEU_TOPIC_IDS,
+  ...PHYSIK_J12GK_LB4_NEU_TOPIC_IDS,
+  ...PHYSIK_J12GK_LBW_NEU_TOPIC_IDS,
+])
+
+/** Oberstufen-Gliederung; alle von Neu-Dateien verwalteten Grundkurs-Themen sind als Neu markiert und gesperrt. */
+export function buildPhysikGymOberstufeGrades(): PackGrade[] {
+  return buildPhysikGymOberstufeBaseGrades().map((g) => ({
+    ...g,
+    areas: g.areas.map((a) => ({
+      ...a,
+      topics: a.topics.map((t) =>
+        NEU_FILL_IDS.has(t.id) ? { ...t, released: false, neu: true as const } : t,
+      ),
+    })),
+  }))
 }
