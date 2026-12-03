@@ -108,7 +108,7 @@ describe('CurriculumSetup Entfernen', () => {
     expect(removed).not.toContain('Entfernen')
     expect(removed).not.toContain('Aktualisiert am')
     expect(removed).toContain('Installieren')
-    expect(count(removed, 'Installieren')).toBe(9)
+    expect(count(removed, 'Installieren')).toBe(14)
   })
 
   it('shows Entfernen for every installed pack, including Oberschule RS', () => {
@@ -166,6 +166,7 @@ describe('CurriculumSetup Katalog-Filter', () => {
         ...props,
         initialRegion: 'Sachsen',
         initialSchulform: 'hauptschule',
+        initialSubject: 'Mathematik',
       }),
     )
     expect(html).toContain('Bundesland')
@@ -195,7 +196,8 @@ describe('CurriculumSetup Katalog-Filter', () => {
     expect(html).toContain('Gymnasium Sachsen · Physik')
     expect(html).toContain(gradeSectionHeading('Gymnasium Sachsen · Physik'))
     expect(html).not.toContain('Gymnasium Sachsen · Mathematik')
-    expect(html).not.toContain('Oberschule Sachsen')
+    expect(html).not.toContain('Oberschule Sachsen · Mathematik')
+    expect(html).toContain('Oberschule Sachsen · Physik · Hauptschulbildungsgang')
   })
 })
 

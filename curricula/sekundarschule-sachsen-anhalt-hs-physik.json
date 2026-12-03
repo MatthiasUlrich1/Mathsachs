@@ -1,0 +1,1280 @@
+{
+  "id": "sekundarschule-sachsen-anhalt-hs-physik",
+  "title": "Sekundarschule Sachsen-Anhalt · Physik · Hauptschulabschluss",
+  "region": "Sachsen-Anhalt",
+  "school": "Sekundarschule",
+  "subject": "Physik",
+  "version": "1.0.0",
+  "changelog": "Klassen 6–9 (HSA). Aufgaben aus dem Pool Gymnasium Sachsen · Physik; Themen ohne passende Aufgaben bleiben leer.",
+  "contentHash": "b10ca2ae",
+  "official": [
+    {
+      "id": "sks-hs-physik-klasse-6",
+      "title": "Klasse 6 · Hauptschulabschluss",
+      "subjectTitle": "Physik",
+      "gradeTitle": "Klasse 6",
+      "description": "Physik Hauptschulabschluss (Fachlehrplan Sekundarschule Physik): Schatten und Bilder untersuchen; Bewegungen von Körpern beschreiben und messen; Wärmeübergänge ermitteln und beeinflussen.",
+      "searchHints": [
+        "Physik",
+        "Klasse 6",
+        "Schatten und Bilder untersuchen",
+        "Bewegungen von Körpern beschreiben und messen",
+        "Wärmeübergänge ermitteln und beeinflussen"
+      ],
+      "areas": [
+        {
+          "id": "sks-ph-k6-licht",
+          "title": "Schatten und Bilder untersuchen",
+          "topics": [
+            {
+              "id": "sks-ph-hs-k6-licht-lichtquellen",
+              "title": "Lichtquellen und beleuchtete Körper",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lichtquelle",
+                "beleuchtet"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k6-licht-lichtdurchlaessigkeit",
+              "title": "Lichtdurchlässigkeit von Stoffen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lichtdurchlässig",
+                "Transparent"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k6-licht-lichtausbreitung",
+              "title": "Lichtausbreitung und Lichtstrahl",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Licht",
+                "Strahl"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k6-licht-schatten",
+              "title": "Schatten und Halbschatten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schatten",
+                "Halbschatten"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k6-licht-finsternisse",
+              "title": "Sonnen- und Mondfinsternisse",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Finsternis",
+                "Mond",
+                "Sonne"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k6-licht-reflexion",
+              "title": "Reflexion und ebener Spiegel",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reflexion",
+                "Spiegel",
+                "Reflexionsgesetz"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k6-licht-hohlspiegel",
+              "title": "Hohlspiegel",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hohlspiegel"
+              ]
+            },
+            {
+              "id": "sks-ph-hs-k6-licht-brechung",
+              "title": "Brechung und Brechungsgesetz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Brechung",
+                "Brechungsgesetz"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k6-licht-sammellinse",
+              "title": "Sammellinse, Brennpunkt und Brennweite",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sammellinse",
+                "Brennweite",
+                "Brennpunkt"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k6-licht-bildkonstruktion",
+              "title": "Lage und Größe von Bildern zeichnerisch ermitteln",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bild",
+                "Konstruktion",
+                "Sammellinse"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k6-licht-optische-geraete",
+              "title": "Einfache optische Geräte (Lupe, Brille, Fotoapparat)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lupe",
+                "Brille",
+                "Fotoapparat"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k6-licht-fernrohr",
+              "title": "Fernrohr und Mikroskop",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fernrohr",
+                "Mikroskop"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k6-licht-auge",
+              "title": "Auge und Sehvorgang",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Auge",
+                "Sehen",
+                "Bildentstehung"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "sks-ph-k6-bew6",
+          "title": "Bewegungen von Körpern beschreiben und messen",
+          "topics": [
+            {
+              "id": "sks-ph-hs-k6-bew6-bewegungsarten",
+              "title": "Bewegung, Ruhe und Bahnformen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bewegung",
+                "Bahnform",
+                "Kreisbewegung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k6-bew6-geschwindigkeit",
+              "title": "Geschwindigkeit berechnen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Geschwindigkeit",
+                "Weg",
+                "Zeit"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k6-bew6-weg-zeit",
+              "title": "Weg-Zeit-Diagramme",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Diagramm",
+                "Weg",
+                "Zeit"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k6-bew6-durchschnitt",
+              "title": "Gleichförmige und ungleichförmige Bewegung, Durchschnittsgeschwindigkeit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Durchschnittsgeschwindigkeit",
+                "ungleichförmig"
+              ]
+            },
+            {
+              "id": "sks-ph-hs-k6-bew6-relativitaet",
+              "title": "Relativität von Bewegungen und Größenordnungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Relativität",
+                "Größenordnung"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sks-ph-k6-waerme6",
+          "title": "Wärmeübergänge ermitteln und beeinflussen",
+          "topics": [
+            {
+              "id": "sks-ph-hs-k6-waerme6-temperatur",
+              "title": "Temperatur und Celsiusskala",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Temperatur",
+                "Thermometer",
+                "Celsius"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k6-waerme6-messreihe",
+              "title": "Temperaturänderungen messen und darstellen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Messreihe",
+                "Diagramm"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k6-waerme6-waermeuebertragung",
+              "title": "Wärmeleitung, Wärmeströmung, Wärmestrahlung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wärmeleitung",
+                "Wärmeströmung",
+                "Wärmestrahlung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k6-waerme6-waermedaemmung",
+              "title": "Wärmedämmung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wärmedämmung",
+                "Dämmstoff"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k6-waerme6-waermequellen",
+              "title": "Wärmequellen und ihre Nutzung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wärmequelle"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sks-hs-physik-klasse-7",
+      "title": "Klasse 7 · Hauptschulabschluss",
+      "subjectTitle": "Physik",
+      "gradeTitle": "Klasse 7",
+      "description": "Physik Hauptschulabschluss (Fachlehrplan Sekundarschule Physik): Kräfte und ihre Wirkungen beobachten und vorhersagen (Teil 1); Energien und Arbeiten bilanzieren (Teil 1: Energieformen, Leistung, Wirkungsgrad); Elektrische Ströme und ihre Wirkungen beeinflussen (Teil 1: Grundlagen).",
+      "searchHints": [
+        "Physik",
+        "Klasse 7",
+        "Kräfte und ihre Wirkungen beobachten und vorhersagen (Teil 1)",
+        "Energien und Arbeiten bilanzieren (Teil 1: Energieformen, Leistung, Wirkungsgrad)",
+        "Elektrische Ströme und ihre Wirkungen beeinflussen (Teil 1: Grundlagen)"
+      ],
+      "areas": [
+        {
+          "id": "sks-ph-k7-kraefte",
+          "title": "Kräfte und ihre Wirkungen beobachten und vorhersagen (Teil 1)",
+          "topics": [
+            {
+              "id": "sks-ph-hs-k7-kraefte-masse-volumen",
+              "title": "Masse und Volumen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Masse",
+                "Volumen"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k7-kraefte-dichte",
+              "title": "Dichte",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Dichte"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k7-kraefte-kraft",
+              "title": "Kraft und ihre Wirkungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kraft",
+                "Newton"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k7-kraefte-verformung-feder",
+              "title": "Elastische Verformung und Federkraft",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Feder",
+                "Hooke",
+                "elastisch"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k7-kraefte-gewichtskraft",
+              "title": "Gewichtskraft und Masse",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gewichtskraft",
+                "Ortsfaktor"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k7-kraefte-kraefte-zusammensetzen",
+              "title": "Kräfte als Vektoren, Resultierende und Teilkräfte",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Resultierende",
+                "Teilkraft",
+                "Gleichgewicht"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "sks-ph-k7-energie",
+          "title": "Energien und Arbeiten bilanzieren (Teil 1: Energieformen, Leistung, Wirkungsgrad)",
+          "topics": [
+            {
+              "id": "sks-ph-hs-k7-energie-energieformen",
+              "title": "Energieformen und Energiewandler",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Energie",
+                "Wandler"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k7-energie-umwandlung",
+              "title": "Energieumwandlung, -übertragung und -entwertung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Umwandlung",
+                "Entwertung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k7-energie-leistung",
+              "title": "Leistung in der Mechanik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Leistung",
+                "Watt"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k7-energie-wirkungsgrad",
+              "title": "Energiebilanz und Wirkungsgrad",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wirkungsgrad",
+                "Energiebilanz"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k7-energie-hebel",
+              "title": "Hebelgesetz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hebel",
+                "Hebelgesetz"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k7-energie-goldene-regel",
+              "title": "Flaschenzug, Kraftwandler und Goldene Regel der Mechanik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Flaschenzug",
+                "Goldene Regel",
+                "Kraftwandler"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k7-energie-energiesparen",
+              "title": "Energie sparen und technische Lösungen vergleichen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Energieeinsparung"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "sks-ph-k7-elektrik",
+          "title": "Elektrische Ströme und ihre Wirkungen beeinflussen (Teil 1: Grundlagen)",
+          "topics": [
+            {
+              "id": "sks-ph-hs-k7-elektrik-stromkreis",
+              "title": "Stromkreis und Schaltsymbole",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stromkreis",
+                "Schaltsymbol"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k7-elektrik-leiter-elektronen",
+              "title": "Leiter, Nichtleiter und Stromleitung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Leiter",
+                "Isolator",
+                "Elektronen"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k7-elektrik-ladung",
+              "title": "Elektrische Ladung und Ausgleich",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ladung",
+                "Elektrostatik"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k7-elektrik-felder",
+              "title": "Magnetische Kräfte und Feldlinienbilder",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Magnet",
+                "Feldlinien"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k7-elektrik-stromstaerke",
+              "title": "Stromstärke",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stromstärke",
+                "Ampere"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k7-elektrik-spannung",
+              "title": "Spannung und Stromfluss",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Spannung",
+                "Volt"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k7-elektrik-messen",
+              "title": "Strom und Spannung messen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Amperemeter",
+                "Voltmeter"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k7-elektrik-wirkungen",
+              "title": "Wirkungen des Stroms und technische Anwendungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Klingel",
+                "Wirkung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k7-elektrik-elektromotor",
+              "title": "Elektromotor (elektromotorisches Prinzip)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Elektromotor"
+              ]
+            },
+            {
+              "id": "sks-ph-hs-k7-elektrik-sicherheit",
+              "title": "Gefahren und Schutzmaßnahmen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kurzschluss",
+                "Sicherheit"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sks-hs-physik-klasse-8",
+      "title": "Klasse 8 · Hauptschulabschluss",
+      "subjectTitle": "Physik",
+      "gradeTitle": "Klasse 8",
+      "description": "Physik Hauptschulabschluss (Fachlehrplan Sekundarschule Physik): Kräfte und ihre Wirkungen beobachten und vorhersagen (Teil 2: Druck und Auftrieb); Energien und Arbeiten bilanzieren (Teil 2: Arbeit, Lage- und Bewegungsenergie); Wärmewirkungen erklären und Wärmeaustauschprozesse bilanzieren; Elektrische Ströme und ihre Wirkungen beeinflussen (Teil 2: Widerstand, Schaltungen).",
+      "searchHints": [
+        "Physik",
+        "Klasse 8",
+        "Kräfte und ihre Wirkungen beobachten und vorhersagen (Teil 2: Druck und Auftrieb)",
+        "Energien und Arbeiten bilanzieren (Teil 2: Arbeit, Lage- und Bewegungsenergie)",
+        "Wärmewirkungen erklären und Wärmeaustauschprozesse bilanzieren",
+        "Elektrische Ströme und ihre Wirkungen beeinflussen (Teil 2: Widerstand, Schaltungen)"
+      ],
+      "areas": [
+        {
+          "id": "sks-ph-k8-kraefte",
+          "title": "Kräfte und ihre Wirkungen beobachten und vorhersagen (Teil 2: Druck und Auftrieb)",
+          "topics": [
+            {
+              "id": "sks-ph-hs-k8-kraefte-druck",
+              "title": "Druck und Auflagedruck",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Druck",
+                "Auflagedruck"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k8-kraefte-schweredruck",
+              "title": "Schweredruck und Hydraulik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schweredruck",
+                "Hydraulik",
+                "Pascal"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k8-kraefte-luftdruck",
+              "title": "Luftdruck und Gasdruck",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Luftdruck",
+                "Gasdruck"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k8-kraefte-auftrieb-statisch",
+              "title": "Statischer Auftrieb, Schwimmen und Sinken",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Auftrieb",
+                "Schwimmen",
+                "Sinken",
+                "Archimedes"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k8-kraefte-auftrieb-ballon",
+              "title": "Auftrieb in Gasen (Ballon)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ballon",
+                "Dichte",
+                "Auftrieb"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k8-kraefte-auftrieb-dynamisch",
+              "title": "Dynamischer Auftrieb und Fliegen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Auftrieb",
+                "Tragfläche",
+                "Fliegen"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k8-kraefte-messabweichung",
+              "title": "Messabweichungen erkennen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Messabweichung",
+                "Messfehler"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "sks-ph-k8-energie",
+          "title": "Energien und Arbeiten bilanzieren (Teil 2: Arbeit, Lage- und Bewegungsenergie)",
+          "topics": [
+            {
+              "id": "sks-ph-hs-k8-energie-arbeit",
+              "title": "Mechanische Arbeit und Energie",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Arbeit",
+                "Energie",
+                "Joule"
+              ]
+            },
+            {
+              "id": "sks-ph-hs-k8-energie-epot-ekin",
+              "title": "Potentielle und kinetische Energie",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "potentielle Energie",
+                "kinetische Energie"
+              ]
+            },
+            {
+              "id": "sks-ph-hs-k8-energie-energieerhaltung",
+              "title": "Energieerhaltungssatz der Mechanik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Energieerhaltung",
+                "Mechanik"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sks-ph-k8-waerme78",
+          "title": "Wärmewirkungen erklären und Wärmeaustauschprozesse bilanzieren",
+          "topics": [
+            {
+              "id": "sks-ph-hs-k8-waerme78-teilchenmodell",
+              "title": "Teilchenmodell",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Teilchenmodell",
+                "Diffusion"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k8-waerme78-ausdehnung",
+              "title": "Längen- und Volumenänderung bei Erwärmung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ausdehnung",
+                "Wärmeausdehnung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k8-waerme78-anomalie",
+              "title": "Anomalie des Wassers",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Anomalie",
+                "Dichtemaximum"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k8-waerme78-aggregatzustaende",
+              "title": "Aggregatzustände und ihre Änderungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Aggregatzustand",
+                "Schmelzen",
+                "Sieden"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k8-waerme78-waerme-energie",
+              "title": "Wärme und thermische Energie",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wärme",
+                "thermische Energie"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k8-waerme78-waermekapazitaet",
+              "title": "Spezifische Wärmekapazität und Grundgleichung der Wärmelehre",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wärmekapazität",
+                "Mischungstemperatur"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k8-waerme78-wetter",
+              "title": "Wetterphänomene (Nebel, Schnee, Hagel)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wetter",
+                "Nebel",
+                "Hagel"
+              ]
+            },
+            {
+              "id": "sks-ph-hs-k8-waerme78-treibhaus",
+              "title": "Treibhauseffekt und Klima",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Treibhauseffekt",
+                "Klima"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k8-waerme78-kuehlschrank",
+              "title": "Kühlschrank und Wärmepumpe",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kühlschrank",
+                "Wärmepumpe",
+                "Hauptsätze"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k8-waerme78-motor-perpetuum",
+              "title": "Otto-/Dieselmotor und Perpetuum mobile",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Motor",
+                "Perpetuum mobile"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sks-ph-k8-elektrik",
+          "title": "Elektrische Ströme und ihre Wirkungen beeinflussen (Teil 2: Widerstand, Schaltungen)",
+          "topics": [
+            {
+              "id": "sks-ph-hs-k8-elektrik-widerstand",
+              "title": "Elektrischer Widerstand",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Widerstand",
+                "Ohm"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k8-elektrik-widerstandsgesetz",
+              "title": "Widerstandsgesetz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Widerstandsgesetz",
+                "spezifischer Widerstand"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k8-elektrik-ohm",
+              "title": "Ohmsches Gesetz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ohm",
+                "U=R·I"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k8-elektrik-kennlinie",
+              "title": "I(U)-Kennlinie und Messwertauswertung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kennlinie",
+                "Messreihe"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k8-elektrik-reihenschaltung",
+              "title": "Reihenschaltung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reihenschaltung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k8-elektrik-parallelschaltung",
+              "title": "Parallelschaltung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Parallelschaltung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k8-elektrik-leistung-arbeit",
+              "title": "Elektrische Leistung und Arbeit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Leistung",
+                "Arbeit",
+                "P=U·I"
+              ]
+            },
+            {
+              "id": "sks-ph-hs-k8-elektrik-spannungsquellen",
+              "title": "Spannungsquellen (Leerlauf-/Klemmspannung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Spannungsquelle",
+                "Klemmspannung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sks-hs-physik-klasse-9",
+      "title": "Klasse 9 · Hauptschulabschluss",
+      "subjectTitle": "Physik",
+      "gradeTitle": "Klasse 9",
+      "description": "Physik Hauptschulabschluss (Fachlehrplan Sekundarschule Physik): Bewegungen von Körpern untersuchen, beschreiben und vorhersagen; Bereitstellung und Übertragung elektrischer Energie untersuchen und vergleichen; Wirkungen von Strahlung untersuchen und bewerten.",
+      "searchHints": [
+        "Physik",
+        "Klasse 9",
+        "Bewegungen von Körpern untersuchen, beschreiben und vorhersagen",
+        "Bereitstellung und Übertragung elektrischer Energie untersuchen und vergleichen",
+        "Wirkungen von Strahlung untersuchen und bewerten"
+      ],
+      "areas": [
+        {
+          "id": "sks-ph-k9-bew",
+          "title": "Bewegungen von Körpern untersuchen, beschreiben und vorhersagen",
+          "topics": [
+            {
+              "id": "sks-ph-hs-k9-bew-punktmasse",
+              "title": "Modell Punktmasse und Bezugssystem",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Punktmasse",
+                "Bezugssystem"
+              ]
+            },
+            {
+              "id": "sks-ph-hs-k9-bew-bewegungsarten",
+              "title": "Bahnform und Bewegungsart, gleichförmige Bewegung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bewegungsart",
+                "Bahnform",
+                "gleichförmig"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-bew-beschleunigung",
+              "title": "Beschleunigung und gleichmäßig beschleunigte Bewegung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Beschleunigung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-bew-diagramme",
+              "title": "Bewegungsdiagramme (s-t, v-t)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Diagramm",
+                "s-t",
+                "v-t"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-bew-freier-fall",
+              "title": "Freier Fall und Gravitationskraft als beschleunigende Kraft",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Freier Fall",
+                "Fallbeschleunigung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-bew-gravitation",
+              "title": "Gravitationsgesetz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gravitation",
+                "Anziehung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-bew-newton",
+              "title": "Newton’sche Gesetze im Überblick und Wechselwirkungsgesetz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Newton",
+                "Wechselwirkung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-bew-traegheit",
+              "title": "Trägheitsgesetz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Trägheit",
+                "Masse"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-bew-grundgesetz",
+              "title": "Newton’sches Grundgesetz F = m·a",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "F=ma",
+                "Kraft",
+                "Beschleunigung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-bew-reibung",
+              "title": "Bewegungen unter Reibungskräften",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reibung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-bew-strassenverkehr",
+              "title": "Bremsen und Sicherheit im Straßenverkehr",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bremsweg",
+                "Sicherheit"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-bew-weltbild",
+              "title": "Galilei, Newton und das physikalische Weltbild",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Galilei",
+                "Newton",
+                "Weltbild"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "sks-ph-k9-eenergie",
+          "title": "Bereitstellung und Übertragung elektrischer Energie untersuchen und vergleichen",
+          "topics": [
+            {
+              "id": "sks-ph-hs-k9-eenergie-versorgung",
+              "title": "Energieumwandlung und Kraftwerke",
+              "pointsPerTask": 10,
+              "tasksPerRound": 9,
+              "keywords": [
+                "Kraftwerk",
+                "Energieversorgung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-eenergie-induktion",
+              "title": "Elektromagnetische Induktion",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Induktion",
+                "Induktionsspannung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-eenergie-generator",
+              "title": "Generator",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Generator"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-eenergie-transformator",
+              "title": "Transformator und Hochspannung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Transformator",
+                "Übersetzungsverhältnis",
+                "Hochspannung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-eenergie-netz",
+              "title": "Energieverteilung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Netz",
+                "Energieverteilung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-eenergie-wirkungsgrad",
+              "title": "Wirkungsgrad von Kraftwerken",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wirkungsgrad",
+                "Energieflussdiagramm"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-eenergie-erneuerbar",
+              "title": "Erneuerbare Energien, Wind und Sonne",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Erneuerbar",
+                "Windkraft",
+                "Nachhaltigkeit"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "sks-ph-k9-strahlung",
+          "title": "Wirkungen von Strahlung untersuchen und bewerten",
+          "topics": [
+            {
+              "id": "sks-ph-hs-k9-strahlung-atommodell",
+              "title": "Modell Atom",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Atom",
+                "Atommodell"
+              ]
+            },
+            {
+              "id": "sks-ph-hs-k9-strahlung-em-spektrum",
+              "title": "Elektromagnetisches Spektrum",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "EM-Spektrum",
+                "Infrarot",
+                "UV",
+                "Röntgen"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-strahlung-hertz-wellen",
+              "title": "Hertz’sche Wellen (Mikrowellen, Mobilfunk, WLAN)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hertzsche Wellen",
+                "Mobilfunk",
+                "WLAN"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-strahlung-informationsuebertragung",
+              "title": "Informationsübertragung mit Strahlung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Radio",
+                "Antenne",
+                "Information"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-strahlung-radioaktivitaet",
+              "title": "Natürliche Radioaktivität",
+              "pointsPerTask": 10,
+              "tasksPerRound": 5,
+              "keywords": [
+                "Radioaktivität",
+                "radioaktive Stoffe"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-strahlung-strahlungsarten",
+              "title": "Alpha-, Beta-, Gamma-Strahlung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Alpha",
+                "Beta",
+                "Gamma",
+                "Durchdringung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-strahlung-kernzerfall",
+              "title": "Kernzerfall und Halbwertszeit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kernzerfall",
+                "Halbwertszeit",
+                "Kernspaltung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ph-hs-k9-strahlung-wirkungen-risiken",
+              "title": "Wirkungen von Strahlung: Ionisation, thermische Wirkung, Risiken",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ionisation",
+                "Strahlenschutz"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": []
+}

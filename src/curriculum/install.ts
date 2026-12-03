@@ -23,6 +23,7 @@ import {
 } from './pack'
 import { buildGymSachsenAnhaltPack } from './gymSachsenAnhaltPack'
 import { buildOberschuleHsPack, buildOberschuleRsPack } from './oberschulePacks'
+import { PHYSIK_LEHRPLAN_PACK_BUILDERS } from './physikLehrplanPacks'
 import { buildGymSachsenBiologiePack } from './biologieGymPack'
 import { buildGymSachsenGeschichtePack } from './geschichteGymPack'
 import { buildGymSachsenPhysikPack } from './physikGymPack'
@@ -191,6 +192,8 @@ export async function bundledPackById(id: string): Promise<CurriculumPack | null
   if (id === SKS_SACHSEN_ANHALT_RS_PACK_ID) return buildSekundarschuleSachsenAnhaltRsPack()
   if (id === OS_HS_PACK_ID) return buildOberschuleHsPack()
   if (id === OS_RS_PACK_ID) return buildOberschuleRsPack()
+  const physik = PHYSIK_LEHRPLAN_PACK_BUILDERS.find((row) => row.id === id)
+  if (physik) return physik.build()
   return null
 }
 

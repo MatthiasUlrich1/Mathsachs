@@ -4,23 +4,6 @@
  * Existing topic IDs are kept; new IDs extend each area.
  */
 import type { PackArea, PackGrade, PackTopic } from './pack'
-import { PHYSIK_K10_LB1N_NEU_TOPIC_IDS } from './physikK10Lb1nNeuTopics'
-import { PHYSIK_K10_LB1_NEU_TOPIC_IDS } from './physikK10Lb1NeuTopics'
-import { PHYSIK_K10_LB2_NEU_TOPIC_IDS } from './physikK10Lb2NeuTopics'
-import { PHYSIK_K10_LB3_NEU_TOPIC_IDS } from './physikK10Lb3NeuTopics'
-import { PHYSIK_K10_LB4_NEU_TOPIC_IDS } from './physikK10Lb4NeuTopics'
-import { PHYSIK_K10_LB5_NEU_TOPIC_IDS } from './physikK10Lb5NeuTopics'
-import { PHYSIK_K10_LBW_NEU_TOPIC_IDS } from './physikK10LbwNeuTopics'
-import { PHYSIK_K8_LB1_NEU_TOPIC_IDS } from './physikK8Lb1NeuTopics'
-import { PHYSIK_K8_LB2_NEU_TOPIC_IDS } from './physikK8Lb2NeuTopics'
-import { PHYSIK_K8_LB3_NEU_TOPIC_IDS } from './physikK8Lb3NeuTopics'
-import { PHYSIK_K8_LB4_NEU_TOPIC_IDS } from './physikK8Lb4NeuTopics'
-import { PHYSIK_K8_LBW_NEU_TOPIC_IDS } from './physikK8LbwNeuTopics'
-import { PHYSIK_K9_LB1_NEU_TOPIC_IDS } from './physikK9Lb1NeuTopics'
-import { PHYSIK_K9_LB2_NEU_TOPIC_IDS } from './physikK9Lb2NeuTopics'
-import { PHYSIK_K9_LB3_NEU_TOPIC_IDS } from './physikK9Lb3NeuTopics'
-import { PHYSIK_K9_LB4_NEU_TOPIC_IDS } from './physikK9Lb4NeuTopics'
-import { PHYSIK_K9_LBW_NEU_TOPIC_IDS } from './physikK9LbwNeuTopics'
 import { DEFAULT_TASKS_PER_ROUND } from './tasksPerRound'
 
 const topic = (
@@ -33,7 +16,7 @@ const topic = (
   title,
   pointsPerTask: 10,
   hint: 'Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.',
-  released: opts?.released ?? false,
+  released: opts?.released ?? true,
   tasksPerRound: opts?.tasksPerRound ?? DEFAULT_TASKS_PER_ROUND,
   ...(keywords?.length ? { keywords } : {}),
   // Wissen is the default for every curriculum topic (Issue #45); only pass
@@ -597,67 +580,11 @@ function buildPhysikGymBaseGrades(): PackGrade[] {
   ]
 }
 
-/** Klassen, deren freigegebene Themen eine `__neu`-Prüfkopie bekommen. */
-const NEU_SIBLING_GRADES: ReadonlySet<string> = new Set(['physik-klasse-6', 'physik-klasse-7'])
-
 /**
- * Neu-Kopie (Prüfung) eines freigegebenen Themas; Schema wie `asNeuTopic`.
- * Bleibt `neu: true` / `released: false` bis zur ausdrücklichen Freigabe.
- */
-function neuSibling(parent: PackTopic): PackTopic {
-  return {
-    ...parent,
-    id: `${parent.id}__neu`,
-    title: `${parent.title} · Neu (Prüfung)`,
-    released: false,
-    neu: true,
-    reviewOf: parent.id,
-    keywords: [...(parent.keywords ?? []), 'Neu', 'Prüfung', parent.id],
-  }
-}
-
-/**
- * K8–K10: Themen ohne handgeschriebenen Generator, die von den Neu-Dateien (physikK8…/physikK9…/physikK10…NeuTopics)
- * befüllt werden. Sie bleiben `neu: true` / `released: false` bis zur ausdrücklichen Freigabe.
- */
-const NEU_FILL_IDS: ReadonlySet<string> = new Set([
-  ...PHYSIK_K8_LB1_NEU_TOPIC_IDS,
-  ...PHYSIK_K8_LB2_NEU_TOPIC_IDS,
-  ...PHYSIK_K8_LB3_NEU_TOPIC_IDS,
-  ...PHYSIK_K8_LB4_NEU_TOPIC_IDS,
-  ...PHYSIK_K8_LBW_NEU_TOPIC_IDS,
-  ...PHYSIK_K9_LB1_NEU_TOPIC_IDS,
-  ...PHYSIK_K9_LB2_NEU_TOPIC_IDS,
-  ...PHYSIK_K9_LB3_NEU_TOPIC_IDS,
-  ...PHYSIK_K9_LB4_NEU_TOPIC_IDS,
-  ...PHYSIK_K9_LBW_NEU_TOPIC_IDS,
-  ...PHYSIK_K10_LB1N_NEU_TOPIC_IDS,
-  ...PHYSIK_K10_LB1_NEU_TOPIC_IDS,
-  ...PHYSIK_K10_LB2_NEU_TOPIC_IDS,
-  ...PHYSIK_K10_LB3_NEU_TOPIC_IDS,
-  ...PHYSIK_K10_LB4_NEU_TOPIC_IDS,
-  ...PHYSIK_K10_LB5_NEU_TOPIC_IDS,
-  ...PHYSIK_K10_LBW_NEU_TOPIC_IDS,
-])
-
-/**
- * Official outline; K6/K7: je freigegebenem Thema direkt dahinter ein `__neu`-Thema;
- * K8–K10: Neu-Markierung für alle von Neu-Dateien verwalteten (leeren) Themen.
+ * Offizielle Gliederung Gymnasium Sachsen Physik K6–K10. Seit dem Merge und der Freigabe (Nutzer, 03.12.2026)
+ * gibt es keine `__neu`-Themen und keine gesperrten Neu-Themen mehr: Die `X__neu`-Banken (K6/K7) stecken im
+ * Generator des Parents X (`physikGenerators.ts`), alle Themen sind freigegeben.
  */
 export function buildPhysikGymOfficialGrades(): PackGrade[] {
-  return buildPhysikGymBaseGrades().map((g) => ({
-    ...g,
-    areas: g.areas.map((a) => ({
-      ...a,
-      topics: a.topics.flatMap((t) => {
-        if (NEU_SIBLING_GRADES.has(g.id)) {
-          return t.released === true && !t.neu ? [t, neuSibling(t)] : [t]
-        }
-        if (NEU_FILL_IDS.has(t.id)) {
-          return [{ ...t, released: false, neu: true as const }]
-        }
-        return [t]
-      }),
-    })),
-  }))
+  return buildPhysikGymBaseGrades()
 }

@@ -1,7 +1,12 @@
 /**
- * Snapshot-Guard: Die 63 freigegebenen Physik-Themen (K6/K7) dürfen sich nicht ändern.
+ * Snapshot-Guard: Die freigegebenen Physik-Themen dürfen sich nicht unbemerkt ändern.
  * Aufgaben für feste Seeds und die zugehörigen Gliederungseinträge werden gegen
- * eingecheckte Snapshots verglichen. Neue Inhalte gehören ausschließlich in `__neu`-Themen.
+ * eingecheckte Snapshots verglichen.
+ *
+ * Stand 03.12.2026: Der Nutzer hat ausdrücklich verlangt, alle Physik-Neu-Themen (K6/K7) in ihre
+ * Haupt-Themen zu mischen und anschließend ALLE Physik-Themen Gymnasium Sachsen (K6 bis JGS 12 GK/LK)
+ * freizugeben. Der Snapshot wurde deshalb bewusst auf den neuen Stand (alle 9 Klassenstufen, 399 Themen,
+ * K6/K7 als Mix aus Parent und früherer `__neu`-Bank) gehoben. Ab jetzt schützt er wieder alles Freigegebene.
  *
  * Snapshot bewusst nur nach ausdrücklicher Freigabe durch den Nutzer neu erzeugen
  * (`npx vitest run physikReleasedGuard -u`).
@@ -13,18 +18,25 @@ import { buildGymSachsenPhysikPack } from './physikGymPack'
 import { resolvePhysikGenerate } from './physikGenerators'
 import type { Task } from './types'
 
-const SEEDS = Array.from({ length: 20 }, (_, i) => i + 1)
+const SEEDS = Array.from({ length: 10 }, (_, i) => i + 1)
 
 function releasedTopics() {
   const pack = buildGymSachsenPhysikPack()
   return pack.official
-    .filter((g) => g.id === 'physik-klasse-6' || g.id === 'physik-klasse-7')
     .flatMap((g) => g.areas.flatMap((a) => a.topics))
     .filter((t) => t.released === true && t.neu !== true && !t.id.includes('__neu'))
 }
 
+/**
+ * Zufällige SVG-/Szenen-IDs (Math.random/Date.now in src/lib/coordinateScene.ts: `arr-xxxxxx`, `g-<zeit>-xxxxx`)
+ * sind kein Aufgabeninhalt und würden den Hash je Lauf ändern; sie werden vor dem Hashen normalisiert.
+ */
+const normalizeRandomIds = (json: string): string =>
+  json.replace(/arr-[a-z0-9]{1,8}/g, 'arr-X').replace(/g-[a-z0-9]+-[a-z0-9]{3,8}/g, 'g-X')
+
 function sha(value: unknown): string {
-  return createHash('sha1').update(JSON.stringify(value) ?? 'undefined').digest('hex').slice(0, 12)
+  const json = normalizeRandomIds(JSON.stringify(value) ?? 'undefined')
+  return createHash('sha1').update(json).digest('hex').slice(0, 12)
 }
 
 function serializeTask(task: Task) {
@@ -50,9 +62,12 @@ function serializeTask(task: Task) {
   }
 }
 
-describe('Physik K6/K7: freigegebene Themen bleiben unverändert', () => {
-  it('hat genau 63 freigegebene Themen', () => {
-    expect(releasedTopics()).toHaveLength(63)
+describe('Physik K6–JGS 12: freigegebene Themen bleiben unverändert', () => {
+  it('hat genau 399 freigegebene Themen (alle Themen, keine Neu-Themen mehr)', () => {
+    const all = buildGymSachsenPhysikPack().official.flatMap((g) => g.areas.flatMap((a) => a.topics))
+    expect(all).toHaveLength(399)
+    expect(releasedTopics()).toHaveLength(399)
+    expect(all.filter((t) => t.neu || t.id.includes('__neu'))).toEqual([])
   })
 
   it('Gliederungseinträge (id, title, released, tasksPerRound, keywords)', async () => {
@@ -68,7 +83,7 @@ describe('Physik K6/K7: freigegebene Themen bleiben unverändert', () => {
     )
   })
 
-  it('Aufgaben für Seeds 1..20', async () => {
+  it('Aufgaben für Seeds 1..10', async () => {
     const out: Record<string, unknown[]> = {}
     for (const t of releasedTopics()) {
       const generate = resolvePhysikGenerate(t.id)

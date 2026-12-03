@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { createRng } from '../lib/rng'
 import { buildGymSachsenPhysikPack } from './physikGymPack'
 import { makePhysikTopicGenerate } from './physikTopicFactory'
-import { resolvePhysikGenerate } from './physikGenerators'
+import { physikBlendSourcesOf, resolvePhysikGenerate } from './physikGenerators'
 
 describe('Physik topic factory — schulische Aufgaben', () => {
   it('never asks meta Idee→Anwendung→Kontrolle questions', () => {
@@ -25,9 +25,8 @@ describe('Physik topic factory — schulische Aufgaben', () => {
   })
 
   it('avoids philosophical nonsense distractors and off-topic motion on volume', () => {
-    const generate =
-      resolvePhysikGenerate('ph-k6-lb2-volumen') ??
-      makePhysikTopicGenerate('ph-k6-lb2-volumen', 'Volumen bestimmen')
+    // Fabrik-Generator direkt: das Thema mischt seit dem Merge zusätzlich die Neu-Bank ein.
+    const generate = physikBlendSourcesOf('ph-k6-lb2-volumen')!.old
     for (let seed = 1; seed <= 80; seed++) {
       const task = generate(createRng(seed))
       const blob = `${task.question}\n${task.solution}\n${(task as { choices?: string[] }).choices?.join('\n') ?? ''}`
@@ -42,9 +41,8 @@ describe('Physik topic factory — schulische Aufgaben', () => {
   })
 
   it('volume topic asks formula, units, calculation, or formula drag-drop', () => {
-    const generate =
-      resolvePhysikGenerate('ph-k6-lb2-volumen') ??
-      makePhysikTopicGenerate('ph-k6-lb2-volumen', 'Volumen bestimmen')
+    // Fabrik-Generator direkt: das Thema mischt seit dem Merge zusätzlich die Neu-Bank ein.
+    const generate = physikBlendSourcesOf('ph-k6-lb2-volumen')!.old
     const kinds = new Set<string>()
     for (let seed = 1; seed <= 60; seed++) {
       const task = generate(createRng(seed))

@@ -9,6 +9,26 @@
   ]
  },
  {
+  "id": "ph-k6-lb1-lichtverschmutzung",
+  "title": "Lichtverschmutzung und intelligentes Licht",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Lichtverschmutzung",
+   "Kunstlicht"
+  ]
+ },
+ {
+  "id": "ph-k6-lb1-lichtdurchlaessigkeit",
+  "title": "Lichtdurchlässige und lichtundurchlässige Körper",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Lichtdurchlässig",
+   "Transparent"
+  ]
+ },
+ {
   "id": "ph-k6-lb1-ausbreitung",
   "title": "Geradlinige Ausbreitung",
   "released": true,
@@ -69,6 +89,17 @@
   ]
  },
  {
+  "id": "ph-k6-lb1-winkelspiegel",
+  "title": "Winkelspiegel, Periskop und Kaleidoskop",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Winkelspiegel",
+   "Periskop",
+   "Kaleidoskop"
+  ]
+ },
+ {
   "id": "ph-k6-lb1-brechung",
   "title": "Brechung und Prisma",
   "released": true,
@@ -76,6 +107,40 @@
   "keywords": [
    "Brechung",
    "Prisma"
+  ]
+ },
+ {
+  "id": "ph-k6-lb1-sammellinse",
+  "title": "Sammellinsen: Brennpunkt und Brennweite",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Sammellinse",
+   "Brennweite",
+   "Brennpunkt"
+  ]
+ },
+ {
+  "id": "ph-k6-lb1-optische-geraete",
+  "title": "Einfache optische Geräte",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Lupe",
+   "Brille",
+   "Projektor",
+   "Fotoapparat"
+  ]
+ },
+ {
+  "id": "ph-k6-lb1-digitalbild",
+  "title": "Digitale Bildentstehung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bildsensor",
+   "Pixel",
+   "Digital"
   ]
  },
  {
@@ -87,6 +152,27 @@
    "Sonne",
    "Mond",
    "Finsternis"
+  ]
+ },
+ {
+  "id": "ph-k6-lb2-teilchenmodell",
+  "title": "Teilchenmodell: Atome und Moleküle",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Teilchenmodell",
+   "Kohäsion",
+   "Adhäsion"
+  ]
+ },
+ {
+  "id": "ph-k6-lb2-diffusion",
+  "title": "Diffusion und Brown’sche Bewegung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Diffusion",
+   "Brown"
   ]
  },
  {
@@ -143,6 +229,17 @@
   ]
  },
  {
+  "id": "ph-k6-lb2-bewegungsarten",
+  "title": "Bewegungsarten: Gerade, Kreis, Schwingung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kreisbewegung",
+   "Schwingung",
+   "Bewegungsart"
+  ]
+ },
+ {
   "id": "ph-k6-lb2-wegzeit",
   "title": "Weg-Zeit-Diagramm",
   "released": true,
@@ -163,6 +260,16 @@
   ]
  },
  {
+  "id": "ph-k6-lb2-lichtgeschwindigkeit",
+  "title": "Lichtgeschwindigkeit und astronomische Entfernungen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Lichtgeschwindigkeit",
+   "Lichtjahr"
+  ]
+ },
+ {
   "id": "ph-k6-lb3-thermometer",
   "title": "Temperatur ablesen",
   "released": true,
@@ -170,6 +277,16 @@
   "keywords": [
    "Temperatur",
    "Thermometer"
+  ]
+ },
+ {
+  "id": "ph-k6-lb3-teilchenbewegung",
+  "title": "Temperatur und Teilchenbewegung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Teilchenbewegung",
+   "Temperatur"
   ]
  },
  {
@@ -190,6 +307,16 @@
   "keywords": [
    "Ausdehnung",
    "Wärme"
+  ]
+ },
+ {
+  "id": "ph-k6-lb3-anomalie",
+  "title": "Anomalie des Wassers",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Anomalie",
+   "Dichtemaximum"
   ]
  },
  {
@@ -269,6 +396,16 @@
   "keywords": [
    "Reihe",
    "Parallel"
+  ]
+ },
+ {
+  "id": "ph-k6-lb4-und-oder",
+  "title": "UND- und ODER-Schaltung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "UND-Schaltung",
+   "ODER-Schaltung"
   ]
  },
  {
@@ -397,6 +534,16 @@
   ]
  },
  {
+  "id": "ph-k7-lb1-hebel",
+  "title": "Hebelgesetz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Hebel",
+   "Hebelgesetz"
+  ]
+ },
+ {
   "id": "ph-k7-lb1-reibung",
   "title": "Reibung",
   "released": true,
@@ -421,6 +568,27 @@
   "tasksPerRound": 10,
   "keywords": [
    "Elektrostatik"
+  ]
+ },
+ {
+  "id": "ph-k7-lb1-feldlinien",
+  "title": "Feldlinienbilder magnetisch und elektrisch",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Feldlinien",
+   "Feldlinienbild"
+  ]
+ },
+ {
+  "id": "ph-k7-lb2-leitung",
+  "title": "Leitung in Metallen, Flüssigkeiten und Gasen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Ionenleitung",
+   "Elektrolyt",
+   "Metallleitung"
   ]
  },
  {
@@ -608,6 +776,3019 @@
   "keywords": [
    "Auftrieb",
    "Tragfläche"
+  ]
+ },
+ {
+  "id": "ph-k8-lb1-druck",
+  "title": "Druck p = F/A",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Druck"
+  ]
+ },
+ {
+  "id": "ph-k8-lb1-hydraulik",
+  "title": "Hydraulik und Pascal’sches Prinzip",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Hydraulik",
+   "Pascal",
+   "Presse"
+  ]
+ },
+ {
+  "id": "ph-k8-lb1-schweredruck",
+  "title": "Schweredruck in Flüssigkeiten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Schweredruck"
+  ]
+ },
+ {
+  "id": "ph-k8-lb1-fluide",
+  "title": "Mechanik der Flüssigkeiten und Gase",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Druck",
+   "Auftrieb"
+  ]
+ },
+ {
+  "id": "ph-k8-lb1-auftrieb",
+  "title": "Statischer Auftrieb",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Auftrieb",
+   "Archimedes"
+  ]
+ },
+ {
+  "id": "ph-k8-lb1-schwimmen",
+  "title": "Sinken, Schweben, Schwimmen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Schwimmen"
+  ]
+ },
+ {
+  "id": "ph-k8-lb1-luftdruck",
+  "title": "Luftdruck",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Luftdruck"
+  ]
+ },
+ {
+  "id": "ph-k8-lb1-gasdruck",
+  "title": "Druck in Gasen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gasdruck",
+   "Kolbendruck"
+  ]
+ },
+ {
+  "id": "ph-k8-lb2-waerme",
+  "title": "Wärme und thermische Energie",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wärme"
+  ]
+ },
+ {
+  "id": "ph-k8-lb2-thermisch",
+  "title": "Thermische Energie",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wärme",
+   "thermische Energie"
+  ]
+ },
+ {
+  "id": "ph-k8-lb2-spezwaerme",
+  "title": "Spezifische Wärmekapazität",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wärmekapazität"
+  ]
+ },
+ {
+  "id": "ph-k8-lb2-umwandlungswaerme",
+  "title": "Umwandlungswärme",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Umwandlungswärme",
+   "Schmelzwärme"
+  ]
+ },
+ {
+  "id": "ph-k8-lb2-leitung",
+  "title": "Wärmeleitung, Strömung, Strahlung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wärmeleitung"
+  ]
+ },
+ {
+  "id": "ph-k8-lb2-mischen",
+  "title": "Mischungstemperatur",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Mischung"
+  ]
+ },
+ {
+  "id": "ph-k8-lb2-klima",
+  "title": "Wärme und Klima (Einblick)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Klima"
+  ]
+ },
+ {
+  "id": "ph-k8-lb2-treibhaus",
+  "title": "Klimaphysik und Treibhauseffekt",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Treibhauseffekt",
+   "Albedo",
+   "Kippelement"
+  ]
+ },
+ {
+  "id": "ph-k8-lb3-widerstand",
+  "title": "Elektrischer Widerstand",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Widerstand"
+  ]
+ },
+ {
+  "id": "ph-k8-lb3-widerstandgesetz",
+  "title": "Widerstandsgesetz R = ρ·l/A",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Widerstandsgesetz",
+   "spezifischer Widerstand"
+  ]
+ },
+ {
+  "id": "ph-k8-lb3-bauelemente",
+  "title": "Eigenschaften elektrischer Bauelemente",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Widerstand",
+   "Bauelemente"
+  ]
+ },
+ {
+  "id": "ph-k8-lb3-kennlinie",
+  "title": "U-I-Kennlinie",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kennlinie"
+  ]
+ },
+ {
+  "id": "ph-k8-lb3-ntc-ptc",
+  "title": "NTC und PTC",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "NTC",
+   "PTC",
+   "Thermistor"
+  ]
+ },
+ {
+  "id": "ph-k8-lb3-ohmgesetz",
+  "title": "Ohmsches Gesetz anwenden",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Ohm"
+  ]
+ },
+ {
+  "id": "ph-k8-lb3-reihenschaltung",
+  "title": "Widerstände in Reihe",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Reihe",
+   "Widerstand"
+  ]
+ },
+ {
+  "id": "ph-k8-lb3-parallelschaltung",
+  "title": "Widerstände parallel",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Parallel",
+   "Widerstand"
+  ]
+ },
+ {
+  "id": "ph-k8-lb4-frage",
+  "title": "Forschungsfrage und Hypothese",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Hypothese"
+  ]
+ },
+ {
+  "id": "ph-k8-lb4-experiment",
+  "title": "Selbstständiges Experimentieren",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Experiment",
+   "Praktikum"
+  ]
+ },
+ {
+  "id": "ph-k8-lb4-variablen",
+  "title": "Unabhängige und abhängige Variable",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Variable"
+  ]
+ },
+ {
+  "id": "ph-k8-lb4-messreihe",
+  "title": "Messreihe auswerten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Messreihe"
+  ]
+ },
+ {
+  "id": "ph-k8-lb4-fehler",
+  "title": "Messunsicherheit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Messfehler"
+  ]
+ },
+ {
+  "id": "ph-k8-lbw-ballon",
+  "title": "Vom Ballonfahren",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Ballon"
+  ]
+ },
+ {
+  "id": "ph-k8-lbw-ballondichte",
+  "title": "Dichte von heißer Luft",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Dichte",
+   "Ballon"
+  ]
+ },
+ {
+  "id": "ph-k8-lbw-kuehlschrank",
+  "title": "Kühlschrank und Wärmepumpe",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wärmepumpe"
+  ]
+ },
+ {
+  "id": "ph-k8-lbw-kaeltemaschine",
+  "title": "Wärmefluss und Arbeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wärmepumpe"
+  ]
+ },
+ {
+  "id": "ph-k8-lbw-messen",
+  "title": "Elektrisches Messen nichtelektrischer Größen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Messen"
+  ]
+ },
+ {
+  "id": "ph-k8-lbw-sensor",
+  "title": "Sensoren",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Sensor"
+  ]
+ },
+ {
+  "id": "ph-k9-lb1-diode",
+  "title": "Diode",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Diode"
+  ]
+ },
+ {
+  "id": "ph-k9-lb1-elektronik",
+  "title": "Grundlagen der Elektronik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Elektronik",
+   "Diode"
+  ]
+ },
+ {
+  "id": "ph-k9-lb1-transistor",
+  "title": "Transistor (Einblick)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Transistor"
+  ]
+ },
+ {
+  "id": "ph-k9-lb1-led",
+  "title": "LED",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "LED"
+  ]
+ },
+ {
+  "id": "ph-k9-lb1-digital",
+  "title": "Digitale Grundschaltungen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Digital"
+  ]
+ },
+ {
+  "id": "ph-k9-lb1-halbleiter",
+  "title": "Halbleiter: Dotierung und pn-Übergang",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Halbleiter",
+   "Dotierung",
+   "pn-Übergang"
+  ]
+ },
+ {
+  "id": "ph-k9-lb2-kraftwerk",
+  "title": "Kraftwerkskette",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kraftwerk"
+  ]
+ },
+ {
+  "id": "ph-k9-lb2-versorgung",
+  "title": "Energieversorgung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Energieversorgung",
+   "Kraftwerk"
+  ]
+ },
+ {
+  "id": "ph-k9-lb2-wirkungsgrad",
+  "title": "Wirkungsgrad von Anlagen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wirkungsgrad"
+  ]
+ },
+ {
+  "id": "ph-k9-lb2-generator",
+  "title": "Generatorprinzip",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Generator"
+  ]
+ },
+ {
+  "id": "ph-k9-lb2-induktion",
+  "title": "Elektromagnetische Induktion",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Induktion",
+   "Faraday",
+   "Spule"
+  ]
+ },
+ {
+  "id": "ph-k9-lb2-transformator",
+  "title": "Transformator und Hochspannung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Transformator",
+   "Übersetzungsverhältnis",
+   "Hochspannung"
+  ]
+ },
+ {
+  "id": "ph-k9-lb2-kernenergie",
+  "title": "Kernenergie und Kernspaltung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kernspaltung",
+   "Radioaktivität",
+   "Reaktor"
+  ]
+ },
+ {
+  "id": "ph-k9-lb2-netz",
+  "title": "Energieverteilung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Netz"
+  ]
+ },
+ {
+  "id": "ph-k9-lb2-erneuerbar",
+  "title": "Erneuerbare Energien",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Erneuerbar"
+  ]
+ },
+ {
+  "id": "ph-k9-lb3-gleichfoermig",
+  "title": "Gleichförmige Bewegung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Geschwindigkeit"
+  ]
+ },
+ {
+  "id": "ph-k9-lb3-bewegung",
+  "title": "Bewegungsgesetze",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Geschwindigkeit",
+   "Beschleunigung"
+  ]
+ },
+ {
+  "id": "ph-k9-lb3-beschleunigung",
+  "title": "Beschleunigung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Beschleunigung"
+  ]
+ },
+ {
+  "id": "ph-k9-lb3-freiefall",
+  "title": "Freier Fall",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fall"
+  ]
+ },
+ {
+  "id": "ph-k9-lb3-diagramme",
+  "title": "s-t- und v-t-Diagramme",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Diagramm"
+  ]
+ },
+ {
+  "id": "ph-k9-lb3-newton",
+  "title": "Kraft und Bewegung (Einblick)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Newton"
+  ]
+ },
+ {
+  "id": "ph-k9-lb4-planung",
+  "title": "Versuch planen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Versuch"
+  ]
+ },
+ {
+  "id": "ph-k9-lb4-praktikum",
+  "title": "Physikalisches Praktikum",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Praktikum"
+  ]
+ },
+ {
+  "id": "ph-k9-lb4-protokoll",
+  "title": "Protokollieren",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Protokoll"
+  ]
+ },
+ {
+  "id": "ph-k9-lb4-auswertung",
+  "title": "Auswertung und Fehler",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Auswertung"
+  ]
+ },
+ {
+  "id": "ph-k9-lb4-diagramm",
+  "title": "Diagramm aus Messwerten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Diagramm"
+  ]
+ },
+ {
+  "id": "ph-k9-lbw-radioaktivitaet",
+  "title": "Natürliche Radioaktivität",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Radioaktivität"
+  ]
+ },
+ {
+  "id": "ph-k9-lbw-strahlung",
+  "title": "Alpha, Beta, Gamma",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Strahlung"
+  ]
+ },
+ {
+  "id": "ph-k9-lbw-wind-sonne",
+  "title": "Energie von Wind und Sonne",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wind",
+   "Sonne"
+  ]
+ },
+ {
+  "id": "ph-k9-lbw-solar",
+  "title": "Solarzelle und Windrad",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Solar",
+   "Wind"
+  ]
+ },
+ {
+  "id": "ph-k9-lbw-kurven",
+  "title": "Bewegungen auf gekrümmten Bahnen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kreisbewegung"
+  ]
+ },
+ {
+  "id": "ph-k9-lbw-zentrifugal",
+  "title": "Zentripetalkraft",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zentripetalkraft"
+  ]
+ },
+ {
+  "id": "ph-k10-lb1n-newton",
+  "title": "Newton’sche Gesetze – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Newton",
+   "Trägheit",
+   "F=ma"
+  ]
+ },
+ {
+  "id": "ph-k10-lb1n-traegheit",
+  "title": "Trägheit und Masse",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Trägheit",
+   "Masse"
+  ]
+ },
+ {
+  "id": "ph-k10-lb1n-fma",
+  "title": "Kraft und Beschleunigung F = m·a",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kraft",
+   "Beschleunigung"
+  ]
+ },
+ {
+  "id": "ph-k10-lb1n-verkehr",
+  "title": "Bremsen und Sicherheit im Straßenverkehr",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bremsweg",
+   "Gurt",
+   "Knautschzone"
+  ]
+ },
+ {
+  "id": "ph-k10-lb1n-superposition",
+  "title": "Kräftezusammensetzung und schiefe Ebene",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Resultierende",
+   "Hangabtrieb"
+  ]
+ },
+ {
+  "id": "ph-k10-lb1-amplitude",
+  "title": "Amplitude und Periodendauer",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Amplitude",
+   "Periode"
+  ]
+ },
+ {
+  "id": "ph-k10-lb1-schwingung",
+  "title": "Mechanische Schwingungen und Wellen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Schwingung",
+   "Welle"
+  ]
+ },
+ {
+  "id": "ph-k10-lb1-frequenz",
+  "title": "Frequenz f = 1/T",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Frequenz"
+  ]
+ },
+ {
+  "id": "ph-k10-lb1-pendel",
+  "title": "Fadenpendel",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Pendel"
+  ]
+ },
+ {
+  "id": "ph-k10-lb1-feder",
+  "title": "Federschwinger",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Feder"
+  ]
+ },
+ {
+  "id": "ph-k10-lb1-welle",
+  "title": "Wellengeschwindigkeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Welle"
+  ]
+ },
+ {
+  "id": "ph-k10-lb2-sonnensystem",
+  "title": "Sonnensystem",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Planet",
+   "Sonne"
+  ]
+ },
+ {
+  "id": "ph-k10-lb2-kosmos",
+  "title": "Kosmos, Erde und Mensch",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Astronomie",
+   "Kosmos"
+  ]
+ },
+ {
+  "id": "ph-k10-lb2-mond",
+  "title": "Mond und Finsternisse",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Mond",
+   "Finsternis"
+  ]
+ },
+ {
+  "id": "ph-k10-lb2-jahreszeiten",
+  "title": "Jahreszeiten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Jahreszeiten"
+  ]
+ },
+ {
+  "id": "ph-k10-lb2-lichtjahr",
+  "title": "Entfernungen und Lichtjahr",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Lichtjahr"
+  ]
+ },
+ {
+  "id": "ph-k10-lb2-beobachtung",
+  "title": "Astronomische Beobachtung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Beobachtung"
+  ]
+ },
+ {
+  "id": "ph-k10-lb2-gravitation",
+  "title": "Gravitationsgesetz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gravitation",
+   "Newton",
+   "Anziehung"
+  ]
+ },
+ {
+  "id": "ph-k10-lb2-kepler",
+  "title": "Kepler’sche Gesetze",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kepler",
+   "Planetenbahn"
+  ]
+ },
+ {
+  "id": "ph-k10-lb2-weltbild",
+  "title": "Geo- und heliozentrisches Weltbild",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kopernikus",
+   "Galilei",
+   "Weltbild"
+  ]
+ },
+ {
+  "id": "ph-k10-lb2-hrd",
+  "title": "Hertzsprung-Russell-Diagramm",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "HRD",
+   "Hauptreihe",
+   "Sternentwicklung"
+  ]
+ },
+ {
+  "id": "ph-k10-lb3-strahl",
+  "title": "Licht als Strahl",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Strahloptik"
+  ]
+ },
+ {
+  "id": "ph-k10-lb3-licht",
+  "title": "Licht als Strahl und Welle",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Optik",
+   "Licht"
+  ]
+ },
+ {
+  "id": "ph-k10-lb3-brechung",
+  "title": "Brechung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Brechung"
+  ]
+ },
+ {
+  "id": "ph-k10-lb3-totalreflexion",
+  "title": "Totalreflexion und Lichtleitkabel",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Totalreflexion",
+   "Lichtleitkabel",
+   "Grenzwinkel"
+  ]
+ },
+ {
+  "id": "ph-k10-lb3-linse",
+  "title": "Sammellinse",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Linse"
+  ]
+ },
+ {
+  "id": "ph-k10-lb3-interferenz",
+  "title": "Interferenz (Einblick)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Interferenz"
+  ]
+ },
+ {
+  "id": "ph-k10-lb3-beugung",
+  "title": "Beugung am Spalt und Gitter",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Beugung",
+   "Doppelspalt",
+   "Gitter"
+  ]
+ },
+ {
+  "id": "ph-k10-lb3-dispersion",
+  "title": "Dispersion und Spektrum",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Dispersion",
+   "Spektrum",
+   "Farbzerlegung"
+  ]
+ },
+ {
+  "id": "ph-k10-lb3-cf",
+  "title": "c = λ·f",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wellenlänge",
+   "Frequenz"
+  ]
+ },
+ {
+  "id": "ph-k10-lb3-em-spektrum",
+  "title": "Elektromagnetisches Spektrum",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "EM-Spektrum",
+   "Infrarot",
+   "Röntgen",
+   "Mobilfunk"
+  ]
+ },
+ {
+  "id": "ph-k10-lb4-em",
+  "title": "Elektromagnetische Wellen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "EM-Welle"
+  ]
+ },
+ {
+  "id": "ph-k10-lb4-hertz",
+  "title": "Hertzsche Wellen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Elektromagnetische Wellen"
+  ]
+ },
+ {
+  "id": "ph-k10-lb4-spektrum",
+  "title": "EM-Spektrum",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Spektrum"
+  ]
+ },
+ {
+  "id": "ph-k10-lb4-radio",
+  "title": "Radio und Modulation (Einblick)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Radio"
+  ]
+ },
+ {
+  "id": "ph-k10-lb4-antennen",
+  "title": "Sender und Empfänger",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Antenne"
+  ]
+ },
+ {
+  "id": "ph-k10-lb5-planung",
+  "title": "Versuch planen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Versuch"
+  ]
+ },
+ {
+  "id": "ph-k10-lb5-praktikum",
+  "title": "Physikalisches Praktikum",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Praktikum"
+  ]
+ },
+ {
+  "id": "ph-k10-lb5-messung",
+  "title": "Messen und protokollieren",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Messung"
+  ]
+ },
+ {
+  "id": "ph-k10-lb5-auswertung",
+  "title": "Auswertung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Auswertung"
+  ]
+ },
+ {
+  "id": "ph-k10-lb5-fehler",
+  "title": "Fehlerabschätzung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fehler"
+  ]
+ },
+ {
+  "id": "ph-k10-lbw-fernrohr",
+  "title": "Fernrohre",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fernrohr"
+  ]
+ },
+ {
+  "id": "ph-k10-lbw-teleskop",
+  "title": "Fernrohrtypen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Teleskop"
+  ]
+ },
+ {
+  "id": "ph-k10-lbw-medien",
+  "title": "Kommunikation mit elektronischen Medien",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Medien"
+  ]
+ },
+ {
+  "id": "ph-k10-lbw-digital",
+  "title": "Analog und digital",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Digital"
+  ]
+ },
+ {
+  "id": "ph-k10-lbw-fernsehen",
+  "title": "Fernsehbildtechnik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fernsehen"
+  ]
+ },
+ {
+  "id": "ph-k10-lbw-pixel",
+  "title": "Bildpunkte und Auflösung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Pixel"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb1-ekin",
+  "title": "Kinetische Energie",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Ekin"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb1-epot",
+  "title": "Potentielle Energie",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Epot"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb1-energie",
+  "title": "Erhaltung der Energie",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Energieerhaltung"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb1-bilanz",
+  "title": "Energiebilanz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bilanz"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb1-reibung",
+  "title": "Energie und Reibung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Reibung"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb1-kreis",
+  "title": "Gleichförmige Kreisbewegung und Radialkraft",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kreisbewegung",
+   "Radialkraft",
+   "Zentripetal"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb2-gleichfoermig",
+  "title": "Gleichförmige Bewegung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "v"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb2-mechanik",
+  "title": "Anwendung der Kinematik und Dynamik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kinematik",
+   "Dynamik"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb2-beschleunigung",
+  "title": "Beschleunigte Bewegung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "a"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb2-kraft",
+  "title": "F = m·a",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Newton"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb2-diagramme",
+  "title": "Bewegungsdiagramme",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Diagramm"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb2-wurf",
+  "title": "Senkrechter Wurf (Einblick)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wurf"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb2-faraday",
+  "title": "Faraday-Käfig und Dipolfeld",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Faraday",
+   "Dipolfeld",
+   "Käfig"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb3-kondensator",
+  "title": "Kondensator C = Q/U",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kondensator"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb3-praktikum",
+  "title": "Kondensator und Spule – Praktikum",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kondensator",
+   "Spule"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb3-laden",
+  "title": "Laden und Entladen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "RC"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb3-spule",
+  "title": "Spule und Induktion (Einblick)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Spule"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb3-messung",
+  "title": "Messung am Kondensator",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Messung"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb4-efeld",
+  "title": "Elektrisches Feld",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "E-Feld"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb4-felder",
+  "title": "Geladene Teilchen in Feldern",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Feld",
+   "Ladung"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb4-kraft",
+  "title": "F = q·E",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kraft"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb4-ev",
+  "title": "Energie im elektrischen Feld und Elektronenvolt",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Elektronenvolt",
+   "eV",
+   "Beschleunigungsspannung"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb4-lorentz",
+  "title": "Lorentzkraft (Einblick)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Lorentz"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb4-bahn",
+  "title": "Bahnformen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bahn"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb4-millikan",
+  "title": "Millikan-Versuch",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Millikan",
+   "Elementarladung"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb4-ablenkung",
+  "title": "Ablenkung im Querfeld und Beschleuniger",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Querfeld",
+   "Ablenkung",
+   "Teilchenbeschleuniger"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb4-anwendung",
+  "title": "Technische Anwendungen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Anwendung"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb5-induktion",
+  "title": "Induktionsgesetz und Anwendungen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Induktion",
+   "Fluss",
+   "Lenz",
+   "Generator",
+   "Transformator"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb5-selbstinduktion",
+  "title": "Selbstinduktion und Induktivität",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Selbstinduktion",
+   "Induktivität",
+   "Henry"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb5-generator",
+  "title": "Generator- und Transformatorprinzip",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Generatorprinzip",
+   "Transformatorprinzip"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb5-lenz",
+  "title": "Lenz’sches Gesetz und Wirbelströme",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Lenz",
+   "Wirbelstrom"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lb5-fluss",
+  "title": "Magnetischer Fluss Φ = B·A",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fluss",
+   "Induktion"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lbw-konstanten",
+  "title": "Bestimmung elementarer Naturkonstanten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Naturkonstante"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lbw-e",
+  "title": "Elementarladung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "e"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lbw-exkursion",
+  "title": "Physikalisch-technische Exkursion",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Exkursion"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lbw-sicherheit",
+  "title": "Sicherheit bei Exkursionen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Sicherheit"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lbw-anwendungen",
+  "title": "Technische Anwendungen von Spulen und Kondensatoren",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Anwendung"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lbw-filter",
+  "title": "Filter und Schwingkreise (Einblick)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Filter"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lbw-halbleiter",
+  "title": "Leitungsvorgänge in Halbleitern",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Halbleiter",
+   "Dotierung",
+   "pn-Übergang"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lbw-messen-modell",
+  "title": "Messen und Modellieren",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Videoanalyse",
+   "Messschnittstelle",
+   "Modellvergleich"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lbw-relativitaet",
+  "title": "Relativität von Zeit und Raum",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Relativität"
+  ]
+ },
+ {
+  "id": "ph-j11gk-lbw-lichtgeschwindigkeit",
+  "title": "Lichtgeschwindigkeit als Grenze",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "c"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb1-mech-schwing",
+  "title": "Mechanische Schwingungen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Amplitude",
+   "Periodendauer",
+   "Federpendel"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb1-em-schwing",
+  "title": "Elektromagnetische Schwingungen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Schwingkreis",
+   "Kondensator",
+   "Spule"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb1-wellen",
+  "title": "Wellen: Transversal, Longitudinal, Interferenz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Transversalwelle",
+   "Interferenz",
+   "Beugung"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb1-welle",
+  "title": "Licht als elektromagnetische Welle",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Lichtwelle"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb1-licht",
+  "title": "Welleneigenschaften des Lichts",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Lichtwelle"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb1-interferenz",
+  "title": "Interferenz und Beugung am Licht",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Interferenz"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb1-beugung",
+  "title": "Beugung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Beugung"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb1-cf",
+  "title": "c = λ·f",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wellenlänge"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb2-linse",
+  "title": "Linsenexperiment",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Linse"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb2-optik",
+  "title": "Praktikum Optik und Schwingungen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Optik",
+   "Praktikum"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb2-brennweite",
+  "title": "Brennweite bestimmen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Brennweite"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb2-bild",
+  "title": "reelle und virtuelle Bilder",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bild"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb2-fehler",
+  "title": "Messunsicherheit Optik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fehler"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb3-photo",
+  "title": "Photoeffekt",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Photoeffekt"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb3-quanten",
+  "title": "Quantenobjekte – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Quantenobjekt",
+   "Photon"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb3-photon",
+  "title": "Photon E = h·f",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Photon"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb3-dualismus",
+  "title": "Welle-Teilchen-Dualismus",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Dualismus"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb3-unschaerfe",
+  "title": "Unschärferelation (Einblick)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Unschärfe",
+   "Heisenberg"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb3-grenze",
+  "title": "Klassische Grenzen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Klassik"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb3-debroglie",
+  "title": "de-Broglie-Wellenlänge",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "de Broglie",
+   "Materiewelle"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb3-compton",
+  "title": "Compton-Effekt (Einblick)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Compton",
+   "Photon"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb4-atommodell",
+  "title": "Atommodelle (Rutherford, Bohr)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bohrmodell",
+   "Rutherford"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb4-spektrum",
+  "title": "Linienspektren und Energieniveaus",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Linienspektrum",
+   "Photon"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb4-kernhuelle",
+  "title": "Kern und Hülle",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Atomkern",
+   "Elektron"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb4-atomhuelle",
+  "title": "Strahlung der Atomhülle",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Atom"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb4-strahlung",
+  "title": "Strahlung aus Atomhülle und Atomkern",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Atom",
+   "Kernstrahlung"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb4-zerfall",
+  "title": "Radioaktiver Zerfall",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zerfall"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb4-halbwert",
+  "title": "Halbwertszeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Halbwertszeit"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb4-arten",
+  "title": "Alpha, Beta, Gamma",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Strahlung"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb4-spaltung",
+  "title": "Kernspaltung und Fusion (Einblick)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kernspaltung"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lb4-franck-hertz",
+  "title": "Franck-Hertz-Versuch",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Franck-Hertz",
+   "Energieniveau"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lbw-anwendungen",
+  "title": "Anwendungen der Physik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Anwendung"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lbw-medizin",
+  "title": "Strahlung in der Medizin",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Medizin"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lbw-optik",
+  "title": "Optische Phänomene",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Optik"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lbw-regenbogen",
+  "title": "Regenbogen und Dispersion",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Regenbogen"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lbw-akustik",
+  "title": "Akustik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Akustik"
+  ]
+ },
+ {
+  "id": "ph-j12gk-lbw-schall",
+  "title": "Schallgeschwindigkeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Schall"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb1-impuls",
+  "title": "Impuls",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Impuls"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb1-erhaltung",
+  "title": "Erhaltungssätze und ihre Anwendungen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Impuls",
+   "Energie"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb1-energie",
+  "title": "Energieerhaltung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Energie"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb1-stoss",
+  "title": "Stoßprozesse",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Stoß"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb1-drehimpuls",
+  "title": "Drehimpuls (Einblick)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Drehimpuls"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb1-schwerpunkt",
+  "title": "Schwerpunktsatz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Schwerpunkt",
+   "Impuls"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb1-arbeit-energie",
+  "title": "Arbeit-Energie-Satz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Arbeit",
+   "Energie"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb1-dreh-erhaltung",
+  "title": "Drehimpulserhaltung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Drehimpuls",
+   "Erhaltung"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb2-ort",
+  "title": "Ort und Zeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Ort"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb2-kinematik",
+  "title": "Kräfte und Bewegung – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kräfte",
+   "Kinematik"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb2-geschwindigkeit",
+  "title": "Geschwindigkeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "v"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb2-beschleunigung",
+  "title": "Beschleunigung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "a"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb2-gleichungen",
+  "title": "Bewegungsgleichungen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gleichung"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb3-traegheit",
+  "title": "Trägheitsgesetz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Trägheit"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb3-newton",
+  "title": "Newtonsche Gesetze",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Newton",
+   "Kräfte"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb3-kraft",
+  "title": "F = m·a",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kraft"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb3-wechselwirkung",
+  "title": "Wechselwirkungsgesetz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Aktion"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb3-anwendung",
+  "title": "Anwendungen im Alltag",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Anwendung"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb3p-planen",
+  "title": "Bewegungsexperiment planen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Versuch",
+   "Kinematik"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb3p-messen",
+  "title": "Beschleunigung und Kraft messen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Messung",
+   "Dynamik"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb3p-auswerten",
+  "title": "Diagramme auswerten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Diagramm"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb3p-fehler",
+  "title": "Messunsicherheit Mechanik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Unsicherheit"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb3p-modell",
+  "title": "Modell und Messung vergleichen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Modell"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb3p-foto",
+  "title": "Bewegung fotografisch auswerten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Stroboskop",
+   "Messung"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb3p-kraftmesser",
+  "title": "Kraftmesser und Federkonstante",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Feder",
+   "Hooke"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb3p-luftreibung",
+  "title": "Luftreibung im Fallversuch",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Reibung",
+   "Grenzgeschwindigkeit"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb4-modell",
+  "title": "Modellbildung und Simulation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Modell",
+   "Simulation"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb4-annahmen",
+  "title": "Modellannahmen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Annahme"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb4-grenzen",
+  "title": "Grenzen von Modellen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Grenze"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb4-simulation",
+  "title": "Simulation vs. Experiment",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Simulation"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb4-numerisch",
+  "title": "Numerische Schritte (Einblick)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Numerik"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb5-kreis",
+  "title": "Gleichförmige Kreisbewegung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kreis"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb5-kurven",
+  "title": "Krummlinige Bewegungen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kreisbewegung"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb5-zentripetal",
+  "title": "Zentripetalkraft",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zentripetal"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb5-wurf",
+  "title": "Schräger Wurf",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wurf"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb5-bahn",
+  "title": "Bahnkurven",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bahn"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb6-postulate",
+  "title": "Postulate",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Relativität"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb6-relativitaet",
+  "title": "Einblick in die Relativitätstheorie",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Relativität"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb6-zeit",
+  "title": "Zeitdilatation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zeit"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb6-laenge",
+  "title": "Längenkontraktion (Einblick)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Länge"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb6-c",
+  "title": "c als Grenzgeschwindigkeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "c"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb7-ladung",
+  "title": "Ladung und Feld",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Ladung"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb7-efeld",
+  "title": "Elektrisches Feld",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Elektrisches Feld"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb7-feldstaerke",
+  "title": "Feldstärke E = F/q",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "E"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb7-linien",
+  "title": "Feldlinien",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Feldlinien"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb7-potential",
+  "title": "Potential und Spannung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Potential"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb7-platten",
+  "title": "Homogenes Feld am Plattenkondensator",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kondensator",
+   "E-Feld"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb8-magnet",
+  "title": "Magnetfeldquellen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Magnet"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb8-mfeld",
+  "title": "Magnetisches Feld",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Magnetisches Feld"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb8-linien",
+  "title": "Feldlinien Magnet",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Feldlinien"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb8-strom",
+  "title": "Magnetfeld um Leiter",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Strom"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb8-spule",
+  "title": "Spulenfeld",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Spule"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb9-efeld",
+  "title": "Teilchen im E-Feld",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "E-Feld"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb9-teilchen",
+  "title": "Geladene Teilchen in Feldern",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Lorentzkraft"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb9-lorentz",
+  "title": "Lorentzkraft",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Lorentz"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb9-bahn",
+  "title": "Kreisbahn im B-Feld",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bahn"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb9-anwendung",
+  "title": "Massenspektrometer (Einblick)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Anwendung"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb10-fluss",
+  "title": "Magnetischer Fluss",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fluss"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb10-induktion",
+  "title": "Elektromagnetische Induktion",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Induktion",
+   "Elektromagnetische Felder"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb10-lenz",
+  "title": "Lenzsche Regel",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Lenz"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb10-generator",
+  "title": "Generator",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Generator"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb10-transformator",
+  "title": "Transformator (Einblick)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Transformator"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb10-em-feld",
+  "title": "Zeitlich veränderliche EM-Felder",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Elektromagnetisches Feld",
+   "Induktion"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb10-induktionsspannung",
+  "title": "Induktionsspannung berechnen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Induktion",
+   "Faraday"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb10-wirbelstrom",
+  "title": "Wirbelströme und Anwendungen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wirbelstrom",
+   "Lenz"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb11-planung",
+  "title": "Versuch planen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Versuch"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb11-praktikum",
+  "title": "Physikalisches Praktikum",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Praktikum"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb11-messung",
+  "title": "Messen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Messung"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb11-auswertung",
+  "title": "Auswertung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Auswertung"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb11-unsicherheit",
+  "title": "Messunsicherheit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Unsicherheit"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lb11-bericht",
+  "title": "Praktikumsbericht und Fehlerdiskussion",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Protokoll",
+   "Fehler"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lbw-fahren",
+  "title": "Physik des Fahrens",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fahren"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lbw-bremsen",
+  "title": "Bremsweg",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bremsweg"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lbw-halbleiter",
+  "title": "Leitungsvorgänge in Halbleitern",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Halbleiter"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lbw-diode",
+  "title": "pn-Übergang",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Diode"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lbw-messen",
+  "title": "Messen und Modellieren",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Messen"
+  ]
+ },
+ {
+  "id": "ph-j11lk-lbw-kalibrierung",
+  "title": "Kalibrierung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kalibrierung"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb1-harmonisch",
+  "title": "Harmonische Schwingung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Schwingung"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb1-schwingung",
+  "title": "Mechanische und elektromagnetische Schwingungen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Schwingung"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb1-pendel",
+  "title": "Pendel und Feder",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Pendel"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb1-lc",
+  "title": "LC-Schwingkreis",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "LC"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb1-energie",
+  "title": "Energie in Schwingungen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Energie"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb1-resonanz",
+  "title": "Resonanz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Resonanz"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb1-daempfung",
+  "title": "Gedämpfte Schwingung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Dämpfung",
+   "Schwingung"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb1-erzwungene",
+  "title": "Erzwungene Schwingung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Erzwungen",
+   "Resonanz"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb1-energieumsatz",
+  "title": "Energieumsatz in Schwingkreisen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "LC",
+   "Energie"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb2-typen",
+  "title": "Longitudinal und transversal",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Welle"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb2-wellen",
+  "title": "Wellen als vielschichtige Naturerscheinung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Welle"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb2-cf",
+  "title": "c = λ·f",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wellenlänge"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb2-interferenz",
+  "title": "Interferenz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Interferenz"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb2-beugung",
+  "title": "Beugung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Beugung"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb2-stehend",
+  "title": "Stehende Wellen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Stehende Welle"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb4-photo",
+  "title": "Photoeffekt",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Photoeffekt"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb4-quanten",
+  "title": "Quantenobjekte – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Quantenobjekt",
+   "Quantenphysik"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb4-photon",
+  "title": "Photonen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Photon"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb4-unschaerfe",
+  "title": "Unschärferelation (Einblick)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Unschärfe"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb4-dualismus",
+  "title": "Dualismus",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Dualismus"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb4-debroglie",
+  "title": "Materiewellen und Doppelspalt",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "de Broglie",
+   "Interferenz"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb4-heisenberg",
+  "title": "Heisenbergsche Unschärferelation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Unschärfe",
+   "Heisenberg"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb4-photonengas",
+  "title": "Photonenenergie und Spektrum",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Photon",
+   "Spektrum"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb5-bohr",
+  "title": "Bohrsches Atommodell",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bohr",
+   "Atomvorstellung"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb5-atom",
+  "title": "Atomvorstellungen – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Atomphysik",
+   "Atommodell"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb5-spektrum",
+  "title": "Spektrallinien",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Spektrum"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb5-niveaus",
+  "title": "Energieniveaus",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Niveau"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb5-anregung",
+  "title": "Anregung und Emission",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Emission"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb5-rutherford",
+  "title": "Rutherford-Streuung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Rutherford",
+   "Atommodell"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb5-franck-hertz",
+  "title": "Franck-Hertz-Versuch",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Franck-Hertz",
+   "Niveau"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb5-linienspektrum",
+  "title": "Linienspektren und Termschema",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Spektrum",
+   "Termschema"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb6-aufbau",
+  "title": "Aufbau der Kerne",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kern"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb6-kerne",
+  "title": "Eigenschaften der Atomkerne",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kernphysik"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb6-zerfall",
+  "title": "Zerfallsarten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zerfall"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb6-halbwert",
+  "title": "Halbwertszeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Halbwertszeit"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb6-bindung",
+  "title": "Bindungsenergie (Einblick)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bindung"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb6-spaltung",
+  "title": "Spaltung und Fusion",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Spaltung"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb6-aktivitaet",
+  "title": "Aktivität und Zerfallsgesetz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Aktivität",
+   "Zerfall"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb7-gas",
+  "title": "Ideales Gas",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gas"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb7-thermo",
+  "title": "Thermodynamik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Thermodynamik"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb7-hs1",
+  "title": "1. Hauptsatz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Hauptsatz"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb7-hs2",
+  "title": "2. Hauptsatz (Einblick)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Entropie"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb7-prozess",
+  "title": "Zustandsänderungen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Prozess"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lb7-wirkungsgrad",
+  "title": "Wirkungsgrad thermischer Maschinen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wirkungsgrad",
+   "Carnot"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lbw-chaos",
+  "title": "Deterministisches Chaos",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Chaos"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lbw-anfang",
+  "title": "Anfangsbedingungen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Chaos"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lbw-gas",
+  "title": "Kinetische Gastheorie",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gastheorie"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lbw-druck",
+  "title": "Druck aus Teilchenmodell",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Druck"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lbw-anwendungen",
+  "title": "Anwendungen der Physik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Anwendung"
+  ]
+ },
+ {
+  "id": "ph-j12lk-lbw-technik",
+  "title": "Technische Beispiele",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Technik"
   ]
  }
 ]

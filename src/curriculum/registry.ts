@@ -18,6 +18,11 @@ import {
   SKS_SACHSEN_ANHALT_RS_PACK_ID,
   OS_HS_PACK_ID,
   OS_RS_PACK_ID,
+  OS_HS_PHYSIK_PACK_ID,
+  OS_RS_PHYSIK_PACK_ID,
+  GYM_SACHSEN_ANHALT_PHYSIK_PACK_ID,
+  SKS_SACHSEN_ANHALT_HS_PHYSIK_PACK_ID,
+  SKS_SACHSEN_ANHALT_RS_PHYSIK_PACK_ID,
 } from './pack'
 
 /** 2: Mathe-`__neu`-Themen in ihre Haupt-Themen gemergt (Seeds alter Codes können abweichen). */
@@ -34,6 +39,11 @@ export {
   SKS_SACHSEN_ANHALT_RS_PACK_ID,
   OS_HS_PACK_ID,
   OS_RS_PACK_ID,
+  OS_HS_PHYSIK_PACK_ID,
+  OS_RS_PHYSIK_PACK_ID,
+  GYM_SACHSEN_ANHALT_PHYSIK_PACK_ID,
+  SKS_SACHSEN_ANHALT_HS_PHYSIK_PACK_ID,
+  SKS_SACHSEN_ANHALT_RS_PHYSIK_PACK_ID,
 }
 
 export const availableCurricula: CurriculumModule[] = bundledCurricula
@@ -146,7 +156,12 @@ export function hasAnyInstalledPack(kv: CurriculumKv = defaultCurriculumKv()): b
     isPackInstalled(SKS_SACHSEN_ANHALT_HS_PACK_ID, kv) ||
     isPackInstalled(SKS_SACHSEN_ANHALT_RS_PACK_ID, kv) ||
     isPackInstalled(OS_HS_PACK_ID, kv) ||
-    isPackInstalled(OS_RS_PACK_ID, kv)
+    isPackInstalled(OS_RS_PACK_ID, kv) ||
+    isPackInstalled(OS_HS_PHYSIK_PACK_ID, kv) ||
+    isPackInstalled(OS_RS_PHYSIK_PACK_ID, kv) ||
+    isPackInstalled(GYM_SACHSEN_ANHALT_PHYSIK_PACK_ID, kv) ||
+    isPackInstalled(SKS_SACHSEN_ANHALT_HS_PHYSIK_PACK_ID, kv) ||
+    isPackInstalled(SKS_SACHSEN_ANHALT_RS_PHYSIK_PACK_ID, kv)
   )
 }
 

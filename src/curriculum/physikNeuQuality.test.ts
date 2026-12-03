@@ -1,5 +1,6 @@
 /**
- * Qualitätstest der Physik-Neu-Banken (K6/K7 mit __neu, K8–K10 und JGS 11/12 GK/LK für leere Themen), je Neu-Datei einzeln prüfbar:
+ * Qualitätstest der Physik-Neu-Banken (K6/K7 mit `X__neu`-Banken, die seit dem Merge im Parent X stecken; K8–K10 und JGS 11/12 GK/LK
+ * für ehemals leere Themen), je Neu-Datei einzeln prüfbar. Alle Themen sind seit 03.12.2026 freigegeben (Nutzer-Freigabe):
  *   npx vitest run physikNeuQuality -t "K6 LB1"   (Labels: K6/K7 LB1..LB4, LBW; K8/K9 LB1..LB4, LBW; K10 LB1N, LB1..LB5, LBW; J11GK LB1..LB5, LBW; J12GK LB1..LB4, LBW)
  *
  * Leistungskurs: Labels J11LK LB1..LB11, LBW und J12LK LB1, LB2, LB4..LB7, LBW. -t ist ein Teilstring-Filter;
@@ -17,6 +18,7 @@ import {
   PHYSIK_NEU_GENERATORS,
   PHYSIK_NEU_MANAGED_IDS,
   isPhysikNeuFilled,
+  physikBlendSourcesOf,
   resolvePhysikGenerate,
 } from './physikGenerators'
 import { PHYSIK_K6_LB1_NEU_GENERATORS, PHYSIK_K6_LB1_NEU_TOPIC_IDS } from './physikK6Lb1NeuTopics'
@@ -351,36 +353,32 @@ describe('Physik Neu-Gerüst (global)', () => {
     expect([...seen].sort()).toEqual([...PHYSIK_NEU_MANAGED_IDS].sort())
   })
 
-  it('verwaltet alle 63 freigegebenen Themen als __neu und alle leeren K6/K7-Themen', () => {
+  it('K6/K7: 63 Parents mit __neu-Bank, kein __neu-Thema mehr in der Gliederung, alle Themen freigegeben', () => {
     const pack = buildGymSachsenPhysikPack()
     const topics = pack.official
       .filter((g) => g.id === 'physik-klasse-6' || g.id === 'physik-klasse-7')
       .flatMap((g) => g.areas.flatMap((a) => a.topics))
-    const released = topics.filter((t) => t.released === true)
-    expect(released).toHaveLength(63)
+    expect(topics.filter((t) => t.id.includes('__neu'))).toEqual([])
+    expect(topics.every((t) => t.released === true && !t.neu)).toBe(true)
     const managed = new Set(PHYSIK_NEU_MANAGED_IDS)
-    for (const t of released) {
-      expect(managed.has(`${t.id}__neu`), `${t.id}__neu fehlt`).toBe(true)
+    const parents = PHYSIK_NEU_MANAGED_IDS.filter((id) => id.endsWith('__neu')).map((id) => id.replace(/__neu$/, ''))
+    expect(parents).toHaveLength(63)
+    const packIds = new Set(topics.map((t) => t.id))
+    for (const id of parents) {
+      expect(packIds.has(id), `Parent ${id} fehlt`).toBe(true)
+      expect(managed.has(`${id}__neu`)).toBe(true)
+      expect(physikBlendSourcesOf(id), `${id}: kein Mix aus Parent und __neu-Bank`).toBeTruthy()
     }
-    const neuTopics = topics.filter((t) => t.id.endsWith('__neu'))
-    expect(neuTopics).toHaveLength(63)
-    for (const t of neuTopics) {
-      expect(t.neu).toBe(true)
-      expect(t.released).toBe(false)
-      expect(t.reviewOf).toBe(t.id.replace(/__neu$/, ''))
-      expect(t.title).toMatch(/ · Neu \(Prüfung\)$/)
-    }
-    // Rest der verwalteten IDs = leere, nicht freigegebene Themen (existierende IDs).
-    const emptyIds = PHYSIK_NEU_MANAGED_IDS.filter((id) => !id.endsWith('__neu'))
-    const allTopics = pack.official.flatMap((g) => g.areas.flatMap((a) => a.topics))
-    const packIds = new Set(allTopics.map((t) => t.id))
-    for (const id of emptyIds) {
-      expect(packIds.has(id), id).toBe(true)
-      expect(allTopics.find((t) => t.id === id)?.released, id).not.toBe(true)
+    // Übrige verwaltete IDs (ehemals leere K6/K7-Themen) sind existierende, freigegebene Themen.
+    const allPackIds = new Set(
+      pack.official.flatMap((g) => g.areas.flatMap((ar) => ar.topics.map((t) => t.id))),
+    )
+    for (const id of PHYSIK_NEU_MANAGED_IDS.filter((x) => !x.endsWith('__neu'))) {
+      expect(allPackIds.has(id), id).toBe(true)
     }
   })
 
-  it('K8/K9/K10: 28 + 23 + 39 leere Themen, genau die Themen ohne handgeschriebenen Generator, alle gesperrt', () => {
+  it('K8/K9/K10: 28 + 23 + 39 leere Themen, genau die Themen ohne handgeschriebenen Generator, alle freigegeben', () => {
     const pack = buildGymSachsenPhysikPack()
     for (const [gradeId, expected, files] of [
       ['physik-klasse-8', 28, FILES.filter((f) => f.label.startsWith('K8'))],
@@ -395,14 +393,14 @@ describe('Physik Neu-Gerüst (global)', () => {
       expect(empty, gradeId).toHaveLength(expected)
       expect([...managed].sort(), gradeId).toEqual([...empty].sort())
       for (const t of topics) {
-        // Kein K8–K10-Thema ist freigegeben; verwaltete (leere) Themen tragen das Neu-Badge.
-        expect(t.released, t.id).not.toBe(true)
-        if (managed.includes(t.id)) expect(t.neu, t.id).toBe(true)
+        // Freigabe 03.12.2026: alle Themen freigegeben, kein Neu-Badge.
+        expect(t.released, t.id).toBe(true)
+        expect(t.neu, t.id).toBeFalsy()
       }
     }
   })
 
-  it('Oberstufe Grundkurs (11 GK / 12 GK): 32 + 28 leere Themen, genau die Themen ohne handgeschriebenen Generator, alle gesperrt', () => {
+  it('Oberstufe Grundkurs (11 GK / 12 GK): 32 + 28 leere Themen, genau die Themen ohne handgeschriebenen Generator, alle freigegeben', () => {
     const pack = buildGymSachsenPhysikPack()
     for (const [gradeId, expected, files] of [
       ['physik-jgs-11-gk', 32, FILES.filter((f) => f.label.startsWith('J11GK'))],
@@ -416,14 +414,14 @@ describe('Physik Neu-Gerüst (global)', () => {
       expect(empty, gradeId).toHaveLength(expected)
       expect([...managed].sort(), gradeId).toEqual([...empty].sort())
       for (const t of topics) {
-        // Kein Oberstufen-Thema ist freigegeben; verwaltete (leere) Themen tragen das Neu-Badge.
-        expect(t.released, t.id).not.toBe(true)
-        if (managed.includes(t.id)) expect(t.neu, t.id).toBe(true)
+        // Freigabe 03.12.2026: alle Themen freigegeben, kein Neu-Badge.
+        expect(t.released, t.id).toBe(true)
+        expect(t.neu, t.id).toBeFalsy()
       }
     }
   })
 
-  it('Oberstufe Leistungskurs (11 LK / 12 LK): 61 + 40 leere Themen, genau die Themen ohne handgeschriebenen Generator, alle gesperrt', () => {
+  it('Oberstufe Leistungskurs (11 LK / 12 LK): 61 + 40 leere Themen, genau die Themen ohne handgeschriebenen Generator, alle freigegeben', () => {
     const pack = buildGymSachsenPhysikPack()
     let total = 0
     for (const [gradeId, expected, files] of [
@@ -439,9 +437,9 @@ describe('Physik Neu-Gerüst (global)', () => {
       expect([...managed].sort(), gradeId).toEqual([...empty].sort())
       total += managed.length
       for (const t of topics) {
-        // Kein Oberstufen-Thema ist freigegeben; verwaltete (leere) Themen tragen das Neu-Badge.
-        expect(t.released, t.id).not.toBe(true)
-        if (managed.includes(t.id)) expect(t.neu, t.id).toBe(true)
+        // Freigabe 03.12.2026: alle Themen freigegeben, kein Neu-Badge.
+        expect(t.released, t.id).toBe(true)
+        expect(t.neu, t.id).toBeFalsy()
       }
     }
     expect(total).toBe(101)
@@ -483,16 +481,18 @@ describe('Physik Neu-Gerüst (global)', () => {
     }
   })
 
-  it('kein Thema einer Neu-Datei ist freigegeben', () => {
+  it('jedes Thema einer Neu-Datei ist freigegeben (Freigabe 03.12.2026); `__neu`-Banken stecken im Parent', () => {
     const pack = buildGymSachsenPhysikPack()
     const byId = new Map(
       pack.official.flatMap((g) => g.areas.flatMap((a) => a.topics.map((t) => [t.id, t] as const))),
     )
     for (const f of FILES) {
       for (const id of f.ids) {
-        const t = byId.get(id)
-        expect(t, `${id} fehlt im Pack`).toBeTruthy()
-        expect(t!.released, id).toBe(false)
+        const t = byId.get(id.replace(/__neu$/, ''))
+        expect(t, `${id}: Thema bzw. Parent fehlt im Pack`).toBeTruthy()
+        expect(t!.released, id).toBe(true)
+        expect(t!.neu, id).toBeFalsy()
+        if (id.endsWith('__neu')) expect(byId.has(id), `${id} darf kein Thema mehr sein`).toBe(false)
       }
     }
   })
@@ -513,7 +513,16 @@ describe.each(FILES)('Physik Neu-Qualität $label', ({ label, ids, generators })
     for (const id of ids) {
       expect(typeof generators[id], `${id}: Generator fehlt`).toBe('function')
       expect(isPhysikNeuFilled(id), id).toBe(true)
-      expect(resolvePhysikGenerate(id), id).toBe(generators[id])
+      if (id.endsWith('__neu')) {
+        // Merge: die Bank steckt im Parent-Generator (Mix); der rohe Generator bleibt als Quelle.
+        const parentId = id.replace(/__neu$/, '')
+        expect(physikBlendSourcesOf(parentId)?.neu, parentId).toBe(generators[id])
+        expect(resolvePhysikGenerate(parentId), parentId).toBeTypeOf('function')
+        // Alte __neu-ID löst auf den Parent auf.
+        expect(resolvePhysikGenerate(id), id).toBe(resolvePhysikGenerate(parentId))
+      } else {
+        expect(resolvePhysikGenerate(id), id).toBe(generators[id])
+      }
     }
   })
 
@@ -561,7 +570,8 @@ describe.each(FILES)('Physik Neu-Qualität $label', ({ label, ids, generators })
       const gen = generators[id]
       expect(gen, id).toBeTypeOf('function')
       const parentId = id.replace(/__neu$/, '')
-      const parentGen = resolvePhysikGenerate(parentId)
+      // Quelle „alt“ des Mixes (der Parent-Generator selbst ist jetzt Mix aus alt und neu).
+      const parentGen = physikBlendSourcesOf(parentId)?.old
       expect(parentGen, parentId).toBeTypeOf('function')
       const mine = identitySet(sample(id, gen!, DISJOINT_SEEDS))
       const theirs = identitySet(sample(parentId, parentGen!, DISJOINT_SEEDS))
@@ -680,14 +690,18 @@ describe.each(FILES)('Physik Neu-Qualität $label', ({ label, ids, generators })
     }
   })
 
-  it(`${label}: nach Hydration gesperrt (neu, released false), gefüllt = spielbar, leer = outlineOnly`, () => {
+  it(`${label}: nach Hydration freigegeben (released, kein Neu-Badge), gefüllt = spielbar, leer = outlineOnly`, () => {
     for (const id of ids) {
-      const t = hydrated.get(id)
-      expect(t, `${id} fehlt in der Hydration`).toBeTruthy()
-      expect(t!.released, id).toBe(false)
-      expect(t!.neu, id).toBe(true)
-      if (isPhysikNeuFilled(id)) expect(t!.outlineOnly, id).toBeFalsy()
-      else expect(t!.outlineOnly, `${id}: ungefüllt muss outlineOnly sein`).toBe(true)
+      if (id.endsWith('__neu')) {
+        expect(hydrated.has(id), `${id} darf nach dem Merge kein Thema mehr sein`).toBe(false)
+      }
+      const topicId = id.replace(/__neu$/, '')
+      const t = hydrated.get(topicId)
+      expect(t, `${topicId} fehlt in der Hydration`).toBeTruthy()
+      expect(t!.released, topicId).toBe(true)
+      expect(t!.neu, topicId).toBeFalsy()
+      if (isPhysikNeuFilled(id)) expect(t!.outlineOnly, topicId).toBeFalsy()
+      else expect(t!.outlineOnly, `${topicId}: ungefüllt muss outlineOnly sein`).toBe(true)
     }
   })
 })

@@ -12,6 +12,7 @@ import { resolveBiologieGenerate } from './biologieGenerators'
 import { resolveGeschichteGenerate } from './geschichteGenerators'
 import { isPhysikNeuFilled, isPhysikNeuManaged, resolvePhysikGenerate } from './physikGenerators'
 import type { CurriculumPack, PackExtra, PackGrade, PackTask, PackTopic } from './pack'
+import { isPhysikPackTopic, resolvePhysikPackGenerate } from './physikLehrplanPacks'
 import { isNeuTopic, isPlaceholderNeuTopic } from './placeholderNeuIds'
 import { fractionTask, textTask, valueTask } from './taskHelpers'
 import type { Grade, Task, Topic, TopicArea } from './types'
@@ -175,6 +176,10 @@ export async function hydratePackGrades(pack: CurriculumPack): Promise<Grade[]> 
           title: area.title,
           ustd: area.ustd,
           topics: area.topics.map((topic) => {
+            // Physik-Lehrplan-Packs: nur Zuordnung auf den Master; ohne Quelle Platzhalter (Outline).
+            if (isPhysikPackTopic(topic.id)) {
+              return topicFromPack(topic, resolvePhysikPackGenerate(topic.id), { subject })
+            }
             const generate =
               resolvePhysikGenerate(topic.id) ??
               resolveGeschichteGenerate(topic.id, topic.title) ??

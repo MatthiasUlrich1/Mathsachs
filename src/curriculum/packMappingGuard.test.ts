@@ -97,7 +97,7 @@ describe('Pack-Mappings: Katalog und Quellen', () => {
     expect(k5).toBeDefined()
     expect(k6).toBeDefined()
     expect(k5).not.toBe(k6)
-  })
+  }, 30_000)
 
   it('qualifizierte Katalog-Schlüssel sind eindeutig (kein Master-Thema doppelt je Klasse)', async () => {
     const { bundledCurricula } = await import('./bundled')

@@ -1,0 +1,1617 @@
+{
+  "id": "oberschule-sachsen-hs-physik",
+  "title": "Oberschule Sachsen · Physik · Hauptschulbildungsgang",
+  "region": "Sachsen",
+  "school": "Oberschule",
+  "subject": "Physik",
+  "version": "1.0.0",
+  "changelog": "Klassen 6–9 (Hauptschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Physik; Themen ohne passende Aufgaben bleiben leer.",
+  "contentHash": "becc97a0",
+  "official": [
+    {
+      "id": "os-hs-physik-klasse-6",
+      "title": "Klasse 6 · Hauptschulbildungsgang",
+      "subjectTitle": "Physik",
+      "gradeTitle": "Klasse 6",
+      "description": "Physik Hauptschulbildungsgang (Lehrplan Oberschule Physik): Licht und seine Eigenschaften; Bewegungen von Körpern, Dichte von Stoffen; Temperatur und der Zustand von Körpern; Elektrische Stromkreise; Wahlbereich 1: Märchenhafte Physik; Wahlbereich 2: Orientierung bei Tag und Nacht; Wahlbereich 3: Die Geschichte der Zeitmessung.",
+      "searchHints": [
+        "Physik",
+        "Klasse 6",
+        "Licht und seine Eigenschaften",
+        "Bewegungen von Körpern, Dichte von Stoffen",
+        "Temperatur und der Zustand von Körpern",
+        "Elektrische Stromkreise",
+        "Wahlbereich 1: Märchenhafte Physik",
+        "Wahlbereich 2: Orientierung bei Tag und Nacht",
+        "Wahlbereich 3: Die Geschichte der Zeitmessung"
+      ],
+      "areas": [
+        {
+          "id": "lb1",
+          "title": "Licht und seine Eigenschaften",
+          "ustd": 18,
+          "topics": [
+            {
+              "id": "os-ph-hs-k6-lb1-einblick-physik",
+              "title": "Einblick in Physik und Astronomie (Naturgesetze, Teilgebiete)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Physik",
+                "Astronomie",
+                "Teilgebiete"
+              ]
+            },
+            {
+              "id": "os-ph-hs-k6-lb1-lichtquellen",
+              "title": "Lichtquellen, beleuchtete Körper, Lichtverschmutzung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lichtquelle",
+                "Lichtverschmutzung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb1-ausbreitung",
+              "title": "Allseitigkeit, Geradlinigkeit und Lichtdurchlässigkeit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ausbreitung",
+                "Strahl",
+                "lichtdurchlässig"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb1-lichtgeschwindigkeit",
+              "title": "Lichtgeschwindigkeit (Zeit Sonne - Erde)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lichtgeschwindigkeit",
+                "Lichtjahr"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb1-schatten",
+              "title": "Schatten, Kern- und Halbschatten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schatten",
+                "Kernschatten",
+                "Halbschatten"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb1-reflexion",
+              "title": "Reflexionsgesetz am ebenen Spiegel",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reflexion",
+                "Spiegel"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb1-strahlenverlauf",
+              "title": "Zeichnen von Strahlenverläufen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Strahl",
+                "Zeichnen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb1-hohlspiegel",
+              "title": "Hohlspiegel und Reflektoren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hohlspiegel",
+                "Reflektor"
+              ]
+            },
+            {
+              "id": "os-ph-hs-k6-lb1-brechung",
+              "title": "Brechungsgesetz: Luft - Glas - Wasser",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Brechung",
+                "Prisma"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb1-sammellinsen",
+              "title": "Sammellinsen: Brennpunkt, Brennweite, Hauptstrahlen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sammellinse",
+                "Brennweite"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb1-optische-geraete",
+              "title": "Auge, Lupe und Brille",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Auge",
+                "Lupe",
+                "Brille"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb1-fotoapparat",
+              "title": "Fotoapparat und Projektoren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fotoapparat",
+                "Projektor"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb1-sonnensystem",
+              "title": "Aufbau des Sonnensystems: Sonne, Erde, Mond, Anordnung der Planeten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sonnensystem",
+                "Planeten"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb1-mondphasen",
+              "title": "Mondphasen und Finsternisse",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mond",
+                "Finsternis"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb1-projekt",
+              "title": "Projekt: Periskop, Kaleidoskop, Lochkamera",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Periskop",
+                "Kaleidoskop",
+                "Lochkamera"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb2",
+          "title": "Bewegungen von Körpern, Dichte von Stoffen",
+          "ustd": 14,
+          "topics": [
+            {
+              "id": "os-ph-hs-k6-lb2-bewegungsarten",
+              "title": "Bewegungen beurteilen: geradlinig, Kreis, Schwingung; gleichförmig/ungleichförmig",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bewegungsart",
+                "gleichförmig"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb2-geschwindigkeit",
+              "title": "Geschwindigkeit v = s/t und Einheiten (m/s, km/h)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Geschwindigkeit",
+                "Einheit"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb2-weg-zeit-diagramm",
+              "title": "Gleichförmige Bewegung: s(t)-Diagramm",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Weg-Zeit-Diagramm"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb2-durchschnittsgeschwindigkeit",
+              "title": "Durchschnittsgeschwindigkeit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Durchschnitt",
+                "Geschwindigkeit"
+              ]
+            },
+            {
+              "id": "os-ph-hs-k6-lb2-volumen",
+              "title": "Körper und Stoff, Volumenbestimmung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Volumen",
+                "Überlaufverfahren"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb2-masse",
+              "title": "Masse und Massebestimmung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Masse",
+                "Waage"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb2-dichte",
+              "title": "Dichte ρ = m/V berechnen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Dichte",
+                "Masse",
+                "Volumen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb2-dichte-stoffe",
+              "title": "Dichte von Stoffen vergleichen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Dichte",
+                "Stoff"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb3",
+          "title": "Temperatur und der Zustand von Körpern",
+          "ustd": 13,
+          "topics": [
+            {
+              "id": "os-ph-hs-k6-lb3-temperaturmessung",
+              "title": "Temperaturmessung, Celsiusskala, t(ϑ)-Diagramm",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Temperatur",
+                "Thermometer"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb3-aggregatzustaende",
+              "title": "Aggregatzustände und Teilchenvorstellung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Aggregatzustand",
+                "Teilchenmodell"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb3-zustandsaenderungen",
+              "title": "Schmelzen, Erstarren, Verdampfen, Kondensieren, Sieden",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schmelzen",
+                "Sieden"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb3-verdunsten",
+              "title": "Verdunsten (Parfüm, Abhängigkeiten)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verdunsten",
+                "Diffusion"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb3-waermeausdehnung",
+              "title": "Volumenänderung bei Temperaturänderung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ausdehnung",
+                "Dehnungsfuge"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb3-anomalie",
+              "title": "Anomalie des Wassers",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Anomalie",
+                "4 °C"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb4",
+          "title": "Elektrische Stromkreise",
+          "ustd": 5,
+          "topics": [
+            {
+              "id": "os-ph-hs-k6-lb4-bedeutung-gefahren",
+              "title": "Wirkungen, Gefahren und Regeln beim Umgang mit Strom",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gefahren",
+                "Sicherheit"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb4-leiter-isolatoren",
+              "title": "Leiter und Isolatoren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Leiter",
+                "Isolator"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb4-schaltplaene",
+              "title": "Bestandteile von Stromkreisen und Schaltpläne",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schaltplan",
+                "Schaltzeichen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb4-stromkreisarten",
+              "title": "Einfacher, unverzweigter und verzweigter Stromkreis",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reihe",
+                "Parallel"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k6-lb4-und-oder",
+              "title": "UND- und ODER-Schaltung (Differenzierung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "UND",
+                "ODER"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw1",
+          "title": "Wahlbereich 1: Märchenhafte Physik",
+          "topics": [
+            {
+              "id": "os-ph-hs-k6-lbw1-sachverhalte",
+              "title": "Physikalische Sachverhalte in Märchen und Geschichten finden und bewerten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Märchen",
+                "Realitätsbezug"
+              ]
+            },
+            {
+              "id": "os-ph-hs-k6-lbw1-groessen",
+              "title": "Größen (Weg, Zeit, Geschwindigkeit, Masse, Volumen, Dichte) in Geschichten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Größen",
+                "Märchen"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lbw2",
+          "title": "Wahlbereich 2: Orientierung bei Tag und Nacht",
+          "topics": [
+            {
+              "id": "os-ph-hs-k6-lbw2-grundlagen",
+              "title": "Physikalische und astronomische Grundlagen der Orientierung (Erde, Sonne, Sterne, Satelliten)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Orientierung",
+                "Sterne"
+              ]
+            },
+            {
+              "id": "os-ph-hs-k6-lbw2-nutzen",
+              "title": "Orientierungshilfen nutzen: Kompass, Schattenstab, Navigation",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kompass",
+                "Navigation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lbw3",
+          "title": "Wahlbereich 3: Die Geschichte der Zeitmessung",
+          "topics": [
+            {
+              "id": "os-ph-hs-k6-lbw3-verfahren",
+              "title": "Zeitmessverfahren und Prinzip der Zeitmessung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zeitmessung",
+                "Uhr"
+              ]
+            },
+            {
+              "id": "os-ph-hs-k6-lbw3-fehler-historie",
+              "title": "Fehlerbetrachtung und historische Einordnung der Zeitmessung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Messfehler",
+                "Geschichte"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "os-hs-physik-klasse-7",
+      "title": "Klasse 7 · Hauptschulbildungsgang",
+      "subjectTitle": "Physik",
+      "gradeTitle": "Klasse 7",
+      "description": "Physik Hauptschulbildungsgang (Lehrplan Oberschule Physik): Kraft und ihre Wirkungen; Energie, Umwelt, Mensch; Elektrische Leitungsvorgänge; Wahlbereich 1: Kraftübertragung am Fahrrad; Wahlbereich 2: Wasserräder und Windräder gestern und heute; Wahlbereich 3: Naturgewalten Blitz und Donner.",
+      "searchHints": [
+        "Physik",
+        "Klasse 7",
+        "Kraft und ihre Wirkungen",
+        "Energie, Umwelt, Mensch",
+        "Elektrische Leitungsvorgänge",
+        "Wahlbereich 1: Kraftübertragung am Fahrrad",
+        "Wahlbereich 2: Wasserräder und Windräder gestern und heute",
+        "Wahlbereich 3: Naturgewalten Blitz und Donner"
+      ],
+      "areas": [
+        {
+          "id": "lb1",
+          "title": "Kraft und ihre Wirkungen",
+          "ustd": 20,
+          "topics": [
+            {
+              "id": "os-ph-hs-k7-lb1-kraft",
+              "title": "Kraft: Form-/Bewegungsänderung, Größenvorstellung, Darstellung durch Pfeile",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kraft",
+                "Newton"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k7-lb1-gewichtskraft-feder",
+              "title": "Gewichtskraft und Federkraft, Kraftmessung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gewichtskraft",
+                "Feder"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k7-lb1-reibung",
+              "title": "Reibung: erwünscht, unerwünscht, vergrößern/verkleinern",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reibung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k7-lb1-arbeit",
+              "title": "Mechanische Arbeit (Hub-, Verformungsarbeit; Je-desto-Aussagen)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Arbeit",
+                "Kraft",
+                "Weg"
+              ]
+            },
+            {
+              "id": "os-ph-hs-k7-lb1-leistung",
+              "title": "Mechanische Leistung (Zusammenhang Leistung, Arbeit, Zeit)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Leistung",
+                "Arbeit",
+                "Zeit"
+              ]
+            },
+            {
+              "id": "os-ph-hs-k7-lb1-kraftumformende-einrichtungen",
+              "title": "Kraftumformende Einrichtungen: Hebel, Rollen, geneigte Ebene, Goldene Regel",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hebel",
+                "Rolle",
+                "Goldene Regel"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb2",
+          "title": "Energie, Umwelt, Mensch",
+          "ustd": 8,
+          "topics": [
+            {
+              "id": "os-ph-hs-k7-lb2-energieformen",
+              "title": "Energie als Eigenschaft von Körpern, Energieformen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Energie",
+                "Energieform"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k7-lb2-energietraeger",
+              "title": "Fossile und regenerative Energieträger",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "fossil",
+                "regenerativ"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k7-lb2-energieumwandlung",
+              "title": "Übertragung und Umwandlung von Energie, einfache Beispiele",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Energiewandler",
+                "Umwandlung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k7-lb2-energieerhaltung",
+              "title": "Prinzip der Erhaltung der Energie",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Energieerhaltung"
+              ]
+            },
+            {
+              "id": "os-ph-hs-k7-lb2-kraftwerke",
+              "title": "Arten und Prinzip von Kraftwerken",
+              "pointsPerTask": 10,
+              "tasksPerRound": 9,
+              "keywords": [
+                "Kraftwerk"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k7-lb2-rationeller-umgang",
+              "title": "Bewusster und rationeller Umgang mit Energie",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Energie sparen"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb3",
+          "title": "Elektrische Leitungsvorgänge",
+          "ustd": 22,
+          "topics": [
+            {
+              "id": "os-ph-hs-k7-lb3-ladungstrennung",
+              "title": "Ladungstrennung durch Reibung, Kraftwirkungen, Ladungsausgleich",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ladung",
+                "Elektrostatik"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k7-lb3-stromstaerke",
+              "title": "Elektrische Stromstärke (gerichtete Bewegung von Ladungsträgern)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stromstärke",
+                "Ampere"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k7-lb3-spannung",
+              "title": "Elektrische Spannung, Gleich- und Wechselspannung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Spannung",
+                "Volt"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k7-lb3-messen",
+              "title": "Stromstärke- und Spannungsmessung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Amperemeter",
+                "Voltmeter"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k7-lb3-unverzweigter-stromkreis",
+              "title": "Unverzweigter Stromkreis: I = I1 = I2, U = U1 + U2",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reihe"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k7-lb3-verzweigter-stromkreis",
+              "title": "Verzweigter Stromkreis: I = I1 + I2, U = U1 = U2",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Parallel"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k7-lb3-elektrische-leistung",
+              "title": "Elektrische Leistung P = U·I",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Leistung",
+                "Spannung",
+                "Stromstärke"
+              ]
+            },
+            {
+              "id": "os-ph-hs-k7-lb3-elektrische-energie",
+              "title": "Elektrische Energie E = P·t und Energiekosten (kWh)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Energie",
+                "Leistung",
+                "kWh"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw1",
+          "title": "Wahlbereich 1: Kraftübertragung am Fahrrad",
+          "topics": [
+            {
+              "id": "os-ph-hs-k7-lbw1-kraftuebertragung",
+              "title": "Kraftübertragung am Fahrrad: Tretkurbel, Zahnräder, Bremshebel",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fahrrad",
+                "Hebel",
+                "Zahnrad"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw2",
+          "title": "Wahlbereich 2: Wasserräder und Windräder gestern und heute",
+          "topics": [
+            {
+              "id": "os-ph-hs-k7-lbw2-wind-nutzung",
+              "title": "Nutzung der Windenergie: Windmühlen, Windkraftanlagen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 5,
+              "keywords": [
+                "Wind",
+                "Windrad"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k7-lbw2-wasser-nutzung",
+              "title": "Nutzung der Wasserenergie: Wasserräder, Wasserturbinen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wasserrad",
+                "Turbine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lbw3",
+          "title": "Wahlbereich 3: Naturgewalten Blitz und Donner",
+          "topics": [
+            {
+              "id": "os-ph-hs-k7-lbw3-entstehung",
+              "title": "Entstehung von Blitz und Donner, Entfernung von Gewittern",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Blitz",
+                "Donner"
+              ]
+            },
+            {
+              "id": "os-ph-hs-k7-lbw3-schutz",
+              "title": "Schutzmaßnahmen: Verhalten bei Gewitter, Blitzableiter",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Blitzableiter",
+                "Gewitter"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "os-hs-physik-klasse-8",
+      "title": "Klasse 8 · Hauptschulbildungsgang",
+      "subjectTitle": "Physik",
+      "gradeTitle": "Klasse 8",
+      "description": "Physik Hauptschulbildungsgang (Lehrplan Oberschule Physik): Leitungsvorgänge in Metallen; Druck und seine Wirkungen; Wärme und Wärmekraftmaschinen; Wahlbereich 1: Grundlagen der Ballonfahrt; Wahlbereich 2: Physik an Kraftfahrzeugen; Wahlbereich 3: Kleine Wetterkunde.",
+      "searchHints": [
+        "Physik",
+        "Klasse 8",
+        "Leitungsvorgänge in Metallen",
+        "Druck und seine Wirkungen",
+        "Wärme und Wärmekraftmaschinen",
+        "Wahlbereich 1: Grundlagen der Ballonfahrt",
+        "Wahlbereich 2: Physik an Kraftfahrzeugen",
+        "Wahlbereich 3: Kleine Wetterkunde"
+      ],
+      "areas": [
+        {
+          "id": "lb1",
+          "title": "Leitungsvorgänge in Metallen",
+          "ustd": 15,
+          "topics": [
+            {
+              "id": "os-ph-hs-k8-lb1-leitungsmodell",
+              "title": "Leitungsmodell für Metalle: Metallgitter, freie Elektronen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Leitungsmodell",
+                "Metall"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k8-lb1-widerstand",
+              "title": "Elektrischer Widerstand, Temperaturabhängigkeit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Widerstand",
+                "Ohm"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k8-lb1-berechnung",
+              "title": "Zusammenhang I, U, R: einfache Berechnungen (Ohm'sches Gesetz als Differenzierung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ohm",
+                "Berechnung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k8-lb1-leiterwiderstand",
+              "title": "Widerstand eines Leiters: Länge, Querschnittsfläche, Stoff",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Länge",
+                "Querschnitt",
+                "Stoff"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k8-lb1-kurzschluss-sicherungen",
+              "title": "Kurzschluss und Sicherungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kurzschluss",
+                "Sicherung"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lb2",
+          "title": "Druck und seine Wirkungen",
+          "ustd": 10,
+          "topics": [
+            {
+              "id": "os-ph-hs-k8-lb2-auflagedruck",
+              "title": "Auflagedruck: Einfluss von Kraft und Fläche",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Druck",
+                "Kraft",
+                "Fläche"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k8-lb2-gasdruck",
+              "title": "Druck eingeschlossener Gase, Kolbendruck",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kolbendruck",
+                "Gas"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k8-lb2-luftdruck",
+              "title": "Luftdruck",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Luftdruck"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k8-lb2-schweredruck",
+              "title": "Schweredruck in Flüssigkeiten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schweredruck"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k8-lb2-druck-fluessigkeiten",
+              "title": "Druck eingeschlossener Flüssigkeiten (Differenzierung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hydraulik",
+                "Pascal"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k8-lb2-auftrieb",
+              "title": "Auftriebskraft: Ursache und Abhängigkeiten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Auftrieb",
+                "Archimedes"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k8-lb2-sinken-schweben",
+              "title": "Sinken, Schweben, Steigen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schwimmen",
+                "Sinken"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb3",
+          "title": "Wärme und Wärmekraftmaschinen",
+          "ustd": 25,
+          "topics": [
+            {
+              "id": "os-ph-hs-k8-lb3-temperaturskalen",
+              "title": "Temperatur und Teilchenbewegung, absolute Temperatur T in K",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kelvin",
+                "Teilchenbewegung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k8-lb3-waermeuebertragung",
+              "title": "Wärme, Wärmequellen und Wärmeübertragung (Leitung, Strömung, Strahlung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wärme",
+                "Wärmeleitung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k8-lb3-waermezufuhr",
+              "title": "Wärmezufuhr und Temperaturerhöhung (Q = c·m·ΔT als Differenzierung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wärmekapazität"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k8-lb3-waermedaemmung",
+              "title": "Wärmedämmung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Dämmung",
+                "Dämmstoff"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k8-lb3-waermekraftmaschinen",
+              "title": "Viertakt-Otto- und Dieselmotor, Umweltverträglichkeit, Wirtschaftlichkeit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ottomotor",
+                "Dieselmotor"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lbw1",
+          "title": "Wahlbereich 1: Grundlagen der Ballonfahrt",
+          "topics": [
+            {
+              "id": "os-ph-hs-k8-lbw1-ballon-auftrieb",
+              "title": "Geschichte der Heißluftballons und statischer Auftrieb in der Luft",
+              "pointsPerTask": 10,
+              "tasksPerRound": 5,
+              "keywords": [
+                "Ballon",
+                "Auftrieb"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k8-lbw1-heissluftballon",
+              "title": "Aufbau und Wirkungsweise eines Heißluftballons",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Heißluft",
+                "Dichte"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw2",
+          "title": "Wahlbereich 2: Physik an Kraftfahrzeugen",
+          "topics": [
+            {
+              "id": "os-ph-hs-k8-lbw2-baugruppen",
+              "title": "Aufbau und Funktion ausgewählter Baugruppen, Antriebe im Vergleich",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kfz",
+                "Antrieb"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lbw3",
+          "title": "Wahlbereich 3: Kleine Wetterkunde",
+          "topics": [
+            {
+              "id": "os-ph-hs-k8-lbw3-wetterphaenomene",
+              "title": "Wetterphänomene und ihre Entstehung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wetter",
+                "Klima"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k8-lbw3-wetterbeobachtung",
+              "title": "Wetterbeobachtung und Wettervorhersage (Messgrößen, einfache Messgeräte)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wetterbeobachtung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "os-hs-physik-klasse-9",
+      "title": "Klasse 9 · Hauptschulbildungsgang",
+      "subjectTitle": "Physik",
+      "gradeTitle": "Klasse 9",
+      "description": "Physik Hauptschulbildungsgang (Lehrplan Oberschule Physik): Halbleiterbauelemente und ihre Anwendung; Erzeugung und Umformung elektrischer Energie; Kernumwandlungen - Nutzen und Gefahren; Kosmos, Erde und Mensch; Bewegungen und ihre Ursachen; Wahlbereich 1: Vielfalt der Musikinstrumente; Wahlbereich 2: Wie die Bilder laufen lernten; Wahlbereich 3: Welt der Farben.",
+      "searchHints": [
+        "Physik",
+        "Klasse 9",
+        "Halbleiterbauelemente und ihre Anwendung",
+        "Erzeugung und Umformung elektrischer Energie",
+        "Kernumwandlungen - Nutzen und Gefahren",
+        "Kosmos, Erde und Mensch",
+        "Bewegungen und ihre Ursachen",
+        "Wahlbereich 1: Vielfalt der Musikinstrumente",
+        "Wahlbereich 2: Wie die Bilder laufen lernten",
+        "Wahlbereich 3: Welt der Farben"
+      ],
+      "areas": [
+        {
+          "id": "lb1",
+          "title": "Halbleiterbauelemente und ihre Anwendung",
+          "ustd": 8,
+          "topics": [
+            {
+              "id": "os-ph-hs-k9-lb1-leitungsmodell-halbleiter",
+              "title": "Leitungsmodell für Halbleiter: Aufbau, Elektronen und Löcher",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Halbleiter",
+                "Silizium"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb1-widerstandsaenderung",
+              "title": "Widerstandsänderung durch Licht und Temperatur (Fotowiderstand, Heißleiter)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fotowiderstand",
+                "Heißleiter"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb1-gleichrichterdiode",
+              "title": "Gleichrichterdiode: Sperr- und Durchlassrichtung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Diode"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb1-leuchtdiode",
+              "title": "Leuchtdiode: Polarität, Umwandlung in Lichtenergie",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "LED"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb1-solarzelle",
+              "title": "Solarzelle: Umwandlung von Sonnenenergie in elektrische Energie",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Solarzelle",
+                "Fotovoltaik"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb2",
+          "title": "Erzeugung und Umformung elektrischer Energie",
+          "ustd": 7,
+          "topics": [
+            {
+              "id": "os-ph-hs-k9-lb2-magnetische-wirkung",
+              "title": "Magnetische Wirkung des Stromes, Elektromagnet",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Elektromagnet",
+                "Magnet"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb2-gleichstrommotor",
+              "title": "Gleichstrommotor: Aufbau, Wirkprinzip, Anwendung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Motor"
+              ]
+            },
+            {
+              "id": "os-ph-hs-k9-lb2-induktion",
+              "title": "Elektromagnetische Induktion, Induktionsvorgang",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Induktion",
+                "Faraday"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb2-wechselstromgenerator",
+              "title": "Wechselstromgenerator: Aufbau, Wirkprinzip, Anwendung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Generator"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb2-transformator",
+              "title": "Transformator: Aufbau, Wirkprinzip, Anwendung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Transformator"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb3",
+          "title": "Kernumwandlungen - Nutzen und Gefahren",
+          "ustd": 7,
+          "topics": [
+            {
+              "id": "os-ph-hs-k9-lb3-radioaktivitaet",
+              "title": "Natürliche Radioaktivität: Spontanzerfall, Eigenschaften, Wirkungen, Nachweis, Schutz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 5,
+              "keywords": [
+                "Radioaktivität"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb3-strahlungsarten",
+              "title": "Alpha-, Beta-, Gamma-Strahlung (Differenzierung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Strahlung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb3-halbwertszeit",
+              "title": "Halbwertszeit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Halbwertszeit"
+              ]
+            },
+            {
+              "id": "os-ph-hs-k9-lb3-kernphysik-anwendungen",
+              "title": "Künstliche Kernumwandlungen, Forschung und Medizintechnik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Medizin",
+                "Forschung"
+              ]
+            },
+            {
+              "id": "os-ph-hs-k9-lb3-kernreaktor",
+              "title": "Energiewirtschaft: Kernreaktor, Vor- und Nachteile",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kernreaktor",
+                "Kernspaltung"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb4",
+          "title": "Kosmos, Erde und Mensch",
+          "ustd": 14,
+          "topics": [
+            {
+              "id": "os-ph-hs-k9-lb4-weltbilder",
+              "title": "Geschichte der Astronomie: Altertum, geo- und heliozentrisches Weltbild",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Weltbild",
+                "Kopernikus"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb4-horizontsystem",
+              "title": "Orientierung am Sternenhimmel: Horizont, Zenit, Azimut und Höhe, drehbare Sternkarte",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Azimut",
+                "Sternkarte"
+              ]
+            },
+            {
+              "id": "os-ph-hs-k9-lb4-sterne-sternbilder",
+              "title": "Sterne und Sternbilder (Beobachtungsaufgabe)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sternbild",
+                "Beobachtung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb4-sonne-als-stern",
+              "title": "Sonne als Stern: Sonnenaktivität, Wirkungen auf die Erde",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sonne",
+                "Sonnenaktivität"
+              ]
+            },
+            {
+              "id": "os-ph-hs-k9-lb4-erde-mond",
+              "title": "Erde und Mond: Eigenschaften, Finsternisse",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mond",
+                "Finsternis"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb4-planeten",
+              "title": "Planeten, Planetoiden, Kometen, Meteoriten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Planeten",
+                "Kometen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb4-kepler",
+              "title": "Kepler'sche Gesetze (Gravitation als Differenzierung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kepler",
+                "Gravitation"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb5",
+          "title": "Bewegungen und ihre Ursachen",
+          "ustd": 14,
+          "topics": [
+            {
+              "id": "os-ph-hs-k9-lb5-gleichfoermige-bewegung",
+              "title": "Geradlinig gleichförmige Bewegung, v(t)-Diagramm",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Geschwindigkeit",
+                "Diagramm"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb5-kreisbewegung",
+              "title": "Gleichförmige Kreisbewegung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kreisbewegung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb5-beschleunigung",
+              "title": "Beschleunigte und verzögerte Bewegungen, Beschleunigung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Beschleunigung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb5-bewegungsdiagramme",
+              "title": "v(t)-Diagramm, Momentan- und Durchschnittsgeschwindigkeit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Diagramm",
+                "Momentangeschwindigkeit"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb5-freier-fall",
+              "title": "Freier Fall (nur Bemerkung im LP)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fall"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb5-bremsweg",
+              "title": "Zusammenhang von Geschwindigkeit und Bremsweg",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bremsweg"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb5-traegheitsgesetz",
+              "title": "Trägheitsgesetz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Trägheit"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb5-schwingungsgroessen",
+              "title": "Mechanische Schwingungen: Amplitude, Periodendauer, Frequenz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Amplitude",
+                "Frequenz"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb5-fadenpendel",
+              "title": "Fadenpendel",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Pendel"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lb5-schall",
+              "title": "Schall: Eigenschaften, Ausbreitung, Lärmschutz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schall",
+                "Lärmschutz"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw1",
+          "title": "Wahlbereich 1: Vielfalt der Musikinstrumente",
+          "topics": [
+            {
+              "id": "os-ph-hs-k9-lbw1-schallerzeugung",
+              "title": "Schallerzeugung, Resonanz, Bau einfacher Musikinstrumente",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Musikinstrumente",
+                "Resonanz"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lbw2",
+          "title": "Wahlbereich 2: Wie die Bilder laufen lernten",
+          "topics": [
+            {
+              "id": "os-ph-hs-k9-lbw2-filmtechnik",
+              "title": "Grundlagen der Filmtechnik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Film",
+                "Bildwechsel"
+              ]
+            },
+            {
+              "id": "os-ph-hs-k9-lbw2-fernsehtechnik",
+              "title": "Grundlagen der Fernsehtechnik, Elektronenstrahlröhre",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fernsehen",
+                "Bildröhre"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lbw2-bildschirmtechnik",
+              "title": "Moderne Bildschirmtechnik: Bildpunkte, Auflösung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Pixel",
+                "Bildschirm"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw3",
+          "title": "Wahlbereich 3: Welt der Farben",
+          "topics": [
+            {
+              "id": "os-ph-hs-k9-lbw3-totalreflexion",
+              "title": "Totalreflexion",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Totalreflexion",
+                "Lichtleiter"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lbw3-lichtzerlegung",
+              "title": "Lichtzerlegung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Spektrum",
+                "Prisma"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ph-hs-k9-lbw3-farbmischung",
+              "title": "Additive und subtraktive Farbmischung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Farben",
+                "Filter"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": []
+}

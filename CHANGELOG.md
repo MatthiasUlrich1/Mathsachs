@@ -16,6 +16,10 @@ der [Semantischen Versionierung](https://semver.org/lang/de/).
 - Physik-Pack **2.8.0**: K8 (28 Themen) und K9 (23 Themen) neu gefüllt, gesperrt (nur Prüfer/Entwickler). Lernbereiche K8: Flüssigkeiten/Gase, Thermische Energie, elektrische Bauelemente, Experimentieren, Wahlbereiche; K9: Elektronik, Energieversorgung, Bewegungsgesetze, Praktikum, Wahlbereiche. Widgets `meterReadTask` und `circuitBuildTask` genutzt.
 - Physik-Pack **2.9.0**: K10 (39 Themen) neu gefüllt, gesperrt (nur Prüfer/Entwickler). Lernbereiche K10: Newton'sche Gesetze, Schwingungen und Wellen, Kosmos, Licht, Hertzsche Wellen, Praktikum, Wahlbereiche. Szenario-Gruppen für K10-Aufgaben genutzt. Der Qualitätstest erkennt Lernbereichs-IDs wie `lb1n`.
 - Szenario-Gruppen für Physik-Aufgaben eingeführt (Regel 0c), damit dieselbe Situation in einer Runde nicht wiederholt wird.
+- Neue Physik-Lehrplan-Packs **1.0.0** (Aufgaben aus dem Master Gymnasium Sachsen Physik, dublettenfreies 1:n-Mapping nach offiziellem Lehrplan; Themen ohne passende Master-Aufgaben als leere Platzhalter): Oberschule Sachsen Hauptschulbildungsgang (126 Themen, 99 spielbar) und Realschulbildungsgang (165/125), Gymnasium Sachsen-Anhalt (247/188), Sekundarschule Sachsen-Anhalt Hauptschulabschluss (101/86) und Realschulabschluss (141/111). Mapping-Tabellen in `docs/lehrplan-mapping/*-physik.md`.
+
+### Geändert
+- Physik-Pack **3.0.0**: Die 63 Neu-Themen K6/K7 sind in ihre Hauptthemen gemischt (größere Aufgabenpools, Runden zu 10 ohne Wiederholung, alte Neu-IDs verweisen auf das Hauptthema). Alle 399 Physik-Themen K6–JGS 12 (GK/LK) sind freigegeben. Ältere Klausur-Codes/Challenges zu K6/K7-Themen können andere Aufgaben ergeben.
 
 ### Behoben
 - K7: fehlende `dedupeKey`s in Physik-Aufgaben ergänzt.

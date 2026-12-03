@@ -10,6 +10,13 @@ import {
   buildSekundarschuleSachsenAnhaltHsPack,
   buildSekundarschuleSachsenAnhaltRsPack,
 } from '../src/curriculum/sekundarschuleSachsenAnhaltPack'
+import {
+  buildGymSachsenAnhaltPhysikPack,
+  buildOberschuleHsPhysikPack,
+  buildOberschuleRsPhysikPack,
+  buildSekundarschuleSachsenAnhaltHsPhysikPack,
+  buildSekundarschuleSachsenAnhaltRsPhysikPack,
+} from '../src/curriculum/physikLehrplanPacks'
 import { buildGymSachsenSeed } from '../src/curriculum/seed'
 import type { CurriculumPack } from '../src/curriculum/pack'
 
@@ -36,6 +43,11 @@ const packs: Array<{ file: string; pack: CurriculumPack }> = [
   { file: 'sekundarschule-sachsen-anhalt-rs.json', pack: buildSekundarschuleSachsenAnhaltRsPack() },
   { file: 'oberschule-sachsen-hs.json', pack: buildOberschuleHsPack() },
   { file: 'oberschule-sachsen-rs.json', pack: buildOberschuleRsPack() },
+  { file: 'oberschule-sachsen-hs-physik.json', pack: buildOberschuleHsPhysikPack() },
+  { file: 'oberschule-sachsen-rs-physik.json', pack: buildOberschuleRsPhysikPack() },
+  { file: 'gym-sachsen-anhalt-physik.json', pack: buildGymSachsenAnhaltPhysikPack() },
+  { file: 'sekundarschule-sachsen-anhalt-hs-physik.json', pack: buildSekundarschuleSachsenAnhaltHsPhysikPack() },
+  { file: 'sekundarschule-sachsen-anhalt-rs-physik.json', pack: buildSekundarschuleSachsenAnhaltRsPhysikPack() },
 ]
 
 const manifest = {

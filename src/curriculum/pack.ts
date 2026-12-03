@@ -11,6 +11,11 @@ export const SKS_SACHSEN_ANHALT_HS_PACK_ID = 'sekundarschule-sachsen-anhalt-hs'
 export const SKS_SACHSEN_ANHALT_RS_PACK_ID = 'sekundarschule-sachsen-anhalt-rs'
 export const OS_HS_PACK_ID = 'oberschule-sachsen-hs'
 export const OS_RS_PACK_ID = 'oberschule-sachsen-rs'
+export const OS_HS_PHYSIK_PACK_ID = 'oberschule-sachsen-hs-physik'
+export const OS_RS_PHYSIK_PACK_ID = 'oberschule-sachsen-rs-physik'
+export const GYM_SACHSEN_ANHALT_PHYSIK_PACK_ID = 'gym-sachsen-anhalt-physik'
+export const SKS_SACHSEN_ANHALT_HS_PHYSIK_PACK_ID = 'sekundarschule-sachsen-anhalt-hs-physik'
+export const SKS_SACHSEN_ANHALT_RS_PHYSIK_PACK_ID = 'sekundarschule-sachsen-anhalt-rs-physik'
 export type ExtraSource = 'lehrer'
 
 export interface PackTask {

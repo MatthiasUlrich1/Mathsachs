@@ -233,6 +233,7 @@ import {
 } from './physikJ12lkLbwNeuTopics'
 import { buildGymSachsenPhysikPack } from './physikGymPack'
 import { makePhysikTopicGenerate } from './physikTopicFactory'
+import { blendGenerators, legacyNeuIdToParent, NEU_ID_SUFFIX, type NeuBlendWeights } from './mergeNeu'
 import type { Topic } from './types'
 
 const HAND_WRITTEN: Record<string, Topic['generate']> = {
@@ -248,7 +249,9 @@ const HAND_WRITTEN: Record<string, Topic['generate']> = {
 }
 
 /**
- * Neu-/Prüfbanken (K6/K7 mit __neu, K8–K10 und JGS 11/12 GK und LK nur für leere Themen) je Lernbereich. Sie ergänzen leere Themen und `__neu`-Themen;
+ * Neu-/Prüfbanken je Lernbereich (K6/K7 mit `X__neu`-Banken, K8–K10 und JGS 11/12 GK und LK für bisher leere Themen).
+ * Die `X__neu`-Banken (K6/K7) sind seit dem Merge (03.12.2026) kein eigenes Thema mehr, sondern werden zentral
+ * mit dem Parent-Generator gemischt (siehe `buildAllPhysikGenerators`); die rohen Banken bleiben hier für Tests.
  * HAND_WRITTEN hat bei Überschneidung Vorrang (Test: physikNeuQuality).
  */
 const NEU_GENERATORS: Record<string, Topic['generate']> = {
@@ -372,28 +375,91 @@ export const PHYSIK_NEU_MANAGED_IDS: readonly string[] = [
 
 const NEU_MANAGED_SET: ReadonlySet<string> = new Set(PHYSIK_NEU_MANAGED_IDS)
 
-/** true, wenn die ID von einer Neu-Datei verwaltet wird (leeres oder `__neu`-Thema, K6–K10). */
+/** true, wenn die ID von einer Neu-Datei verwaltet wird (bisher leeres Thema oder Parent einer `__neu`-Bank). */
 export function isPhysikNeuManaged(topicId: string): boolean {
-  return NEU_MANAGED_SET.has(topicId)
+  return NEU_MANAGED_SET.has(topicId) || NEU_MANAGED_SET.has(`${topicId}${NEU_ID_SUFFIX}`)
 }
 
-/** true, wenn für die ID ein Neu-Generator (nicht Fallback) vorhanden ist. */
+/**
+ * true, wenn für die ID eine Neu-Bank vorhanden ist (eigene oder als `__neu`-Bank des Parents);
+ * false = verwaltetes Thema ohne Bank bliebe `outlineOnly`.
+ */
 export function isPhysikNeuFilled(topicId: string): boolean {
-  return Object.prototype.hasOwnProperty.call(NEU_GENERATORS, topicId)
+  const id = legacyNeuIdToParent(topicId)
+  return (
+    Object.prototype.hasOwnProperty.call(NEU_GENERATORS, id) ||
+    Object.prototype.hasOwnProperty.call(NEU_GENERATORS, `${id}${NEU_ID_SUFFIX}`)
+  )
 }
 
 /** Nur für Tests: Neu-Records und handgeschriebene Generatoren. */
 export const PHYSIK_NEU_GENERATORS: Readonly<Record<string, Topic['generate']>> = NEU_GENERATORS
 export const PHYSIK_HAND_WRITTEN_GENERATORS: Readonly<Record<string, Topic['generate']>> = HAND_WRITTEN
 
+/**
+ * Mischgewichte alt (Parent) : neu (`__neu`-Bank) je Parent-ID. Standard 1:1.
+ * Gemessen über die Unique-Pools (800 Seeds, dedupeKey/contentIds): Bei einem Poolverhältnis ab etwa 3:1
+ * zählt die größere Seite doppelt; die kleinere bleibt dennoch bei ≥ 25 % einer 10er-Runde
+ * (Test: physikMerge.test.ts).
+ */
+export const PHYSIK_NEU_BLEND_OVERRIDES: Readonly<Record<string, NeuBlendWeights>> = {
+  'ph-k6-lb1-lichtstrahl': { old: 2, neu: 1 }, // Pool 62 : 12
+  'ph-k6-lb1-spiegel': { old: 2, neu: 1 }, // 64 : 19
+  'ph-k6-lb2-masse': { old: 2, neu: 1 }, // 89 : 24
+  'ph-k6-lb2-geschwindigkeit': { old: 2, neu: 1 }, // 106 : 30
+  'ph-k6-lb3-messreihe': { old: 2, neu: 1 }, // 233 : 23
+  'ph-k7-lbw-klingel': { old: 1, neu: 2 }, // 5 : 17
+}
+
+export const DEFAULT_PHYSIK_BLEND_WEIGHTS: NeuBlendWeights = { old: 1, neu: 1 }
+
+export function physikBlendWeights(parentId: string): NeuBlendWeights {
+  return PHYSIK_NEU_BLEND_OVERRIDES[parentId] ?? DEFAULT_PHYSIK_BLEND_WEIGHTS
+}
+
+export interface PhysikBlendSources {
+  old: Topic['generate']
+  neu: Topic['generate']
+  weights: NeuBlendWeights
+  /** true, wenn der „alte“ Parent nur der Fabrik-Fallback ist (kein handgeschriebener Generator). */
+  oldIsFactoryFallback: boolean
+}
+
+const BLEND_SOURCES = new Map<string, PhysikBlendSources>()
+
+/** Ursprüngliche Quellen eines gemergten K6/K7-Themas (für Pool-/Anteils-Messungen in Tests). */
+export function physikBlendSourcesOf(parentId: string): PhysikBlendSources | undefined {
+  return BLEND_SOURCES.get(parentId)
+}
+
+/** Parent-IDs, die aus Parent-Generator + `__neu`-Bank gemischt werden. */
+export function listPhysikMergedIds(): string[] {
+  return [...BLEND_SOURCES.keys()]
+}
+
 function buildAllPhysikGenerators(): Record<string, Topic['generate']> {
-  const out: Record<string, Topic['generate']> = { ...NEU_GENERATORS, ...HAND_WRITTEN }
+  // `X__neu`-Banken sind keine Themen mehr; sie fließen in den Parent X.
+  const out: Record<string, Topic['generate']> = {}
+  for (const [id, gen] of Object.entries(NEU_GENERATORS)) {
+    if (!id.endsWith(NEU_ID_SUFFIX)) out[id] = gen
+  }
+  Object.assign(out, HAND_WRITTEN)
   const pack = buildGymSachsenPhysikPack()
   for (const grade of pack.official) {
     for (const area of grade.areas) {
       for (const t of area.topics) {
-        // Fallback nur für IDs ohne handgeschriebenen oder Neu-Generator.
-        if (!out[t.id]) {
+        const neuBank = NEU_GENERATORS[`${t.id}${NEU_ID_SUFFIX}`]
+        if (neuBank) {
+          const handWritten = HAND_WRITTEN[t.id]
+          const old = handWritten ?? makePhysikTopicGenerate(t.id, t.title)
+          const weights = physikBlendWeights(t.id)
+          out[t.id] = blendGenerators([
+            { gen: old, weight: weights.old },
+            { gen: neuBank, weight: weights.neu },
+          ])
+          BLEND_SOURCES.set(t.id, { old, neu: neuBank, weights, oldIsFactoryFallback: !handWritten })
+        } else if (!out[t.id]) {
+          // Fallback nur für IDs ohne handgeschriebenen oder Neu-Generator.
           out[t.id] = makePhysikTopicGenerate(t.id, t.title)
         }
       }
@@ -404,12 +470,13 @@ function buildAllPhysikGenerators(): Record<string, Topic['generate']> {
 
 const PHYSIK_GENERATORS = buildAllPhysikGenerators()
 
+/** Alte `X__neu`-IDs (Klausur-Codes, Challenges, Lernstand) laufen auf den Parent X. */
 export function resolvePhysikGenerate(topicId: string): Topic['generate'] | undefined {
-  return PHYSIK_GENERATORS[topicId]
+  return PHYSIK_GENERATORS[legacyNeuIdToParent(topicId)]
 }
 
 export function isPlayablePhysikTopic(topicId: string): boolean {
-  return Boolean(PHYSIK_GENERATORS[topicId])
+  return Boolean(PHYSIK_GENERATORS[legacyNeuIdToParent(topicId)])
 }
 
 export function listPhysikGeneratorIds(): string[] {

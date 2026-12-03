@@ -1,34 +1,4 @@
 import type { PackArea, PackGrade, PackTopic } from './pack'
-import { PHYSIK_J11GK_LB1_NEU_TOPIC_IDS } from './physikJ11gkLb1NeuTopics'
-import { PHYSIK_J11GK_LB2_NEU_TOPIC_IDS } from './physikJ11gkLb2NeuTopics'
-import { PHYSIK_J11GK_LB3_NEU_TOPIC_IDS } from './physikJ11gkLb3NeuTopics'
-import { PHYSIK_J11GK_LB4_NEU_TOPIC_IDS } from './physikJ11gkLb4NeuTopics'
-import { PHYSIK_J11GK_LB5_NEU_TOPIC_IDS } from './physikJ11gkLb5NeuTopics'
-import { PHYSIK_J11GK_LBW_NEU_TOPIC_IDS } from './physikJ11gkLbwNeuTopics'
-import { PHYSIK_J12GK_LB1_NEU_TOPIC_IDS } from './physikJ12gkLb1NeuTopics'
-import { PHYSIK_J12GK_LB2_NEU_TOPIC_IDS } from './physikJ12gkLb2NeuTopics'
-import { PHYSIK_J12GK_LB3_NEU_TOPIC_IDS } from './physikJ12gkLb3NeuTopics'
-import { PHYSIK_J12GK_LB4_NEU_TOPIC_IDS } from './physikJ12gkLb4NeuTopics'
-import { PHYSIK_J12GK_LBW_NEU_TOPIC_IDS } from './physikJ12gkLbwNeuTopics'
-import { PHYSIK_J11LK_LB1_NEU_TOPIC_IDS } from './physikJ11lkLb1NeuTopics'
-import { PHYSIK_J11LK_LB2_NEU_TOPIC_IDS } from './physikJ11lkLb2NeuTopics'
-import { PHYSIK_J11LK_LB3_NEU_TOPIC_IDS } from './physikJ11lkLb3NeuTopics'
-import { PHYSIK_J11LK_LB4_NEU_TOPIC_IDS } from './physikJ11lkLb4NeuTopics'
-import { PHYSIK_J11LK_LB5_NEU_TOPIC_IDS } from './physikJ11lkLb5NeuTopics'
-import { PHYSIK_J11LK_LB6_NEU_TOPIC_IDS } from './physikJ11lkLb6NeuTopics'
-import { PHYSIK_J11LK_LB7_NEU_TOPIC_IDS } from './physikJ11lkLb7NeuTopics'
-import { PHYSIK_J11LK_LB8_NEU_TOPIC_IDS } from './physikJ11lkLb8NeuTopics'
-import { PHYSIK_J11LK_LB9_NEU_TOPIC_IDS } from './physikJ11lkLb9NeuTopics'
-import { PHYSIK_J11LK_LB10_NEU_TOPIC_IDS } from './physikJ11lkLb10NeuTopics'
-import { PHYSIK_J11LK_LB11_NEU_TOPIC_IDS } from './physikJ11lkLb11NeuTopics'
-import { PHYSIK_J11LK_LBW_NEU_TOPIC_IDS } from './physikJ11lkLbwNeuTopics'
-import { PHYSIK_J12LK_LB1_NEU_TOPIC_IDS } from './physikJ12lkLb1NeuTopics'
-import { PHYSIK_J12LK_LB2_NEU_TOPIC_IDS } from './physikJ12lkLb2NeuTopics'
-import { PHYSIK_J12LK_LB4_NEU_TOPIC_IDS } from './physikJ12lkLb4NeuTopics'
-import { PHYSIK_J12LK_LB5_NEU_TOPIC_IDS } from './physikJ12lkLb5NeuTopics'
-import { PHYSIK_J12LK_LB6_NEU_TOPIC_IDS } from './physikJ12lkLb6NeuTopics'
-import { PHYSIK_J12LK_LB7_NEU_TOPIC_IDS } from './physikJ12lkLb7NeuTopics'
-import { PHYSIK_J12LK_LBW_NEU_TOPIC_IDS } from './physikJ12lkLbwNeuTopics'
 import { DEFAULT_TASKS_PER_ROUND } from './tasksPerRound'
 
 const topic = (id: string, title: string, keywords?: string[]): PackTopic => ({
@@ -36,7 +6,7 @@ const topic = (id: string, title: string, keywords?: string[]): PackTopic => ({
   title,
   pointsPerTask: 10,
   hint: 'Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.',
-  released: false,
+  released: true,
   tasksPerRound: DEFAULT_TASKS_PER_ROUND,
   ...(keywords?.length ? { keywords } : {}),
   // Wissen default via hydrate/ensureTopicFachwissen (Issue #45)
@@ -451,52 +421,9 @@ function buildPhysikGymOberstufeBaseGrades(): PackGrade[] {
 }
 
 /**
- * JGS 11/12 Grundkurs und Leistungskurs: Themen ohne handgeschriebenen Generator, die von den Neu-Dateien
- * (physikJ11gk…/physikJ12gk…/physikJ11lk…/physikJ12lk…NeuTopics) befüllt werden. Sie bleiben `neu: true` / `released: false`
- * bis zur ausdrücklichen Freigabe (gleiches Muster wie NEU_FILL_IDS in physikGymTopicsSek1.ts).
+ * Oberstufen-Gliederung (JGS 11/12 GK und LK). Alle Themen sind freigegeben (Nutzer, 03.12.2026);
+ * die frühere Neu-Sperre (`neu: true` / `released: false`) entfällt.
  */
-const NEU_FILL_IDS: ReadonlySet<string> = new Set([
-  ...PHYSIK_J11GK_LB1_NEU_TOPIC_IDS,
-  ...PHYSIK_J11GK_LB2_NEU_TOPIC_IDS,
-  ...PHYSIK_J11GK_LB3_NEU_TOPIC_IDS,
-  ...PHYSIK_J11GK_LB4_NEU_TOPIC_IDS,
-  ...PHYSIK_J11GK_LB5_NEU_TOPIC_IDS,
-  ...PHYSIK_J11GK_LBW_NEU_TOPIC_IDS,
-  ...PHYSIK_J12GK_LB1_NEU_TOPIC_IDS,
-  ...PHYSIK_J12GK_LB2_NEU_TOPIC_IDS,
-  ...PHYSIK_J12GK_LB3_NEU_TOPIC_IDS,
-  ...PHYSIK_J12GK_LB4_NEU_TOPIC_IDS,
-  ...PHYSIK_J12GK_LBW_NEU_TOPIC_IDS,
-  ...PHYSIK_J11LK_LB1_NEU_TOPIC_IDS,
-  ...PHYSIK_J11LK_LB2_NEU_TOPIC_IDS,
-  ...PHYSIK_J11LK_LB3_NEU_TOPIC_IDS,
-  ...PHYSIK_J11LK_LB4_NEU_TOPIC_IDS,
-  ...PHYSIK_J11LK_LB5_NEU_TOPIC_IDS,
-  ...PHYSIK_J11LK_LB6_NEU_TOPIC_IDS,
-  ...PHYSIK_J11LK_LB7_NEU_TOPIC_IDS,
-  ...PHYSIK_J11LK_LB8_NEU_TOPIC_IDS,
-  ...PHYSIK_J11LK_LB9_NEU_TOPIC_IDS,
-  ...PHYSIK_J11LK_LB10_NEU_TOPIC_IDS,
-  ...PHYSIK_J11LK_LB11_NEU_TOPIC_IDS,
-  ...PHYSIK_J11LK_LBW_NEU_TOPIC_IDS,
-  ...PHYSIK_J12LK_LB1_NEU_TOPIC_IDS,
-  ...PHYSIK_J12LK_LB2_NEU_TOPIC_IDS,
-  ...PHYSIK_J12LK_LB4_NEU_TOPIC_IDS,
-  ...PHYSIK_J12LK_LB5_NEU_TOPIC_IDS,
-  ...PHYSIK_J12LK_LB6_NEU_TOPIC_IDS,
-  ...PHYSIK_J12LK_LB7_NEU_TOPIC_IDS,
-  ...PHYSIK_J12LK_LBW_NEU_TOPIC_IDS,
-])
-
-/** Oberstufen-Gliederung; alle von Neu-Dateien verwalteten Grund- und Leistungskurs-Themen sind als Neu markiert und gesperrt. */
 export function buildPhysikGymOberstufeGrades(): PackGrade[] {
-  return buildPhysikGymOberstufeBaseGrades().map((g) => ({
-    ...g,
-    areas: g.areas.map((a) => ({
-      ...a,
-      topics: a.topics.map((t) =>
-        NEU_FILL_IDS.has(t.id) ? { ...t, released: false, neu: true as const } : t,
-      ),
-    })),
-  }))
+  return buildPhysikGymOberstufeBaseGrades()
 }

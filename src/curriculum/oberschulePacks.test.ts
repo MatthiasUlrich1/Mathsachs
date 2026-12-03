@@ -264,6 +264,11 @@ describe('Oberschule Sachsen Lehrplan packs', () => {
       'sekundarschule-sachsen-anhalt-rs',
       OS_HS_PACK_ID,
       OS_RS_PACK_ID,
+      'oberschule-sachsen-hs-physik',
+      'oberschule-sachsen-rs-physik',
+      'gym-sachsen-anhalt-physik',
+      'sekundarschule-sachsen-anhalt-hs-physik',
+      'sekundarschule-sachsen-anhalt-rs-physik',
     ])
     expect(hsFile?.extras).toEqual([])
     expect(rsFile?.extras).toEqual([])

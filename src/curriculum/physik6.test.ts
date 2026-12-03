@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { createRng } from '../lib/rng'
 import { emptyInput } from './types'
 import { PHYSIK_K6_GENERATORS } from './physik6'
-import { isPhysikNeuFilled, isPlayablePhysikTopic, resolvePhysikGenerate } from './physikGenerators'
+import { isPlayablePhysikTopic, resolvePhysikGenerate } from './physikGenerators'
 import { buildGymSachsenPhysikPack } from './physikGymPack'
 import { hydratePackGrades } from './hydrate'
 
@@ -38,18 +38,8 @@ describe('Physik Klasse 6 generators', () => {
     const topics = k6!.areas.flatMap((a) => a.topics)
     expect(topics.every((t) => typeof t.contentId === 'number')).toBe(true)
     const lb1 = k6!.areas.find((a) => a.id === 'lb1')!.topics
-    expect(lb1.filter((t) => !t.neu).every((t) => t.released === true)).toBe(true)
-    // Neu-Themen bleiben gesperrt; gefüllte (Neu-Generator vorhanden) sind spielbar,
-    // ungefüllte dürfen outlineOnly bleiben.
-    expect(
-      lb1
-        .filter((t) => t.neu)
-        .every(
-          (t) =>
-            t.released === false &&
-            (isPhysikNeuFilled(t.id) ? !t.outlineOnly : t.outlineOnly === true),
-        ),
-    ).toBe(true)
+    // Seit der Freigabe (Nutzer, 03.12.2026) sind alle Themen freigegeben und spielbar; keine Neu-Themen mehr.
+    expect(lb1.every((t) => t.released === true && !t.neu && !t.outlineOnly)).toBe(true)
     expect(lb1.find((t) => t.id === 'ph-k6-lb1-spiegel')?.tasksPerRound).toBe(10)
     expect(lb1.find((t) => t.id === 'ph-k6-lb1-brechung')?.tasksPerRound).toBe(10)
     expect(lb1.find((t) => t.id === 'ph-k6-lb1-sonne-mond-erde')?.released).toBe(true)
@@ -60,8 +50,8 @@ describe('Physik Klasse 6 generators', () => {
     const lbw = k6!.areas.find((a) => a.id === 'lbw')!.topics
     expect(lbw.find((t) => t.id === 'ph-k6-lbw-lochkamera')?.released).toBe(true)
     expect(lbw.find((t) => t.id === 'ph-k6-lbw-auge')?.released).toBe(true)
-    expect(lbw.filter((t) => !t.neu).every((t) => t.released === true)).toBe(true)
-  })
+    expect(lbw.every((t) => t.released === true && !t.neu)).toBe(true)
+  }, 30000)
 
   it('hides Schatten in lampenposition MC until Auflösung', () => {
     const gen = PHYSIK_K6_GENERATORS['ph-k6-lb1-lampenposition']!

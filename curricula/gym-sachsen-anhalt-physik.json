@@ -1,0 +1,3275 @@
+{
+  "id": "gym-sachsen-anhalt-physik",
+  "title": "Gymnasium Sachsen-Anhalt · Physik",
+  "region": "Sachsen-Anhalt",
+  "school": "Gymnasium",
+  "subject": "Physik",
+  "version": "1.0.0",
+  "changelog": "Klassen 6–9, Jahrgang 10 (Einführungsphase) und Qualifikationsphase (gA/eA). Aufgaben aus dem Pool Gymnasium Sachsen · Physik; Themen ohne passende Aufgaben bleiben leer.",
+  "contentHash": "df300e21",
+  "official": [
+    {
+      "id": "st-physik-klasse-6",
+      "title": "Klasse 6 (Schuljahrgang 6) · Gymnasium",
+      "subjectTitle": "Physik",
+      "gradeTitle": "Klasse 6 (Schuljahrgang 6)",
+      "description": "Physik Gymnasium (Fachlehrplan Gymnasium Physik): Die Naturwissenschaft Physik; Strahlenoptik; Eigenschaften und Bewegung von Körpern und Teilchen; Temperatur und Wärme; Magnetismus.",
+      "searchHints": [
+        "Physik",
+        "Klasse 6 (Schuljahrgang 6)",
+        "Die Naturwissenschaft Physik",
+        "Strahlenoptik",
+        "Eigenschaften und Bewegung von Körpern und Teilchen",
+        "Temperatur und Wärme",
+        "Magnetismus"
+      ],
+      "areas": [
+        {
+          "id": "st-ph-k6-naturwiss",
+          "title": "Die Naturwissenschaft Physik",
+          "topics": [
+            {
+              "id": "st-ph-k6-naturwiss-teilgebiete",
+              "title": "Teilgebiete der Physik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Teilgebiete",
+                "Alltagsphänomene"
+              ]
+            },
+            {
+              "id": "st-ph-k6-naturwiss-groessen",
+              "title": "Physikalische Größen und Einheiten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Länge",
+                "Zeit",
+                "Volumen",
+                "Masse",
+                "Temperatur"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-naturwiss-beobachten-vermuten",
+              "title": "Beobachten, Vermutungen und Hypothesen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Beobachtungskriterien",
+                "Vermutung",
+                "Hypothese"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-naturwiss-variablenkontrolle",
+              "title": "Variablenkontrolle bei einfachen Experimenten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Variablenkontrolle",
+                "Variable"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-naturwiss-messen-laenge-zeit",
+              "title": "Messen von Längen und Zeiten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Messgerät",
+                "Länge",
+                "Zeit",
+                "Plausibilität"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-ph-k6-strahlenoptik",
+          "title": "Strahlenoptik",
+          "topics": [
+            {
+              "id": "st-ph-k6-strahlenoptik-lichtquellen",
+              "title": "Lichtquellen und Lichtausbreitung (Modell Lichtstrahl)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lichtquelle",
+                "Lichtstrahl",
+                "geradlinige Ausbreitung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-strahlenoptik-absorption",
+              "title": "Absorption und lichtdurchlässige Körper",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Absorption",
+                "lichtdurchlässig",
+                "lichtundurchlässig"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-strahlenoptik-schatten",
+              "title": "Schatten, Kern- und Halbschatten, Finsternisse",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schatten",
+                "Kernschatten",
+                "Halbschatten",
+                "Sonnenfinsternis",
+                "Mondfinsternis"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-strahlenoptik-reflexion",
+              "title": "Reflexion und Reflexionsgesetz am ebenen Spiegel",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reflexionsgesetz",
+                "ebener Spiegel",
+                "Winkelspiegel",
+                "Periskop"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-strahlenoptik-hohlspiegel-diffus",
+              "title": "Hohlspiegel und diffuse Reflexion",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hohlspiegel",
+                "diffuse Reflexion"
+              ]
+            },
+            {
+              "id": "st-ph-k6-strahlenoptik-brechung",
+              "title": "Brechung und Brechungsgesetz (qualitativ), Totalreflexion qualitativ",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Brechung",
+                "Brechungsgesetz",
+                "Prisma",
+                "Totalreflexion"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-strahlenoptik-sammellinse",
+              "title": "Sammellinsen: Brennpunkt, Brennweite, Bildkonstruktion",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sammellinse",
+                "Brennpunkt",
+                "Brennweite",
+                "reelles Bild",
+                "virtuelles Bild"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-strahlenoptik-weiten-bestimmen",
+              "title": "Experiment: Brenn-, Bild- und Gegenstandsweite bestimmen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Brennweite",
+                "Bildweite",
+                "Gegenstandsweite"
+              ]
+            },
+            {
+              "id": "st-ph-k6-strahlenoptik-kamera",
+              "title": "Lochkamera, Fotoapparat und Bilder im Vergleich",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lochkamera",
+                "Fotoapparat",
+                "Bildqualität",
+                "Sensor"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-strahlenoptik-messwerte-auswerten",
+              "title": "Messergebnisse in Tabellen und Diagrammen auswerten (Je-desto)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Messreihe",
+                "Diagramm",
+                "Je-desto-Beziehung"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-k6-koerper",
+          "title": "Eigenschaften und Bewegung von Körpern und Teilchen",
+          "topics": [
+            {
+              "id": "st-ph-k6-koerper-stoffe",
+              "title": "Reinstoffe, Stoffgemische und Stoffeigenschaften",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reinstoff",
+                "Stoffgemisch",
+                "Stoffeigenschaft"
+              ]
+            },
+            {
+              "id": "st-ph-k6-koerper-teilchenmodell",
+              "title": "Aggregatzustände und Teilchenmodell",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Aggregatzustand",
+                "Teilchenmodell",
+                "Kohäsion"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-koerper-brown",
+              "title": "Brown’sche Bewegung und Diffusion",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Brown’sche Bewegung",
+                "Diffusion"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-koerper-volumen-masse",
+              "title": "Volumen und Masse von Körpern",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Volumen",
+                "Volumenbestimmung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-koerper-dichte",
+              "title": "Dichte berechnen und vergleichen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Dichte",
+                "Masse",
+                "Volumen"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-koerper-bewegungsarten",
+              "title": "Bewegung als Ortsveränderung, Bewegungsarten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bewegung",
+                "Bezugspunkt",
+                "Bewegungsarten"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-koerper-geschwindigkeit",
+              "title": "Weg, Zeit, Geschwindigkeit und Einheiten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Geschwindigkeit",
+                "Weg",
+                "Zeit",
+                "Einheiten umrechnen"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-koerper-durchschnitt",
+              "title": "Durchschnitts- und Momentangeschwindigkeit, ungleichförmige Bewegung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Durchschnittsgeschwindigkeit",
+                "ungleichförmig"
+              ]
+            },
+            {
+              "id": "st-ph-k6-koerper-wegzeit",
+              "title": "Weg-Zeit-Diagramme",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "s-t-Diagramm",
+                "Diagramm"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-k6-temperatur",
+          "title": "Temperatur und Wärme",
+          "topics": [
+            {
+              "id": "st-ph-k6-temperatur-thermometer",
+              "title": "Temperatur, Thermometer und Temperaturskalen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Temperatur",
+                "Thermometer",
+                "Celsius",
+                "Kelvin",
+                "Fahrenheit"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-temperatur-waermeuebertragung",
+              "title": "Wärmequellen und Wärmeübertragung (Leitung, Strömung, Strahlung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wärmeleitung",
+                "Strömung",
+                "Strahlung",
+                "Wärmequelle"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-temperatur-ausdehnung",
+              "title": "Längen- und Volumenänderung bei Temperaturänderung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wärmeausdehnung",
+                "Volumenänderung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-temperatur-aggregatzustandsaenderung",
+              "title": "Aggregatzustandsänderungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schmelzen",
+                "Sieden",
+                "Aggregatzustandsänderung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-temperatur-anomalie",
+              "title": "Anomalie des Wassers",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Anomalie",
+                "Dichtemaximum"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-temperatur-temperaturverlauf",
+              "title": "Zeitliche Temperaturverläufe erfassen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Messreihe",
+                "Temperaturverlauf"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-k6-magnetismus",
+          "title": "Magnetismus",
+          "topics": [
+            {
+              "id": "st-ph-k6-magnetismus-dauermagnet",
+              "title": "Dauermagnet, magnetische Stoffe, Pole",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Dauermagnet",
+                "Nordpol",
+                "Südpol",
+                "magnetisierbar"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-magnetismus-magnetfeld",
+              "title": "Magnetfeld und Feldlinienmodell",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Magnetfeld",
+                "Feldlinien"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k6-magnetismus-erdmagnetfeld",
+              "title": "Magnetfeld der Erde und Kompass",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Erdmagnetfeld",
+                "Kompass",
+                "Himmelsrichtung"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-physik-klasse-7-8",
+      "title": "Klasse 7/8 (Schuljahrgänge 7/8, Doppeljahrgang) · Gymnasium",
+      "subjectTitle": "Physik",
+      "gradeTitle": "Klasse 7/8 (Schuljahrgänge 7/8, Doppeljahrgang)",
+      "description": "Physik Gymnasium (Fachlehrplan Gymnasium Physik): Kräfte und ihre Wirkungen; Elektrischer Strom und seine Wirkungen; Wärme und Aggregatzustände; Druck und Auftrieb; Verhalten von Gasen und technische Anwendungen; Stromkreise und Elektromagnetismus.",
+      "searchHints": [
+        "Physik",
+        "Klasse 7/8 (Schuljahrgänge 7/8, Doppeljahrgang)",
+        "Kräfte und ihre Wirkungen",
+        "Elektrischer Strom und seine Wirkungen",
+        "Wärme und Aggregatzustände",
+        "Druck und Auftrieb",
+        "Verhalten von Gasen und technische Anwendungen",
+        "Stromkreise und Elektromagnetismus"
+      ],
+      "areas": [
+        {
+          "id": "st-ph-k78-kraefte",
+          "title": "Kräfte und ihre Wirkungen",
+          "topics": [
+            {
+              "id": "st-ph-k78-kraefte-kraft",
+              "title": "Kraft als vektorielle Größe, Kraftpfeile",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kraft",
+                "Kraftpfeil",
+                "Newton"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-kraefte-wechselwirkung",
+              "title": "Wechselwirkungen von Körpern und ihre Folgen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wechselwirkung",
+                "Kraftwirkung"
+              ]
+            },
+            {
+              "id": "st-ph-k78-kraefte-gewichtskraft",
+              "title": "Gewichtskraft, Ortsfaktor und Masse",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gewichtskraft",
+                "Ortsfaktor",
+                "Masse"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-kraefte-kraefte-addieren",
+              "title": "Kräfte addieren und subtrahieren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kräfteaddition",
+                "Resultierende"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-kraefte-hooke",
+              "title": "Kraftmessung und Hooke’sches Gesetz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Feder",
+                "Hooke",
+                "Kraftmesser"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-kraefte-hebel",
+              "title": "Hebel und Hebelgesetz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hebel",
+                "Hebelgesetz",
+                "einseitig",
+                "zweiseitig"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-kraefte-kraftumformend",
+              "title": "Goldene Regel und kraftumformende Einrichtungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Goldene Regel",
+                "Flaschenzug",
+                "schiefe Ebene"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-kraefte-arbeit",
+              "title": "Mechanische Arbeit W = F·s",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "mechanische Arbeit",
+                "Hubarbeit"
+              ]
+            },
+            {
+              "id": "st-ph-k78-kraefte-energie",
+              "title": "Mechanische Energie und Energieerhaltungssatz der Mechanik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Energieformen",
+                "Energieerhaltung",
+                "Umwandlung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-kraefte-wirkungsgrad",
+              "title": "Wirkungsgrad einer Anlage",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wirkungsgrad",
+                "nutzbare Arbeit"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-k78-strom",
+          "title": "Elektrischer Strom und seine Wirkungen",
+          "topics": [
+            {
+              "id": "st-ph-k78-strom-elektrostatik",
+              "title": "Statische Elektrizität: Ladung, Ladungstrennung, Entladung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ladung",
+                "Ladungstrennung",
+                "Blitz",
+                "Elementarladung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-strom-efeld",
+              "title": "Elektrisches Feld, Feldlinien, Plattenkondensator-Feld",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "elektrisches Feld",
+                "Feldlinien",
+                "Plattenkondensator"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-strom-stromkreis",
+              "title": "Einfacher Stromkreis, Leiter und Nichtleiter, Schaltsymbole",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stromkreis",
+                "Leiter",
+                "Isolator",
+                "Schaltsymbol"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-strom-stromwirkungen",
+              "title": "Wirkungen des elektrischen Stromes (Wärme, Licht, Magnetismus)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wärmewirkung",
+                "Lichtwirkung",
+                "Oersted"
+              ]
+            },
+            {
+              "id": "st-ph-k78-strom-sicherheit",
+              "title": "Sicherheit im Umgang mit elektrischen Geräten, Kurzschluss",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kurzschluss",
+                "Sicherheit"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-strom-stromstaerke",
+              "title": "Stromstärke und ihre Messung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stromstärke",
+                "Ampere",
+                "Amperemeter"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-strom-spannung",
+              "title": "Spannung als Antrieb des Stromflusses, Spannungsquellen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Spannung",
+                "Volt",
+                "Spannungsquelle"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-k78-waerme",
+          "title": "Wärme und Aggregatzustände",
+          "topics": [
+            {
+              "id": "st-ph-k78-waerme-waerme-energie",
+              "title": "Wärme, Wärmeenergie und Energieerhaltung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wärme",
+                "thermische Energie",
+                "thermodynamisches System"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-waerme-waermekapazitaet",
+              "title": "Spezifische Wärmekapazität und Grundgleichung der Wärmelehre",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wärmekapazität",
+                "Q = c·m·ΔT"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-waerme-mischung",
+              "title": "Wärmeaustausch und Mischungsexperiment",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mischungstemperatur",
+                "Wärmeaustausch",
+                "Bilanz"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-waerme-aggregatzustandsaenderungen",
+              "title": "Aggregatzustandsänderungen mit Wärmezu- und -abfuhr",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schmelzen",
+                "Verdampfen",
+                "Kondensieren",
+                "Erstarren",
+                "Wetterphänomene"
+              ]
+            },
+            {
+              "id": "st-ph-k78-waerme-sonnenkollektor-treibhaus",
+              "title": "Sonnenkollektor und Treibhaus (Wärmeübertragung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sonnenkollektor",
+                "Treibhaus",
+                "Klima"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-waerme-messabweichungen",
+              "title": "Zufällige und systematische Messabweichungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Messabweichung",
+                "Messunsicherheit"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-k78-druck",
+          "title": "Druck und Auftrieb",
+          "topics": [
+            {
+              "id": "st-ph-k78-druck-druck",
+              "title": "Druck und Auflagedruck (p = F/A)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Druck",
+                "Auflagedruck",
+                "Druckeinheiten"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-druck-druck-fluessigkeiten-gase",
+              "title": "Druck in Flüssigkeiten und Gasen, Schweredruck",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schweredruck",
+                "Pascal",
+                "Luftdruck",
+                "Gasdruck",
+                "Hydraulik"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-druck-auftrieb",
+              "title": "Statischer Auftrieb und Archimedisches Gesetz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Auftrieb",
+                "Archimedes"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-druck-schwimmen",
+              "title": "Sinken, Schweben, Steigen und Schwimmen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schwimmen",
+                "Schweben",
+                "Sinken",
+                "Dichte"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-druck-ballon",
+              "title": "Aufsteigen eines Ballons (Gesamtdichte)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ballon",
+                "Gasdichte",
+                "Gesamtdichte"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-druck-dynamischer-auftrieb",
+              "title": "Dynamischer Auftrieb (Tragflächen, Windkraftanlagen)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "dynamischer Auftrieb",
+                "Tragfläche",
+                "Flugzeug"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-k78-gase",
+          "title": "Verhalten von Gasen und technische Anwendungen",
+          "topics": [
+            {
+              "id": "st-ph-k78-gase-vielteilchen-gas",
+              "title": "Vielteilchensystem Gas, Druck aus dem Teilchenmodell",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gas",
+                "Teilchenmodell",
+                "Gasdruck"
+              ]
+            },
+            {
+              "id": "st-ph-k78-gase-zustandsaenderungen",
+              "title": "Zustandsgrößen und Zustandsänderungen (p, V, T)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zustandsgröße",
+                "isobar",
+                "isochor",
+                "isotherm",
+                "ideales Gas"
+              ]
+            },
+            {
+              "id": "st-ph-k78-gase-hauptsatz",
+              "title": "Volumenarbeit und 1. Hauptsatz der Thermodynamik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Volumenarbeit",
+                "1. Hauptsatz",
+                "innere Energie"
+              ]
+            },
+            {
+              "id": "st-ph-k78-gase-verbrennungsmotor",
+              "title": "Verbrennungsmotor (Otto-/Dieselmotor)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Otto-Motor",
+                "Dieselmotor",
+                "Wirkungsgrad",
+                "Energieflussdiagramm"
+              ]
+            },
+            {
+              "id": "st-ph-k78-gase-kuehlschrank",
+              "title": "Kühlschrank und Wärmepumpe",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kühlschrank",
+                "Wärmepumpe"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-k78-stromkreise",
+          "title": "Stromkreise und Elektromagnetismus",
+          "topics": [
+            {
+              "id": "st-ph-k78-stromkreise-widerstand",
+              "title": "Elektrischer Widerstand (Teilchenmodell, R = U/I)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Widerstand",
+                "Ohm",
+                "R = U/I"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-stromkreise-ohm",
+              "title": "Ohm’sches Gesetz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ohm’sches Gesetz",
+                "U ~ I"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-stromkreise-kennlinie",
+              "title": "Kennlinie eines Bauelementes",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kennlinie",
+                "NTC",
+                "PTC",
+                "Bauelement"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-stromkreise-widerstandsgesetz",
+              "title": "Widerstandsgesetz (Abhängigkeiten des Leiterwiderstandes)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Widerstandsgesetz",
+                "spezifischer Widerstand"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-stromkreise-reihenschaltung",
+              "title": "Reihenschaltung von Widerständen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reihenschaltung",
+                "Teilspannung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-stromkreise-parallelschaltung",
+              "title": "Parallelschaltung von Widerständen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Parallelschaltung",
+                "Teilstrom"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-stromkreise-schaltungen",
+              "title": "Anwendungen von Reihen- und Parallelschaltung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "UND-Schaltung",
+                "ODER-Schaltung",
+                "Wechselschaltung",
+                "Klingel"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-stromkreise-potenziometer",
+              "title": "Potenziometerschaltung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Potenziometer",
+                "Spannungsteiler"
+              ]
+            },
+            {
+              "id": "st-ph-k78-stromkreise-arbeit-leistung",
+              "title": "Elektrische Arbeit und elektrische Leistung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "elektrische Arbeit",
+                "elektrische Leistung",
+                "P = U·I"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-stromkreise-haushalt-energie",
+              "title": "Energiebedarf im Haushalt, energiebewusstes Handeln",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Energiebedarf",
+                "Leistung",
+                "Zeitdauer",
+                "Energie sparen"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k78-stromkreise-elektromagnet",
+              "title": "Magnetfeld um stromdurchflossene Leiter und Spulen, Elektromagnet",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Oersted",
+                "Spule",
+                "Elektromagnet"
+              ]
+            },
+            {
+              "id": "st-ph-k78-stromkreise-motor",
+              "title": "UVW-Regel, elektromotorisches Prinzip, Gleichstrommotor",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "UVW-Regel",
+                "Elektromotor",
+                "Gleichstrommotor"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-physik-klasse-9",
+      "title": "Klasse 9 (Schuljahrgang 9) · Gymnasium",
+      "subjectTitle": "Physik",
+      "gradeTitle": "Klasse 9 (Schuljahrgang 9)",
+      "description": "Physik Gymnasium (Fachlehrplan Gymnasium Physik): Elektromagnetische Induktion und Leitungsvorgänge; Mechanik der Punktmasse.",
+      "searchHints": [
+        "Physik",
+        "Klasse 9 (Schuljahrgang 9)",
+        "Elektromagnetische Induktion und Leitungsvorgänge",
+        "Mechanik der Punktmasse"
+      ],
+      "areas": [
+        {
+          "id": "st-ph-k9-induktion",
+          "title": "Elektromagnetische Induktion und Leitungsvorgänge",
+          "topics": [
+            {
+              "id": "st-ph-k9-induktion-induktion",
+              "title": "Induktionsgesetz, elektromagnetische Induktion, Lenz’sches Gesetz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Induktion",
+                "Induktionsspannung",
+                "Lenz"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k9-induktion-selbstinduktion",
+              "title": "Selbstinduktion",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Selbstinduktion",
+                "Rückwirkung"
+              ]
+            },
+            {
+              "id": "st-ph-k9-induktion-generator",
+              "title": "Wechselstromgenerator, Effektivwerte",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Generator",
+                "Wechselspannung",
+                "Effektivwert"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k9-induktion-transformator",
+              "title": "Transformator (ideal, belastet)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Transformator",
+                "Übersetzungsverhältnis",
+                "Hochspannung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k9-induktion-energieversorgung",
+              "title": "Energieübertragung und widerstandsfähige Energieversorgung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Netz",
+                "Energieverteilung",
+                "Energieversorgung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k9-induktion-leitung-metalle",
+              "title": "Elektrische Leitungsvorgänge: Metalle (Leitungsmodell)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Metallleitung",
+                "Leitungsmodell",
+                "Ladungsträger"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k9-induktion-halbleiter",
+              "title": "Halbleiter: Dotierung und p-n-Übergang",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Halbleiter",
+                "Dotierung",
+                "pn-Übergang",
+                "Grenzschicht"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k9-induktion-diode",
+              "title": "Diode und Kennlinie eines Halbleiterbauelementes",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Diode",
+                "Kennlinie",
+                "Sperrrichtung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k9-induktion-led",
+              "title": "Leuchtdiode (LED) und Glühlampe im Vergleich",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "LED",
+                "Glühlampe",
+                "Nachhaltigkeit"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k9-induktion-solarzelle",
+              "title": "Solarzelle und Platzbedarf nachhaltiger Energieversorgung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Solarzelle",
+                "Windrad",
+                "erneuerbare Energien"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-k9-mechanik",
+          "title": "Mechanik der Punktmasse",
+          "topics": [
+            {
+              "id": "st-ph-k9-mechanik-punktmasse-bezugssystem",
+              "title": "Modell Punktmasse, Bezugssystem, Relativität der Bewegung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Punktmasse",
+                "Bezugssystem",
+                "Relativität"
+              ]
+            },
+            {
+              "id": "st-ph-k9-mechanik-newton",
+              "title": "Newton’sche Axiome, Gleichgewichts- und Wechselwirkungskräfte",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Newton’sche Axiome",
+                "Trägheit",
+                "F = m·a",
+                "Wechselwirkung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k9-mechanik-kraefte-zerlegung",
+              "title": "Addition und Zerlegung von Kräften, geneigte Ebene",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kräftezerlegung",
+                "Hangabtriebskraft",
+                "Normalkraft"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k9-mechanik-gleichfoermig",
+              "title": "Bewegungen mit konstantem Betrag der Geschwindigkeit, Durchschnittsgeschwindigkeit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "gleichförmige Bewegung",
+                "Durchschnittsgeschwindigkeit"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k9-mechanik-beschleunigt",
+              "title": "Gleichmäßig beschleunigte Bewegung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Beschleunigung",
+                "gleichmäßig beschleunigt"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k9-mechanik-freier-fall",
+              "title": "Freier Fall",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "freier Fall",
+                "Fallbeschleunigung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k9-mechanik-bewegungsdiagramme",
+              "title": "s-t-, v-t- und a-t-Diagramme",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "s-t-Diagramm",
+                "v-t-Diagramm",
+                "a-t-Diagramm",
+                "Fläche unter dem Graphen"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k9-mechanik-kreisbewegung",
+              "title": "Gleichförmige Kreisbewegung und Radialkraft",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kreisbewegung",
+                "Radialkraft",
+                "Zentripetalkraft"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k9-mechanik-ueberlagerung",
+              "title": "Bewegungen mit Anfangsbedingungen, Überlagerung (Superposition)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Superpositionsprinzip",
+                "Anfangsbedingungen",
+                "Überlagerung"
+              ]
+            },
+            {
+              "id": "st-ph-k9-mechanik-arbeit-energie",
+              "title": "Hubarbeit, potenzielle und kinetische Energie, Energieerhaltung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Epot",
+                "Ekin",
+                "Hubarbeit",
+                "Beschleunigungsarbeit"
+              ]
+            },
+            {
+              "id": "st-ph-k9-mechanik-reibung",
+              "title": "Reibungskraft: Haft- und Gleitreibung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Haftreibung",
+                "Gleitreibung",
+                "Reibungskraft"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k9-mechanik-reibungsarbeit",
+              "title": "Reibungsarbeit und Energiebilanz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reibungsarbeit",
+                "Perpetuum mobile",
+                "Energiebilanz"
+              ]
+            },
+            {
+              "id": "st-ph-k9-mechanik-leistung-wirkungsgrad",
+              "title": "Leistung und Wirkungsgrad",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Leistung",
+                "Wirkungsgrad",
+                "Sport"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k9-mechanik-strassenverkehr",
+              "title": "Straßenverkehr: Bremsweg und Sicherheit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bremsweg",
+                "Gurt",
+                "Knautschzone"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-physik-klasse-10",
+      "title": "Klasse 10 (Schuljahrgang 10, Einführungsphase) · Gymnasium",
+      "subjectTitle": "Physik",
+      "gradeTitle": "Klasse 10 (Schuljahrgang 10, Einführungsphase)",
+      "description": "Physik Gymnasium (Fachlehrplan Gymnasium Physik): Geometrische Optik; Radioaktivität und Kernenergie; Gravitation; Klimaphysik; Experimentalpraktikum.",
+      "searchHints": [
+        "Physik",
+        "Klasse 10 (Schuljahrgang 10, Einführungsphase)",
+        "Geometrische Optik",
+        "Radioaktivität und Kernenergie",
+        "Gravitation",
+        "Klimaphysik",
+        "Experimentalpraktikum"
+      ],
+      "areas": [
+        {
+          "id": "st-ph-k10-optik",
+          "title": "Geometrische Optik",
+          "topics": [
+            {
+              "id": "st-ph-k10-optik-strahlenmodell",
+              "title": "Strahlenmodell des Lichts, Reflexionsgesetz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Strahlenmodell",
+                "Reflexion"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k10-optik-fermat",
+              "title": "Fermat’sches Prinzip (qualitativ)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fermat",
+                "Prinzip der kürzesten Zeit"
+              ]
+            },
+            {
+              "id": "st-ph-k10-optik-lichtgeschwindigkeit-medien",
+              "title": "Lichtgeschwindigkeit in verschiedenen Medien und im Vakuum",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lichtgeschwindigkeit",
+                "Brechzahl"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k10-optik-brechung",
+              "title": "Brechungsgesetz (quantitativ)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Brechungsgesetz",
+                "Brechzahl",
+                "Snellius"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k10-optik-totalreflexion",
+              "title": "Totalreflexion und Lichtleiter",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Totalreflexion",
+                "Grenzwinkel",
+                "Lichtleiter"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k10-optik-dispersion",
+              "title": "Dispersion als Grenze des Strahlenmodells",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Dispersion",
+                "Spektrum",
+                "Prisma"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k10-optik-linsen",
+              "title": "Bildentstehung an Sammellinsen: Abbildungsgleichung und Abbildungsmaßstab",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sammellinse",
+                "Abbildungsgleichung",
+                "Abbildungsmaßstab"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k10-optik-fernrohr",
+              "title": "Fernrohr: Aufbau und Strahlengang",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fernrohr",
+                "Teleskop",
+                "Strahlengang"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-k10-radioaktivitaet",
+          "title": "Radioaktivität und Kernenergie",
+          "topics": [
+            {
+              "id": "st-ph-k10-radioaktivitaet-atomkern",
+              "title": "Aufbau des Atomkerns, Nukleonen, Isotope",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Atomkern",
+                "Nukleonen",
+                "Isotop",
+                "Symbolschreibweise"
+              ]
+            },
+            {
+              "id": "st-ph-k10-radioaktivitaet-strahlungsarten",
+              "title": "Strahlungsarten und ihre Eigenschaften",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Alpha",
+                "Beta",
+                "Gamma",
+                "Durchdringungsvermögen"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k10-radioaktivitaet-zerfallsgleichungen",
+              "title": "Zerfallsarten und Zerfallsgleichungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zerfallsgleichung",
+                "Alpha-Zerfall",
+                "Beta-Zerfall"
+              ]
+            },
+            {
+              "id": "st-ph-k10-radioaktivitaet-zerfall-stochastisch",
+              "title": "Radioaktiver Zerfall als stochastischer Prozess, Zerfallskurve",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zerfall",
+                "stochastisch",
+                "Zerfallskurve"
+              ]
+            },
+            {
+              "id": "st-ph-k10-radioaktivitaet-halbwertszeit",
+              "title": "Halbwertszeit, C14-Methode",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Halbwertszeit",
+                "C14",
+                "Altersbestimmung"
+              ]
+            },
+            {
+              "id": "st-ph-k10-radioaktivitaet-aktivitaet",
+              "title": "Aktivität und Zerfallsgesetz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Aktivität",
+                "Zerfallsgesetz",
+                "Nullrate"
+              ]
+            },
+            {
+              "id": "st-ph-k10-radioaktivitaet-strahlenwirkung",
+              "title": "Wirkung radioaktiver Strahlung, Strahlenschutz, Anwendungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Strahlenschutz",
+                "ionisierend",
+                "Medizin",
+                "Nachweis"
+              ]
+            },
+            {
+              "id": "st-ph-k10-radioaktivitaet-kernenergie",
+              "title": "Energiefreisetzung durch Kernspaltung und Kernfusion",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kernspaltung",
+                "Kernfusion",
+                "Massendefekt",
+                "Endlagerung"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-k10-gravitation",
+          "title": "Gravitation",
+          "topics": [
+            {
+              "id": "st-ph-k10-gravitation-gravitationsfeld",
+              "title": "Gravitationsfeld und Gravitationsfeldstärke (Ortsfaktor g)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gravitationsfeld",
+                "Feldstärke",
+                "Ortsfaktor"
+              ]
+            },
+            {
+              "id": "st-ph-k10-gravitation-gravitationsgesetz",
+              "title": "Gravitationsgesetz und Gravitationskonstante",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gravitationsgesetz",
+                "Gravitationskonstante"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k10-gravitation-kepler-weltbild",
+              "title": "Kepler’sche Gesetze und heliozentrisches Weltbild",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kepler",
+                "Planetenbahn",
+                "heliozentrisch"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k10-gravitation-satelliten",
+              "title": "1. kosmische Geschwindigkeit und Satellitenbahnen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "kosmische Geschwindigkeit",
+                "Satellit",
+                "geostationär"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-ph-k10-klimaphysik",
+          "title": "Klimaphysik",
+          "topics": [
+            {
+              "id": "st-ph-k10-klimaphysik-em-spektrum",
+              "title": "Bestandteile des elektromagnetischen Spektrums und ihre Energie",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "EM-Spektrum",
+                "Infrarot",
+                "Photonenenergie"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k10-klimaphysik-absorption-albedo",
+              "title": "Reflexions- und Absorptionsvermögen, Albedo",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Albedo",
+                "Absorption",
+                "Reflexionsvermögen",
+                "Farbe"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k10-klimaphysik-strahlungshaushalt",
+              "title": "Strahlungshaushalt der Erde, Treibhauseffekt, Rückkopplungen und Kippelemente",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Strahlungshaushalt",
+                "Treibhauseffekt",
+                "Eis-Albedo",
+                "Kippelement"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k10-klimaphysik-stefan-boltzmann",
+              "title": "Stefan-Boltzmann-Gesetz und Strahlungsleistung der Erde",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stefan-Boltzmann",
+                "Strahlungsleistung",
+                "Solarkonstante"
+              ]
+            },
+            {
+              "id": "st-ph-k10-klimaphysik-klimaschutz",
+              "title": "Klimaschutz und Ozeane als Wärme- und CO₂-Speicher",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Klimaschutz",
+                "Ozean",
+                "CO₂",
+                "Bewertung"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-ph-k10-praktikum",
+          "title": "Experimentalpraktikum",
+          "topics": [
+            {
+              "id": "st-ph-k10-praktikum-planen",
+              "title": "Experimente zu Problemstellungen planen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Experiment",
+                "Hypothese",
+                "Planung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k10-praktikum-messen",
+              "title": "Messen und Messwerte digital erfassen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Messung",
+                "Messgerät",
+                "digitale Messwerterfassung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k10-praktikum-auswerten",
+              "title": "Auswertung: Diagramme und mathematische Zusammenhänge",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Auswertung",
+                "Diagramm",
+                "Zusammenhang"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k10-praktikum-messabweichung",
+              "title": "Messabweichungen und Fehlerabschätzung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Messabweichung",
+                "systematisch",
+                "zufällig",
+                "Fehler"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-k10-praktikum-protokoll",
+              "title": "Protokollieren und Präsentieren von Experimenten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Protokoll",
+                "Präsentation"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-physik-qp-ga",
+      "title": "Qualifikationsphase 11/12 – grundlegendes Anforderungsniveau (gA) · Gymnasium",
+      "subjectTitle": "Physik",
+      "gradeTitle": "Qualifikationsphase 11/12 – grundlegendes Anforderungsniveau (gA)",
+      "description": "Physik Gymnasium (Fachlehrplan Gymnasium Physik): Grundlagenkurs Mechanik; Mechanische Schwingungen und Wellen; Welleneigenschaften des Lichtes; Elektrisches Feld; Magnetisches Feld; Elektromagnetische Induktion; Eigenschaften von Quantenobjekten; Quantenphysikalisches Atommodell; Experimentalpraktikum und Aufgabenpraktikum.",
+      "searchHints": [
+        "Physik",
+        "Qualifikationsphase 11/12 – grundlegendes Anforderungsniveau (gA)",
+        "Grundlagenkurs Mechanik",
+        "Mechanische Schwingungen und Wellen",
+        "Welleneigenschaften des Lichtes",
+        "Elektrisches Feld",
+        "Magnetisches Feld",
+        "Elektromagnetische Induktion",
+        "Eigenschaften von Quantenobjekten",
+        "Quantenphysikalisches Atommodell",
+        "Experimentalpraktikum und Aufgabenpraktikum"
+      ],
+      "areas": [
+        {
+          "id": "st-ph-qga-mechanik",
+          "title": "Grundlagenkurs Mechanik",
+          "topics": [
+            {
+              "id": "st-ph-qga-mechanik-newton-kraefte",
+              "title": "Newton’sche Axiome und Kräftebilanzen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Newton’sche Axiome",
+                "Kräftebilanz",
+                "F = m·a"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-mechanik-bezugssysteme",
+              "title": "Inertialsysteme und Relativbewegungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Inertialsystem",
+                "Relativbewegung",
+                "Bezugssystem"
+              ]
+            },
+            {
+              "id": "st-ph-qga-mechanik-bewegungsgesetze",
+              "title": "Bewegungsgesetze mit Anfangsbedingungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "gleichförmig",
+                "gleichmäßig beschleunigt",
+                "Anfangsbedingung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-mechanik-bewegungsdiagramme",
+              "title": "Bewegungsdiagramme zeichnen und auswerten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Diagramm",
+                "Weg-Zeit",
+                "Geschwindigkeit-Zeit"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-mechanik-wurf-senkrecht",
+              "title": "Senkrechter Wurf",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "senkrechter Wurf",
+                "Wurfhöhe"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-mechanik-wurf-waagerecht",
+              "title": "Waagerechter Wurf (Bahngleichung, Wurfweite)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "waagerechter Wurf",
+                "Bahngleichung",
+                "Wurfweite"
+              ]
+            },
+            {
+              "id": "st-ph-qga-mechanik-kreisbewegung",
+              "title": "Gleichförmige Kreisbewegung als beschleunigte Bewegung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kreisbewegung",
+                "Radialkraft"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-mechanik-energie",
+              "title": "Energieerhaltung, Bilanzgleichungen, mechanische Arbeit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Energieerhaltung",
+                "Energiebilanz",
+                "mechanische Arbeit"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-mechanik-impuls",
+              "title": "Impuls und Impulserhaltung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Impuls",
+                "Impulserhaltung"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-ph-qga-schwingungen",
+          "title": "Mechanische Schwingungen und Wellen",
+          "topics": [
+            {
+              "id": "st-ph-qga-schwingungen-kenngroessen",
+              "title": "Schwingungen: Kenngrößen und Entstehung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Amplitude",
+                "Frequenz",
+                "Periodendauer",
+                "Elongation"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-schwingungen-federschwinger",
+              "title": "Federschwinger, Fadenpendel und Energieumwandlungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Federschwinger",
+                "Fadenpendel",
+                "Periodendauer"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-schwingungen-resonanz",
+              "title": "Erzwungene Schwingungen und Resonanz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Resonanz",
+                "erzwungene Schwingung"
+              ]
+            },
+            {
+              "id": "st-ph-qga-schwingungen-wellen",
+              "title": "Mechanische Wellen: Kenngrößen, Transversal- und Longitudinalwellen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Welle",
+                "Wellenlänge",
+                "transversal",
+                "longitudinal"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-schwingungen-huygens-polarisation",
+              "title": "Huygens’sches Prinzip, Polarisation, stehende Wellen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Huygens",
+                "Polarisation",
+                "stehende Welle"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-ph-qga-licht",
+          "title": "Welleneigenschaften des Lichtes",
+          "topics": [
+            {
+              "id": "st-ph-qga-licht-em-welle",
+              "title": "Licht als elektromagnetische Welle",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lichtwelle",
+                "EM-Welle",
+                "ohne Trägermedium"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-licht-spektrum",
+              "title": "Wellenlängenbereiche des Spektrums",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Spektrum",
+                "Infrarot",
+                "Ultraviolett"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-licht-interferenz",
+              "title": "Interferenz und Beugung am Doppelspalt und Gitter",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Doppelspalt",
+                "Gitter",
+                "Interferenz",
+                "Beugung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-licht-wellenlaenge",
+              "title": "Wellenlänge und Frequenz von monochromatischem Licht (c = λ·f)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wellenlänge",
+                "Frequenz",
+                "c = λ·f"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-licht-lichtgeschwindigkeit",
+              "title": "Lichtgeschwindigkeit in Medien und im Vakuum als Obergrenze",
+              "pointsPerTask": 10,
+              "tasksPerRound": 6,
+              "keywords": [
+                "Lichtgeschwindigkeit",
+                "Grenzgeschwindigkeit"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-licht-dispersion-polarisation",
+              "title": "Dispersion, Polarisation, Streuung, Farben an dünnen Schichten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Dispersion",
+                "Polarisation",
+                "Streuung",
+                "dünne Schichten"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-ph-qga-efeld",
+          "title": "Elektrisches Feld",
+          "topics": [
+            {
+              "id": "st-ph-qga-efeld-feldstaerke",
+              "title": "Elektrisches Feld, Feldlinien und Feldstärke",
+              "pointsPerTask": 10,
+              "tasksPerRound": 9,
+              "keywords": [
+                "elektrisches Feld",
+                "Feldlinien",
+                "Feldstärke"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-efeld-superposition",
+              "title": "Superposition von Feldern, Dipolfeld, Faraday-Käfig",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Superposition",
+                "Dipolfeld",
+                "Faraday-Käfig"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-efeld-kraft",
+              "title": "Kraftwirkung auf geladene Körper (F = q·E)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "F = q·E",
+                "Ladung",
+                "Kraft"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-efeld-energie-ev",
+              "title": "Energie im homogenen Feld, Beschleunigungsspannung, Elektronenvolt",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Beschleunigungsspannung",
+                "Elektronenvolt",
+                "kinetische Energie"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-efeld-querfeld",
+              "title": "Bewegung geladener Teilchen im elektrischen Querfeld",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Querfeld",
+                "Bahnkurve",
+                "Wurfparabel"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-efeld-kondensator",
+              "title": "Plattenkondensator und Kapazität",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kondensator",
+                "Kapazität",
+                "C = Q/U"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-efeld-entladung",
+              "title": "Auf- und Entladung eines Kondensators (Entladekurve)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Entladekurve",
+                "Exponentialfunktion",
+                "RC"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-qga-bfeld",
+          "title": "Magnetisches Feld",
+          "topics": [
+            {
+              "id": "st-ph-qga-bfeld-magnetfeld",
+              "title": "Magnetfelder von Dauermagneten, Leitern und Spulen, Erdmagnetfeld",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Dauermagnet",
+                "Spule",
+                "Erdmagnetfeld",
+                "Feldlinien"
+              ]
+            },
+            {
+              "id": "st-ph-qga-bfeld-flussdichte",
+              "title": "Magnetische Flussdichte B = F/(I·l)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Flussdichte",
+                "Tesla"
+              ]
+            },
+            {
+              "id": "st-ph-qga-bfeld-lorentzkraft",
+              "title": "Lorentzkraft und Kreisbahnen (qualitativ)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lorentzkraft",
+                "UVW-Regel",
+                "Kreisbahn"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-qga-induktion",
+          "title": "Elektromagnetische Induktion",
+          "topics": [
+            {
+              "id": "st-ph-qga-induktion-induktionsgesetz",
+              "title": "Induktionsgesetz und magnetischer Fluss",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Induktionsgesetz",
+                "magnetischer Fluss",
+                "Φ = B·A"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-induktion-lenz",
+              "title": "Lenz’sche Regel und Wirbelströme",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lenz’sche Regel",
+                "Wirbelstrom"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-induktion-generator-transformator",
+              "title": "Generatorprinzip und Transformator",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Generator",
+                "Transformator",
+                "Übersetzung",
+                "Energiefernleitung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-induktion-spule",
+              "title": "Spule und Induktion",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Spule",
+                "Induktion"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-induktion-schwingkreis",
+              "title": "Elektromagnetischer Schwingkreis (qualitativ)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schwingkreis",
+                "Energieumwandlung"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-qga-quantenobjekte",
+          "title": "Eigenschaften von Quantenobjekten",
+          "topics": [
+            {
+              "id": "st-ph-qga-quantenobjekte-photoeffekt",
+              "title": "Photoeffekt und Einstein’sche Photonenhypothese",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Photoeffekt",
+                "Photon",
+                "Einstein’sche Gerade"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-quantenobjekte-photon-planck",
+              "title": "Energie von Photonen und Planck’sches Wirkungsquantum",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "E = h·f",
+                "Planck’sches Wirkungsquantum"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-quantenobjekte-planck-experiment",
+              "title": "Experiment: Näherungswert für das Planck’sche Wirkungsquantum",
+              "pointsPerTask": 10,
+              "tasksPerRound": 5,
+              "keywords": [
+                "Wirkungsquantum",
+                "Naturkonstante"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-quantenobjekte-elektronenwellen",
+              "title": "Welleneigenschaften von Elektronen (de Broglie, Jönsson)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "de Broglie",
+                "Doppelspalt",
+                "Jönsson"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-quantenobjekte-wesenszuege",
+              "title": "Wesenszüge der Quantenphysik und Grenzen klassischer Modelle",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Quantenobjekt",
+                "Komplementarität",
+                "stochastisch"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-qga-atommodell",
+          "title": "Quantenphysikalisches Atommodell",
+          "topics": [
+            {
+              "id": "st-ph-qga-atommodell-atommodelle",
+              "title": "Historische Entwicklung der Atommodelle",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Rutherford",
+                "Bohr",
+                "Atommodell"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-atommodell-energiestufen",
+              "title": "Energiestufenmodell und Orbitale des Wasserstoffatoms",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Energiestufen",
+                "Orbital",
+                "Wasserstoff"
+              ]
+            },
+            {
+              "id": "st-ph-qga-atommodell-linienspektren",
+              "title": "Emission, Absorption und Entstehung von Linienspektren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Emission",
+                "Absorption",
+                "Linienspektrum",
+                "Energieniveau"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-qga-praktikum",
+          "title": "Experimentalpraktikum und Aufgabenpraktikum",
+          "topics": [
+            {
+              "id": "st-ph-qga-praktikum-experimentalpraktikum",
+              "title": "Experimentalpraktikum: Größen und Zusammenhänge bestimmen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Naturkonstante",
+                "Messwerterfassung",
+                "Sensor",
+                "Modellierung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-praktikum-messunsicherheit",
+              "title": "Messunsicherheiten als Teil des Messergebnisses",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Messunsicherheit",
+                "Messabweichung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qga-praktikum-aufgabenpraktikum",
+              "title": "Aufgabenpraktikum: Lösungsstrategien (Bilanzen, Modelle, Nutzwertanalyse)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kräftebilanz",
+                "Energiebilanz",
+                "Modellwahl",
+                "Nutzwertanalyse"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-physik-qp-ea",
+      "title": "Qualifikationsphase 11/12 – erhöhtes Anforderungsniveau (eA) · Gymnasium",
+      "subjectTitle": "Physik",
+      "gradeTitle": "Qualifikationsphase 11/12 – erhöhtes Anforderungsniveau (eA)",
+      "description": "Physik Gymnasium (Fachlehrplan Gymnasium Physik): Mechanische Schwingungen; Mechanische Wellen; Welleneigenschaften des Lichtes; Aufbaukurs Mechanik; Elektrisches Feld; Magnetisches Feld; Elektromagnetische Induktion; Wechselstromwiderstände und elektromagnetische Schwingungen; Spezielle Relativitätstheorie; Eigenschaften von Quantenobjekten; Quantenphysikalisches Atommodell; Experimentalpraktikum; Aufgabenpraktikum.",
+      "searchHints": [
+        "Physik",
+        "Qualifikationsphase 11/12 – erhöhtes Anforderungsniveau (eA)",
+        "Mechanische Schwingungen",
+        "Mechanische Wellen",
+        "Welleneigenschaften des Lichtes",
+        "Aufbaukurs Mechanik",
+        "Elektrisches Feld",
+        "Magnetisches Feld",
+        "Elektromagnetische Induktion",
+        "Wechselstromwiderstände und elektromagnetische Schwingungen",
+        "Spezielle Relativitätstheorie",
+        "Eigenschaften von Quantenobjekten",
+        "Quantenphysikalisches Atommodell",
+        "Experimentalpraktikum",
+        "Aufgabenpraktikum"
+      ],
+      "areas": [
+        {
+          "id": "st-ph-qea-schwingungen",
+          "title": "Mechanische Schwingungen",
+          "topics": [
+            {
+              "id": "st-ph-qea-schwingungen-harmonisch",
+              "title": "Harmonische Schwingung und Modell „Harmonischer Oszillator“",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "harmonische Schwingung",
+                "Oszillator",
+                "lineares Kraftgesetz"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-schwingungen-pendel-feder",
+              "title": "Fadenpendel und Federschwinger",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fadenpendel",
+                "Federschwinger",
+                "Kleinwinkelnäherung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-schwingungen-energie",
+              "title": "Energieumwandlungen in Schwingungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Energieumwandlung",
+                "Ekin",
+                "Epot"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-schwingungen-daempfung",
+              "title": "Ungedämpfte und schwach gedämpfte Schwingungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Dämpfung",
+                "Einhüllende"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-schwingungen-resonanz",
+              "title": "Freie und erzwungene Schwingungen, Resonanz, gekoppelte Pendel",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Resonanz",
+                "erzwungene Schwingung",
+                "Eigenfrequenz"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-qea-wellen",
+          "title": "Mechanische Wellen",
+          "topics": [
+            {
+              "id": "st-ph-qea-wellen-wellenbegriff",
+              "title": "Wellenbegriff, Kenngrößen, Transversal- und Longitudinalwellen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Welle",
+                "Wellenlänge",
+                "c = λ·f"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-wellen-eigenschaften",
+              "title": "Eigenschaften mechanischer Wellen: Reflexion, Interferenz, Beugung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Interferenz",
+                "Beugung",
+                "Gangunterschied",
+                "Kohärenz"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-wellen-polarisation",
+              "title": "Lineare Polarisation von Transversalwellen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Polarisation",
+                "polarisiert"
+              ]
+            },
+            {
+              "id": "st-ph-qea-wellen-stehende-wellen",
+              "title": "Stehende Wellen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "stehende Welle",
+                "Knoten",
+                "Bauch"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-wellen-schall",
+              "title": "Schallwellen: Schallgeschwindigkeit, Töne, Lärm",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schall",
+                "Schallgeschwindigkeit",
+                "Ultraschall",
+                "Akustik"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-qea-licht",
+          "title": "Welleneigenschaften des Lichtes",
+          "topics": [
+            {
+              "id": "st-ph-qea-licht-em-welle",
+              "title": "Licht als elektromagnetische Welle (Hertz’sche Wellen)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "EM-Welle",
+                "Hertz’sche Wellen"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-licht-interferenz",
+              "title": "Interferenz am Doppelspalt und Gitter",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Doppelspalt",
+                "Gitter",
+                "Interferenz"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-licht-wellenlaenge",
+              "title": "Wellenlänge und Frequenz von monochromatischem Licht",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wellenlänge",
+                "c = λ·f"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-licht-spektren",
+              "title": "Spektren und Spektralanalyse",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Linienspektrum",
+                "Emissionsspektrum",
+                "Absorptionsspektrum",
+                "Spektralanalyse"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-licht-interferometer-schichten",
+              "title": "Interferometer, Farben an dünnen Schichten, Röntgenstrahlung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Interferometer",
+                "dünne Schichten",
+                "Röntgenstrahlung"
+              ]
+            },
+            {
+              "id": "st-ph-qea-licht-dispersion-polarisation",
+              "title": "Dispersion, Polarisation und Streuung des Lichtes",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Dispersion",
+                "Polarisation",
+                "Streuung"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-ph-qea-mechanik",
+          "title": "Aufbaukurs Mechanik",
+          "topics": [
+            {
+              "id": "st-ph-qea-mechanik-newton",
+              "title": "Newton’sche Axiome und Kräftebilanzen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Newton’sche Axiome",
+                "Trägheit",
+                "Wechselwirkung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-mechanik-kraefte-zerlegung",
+              "title": "Vektorielle Addition und Zerlegung von Kräften, geneigte Ebene, Reibung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kräftezerlegung",
+                "geneigte Ebene",
+                "Reibung"
+              ]
+            },
+            {
+              "id": "st-ph-qea-mechanik-kinematik",
+              "title": "Kinematik: Ort, Geschwindigkeit, Beschleunigung, Bewegungsgleichungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ort",
+                "Geschwindigkeit",
+                "Beschleunigung",
+                "Infinitesimalrechnung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-mechanik-wurf",
+              "title": "Senkrechter und waagerechter Wurf, Bahnkurven",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wurf",
+                "Bahngleichung",
+                "Wurfweite"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-mechanik-kreisbewegung",
+              "title": "Gleichförmige Kreisbewegung und Zentripetalkraft",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kreisbewegung",
+                "Zentripetalkraft",
+                "Bezugssystem"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-mechanik-energie-arbeit",
+              "title": "Energieerhaltung, mechanische Arbeit und Bilanzgleichungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Energieerhaltung",
+                "Arbeit",
+                "Bilanzgleichung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-mechanik-impuls-stoss",
+              "title": "Impuls, Impulserhaltung und zentrale Stöße",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Impuls",
+                "Kraftstoß",
+                "elastischer Stoß",
+                "unelastischer Stoß"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-mechanik-beschleunigte-systeme",
+              "title": "Beschleunigte Bezugssysteme, Relativbewegungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Inertialsystem",
+                "beschleunigtes System"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-ph-qea-efeld",
+          "title": "Elektrisches Feld",
+          "topics": [
+            {
+              "id": "st-ph-qea-efeld-ladung-feld",
+              "title": "Elektrische Ladung, Feldlinien, Feldstärke, Coulomb’sches Gesetz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ladung",
+                "Feldstärke",
+                "Coulomb",
+                "Feldlinien"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-efeld-potenzial",
+              "title": "Potenzial und Spannung als Potenzialdifferenz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Potenzial",
+                "Spannung",
+                "Arbeit im Feld"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-efeld-plattenkondensator",
+              "title": "Plattenkondensator: Feld, Kapazität, Energie",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Plattenkondensator",
+                "Kapazität",
+                "Dielektrikum"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-efeld-ladekurve",
+              "title": "Auf- und Entladung eines Kondensators",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ladekurve",
+                "Entladekurve",
+                "RC"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-efeld-teilchen-querfeld",
+              "title": "Bewegung von Ladungsträgern im elektrischen Feld, Anwendungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Querfeld",
+                "Elektronenstrahlröhre",
+                "Linearbeschleuniger"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-efeld-elementarladung",
+              "title": "Bestimmung der Elementarladung (Millikan-Versuch)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Elementarladung",
+                "Millikan"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-qea-bfeld",
+          "title": "Magnetisches Feld",
+          "topics": [
+            {
+              "id": "st-ph-qea-bfeld-magnetfeld",
+              "title": "Magnetfeld: Dauermagnet, Leiter, Spule, Feldlinienbilder",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Magnetfeld",
+                "Feldlinien",
+                "Erdmagnetfeld"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-bfeld-spulenfeld",
+              "title": "Homogenes Feld und Flussdichte einer stromdurchflossenen Spule",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Spule",
+                "Flussdichte",
+                "Spulenfeld"
+              ]
+            },
+            {
+              "id": "st-ph-qea-bfeld-lorentz",
+              "title": "Lorentzkraft F = q·(v × B), Bahnen im Magnetfeld",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lorentzkraft",
+                "Kreisbahn",
+                "Bahnradius"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-bfeld-hall-spezifische-ladung",
+              "title": "Hall-Effekt und spezifische Ladung des Elektrons",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hall-Effekt",
+                "spezifische Ladung"
+              ]
+            },
+            {
+              "id": "st-ph-qea-bfeld-massenspektrograph",
+              "title": "Massenspektrograph",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Massenspektrograph",
+                "Massenspektrometer"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-qea-induktion",
+          "title": "Elektromagnetische Induktion",
+          "topics": [
+            {
+              "id": "st-ph-qea-induktion-induktionsgesetz",
+              "title": "Induktionsgesetz (differenziell) und magnetischer Fluss",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Induktionsgesetz",
+                "magnetischer Fluss",
+                "Induktionsspannung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-induktion-lenz-wirbel",
+              "title": "Lenz’sche Regel und Wirbelströme",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lenz’sche Regel",
+                "Wirbelstrom"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-induktion-generator-transformator",
+              "title": "Generator und Transformator",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Generator",
+                "Transformator",
+                "Rückwirkung bei Belastung"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-induktion-selbstinduktion",
+              "title": "Selbstinduktion, Induktivität und Energie des Magnetfeldes",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Selbstinduktion",
+                "Induktivität",
+                "Ein- und Ausschaltvorgang"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-qea-wechselstrom",
+          "title": "Wechselstromwiderstände und elektromagnetische Schwingungen",
+          "topics": [
+            {
+              "id": "st-ph-qea-wechselstrom-wechselstromkreis",
+              "title": "Wechselstromkreis: Momentan- und Effektivwerte",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wechselspannung",
+                "Effektivwert"
+              ]
+            },
+            {
+              "id": "st-ph-qea-wechselstrom-wechselstromwiderstaende",
+              "title": "Induktiver und kapazitiver Widerstand, Zeigerdiagramm",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "induktiver Widerstand",
+                "kapazitiver Widerstand",
+                "Zeigerdiagramm"
+              ]
+            },
+            {
+              "id": "st-ph-qea-wechselstrom-schwingkreis",
+              "title": "Elektromagnetische Schwingungen im idealen Schwingkreis (Thomson-Gleichung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schwingkreis",
+                "Thomson’sche Schwingungsgleichung",
+                "Feldenergie"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-qea-relativitaet",
+          "title": "Spezielle Relativitätstheorie",
+          "topics": [
+            {
+              "id": "st-ph-qea-relativitaet-galilei-michelson",
+              "title": "Galilei’sches Relativitätsprinzip, Ätherhypothese, Michelson-Experiment",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Galilei-Transformation",
+                "Äther",
+                "Michelson"
+              ]
+            },
+            {
+              "id": "st-ph-qea-relativitaet-postulate",
+              "title": "Einstein-Postulate und Relativität der Gleichzeitigkeit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Einstein-Postulate",
+                "Gleichzeitigkeit",
+                "Grenzgeschwindigkeit c"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-relativitaet-zeitdilatation",
+              "title": "Zeitdilatation und Eigenzeit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zeitdilatation",
+                "Lorentz-Faktor",
+                "Eigenzeit"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-relativitaet-laengenkontraktion",
+              "title": "Längenkontraktion",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Längenkontraktion"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-relativitaet-masse-energie",
+              "title": "Relativistische Masse, Energie-Masse-Beziehung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "E = m·c²",
+                "Ruheenergie",
+                "relativistischer Impuls"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-ph-qea-quantenobjekte",
+          "title": "Eigenschaften von Quantenobjekten",
+          "topics": [
+            {
+              "id": "st-ph-qea-quantenobjekte-photoeffekt",
+              "title": "Photoeffekt und Photonenhypothese",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Photoeffekt",
+                "Photon"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-quantenobjekte-photonen",
+              "title": "Photonen: Energie, Impuls, Spektrum",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Photon",
+                "Photonenimpuls",
+                "Planck-Konstante"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-quantenobjekte-planck-experiment",
+              "title": "Experiment: Planck’sches Wirkungsquantum",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wirkungsquantum"
+              ]
+            },
+            {
+              "id": "st-ph-qea-quantenobjekte-materiewellen",
+              "title": "Welleneigenschaften von Elektronen: de Broglie, Elektronenbeugung, Jönsson",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "de Broglie",
+                "Elektronenbeugung",
+                "Doppelspalt"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-quantenobjekte-compton",
+              "title": "Compton-Effekt",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Compton",
+                "Photon",
+                "Elektron"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-quantenobjekte-unbestimmtheit",
+              "title": "Unbestimmtheitsrelation (Heisenberg)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Unbestimmtheitsrelation",
+                "Heisenberg",
+                "komplementäre Größen"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-quantenobjekte-quantentheorie",
+              "title": "Wesenszüge der Quantentheorie, Wellenfunktion, Delayed-Choice, Mach-Zehnder",
+              "pointsPerTask": 10,
+              "tasksPerRound": 6,
+              "keywords": [
+                "Wellenfunktion",
+                "Verschränkung",
+                "Delayed-Choice",
+                "Mach-Zehnder"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-qea-atommodell",
+          "title": "Quantenphysikalisches Atommodell",
+          "topics": [
+            {
+              "id": "st-ph-qea-atommodell-potenzialtopf",
+              "title": "Eindimensionaler Potenzialtopf",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Potenzialtopf",
+                "stehende Welle",
+                "Wellenfunktion"
+              ]
+            },
+            {
+              "id": "st-ph-qea-atommodell-atommodelle",
+              "title": "Atommodelle (Rutherford, Bohr) und Energiestufenmodell",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Rutherford",
+                "Bohr",
+                "Energiestufen",
+                "Wasserstoff"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-atommodell-orbitale",
+              "title": "Orbitale, Quantenzahlen und Pauli-Prinzip",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Orbital",
+                "Quantenzahlen",
+                "Pauli-Prinzip"
+              ]
+            },
+            {
+              "id": "st-ph-qea-atommodell-emission-absorption",
+              "title": "Emission und Absorption, Entstehung von Linienspektren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Emission",
+                "Absorption",
+                "Linienspektrum",
+                "Termschema"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-atommodell-franck-hertz",
+              "title": "Franck-Hertz-Experiment",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Franck-Hertz",
+                "Energieniveau"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-atommodell-roentgenspektrum",
+              "title": "Kontinuierliches und diskretes Röntgenspektrum",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Röntgenspektrum",
+                "Bremsstrahlung",
+                "charakteristische Strahlung"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "st-ph-qea-praktikum",
+          "title": "Experimentalpraktikum",
+          "topics": [
+            {
+              "id": "st-ph-qea-praktikum-planen",
+              "title": "Hypothesen aufstellen und Experimente planen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hypothese",
+                "Planung",
+                "Versuchsaufbau"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-praktikum-messen",
+              "title": "Messen, Messwerterfassung mit Sensoren und Kalibrierung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Messung",
+                "Sensor",
+                "Kalibrierung",
+                "Videoanalyse"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-praktikum-auswerten",
+              "title": "Auswertung, Diagramme und Modellvergleich",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Auswertung",
+                "Diagramm",
+                "Modell"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-praktikum-unsicherheit",
+              "title": "Messunsicherheiten und Fehlerdiskussion",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Messunsicherheit",
+                "Fehlerdiskussion"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-praktikum-bericht",
+              "title": "Praktikumsbericht und Präsentation",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Protokoll",
+                "Bericht",
+                "Praktikum"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-praktikum-beispielexperimente",
+              "title": "Beispielexperimente: Federkonstante/Eigenfrequenz, Fall mit Luftreibung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Federkonstante",
+                "Eigenfrequenz",
+                "Luftreibung"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "st-ph-qea-aufgabenpraktikum",
+          "title": "Aufgabenpraktikum",
+          "topics": [
+            {
+              "id": "st-ph-qea-aufgabenpraktikum-modelle-simulation",
+              "title": "Modellbildung, Idealisierung und Simulation",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Modell",
+                "Simulation",
+                "Idealisierung",
+                "numerisch"
+              ],
+              "released": true
+            },
+            {
+              "id": "st-ph-qea-aufgabenpraktikum-anwendungsprobleme",
+              "title": "Anwendungsprobleme: Energie-/Impulsbilanzen, Kraftansätze (Fahren, Bremsen)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Energiebilanz",
+                "Impulsbilanz",
+                "Kraftansatz",
+                "Bremsweg"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": []
+}

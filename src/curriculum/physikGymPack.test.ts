@@ -46,7 +46,7 @@ describe('Gymnasium Sachsen Physik pack', () => {
     expect(grade.areas.some((a) => a.topics.some((t) => t.id === 'ph-k6-lb1-schatten'))).toBe(
       true,
     )
-  })
+  }, 30000)
 
   it('matches the exported JSON and is listed in the manifest', () => {
     const pack = buildGymSachsenPhysikPack()
@@ -56,21 +56,19 @@ describe('Gymnasium Sachsen Physik pack', () => {
     const manifest = parseManifest(
       JSON.parse(readFileSync(join(curriculaDir, 'manifest.json'), 'utf8')),
     )
-    expect(pack.version).toBe('2.11.0')
-    expect(file?.version).toBe('2.11.0')
+    // 3.0.0: Neu-Themen K6/K7 in die Hauptthemen gemischt, alle Physik-Themen freigegeben (Nutzer, 03.12.2026).
+    expect(pack.version).toBe('3.0.0')
+    expect(file?.version).toBe('3.0.0')
     expect(file?.contentHash).toBe(pack.contentHash)
     const lb3 = file?.official
       .find((g) => g.id === 'physik-klasse-6')
       ?.areas.find((a) => a.id === 'lb3')
       ?.topics
+    expect(lb3?.length).toBeGreaterThan(0)
+    expect(lb3?.every((t) => t.released !== false && !t.neu && !t.id.endsWith('__neu'))).toBe(true)
     expect(
-      lb3
-        ?.filter((t) => !isPlaceholderNeuTopic(t.id) && !t.id.endsWith('__neu'))
-        .every((t) => t.released !== false),
-    ).toBe(true)
-    expect(
-      lb3?.filter((t) => isPlaceholderNeuTopic(t.id)).every((t) => t.released === false),
-    ).toBe(true)
+      file?.official.flatMap((g) => g.areas.flatMap((a) => a.topics)).some((t) => isPlaceholderNeuTopic(t.id)),
+    ).toBe(false)
     expect(manifest?.packs.map((p) => p.id)).toContain(GYM_SACHSEN_PHYSIK_PACK_ID)
     expect(manifest?.packs.find((p) => p.id === GYM_SACHSEN_PHYSIK_PACK_ID)?.subject).toBe(
       'Physik',

@@ -19,9 +19,9 @@ export function buildGymSachsenPhysikPack(): CurriculumPack {
     region: 'Sachsen',
     school: 'Gymnasium',
     subject: 'Physik',
-    version: '2.11.0',
+    version: '3.0.0',
     changelog:
-      'JGS 11/12 Leistungskurs: 101 leere Themen mit handgeschriebenen Aufgaben gefüllt (gesperrt, nur Prüfer/Entwickler).',
+      'Neu-Themen K6/K7 in die Hauptthemen gemischt (größere Aufgabenpools); alle Physik-Themen K6–JGS 12 freigegeben.',
     official,
     extras: [],
   }
