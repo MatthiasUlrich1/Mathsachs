@@ -10,6 +10,25 @@ import { PHYSIK_J12GK_LB2_NEU_TOPIC_IDS } from './physikJ12gkLb2NeuTopics'
 import { PHYSIK_J12GK_LB3_NEU_TOPIC_IDS } from './physikJ12gkLb3NeuTopics'
 import { PHYSIK_J12GK_LB4_NEU_TOPIC_IDS } from './physikJ12gkLb4NeuTopics'
 import { PHYSIK_J12GK_LBW_NEU_TOPIC_IDS } from './physikJ12gkLbwNeuTopics'
+import { PHYSIK_J11LK_LB1_NEU_TOPIC_IDS } from './physikJ11lkLb1NeuTopics'
+import { PHYSIK_J11LK_LB2_NEU_TOPIC_IDS } from './physikJ11lkLb2NeuTopics'
+import { PHYSIK_J11LK_LB3_NEU_TOPIC_IDS } from './physikJ11lkLb3NeuTopics'
+import { PHYSIK_J11LK_LB4_NEU_TOPIC_IDS } from './physikJ11lkLb4NeuTopics'
+import { PHYSIK_J11LK_LB5_NEU_TOPIC_IDS } from './physikJ11lkLb5NeuTopics'
+import { PHYSIK_J11LK_LB6_NEU_TOPIC_IDS } from './physikJ11lkLb6NeuTopics'
+import { PHYSIK_J11LK_LB7_NEU_TOPIC_IDS } from './physikJ11lkLb7NeuTopics'
+import { PHYSIK_J11LK_LB8_NEU_TOPIC_IDS } from './physikJ11lkLb8NeuTopics'
+import { PHYSIK_J11LK_LB9_NEU_TOPIC_IDS } from './physikJ11lkLb9NeuTopics'
+import { PHYSIK_J11LK_LB10_NEU_TOPIC_IDS } from './physikJ11lkLb10NeuTopics'
+import { PHYSIK_J11LK_LB11_NEU_TOPIC_IDS } from './physikJ11lkLb11NeuTopics'
+import { PHYSIK_J11LK_LBW_NEU_TOPIC_IDS } from './physikJ11lkLbwNeuTopics'
+import { PHYSIK_J12LK_LB1_NEU_TOPIC_IDS } from './physikJ12lkLb1NeuTopics'
+import { PHYSIK_J12LK_LB2_NEU_TOPIC_IDS } from './physikJ12lkLb2NeuTopics'
+import { PHYSIK_J12LK_LB4_NEU_TOPIC_IDS } from './physikJ12lkLb4NeuTopics'
+import { PHYSIK_J12LK_LB5_NEU_TOPIC_IDS } from './physikJ12lkLb5NeuTopics'
+import { PHYSIK_J12LK_LB6_NEU_TOPIC_IDS } from './physikJ12lkLb6NeuTopics'
+import { PHYSIK_J12LK_LB7_NEU_TOPIC_IDS } from './physikJ12lkLb7NeuTopics'
+import { PHYSIK_J12LK_LBW_NEU_TOPIC_IDS } from './physikJ12lkLbwNeuTopics'
 import { DEFAULT_TASKS_PER_ROUND } from './tasksPerRound'
 
 const topic = (id: string, title: string, keywords?: string[]): PackTopic => ({
@@ -432,8 +451,8 @@ function buildPhysikGymOberstufeBaseGrades(): PackGrade[] {
 }
 
 /**
- * JGS 11/12 Grundkurs: Themen ohne handgeschriebenen Generator, die von den Neu-Dateien
- * (physikJ11gk…/physikJ12gk…NeuTopics) befüllt werden. Sie bleiben `neu: true` / `released: false`
+ * JGS 11/12 Grundkurs und Leistungskurs: Themen ohne handgeschriebenen Generator, die von den Neu-Dateien
+ * (physikJ11gk…/physikJ12gk…/physikJ11lk…/physikJ12lk…NeuTopics) befüllt werden. Sie bleiben `neu: true` / `released: false`
  * bis zur ausdrücklichen Freigabe (gleiches Muster wie NEU_FILL_IDS in physikGymTopicsSek1.ts).
  */
 const NEU_FILL_IDS: ReadonlySet<string> = new Set([
@@ -448,9 +467,28 @@ const NEU_FILL_IDS: ReadonlySet<string> = new Set([
   ...PHYSIK_J12GK_LB3_NEU_TOPIC_IDS,
   ...PHYSIK_J12GK_LB4_NEU_TOPIC_IDS,
   ...PHYSIK_J12GK_LBW_NEU_TOPIC_IDS,
+  ...PHYSIK_J11LK_LB1_NEU_TOPIC_IDS,
+  ...PHYSIK_J11LK_LB2_NEU_TOPIC_IDS,
+  ...PHYSIK_J11LK_LB3_NEU_TOPIC_IDS,
+  ...PHYSIK_J11LK_LB4_NEU_TOPIC_IDS,
+  ...PHYSIK_J11LK_LB5_NEU_TOPIC_IDS,
+  ...PHYSIK_J11LK_LB6_NEU_TOPIC_IDS,
+  ...PHYSIK_J11LK_LB7_NEU_TOPIC_IDS,
+  ...PHYSIK_J11LK_LB8_NEU_TOPIC_IDS,
+  ...PHYSIK_J11LK_LB9_NEU_TOPIC_IDS,
+  ...PHYSIK_J11LK_LB10_NEU_TOPIC_IDS,
+  ...PHYSIK_J11LK_LB11_NEU_TOPIC_IDS,
+  ...PHYSIK_J11LK_LBW_NEU_TOPIC_IDS,
+  ...PHYSIK_J12LK_LB1_NEU_TOPIC_IDS,
+  ...PHYSIK_J12LK_LB2_NEU_TOPIC_IDS,
+  ...PHYSIK_J12LK_LB4_NEU_TOPIC_IDS,
+  ...PHYSIK_J12LK_LB5_NEU_TOPIC_IDS,
+  ...PHYSIK_J12LK_LB6_NEU_TOPIC_IDS,
+  ...PHYSIK_J12LK_LB7_NEU_TOPIC_IDS,
+  ...PHYSIK_J12LK_LBW_NEU_TOPIC_IDS,
 ])
 
-/** Oberstufen-Gliederung; alle von Neu-Dateien verwalteten Grundkurs-Themen sind als Neu markiert und gesperrt. */
+/** Oberstufen-Gliederung; alle von Neu-Dateien verwalteten Grund- und Leistungskurs-Themen sind als Neu markiert und gesperrt. */
 export function buildPhysikGymOberstufeGrades(): PackGrade[] {
   return buildPhysikGymOberstufeBaseGrades().map((g) => ({
     ...g,

@@ -1,6 +1,10 @@
 /**
- * Qualitätstest der Physik-Neu-Banken (K6/K7 mit __neu, K8–K10 und JGS 11/12 GK für leere Themen), je Neu-Datei einzeln prüfbar:
+ * Qualitätstest der Physik-Neu-Banken (K6/K7 mit __neu, K8–K10 und JGS 11/12 GK/LK für leere Themen), je Neu-Datei einzeln prüfbar:
  *   npx vitest run physikNeuQuality -t "K6 LB1"   (Labels: K6/K7 LB1..LB4, LBW; K8/K9 LB1..LB4, LBW; K10 LB1N, LB1..LB5, LBW; J11GK LB1..LB5, LBW; J12GK LB1..LB4, LBW)
+ *
+ * Leistungskurs: Labels J11LK LB1..LB11, LBW und J12LK LB1, LB2, LB4..LB7, LBW. -t ist ein Teilstring-Filter;
+ * „J11LK LB1“ träfe auch LB10 und LB11. Deshalb immer mit Doppelpunkt filtern (jeder Testname enthält „<Label>:“):
+ *   npx vitest run physikNeuQuality -t "J11LK LB1:"    npx vitest run physikNeuQuality -t "J12LK LBW:"
  *
  * Solange eine Datei nur ein leeres Gerüst ist, sind ihre Tests erwartbar rot.
  */
@@ -52,6 +56,25 @@ import { PHYSIK_J12GK_LB2_NEU_GENERATORS, PHYSIK_J12GK_LB2_NEU_TOPIC_IDS } from 
 import { PHYSIK_J12GK_LB3_NEU_GENERATORS, PHYSIK_J12GK_LB3_NEU_TOPIC_IDS } from './physikJ12gkLb3NeuTopics'
 import { PHYSIK_J12GK_LB4_NEU_GENERATORS, PHYSIK_J12GK_LB4_NEU_TOPIC_IDS } from './physikJ12gkLb4NeuTopics'
 import { PHYSIK_J12GK_LBW_NEU_GENERATORS, PHYSIK_J12GK_LBW_NEU_TOPIC_IDS } from './physikJ12gkLbwNeuTopics'
+import { PHYSIK_J11LK_LB1_NEU_GENERATORS, PHYSIK_J11LK_LB1_NEU_TOPIC_IDS } from './physikJ11lkLb1NeuTopics'
+import { PHYSIK_J11LK_LB2_NEU_GENERATORS, PHYSIK_J11LK_LB2_NEU_TOPIC_IDS } from './physikJ11lkLb2NeuTopics'
+import { PHYSIK_J11LK_LB3_NEU_GENERATORS, PHYSIK_J11LK_LB3_NEU_TOPIC_IDS } from './physikJ11lkLb3NeuTopics'
+import { PHYSIK_J11LK_LB4_NEU_GENERATORS, PHYSIK_J11LK_LB4_NEU_TOPIC_IDS } from './physikJ11lkLb4NeuTopics'
+import { PHYSIK_J11LK_LB5_NEU_GENERATORS, PHYSIK_J11LK_LB5_NEU_TOPIC_IDS } from './physikJ11lkLb5NeuTopics'
+import { PHYSIK_J11LK_LB6_NEU_GENERATORS, PHYSIK_J11LK_LB6_NEU_TOPIC_IDS } from './physikJ11lkLb6NeuTopics'
+import { PHYSIK_J11LK_LB7_NEU_GENERATORS, PHYSIK_J11LK_LB7_NEU_TOPIC_IDS } from './physikJ11lkLb7NeuTopics'
+import { PHYSIK_J11LK_LB8_NEU_GENERATORS, PHYSIK_J11LK_LB8_NEU_TOPIC_IDS } from './physikJ11lkLb8NeuTopics'
+import { PHYSIK_J11LK_LB9_NEU_GENERATORS, PHYSIK_J11LK_LB9_NEU_TOPIC_IDS } from './physikJ11lkLb9NeuTopics'
+import { PHYSIK_J11LK_LB10_NEU_GENERATORS, PHYSIK_J11LK_LB10_NEU_TOPIC_IDS } from './physikJ11lkLb10NeuTopics'
+import { PHYSIK_J11LK_LB11_NEU_GENERATORS, PHYSIK_J11LK_LB11_NEU_TOPIC_IDS } from './physikJ11lkLb11NeuTopics'
+import { PHYSIK_J11LK_LBW_NEU_GENERATORS, PHYSIK_J11LK_LBW_NEU_TOPIC_IDS } from './physikJ11lkLbwNeuTopics'
+import { PHYSIK_J12LK_LB1_NEU_GENERATORS, PHYSIK_J12LK_LB1_NEU_TOPIC_IDS } from './physikJ12lkLb1NeuTopics'
+import { PHYSIK_J12LK_LB2_NEU_GENERATORS, PHYSIK_J12LK_LB2_NEU_TOPIC_IDS } from './physikJ12lkLb2NeuTopics'
+import { PHYSIK_J12LK_LB4_NEU_GENERATORS, PHYSIK_J12LK_LB4_NEU_TOPIC_IDS } from './physikJ12lkLb4NeuTopics'
+import { PHYSIK_J12LK_LB5_NEU_GENERATORS, PHYSIK_J12LK_LB5_NEU_TOPIC_IDS } from './physikJ12lkLb5NeuTopics'
+import { PHYSIK_J12LK_LB6_NEU_GENERATORS, PHYSIK_J12LK_LB6_NEU_TOPIC_IDS } from './physikJ12lkLb6NeuTopics'
+import { PHYSIK_J12LK_LB7_NEU_GENERATORS, PHYSIK_J12LK_LB7_NEU_TOPIC_IDS } from './physikJ12lkLb7NeuTopics'
+import { PHYSIK_J12LK_LBW_NEU_GENERATORS, PHYSIK_J12LK_LBW_NEU_TOPIC_IDS } from './physikJ12lkLbwNeuTopics'
 import { buildGymSachsenPhysikPack } from './physikGymPack'
 import { buildUniqueTaskRound, normalizeTaskText, taskContentIds, taskFingerprint } from './uniqueRound'
 import type { Task, Topic } from './types'
@@ -100,6 +123,25 @@ const FILES: NeuFile[] = [
   { label: 'J12GK LB3', ids: PHYSIK_J12GK_LB3_NEU_TOPIC_IDS, generators: PHYSIK_J12GK_LB3_NEU_GENERATORS },
   { label: 'J12GK LB4', ids: PHYSIK_J12GK_LB4_NEU_TOPIC_IDS, generators: PHYSIK_J12GK_LB4_NEU_GENERATORS },
   { label: 'J12GK LBW', ids: PHYSIK_J12GK_LBW_NEU_TOPIC_IDS, generators: PHYSIK_J12GK_LBW_NEU_GENERATORS },
+  { label: 'J11LK LB1', ids: PHYSIK_J11LK_LB1_NEU_TOPIC_IDS, generators: PHYSIK_J11LK_LB1_NEU_GENERATORS },
+  { label: 'J11LK LB2', ids: PHYSIK_J11LK_LB2_NEU_TOPIC_IDS, generators: PHYSIK_J11LK_LB2_NEU_GENERATORS },
+  { label: 'J11LK LB3', ids: PHYSIK_J11LK_LB3_NEU_TOPIC_IDS, generators: PHYSIK_J11LK_LB3_NEU_GENERATORS },
+  { label: 'J11LK LB4', ids: PHYSIK_J11LK_LB4_NEU_TOPIC_IDS, generators: PHYSIK_J11LK_LB4_NEU_GENERATORS },
+  { label: 'J11LK LB5', ids: PHYSIK_J11LK_LB5_NEU_TOPIC_IDS, generators: PHYSIK_J11LK_LB5_NEU_GENERATORS },
+  { label: 'J11LK LB6', ids: PHYSIK_J11LK_LB6_NEU_TOPIC_IDS, generators: PHYSIK_J11LK_LB6_NEU_GENERATORS },
+  { label: 'J11LK LB7', ids: PHYSIK_J11LK_LB7_NEU_TOPIC_IDS, generators: PHYSIK_J11LK_LB7_NEU_GENERATORS },
+  { label: 'J11LK LB8', ids: PHYSIK_J11LK_LB8_NEU_TOPIC_IDS, generators: PHYSIK_J11LK_LB8_NEU_GENERATORS },
+  { label: 'J11LK LB9', ids: PHYSIK_J11LK_LB9_NEU_TOPIC_IDS, generators: PHYSIK_J11LK_LB9_NEU_GENERATORS },
+  { label: 'J11LK LB10', ids: PHYSIK_J11LK_LB10_NEU_TOPIC_IDS, generators: PHYSIK_J11LK_LB10_NEU_GENERATORS },
+  { label: 'J11LK LB11', ids: PHYSIK_J11LK_LB11_NEU_TOPIC_IDS, generators: PHYSIK_J11LK_LB11_NEU_GENERATORS },
+  { label: 'J11LK LBW', ids: PHYSIK_J11LK_LBW_NEU_TOPIC_IDS, generators: PHYSIK_J11LK_LBW_NEU_GENERATORS },
+  { label: 'J12LK LB1', ids: PHYSIK_J12LK_LB1_NEU_TOPIC_IDS, generators: PHYSIK_J12LK_LB1_NEU_GENERATORS },
+  { label: 'J12LK LB2', ids: PHYSIK_J12LK_LB2_NEU_TOPIC_IDS, generators: PHYSIK_J12LK_LB2_NEU_GENERATORS },
+  { label: 'J12LK LB4', ids: PHYSIK_J12LK_LB4_NEU_TOPIC_IDS, generators: PHYSIK_J12LK_LB4_NEU_GENERATORS },
+  { label: 'J12LK LB5', ids: PHYSIK_J12LK_LB5_NEU_TOPIC_IDS, generators: PHYSIK_J12LK_LB5_NEU_GENERATORS },
+  { label: 'J12LK LB6', ids: PHYSIK_J12LK_LB6_NEU_TOPIC_IDS, generators: PHYSIK_J12LK_LB6_NEU_GENERATORS },
+  { label: 'J12LK LB7', ids: PHYSIK_J12LK_LB7_NEU_TOPIC_IDS, generators: PHYSIK_J12LK_LB7_NEU_GENERATORS },
+  { label: 'J12LK LBW', ids: PHYSIK_J12LK_LBW_NEU_TOPIC_IDS, generators: PHYSIK_J12LK_LBW_NEU_GENERATORS },
 ]
 
 const ROUND_SEEDS = [1, 2, 3, 4, 5, 6, 7, 8]
@@ -216,6 +258,77 @@ function intersect(a: Set<string>, b: Set<string>): string[] {
   return out
 }
 
+/**
+ * Lernbereich laut Gliederung („<Jahrgang>/<Lernbereichs-ID>“), unabhängig vom ID-Präfix.
+ * Beispiel: ph-j11lk-lb3-kraft liegt im Lernbereich lb2 „Kräfte“, ph-j11lk-lb3p-messen im Praktikum lb3.
+ */
+let lernbereichIndex: Map<string, string> | undefined
+function lernbereichOf(id: string): string | undefined {
+  if (!lernbereichIndex) {
+    lernbereichIndex = new Map()
+    for (const g of buildGymSachsenPhysikPack().official) {
+      for (const a of g.areas) for (const t of a.topics) lernbereichIndex.set(t.id, `${g.id}/${a.id}`)
+    }
+  }
+  return lernbereichIndex.get(id)
+}
+
+/** Handgeschriebene Themen desselben Lernbereichs (Zuordnung über die Gliederung). */
+function handWrittenSiblings(id: string): string[] {
+  const lb = lernbereichOf(id)
+  expect(lb, `${id} fehlt in der Gliederung`).toBeTruthy()
+  return Object.keys(PHYSIK_HAND_WRITTEN_GENERATORS).filter((h) => lernbereichOf(h) === lb)
+}
+
+/** Altes Verfahren (ID-Präfix), nur noch als Regressionsvergleich für K6–GK. */
+function handWrittenSiblingsByPrefix(id: string): string[] {
+  const lbPrefix = id.match(/^ph-(k\d+|j1[12](gk|lk))-lb[wn\d]+-/)![0]
+  return Object.keys(PHYSIK_HAND_WRITTEN_GENERATORS).filter((h) => h.startsWith(lbPrefix))
+}
+
+const normTitle = (s: string): string =>
+  s
+    .toLowerCase()
+    .replace(/\s*\(.*?\)/g, '')
+    .replace(/[^\p{L}\p{N}=·]+/gu, ' ')
+    .trim()
+
+const titleOfId = (id: string): string => {
+  for (const g of buildGymSachsenPhysikPack().official) {
+    for (const a of g.areas) for (const t of a.topics) if (t.id === id) return t.title
+  }
+  return ''
+}
+
+/**
+ * Grundkurs-Neu-Dateien, die fachlich oder per Dateiname (gleiches Suffix) zum jeweiligen LK-Lernbereich gehören.
+ * Dazu kommen automatisch alle GK-Neu-Themen derselben JGS mit gleichem Titel (ohne Klammerzusatz).
+ * J12LK LB7 (Thermodynamik) hat kein Grundkurs-Gegenstück.
+ */
+const LK_GK_COUNTERPARTS: Record<string, string[]> = {
+  'J11LK LB1': ['J11GK LB1'],
+  'J11LK LB2': ['J11GK LB2'],
+  'J11LK LB3': ['J11GK LB2', 'J11GK LB3'],
+  'J11LK LB4': ['J11GK LBW'],
+  'J11LK LB5': ['J11GK LB1', 'J11GK LB2', 'J11GK LB4'],
+  'J11LK LB6': ['J11GK LBW'],
+  'J11LK LB7': ['J11GK LB3', 'J11GK LB4'],
+  'J11LK LB8': ['J11GK LB3', 'J11GK LB4'],
+  'J11LK LB9': ['J11GK LB4'],
+  'J11LK LB10': ['J11GK LB5'],
+  'J11LK LB11': ['J11GK LB3'],
+  'J11LK LBW': ['J11GK LBW'],
+  'J12LK LB1': ['J12GK LB1', 'J12GK LB2'],
+  'J12LK LB2': ['J12GK LB1', 'J12GK LB2'],
+  'J12LK LB4': ['J12GK LB3', 'J12GK LB4'],
+  'J12LK LB5': ['J12GK LB4'],
+  'J12LK LB6': ['J12GK LB4'],
+  'J12LK LB7': [],
+  'J12LK LBW': ['J12GK LBW'],
+}
+
+const LK_FILES = (): NeuFile[] => FILES.filter((f) => /^J1[12]LK /.test(f.label))
+
 describe('Physik Neu-Gerüst (global)', () => {
   it('Neu-Records überschreiben keinen handgeschriebenen Generator', () => {
     const clash = Object.keys(PHYSIK_NEU_GENERATORS).filter(
@@ -306,6 +419,66 @@ describe('Physik Neu-Gerüst (global)', () => {
         // Kein Oberstufen-Thema ist freigegeben; verwaltete (leere) Themen tragen das Neu-Badge.
         expect(t.released, t.id).not.toBe(true)
         if (managed.includes(t.id)) expect(t.neu, t.id).toBe(true)
+      }
+    }
+  })
+
+  it('Oberstufe Leistungskurs (11 LK / 12 LK): 61 + 40 leere Themen, genau die Themen ohne handgeschriebenen Generator, alle gesperrt', () => {
+    const pack = buildGymSachsenPhysikPack()
+    let total = 0
+    for (const [gradeId, expected, files] of [
+      ['physik-jgs-11-lk', 61, FILES.filter((f) => f.label.startsWith('J11LK'))],
+      ['physik-jgs-12-lk', 40, FILES.filter((f) => f.label.startsWith('J12LK'))],
+    ] as const) {
+      const topics = pack.official
+        .filter((g) => g.id === gradeId)
+        .flatMap((g) => g.areas.flatMap((a) => a.topics))
+      const empty = topics.filter((t) => !(t.id in PHYSIK_HAND_WRITTEN_GENERATORS)).map((t) => t.id)
+      const managed = files.flatMap((f) => [...f.ids])
+      expect(empty, gradeId).toHaveLength(expected)
+      expect([...managed].sort(), gradeId).toEqual([...empty].sort())
+      total += managed.length
+      for (const t of topics) {
+        // Kein Oberstufen-Thema ist freigegeben; verwaltete (leere) Themen tragen das Neu-Badge.
+        expect(t.released, t.id).not.toBe(true)
+        if (managed.includes(t.id)) expect(t.neu, t.id).toBe(true)
+      }
+    }
+    expect(total).toBe(101)
+  })
+
+  it('LK: jede Neu-Datei enthält genau die leeren Themen eines Lernbereichs laut Gliederung (nicht nach ID-Präfix)', () => {
+    const allTopics = buildGymSachsenPhysikPack().official.flatMap((g) => g.areas.flatMap((a) => a.topics))
+    for (const f of LK_FILES()) {
+      const lbs = new Set(f.ids.map((id) => lernbereichOf(id)))
+      expect(lbs.size, `${f.label}: IDs verteilen sich auf mehrere Lernbereiche: ${[...lbs].join(', ')}`).toBe(1)
+      const lb = [...lbs][0]!
+      const empty = allTopics
+        .filter((t) => lernbereichOf(t.id) === lb && !(t.id in PHYSIK_HAND_WRITTEN_GENERATORS))
+        .map((t) => t.id)
+      expect([...f.ids].sort(), f.label).toEqual(empty.sort())
+    }
+    // Sonderfälle der Gliederung: lb3-IDs liegen im Lernbereich lb2 „Kräfte“, lb3p-IDs im Praktikum lb3.
+    expect(lernbereichOf('ph-j11lk-lb3-kraft')).toBe('physik-jgs-11-lk/lb2')
+    expect(lernbereichOf('ph-j11lk-lb3-newton')).toBe('physik-jgs-11-lk/lb2')
+    expect(lernbereichOf('ph-j11lk-lb3p-messen')).toBe('physik-jgs-11-lk/lb3')
+  })
+
+  it('Geschwister-Zuordnung über die Gliederung entspricht dem ID-Präfix für K6–GK (Regressionsschutz)', () => {
+    for (const f of FILES.filter((x) => !/^J1[12]LK /.test(x.label))) {
+      for (const id of f.ids.filter((x) => !x.endsWith('__neu'))) {
+        expect(handWrittenSiblings(id).sort(), id).toEqual(handWrittenSiblingsByPrefix(id).sort())
+      }
+    }
+  })
+
+  it('LK-Grundkurs-Zuordnung: jede LK-Datei hat einen Eintrag, alle genannten GK-Dateien existieren', () => {
+    const labels = new Set(FILES.map((f) => f.label))
+    expect(Object.keys(LK_GK_COUNTERPARTS).sort()).toEqual(LK_FILES().map((f) => f.label).sort())
+    for (const [lk, gks] of Object.entries(LK_GK_COUNTERPARTS)) {
+      for (const gk of gks) {
+        expect(labels.has(gk), `${lk}: ${gk} existiert nicht`).toBe(true)
+        expect(gk.slice(0, 3), `${lk}: ${gk} gehört zu einer anderen JGS`).toBe(lk.slice(0, 3))
       }
     }
   })
@@ -416,8 +589,7 @@ describe.each(FILES)('Physik Neu-Qualität $label', ({ label, ids, generators })
     for (const id of ids.filter((x) => !x.endsWith('__neu'))) {
       const gen = generators[id]
       expect(gen, id).toBeTypeOf('function')
-      const lbPrefix = id.match(/^ph-(k\d+|j1[12](gk|lk))-lb[wn\d]+-/)![0]
-      const siblings = Object.keys(PHYSIK_HAND_WRITTEN_GENERATORS).filter((h) => h.startsWith(lbPrefix))
+      const siblings = handWrittenSiblings(id)
       const mine = identitySet(sample(id, gen!, DISJOINT_SEEDS))
       for (const h of siblings) {
         const theirs = identitySet(sample(h, PHYSIK_HAND_WRITTEN_GENERATORS[h]!, DISJOINT_SEEDS))
@@ -516,6 +688,32 @@ describe.each(FILES)('Physik Neu-Qualität $label', ({ label, ids, generators })
       expect(t!.neu, id).toBe(true)
       if (isPhysikNeuFilled(id)) expect(t!.outlineOnly, id).toBeFalsy()
       else expect(t!.outlineOnly, `${id}: ungefüllt muss outlineOnly sein`).toBe(true)
+    }
+  })
+})
+
+describe.each(LK_FILES())('Physik Neu-Qualität LK/GK-Abgrenzung $label', ({ label, ids, generators }) => {
+  it(`${label}: disjunkt zur gleichnamigen Grundkurs-Neu-Datei und zu GK-Themen gleichen Titels`, () => {
+    const jgs = label.slice(0, 3)
+    const gkFiles = FILES.filter((f) => f.label.startsWith(`${jgs}GK`))
+    const gkIds = new Set<string>()
+    for (const f of gkFiles) {
+      if (LK_GK_COUNTERPARTS[label]!.includes(f.label)) f.ids.forEach((id) => gkIds.add(id))
+    }
+    const myTitles = new Set(ids.map((id) => normTitle(titleOfId(id))))
+    for (const f of gkFiles) {
+      for (const id of f.ids) if (myTitles.has(normTitle(titleOfId(id)))) gkIds.add(id)
+    }
+    for (const id of ids) {
+      const gen = generators[id]
+      expect(gen, `${id}: Generator fehlt`).toBeTypeOf('function')
+      const mine = identitySet(sample(id, gen!, DISJOINT_SEEDS))
+      for (const gkId of gkIds) {
+        const gkGen = PHYSIK_NEU_GENERATORS[gkId]
+        expect(gkGen, `${gkId}: GK-Neu-Generator fehlt`).toBeTypeOf('function')
+        const theirs = identitySet(sample(gkId, gkGen!, DISJOINT_SEEDS))
+        expect(intersect(mine, theirs).slice(0, 5), `${id} überschneidet Grundkurs ${gkId}`).toEqual([])
+      }
     }
   })
 })

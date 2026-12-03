@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-26T01:52:00.303Z",
+  "updatedAt": "2026-12-03T11:26:21.273Z",
   "packs": [
     {
       "id": "gym-sachsen",
@@ -18,10 +18,10 @@
       "region": "Sachsen",
       "school": "Gymnasium",
       "subject": "Physik",
-      "version": "2.10.0",
+      "version": "2.11.0",
       "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/gym-sachsen-physik.json",
-      "size": 216135,
-      "changelog": "JGS 11/12 Grundkurs: 60 leere Themen mit handgeschriebenen Aufgaben gefüllt (gesperrt, nur Prüfer/Entwickler)."
+      "size": 218867,
+      "changelog": "JGS 11/12 Leistungskurs: 101 leere Themen mit handgeschriebenen Aufgaben gefüllt (gesperrt, nur Prüfer/Entwickler)."
     },
     {
       "id": "gym-sachsen-geschichte",
