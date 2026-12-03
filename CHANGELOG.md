@@ -9,6 +9,8 @@ der [Semantischen Versionierung](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+## [0.30.0] – 2026-12-03
+
 ### Hinzugefügt
 - Physik-Pack **2.10.0**: Grundkurs JGS 11 (32 Themen: Energie, Kinematik/Dynamik, Kondensator und Spule, Teilchen in Feldern, elektromagnetische Felder, Wahlbereiche) und JGS 12 (28 Themen: Schwingungen und Wellen, Praktikum Optik, Quantenobjekte, Atomvorstellungen, Wahlbereiche) neu gefüllt; Themen gesperrt (nur Prüfer/Entwickler). Szenario-Gruppen für die Aufgaben genutzt. Der Qualitätstest erkennt Oberstufen-IDs.
 - Physik-Pack **2.11.0**: Leistungskurs JGS 11 (61 Themen: Erhaltungssätze und ihre Anwendungen, Kräfte, Kinematik und Dynamik – Praktikum, Modellbildung und Simulation, Krummlinige Bewegungen, Einblick in die Relativitätstheorie, Elektrisches Feld, Magnetisches Feld, Geladene Teilchen in Feldern, Elektromagnetische Felder, Physikalisches Praktikum, Wahlbereiche) und JGS 12 (40 Themen: Mechanische und elektromagnetische Schwingungen, Wellen als vielschichtige Naturerscheinung, Quantenobjekte, Atomvorstellungen, Eigenschaften der Atomkerne, Thermodynamik, Wahlbereiche) neu gefüllt; Themen gesperrt (nur Prüfer/Entwickler). Szenario-Gruppen für die Aufgaben genutzt, Abgrenzung zum Grundkurs.
