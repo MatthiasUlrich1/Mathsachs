@@ -1,0 +1,185 @@
+.curve-draw {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0 4px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.curve-draw__instruction {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--pencil);
+  text-align: center;
+}
+
+.curve-draw__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  justify-content: center;
+}
+
+.curve-draw__tool {
+  font: inherit;
+  font-size: 0.9rem;
+  min-height: 40px;
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--graphite);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.curve-draw__tool.is-active {
+  border-color: var(--ink);
+  background: color-mix(in srgb, var(--ink) 20%, transparent);
+}
+
+.curve-draw__tool:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.curve-draw__svg {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  background: var(--surface);
+  border-radius: var(--radius-control);
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.curve-draw__grid {
+  stroke: var(--grid);
+  stroke-width: 1;
+}
+
+.curve-draw__axis {
+  stroke: var(--svg-line);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.curve-draw__num,
+.curve-draw__title,
+.curve-draw__label {
+  fill: var(--graphite);
+  pointer-events: none;
+}
+
+/* Only the drawing area and the support points block page scrolling; the rest of the figure scrolls normally. */
+.curve-draw__plot {
+  fill: transparent;
+  cursor: crosshair;
+  touch-action: none;
+}
+
+.curve-draw__given {
+  fill: none;
+  stroke: var(--svg-line);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.curve-draw__given--dashed {
+  stroke-dasharray: 6 4;
+}
+
+.curve-draw__given-point {
+  fill: var(--graphite);
+}
+
+.curve-draw__curve {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.curve-draw__curve--live {
+  opacity: 0.6;
+}
+
+.curve-draw__reference {
+  fill: none;
+  stroke: var(--tick);
+  stroke-width: 2.5;
+  stroke-dasharray: 8 5;
+  stroke-linejoin: round;
+}
+
+.curve-draw__miss {
+  fill: none;
+  stroke: var(--correction);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.curve-draw__gap {
+  fill: color-mix(in srgb, var(--correction) 14%, transparent);
+  stroke: var(--correction);
+  stroke-width: 1;
+  stroke-dasharray: 3 4;
+}
+
+.curve-draw__anchor {
+  cursor: grab;
+  touch-action: none;
+  outline: none;
+}
+
+.curve-draw__anchor-dot {
+  fill: var(--surface);
+  stroke: var(--ink);
+  stroke-width: 3;
+}
+
+.curve-draw__anchor.is-selected .curve-draw__anchor-dot,
+.curve-draw__anchor:focus-visible .curve-draw__anchor-dot {
+  fill: var(--marker);
+  stroke: var(--correction);
+}
+
+.curve-draw__hit {
+  fill: transparent;
+}
+
+.curve-draw__status,
+.curve-draw__legend {
+  margin: 0;
+  min-height: 1.2em;
+  font-size: 0.9rem;
+  color: var(--pencil);
+  text-align: center;
+}
+
+.curve-draw__svg[aria-disabled="true"] .curve-draw__plot,
+.curve-draw__svg[aria-disabled="true"] .curve-draw__anchor {
+  cursor: default;
+  touch-action: auto;
+}
+
+/* Both point buttons keep their place in draw mode, so the plot never moves when the mode changes. */
+.curve-draw__point-tools {
+  display: contents;
+}
+
+.curve-draw__point-tools.is-reserved .curve-draw__tool {
+  visibility: hidden;
+}
+
+.curve-draw__hints {
+  margin: 0;
+  padding-left: 1.2rem;
+  max-width: 600px;
+  font-size: 0.9rem;
+  color: var(--graphite);
+}

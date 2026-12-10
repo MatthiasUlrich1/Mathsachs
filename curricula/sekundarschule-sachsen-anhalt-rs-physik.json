@@ -4,9 +4,9 @@
   "region": "Sachsen-Anhalt",
   "school": "Sekundarschule",
   "subject": "Physik",
-  "version": "1.0.0",
-  "changelog": "Klassen 6–10 (RSA). Aufgaben aus dem Pool Gymnasium Sachsen · Physik; Themen ohne passende Aufgaben bleiben leer.",
-  "contentHash": "1fe44126",
+  "version": "1.1.0",
+  "changelog": "Klassen 6–10 (RSA). Aufgaben aus dem Pool Gymnasium Sachsen · Physik, ergänzt um eigene Ergänzungsthemen für Lehrplaninhalte ohne Gym-Gegenstück.",
+  "contentHash": "163ba668",
   "official": [
     {
       "id": "sks-rs-physik-klasse-6",
@@ -101,7 +101,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Hohlspiegel"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-rs-k6-licht-brechung",
@@ -223,7 +224,8 @@
               "keywords": [
                 "Durchschnittsgeschwindigkeit",
                 "ungleichförmig"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-rs-k6-bew6-relativitaet",
@@ -233,7 +235,8 @@
               "keywords": [
                 "Relativität",
                 "Größenordnung"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -294,7 +297,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Wärmequelle"
-              ]
+              ],
+              "released": true
             }
           ]
         }
@@ -570,7 +574,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Elektromotor"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-rs-k7-elektrik-sicherheit",
@@ -703,7 +708,8 @@
                 "Arbeit",
                 "Energie",
                 "Joule"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-rs-k8-energie-epot-ekin",
@@ -713,7 +719,8 @@
               "keywords": [
                 "potentielle Energie",
                 "kinetische Energie"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-rs-k8-energie-energieerhaltung",
@@ -723,7 +730,8 @@
               "keywords": [
                 "Energieerhaltung",
                 "Mechanik"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -807,7 +815,8 @@
                 "Wetter",
                 "Nebel",
                 "Hagel"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-rs-k8-waerme78-treibhaus",
@@ -840,7 +849,8 @@
               "keywords": [
                 "Motor",
                 "Perpetuum mobile"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -921,7 +931,8 @@
                 "Leistung",
                 "Arbeit",
                 "P=U·I"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-rs-k8-elektrik-spannungsquellen",
@@ -931,7 +942,8 @@
               "keywords": [
                 "Spannungsquelle",
                 "Klemmspannung"
-              ]
+              ],
+              "released": true
             }
           ]
         }
@@ -962,7 +974,8 @@
               "keywords": [
                 "Punktmasse",
                 "Bezugssystem"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-rs-k9-bew-bewegungsarten",
@@ -1019,7 +1032,7 @@
               "id": "sks-ph-rs-k9-eenergie-versorgung",
               "title": "Energieumwandlung und Kraftwerke",
               "pointsPerTask": 10,
-              "tasksPerRound": 9,
+              "tasksPerRound": 10,
               "keywords": [
                 "Kraftwerk",
                 "Energieversorgung"
@@ -1134,7 +1147,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Energiespeicher"
-              ]
+              ],
+              "released": true
             }
           ]
         }
@@ -1258,7 +1272,8 @@
               "keywords": [
                 "Reibungsarbeit",
                 "Energieentwertung"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-rs-k10-bew-energie-voraussage",
@@ -1268,7 +1283,8 @@
               "keywords": [
                 "Energieerhaltung",
                 "Voraussage"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-rs-k10-bew-chaos",
@@ -1278,7 +1294,8 @@
               "keywords": [
                 "Chaos",
                 "Voraussagbarkeit"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -1294,7 +1311,8 @@
               "keywords": [
                 "Atom",
                 "Atommodell"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-rs-k10-strahlung-em-spektrum",
@@ -1337,7 +1355,7 @@
               "id": "sks-ph-rs-k10-strahlung-radioaktivitaet",
               "title": "Natürliche Radioaktivität",
               "pointsPerTask": 10,
-              "tasksPerRound": 5,
+              "tasksPerRound": 10,
               "keywords": [
                 "Radioaktivität",
                 "radioaktive Stoffe"
@@ -1376,7 +1394,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Zerfallsgleichung"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-rs-k10-strahlung-wirkungen-risiken",
@@ -1386,7 +1405,8 @@
               "keywords": [
                 "Ionisation",
                 "Strahlenschutz"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -1436,7 +1456,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Resonanz"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-rs-k10-schall-schallentstehung",
@@ -1446,7 +1467,8 @@
               "keywords": [
                 "Schall",
                 "Schallquelle"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-rs-k10-schall-schallausbreitung",
@@ -1457,7 +1479,8 @@
                 "Schallwelle",
                 "Reflexion",
                 "Absorption"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-rs-k10-schall-schallgeschwindigkeit",
@@ -1466,7 +1489,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Schallgeschwindigkeit"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-rs-k10-schall-laerm",
@@ -1477,7 +1501,8 @@
                 "Lärm",
                 "Schallpegel",
                 "Lärmschutz"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -1493,7 +1518,8 @@
               "keywords": [
                 "Lichtentstehung",
                 "Linienspektrum"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-rs-k10-optik-strahl-welle",
@@ -1595,7 +1621,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Polarisation"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-rs-k10-optik-naturphaenomene",
@@ -1605,7 +1632,8 @@
               "keywords": [
                 "Regenbogen",
                 "Halo"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -1737,7 +1765,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Kalibrierung"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-rs-k10-digital-videoanalyse",
@@ -1747,7 +1776,8 @@
               "keywords": [
                 "Videoanalyse",
                 "Messwerterfassung"
-              ]
+              ],
+              "released": true
             }
           ]
         }

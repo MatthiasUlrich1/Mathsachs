@@ -22,6 +22,8 @@ import { RatioBar } from './RatioBar'
 import { NumberLineMulti } from './NumberLineMulti'
 import { BarChart } from './BarChart'
 import { PieChart } from './PieChart'
+import { CurveDraw } from './CurveDraw'
+import type { CdAxis, CdBackground, CdSpec, CdTolerance } from '../lib/curveDrawLogic'
 import { Clock } from './Clock'
 import { SymmetryDraw } from './SymmetryDraw'
 import type { SymAxis, SymPoint } from '../lib/symmetryDrawLogic'
@@ -29,6 +31,7 @@ import { TreeDiagram } from './TreeDiagram'
 import type { TreeLevel } from '../lib/treeDiagramLogic'
 import { RulerMeasure } from './RulerMeasure'
 import { MeterRead } from './MeterRead'
+import { Stopwatch } from './Stopwatch'
 import { RayDiagram } from './RayDiagram'
 import { CircuitBuilder } from './CircuitBuilder'
 import { EquationSteps, keysToOps, opsToKeys } from './EquationSteps'
@@ -139,6 +142,10 @@ export const initTaskInput = (task: Task): UserInput => {
     // Set mode shows the (solution-independent) start position; untouched = not attempted.
     return { kind: 'meterRead', value: null, touched: false }
   }
+  if (task.interactive?.type === 'stopwatch') {
+    // Hands rest at zero / the watch is stopped at 0; untouched or running = not attempted.
+    return { kind: 'stopwatch', seconds: null, touched: false }
+  }
   if (task.interactive?.type === 'rayDiagram') {
     // Handles rest on their hit points / the marker is unplaced; untouched = not attempted.
     return { kind: 'rayDiagram', ends: [], point: null }
@@ -174,6 +181,11 @@ export const initTaskInput = (task: Task): UserInput => {
   if (task.interactive?.type === 'barChart') {
     // Every bar starts untouched (flat on the axis): the heights are not given away.
     return { kind: 'barChart', values: ((task.interactive.props.categories ?? []) as string[]).map(() => null) }
+  }
+  if (task.interactive?.type === 'curveDraw') {
+    // Nothing drawn: an empty curve never depends on the solution and always fails the check.
+    const modes = task.interactive.props.modes as Array<'draw' | 'points'> | undefined
+    return { kind: 'curveDraw', mode: modes?.[0] ?? 'draw', curve: [] }
   }
   if (task.interactive?.type === 'pieChart') {
     // Untouched: the equal start shares are shown but not stored as an answer.
@@ -238,6 +250,8 @@ interface InteractiveProps {
   partResults?: boolean[]
   /** Exam: construction steps are all shown at once instead of unlocked one by one. */
   allAtOnce?: boolean
+  /** Feedback state after the answer was evaluated: widgets may reveal the reference solution (never in exams / worksheets). */
+  showSolution?: boolean
 }
 
 /** Interactive widgets for a task. */
@@ -248,6 +262,7 @@ export function TaskInteractive({
   disabled = false,
   partResults,
   allAtOnce = false,
+  showSolution: showSolutionFeedback = false,
 }: InteractiveProps) {
   const interactive = task.interactive
   if (!interactive) return null
@@ -562,6 +577,22 @@ export function TaskInteractive({
           disabled={disabled}
         />
       )}
+      {interactive.type === 'stopwatch' && (
+        <Stopwatch
+          mode={interactive.props.mode}
+          resolution={interactive.props.resolution}
+          target={interactive.props.target}
+          animation={interactive.props.animation}
+          value={
+            value.kind === 'stopwatch'
+              ? value
+              : { kind: 'stopwatch', seconds: null, touched: false }
+          }
+          onChange={onChange}
+          instruction={interactive.props.instruction}
+          disabled={disabled}
+        />
+      )}
       {interactive.type === 'rayDiagram' && (
         <RayDiagram
           mode={interactive.props.mode}
@@ -687,6 +718,23 @@ export function TaskInteractive({
           onChange={onChange}
           instruction={interactive.props.instruction}
           disabled={disabled}
+        />
+      )}
+      {interactive.type === 'curveDraw' && (
+        <CurveDraw
+          xAxis={interactive.props.xAxis as CdAxis}
+          yAxis={interactive.props.yAxis as CdAxis}
+          domain={interactive.props.domain as [number, number] | undefined}
+          background={interactive.props.background as CdBackground | undefined}
+          modes={interactive.props.modes as Array<'draw' | 'points'> | undefined}
+          value={value.kind === 'curveDraw' ? value : { kind: 'curveDraw', mode: 'draw', curve: [] }}
+          onChange={onChange}
+          instruction={interactive.props.instruction}
+          disabled={disabled}
+          reference={disabled && showSolutionFeedback && task.sampleAnswer.kind === 'curveDraw' ? task.sampleAnswer.curve : undefined}
+          tolerance={interactive.props.tolerance as CdTolerance | undefined}
+          evalSpec={disabled && showSolutionFeedback ? (interactive.props.evalSpec as CdSpec | undefined) : undefined}
+          xTolerance={typeof interactive.props.xTolerance === 'number' ? interactive.props.xTolerance : undefined}
         />
       )}
       {interactive.type === 'pieChart' && (

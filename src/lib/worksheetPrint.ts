@@ -19,6 +19,8 @@ import {
 } from './geometrySvg'
 import { lightShadowFromLampParam } from './physikSvg'
 import { meterStaticSvg } from './meterSvg'
+import { stopwatchAnimationSvg, stopwatchStaticSvg } from './stopwatchSvg'
+import type { StopwatchAnimation, StopwatchResolution } from './stopwatchGeometry'
 import { raySvgStatic } from './raySvg'
 import { RAY_KIND_NAMES, type RayKind, type RaySpec } from './rayGeometry'
 import { circuitSvgStatic } from './circuitSvg'
@@ -29,6 +31,7 @@ import { dividePrintSvg } from './divideToolLogic'
 import { numberLineMultiPrintSvg, nlmDefaultLabelEvery } from './numberLineMultiLogic'
 import { barChartPrintSvg, bcValidateAxis } from './barChartLogic'
 import { clockPrintSvg } from './clockLogic'
+import { curveDrawPrintSvg, cdValidateAxis, cdValidateBackground, type CdAxis, type CdBackground } from './curveDrawLogic'
 import { symmetryPrintSvg, symValidate, type SymAxis, type SymConfig, type SymPoint } from './symmetryDrawLogic'
 import { pieChartPrintSvg, pcValidateAxis, PC_DEFAULT_SNAP } from './pieChartLogic'
 import { treePrintSvg, type TreeBlanks, type TreeLevel } from './treeDiagramLogic'
@@ -333,6 +336,34 @@ export function worksheetPrintExtras(task: Task): WorksheetPrintExtras {
       }
     }
 
+    case 'stopwatch': {
+      // read: dial with the hands. set: the empty dial (the learner draws the hands). measure: the process as a still picture.
+      const pm = props.mode === 'set' ? 'set' : props.mode === 'measure' ? 'measure' : 'read'
+      const res: StopwatchResolution = props.resolution === 0.1 ? 0.1 : 0.2
+      let visualHtml: string | undefined = fromVisual.visualHtml
+      if (!visualHtml) {
+        try {
+          visualHtml =
+            pm === 'measure'
+              ? stopwatchAnimationSvg(props.animation as StopwatchAnimation, Number(props.target))
+              : stopwatchStaticSvg(res, pm === 'read' ? Number(props.target) : null)
+        } catch {
+          visualHtml = undefined
+        }
+      }
+      return {
+        visualHtml,
+        paperHint:
+          instruction ??
+          (pm === 'read'
+            ? 'Lies die Zeit an der Stoppuhr ab und trage sie ein.'
+            : pm === 'set'
+              ? 'Zeichne Sekunden- und Minutenzeiger so ein, dass die Stoppuhr die gesuchte Zeit zeigt.'
+              : 'Miss die Dauer des Ablaufs mit einer Stoppuhr und trage sie ein.'),
+        answerBlank: pm === 'read' ? '______ min   __________ s' : pm === 'measure' ? '__________ s' : '',
+      }
+    }
+
     case 'rayDiagram': {
       // The bench with element, object, focal points and the given incident rays; never the solution.
       const construct = props.mode !== 'image'
@@ -508,6 +539,28 @@ export function worksheetPrintExtras(task: Task): WorksheetPrintExtras {
       return {
         visualHtml,
         paperHint: 'Schreibe die gesuchten Wahrscheinlichkeiten auf die Linien (___) und an das Ende der Pfade.',
+        answerBlank: '',
+      }
+    }
+
+    case 'curveDraw': {
+      // Paper: the empty coordinate system (grid, numbers, axis titles, given points / curves) to draw the curve into.
+      const xAxis = props.xAxis as CdAxis
+      const yAxis = props.yAxis as CdAxis
+      const background = props.background as CdBackground | undefined
+      let valid = true
+      try {
+        cdValidateAxis(xAxis, 'xAxis')
+        cdValidateAxis(yAxis, 'yAxis')
+        cdValidateBackground(background, xAxis, yAxis)
+      } catch {
+        valid = false
+      }
+      const drawing = valid ? curveDrawPrintSvg(xAxis, yAxis, background) : ''
+      const visualHtml = [fromVisual.visualHtml, drawing].filter(Boolean).join('') || undefined
+      return {
+        visualHtml,
+        paperHint: 'Zeichne die Kurve mit Bleistift in das Koordinatensystem. Zeichne von links nach rechts, durch alle wichtigen Punkte.',
         answerBlank: '',
       }
     }

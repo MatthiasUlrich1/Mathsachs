@@ -4,9 +4,9 @@
   "region": "Sachsen",
   "school": "Oberschule",
   "subject": "Physik",
-  "version": "1.0.0",
-  "changelog": "Klassen 6–9 (Hauptschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Physik; Themen ohne passende Aufgaben bleiben leer.",
-  "contentHash": "becc97a0",
+  "version": "1.1.0",
+  "changelog": "Klassen 6–9 (Hauptschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Physik, ergänzt um eigene Ergänzungsthemen für Lehrplaninhalte ohne Gym-Gegenstück.",
+  "contentHash": "8294e9eb",
   "official": [
     {
       "id": "os-hs-physik-klasse-6",
@@ -40,7 +40,8 @@
                 "Physik",
                 "Astronomie",
                 "Teilgebiete"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-hs-k6-lb1-lichtquellen",
@@ -118,7 +119,8 @@
               "keywords": [
                 "Hohlspiegel",
                 "Reflektor"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-hs-k6-lb1-brechung",
@@ -246,7 +248,8 @@
               "keywords": [
                 "Durchschnitt",
                 "Geschwindigkeit"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-hs-k6-lb2-volumen",
@@ -442,7 +445,8 @@
               "keywords": [
                 "Märchen",
                 "Realitätsbezug"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-hs-k6-lbw1-groessen",
@@ -452,7 +456,8 @@
               "keywords": [
                 "Größen",
                 "Märchen"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -468,7 +473,8 @@
               "keywords": [
                 "Orientierung",
                 "Sterne"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-hs-k6-lbw2-nutzen",
@@ -478,7 +484,8 @@
               "keywords": [
                 "Kompass",
                 "Navigation"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -494,7 +501,8 @@
               "keywords": [
                 "Zeitmessung",
                 "Uhr"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-hs-k6-lbw3-fehler-historie",
@@ -504,7 +512,8 @@
               "keywords": [
                 "Messfehler",
                 "Geschichte"
-              ]
+              ],
+              "released": true
             }
           ]
         }
@@ -573,7 +582,8 @@
                 "Arbeit",
                 "Kraft",
                 "Weg"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-hs-k7-lb1-leistung",
@@ -584,7 +594,8 @@
                 "Leistung",
                 "Arbeit",
                 "Zeit"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-hs-k7-lb1-kraftumformende-einrichtungen",
@@ -645,13 +656,14 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Energieerhaltung"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-hs-k7-lb2-kraftwerke",
               "title": "Arten und Prinzip von Kraftwerken",
               "pointsPerTask": 10,
-              "tasksPerRound": 9,
+              "tasksPerRound": 10,
               "keywords": [
                 "Kraftwerk"
               ],
@@ -747,7 +759,8 @@
                 "Leistung",
                 "Spannung",
                 "Stromstärke"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-hs-k7-lb3-elektrische-energie",
@@ -789,7 +802,7 @@
               "id": "os-ph-hs-k7-lbw2-wind-nutzung",
               "title": "Nutzung der Windenergie: Windmühlen, Windkraftanlagen",
               "pointsPerTask": 10,
-              "tasksPerRound": 5,
+              "tasksPerRound": 10,
               "keywords": [
                 "Wind",
                 "Windrad"
@@ -804,7 +817,8 @@
               "keywords": [
                 "Wasserrad",
                 "Turbine"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -820,7 +834,8 @@
               "keywords": [
                 "Blitz",
                 "Donner"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-hs-k7-lbw3-schutz",
@@ -830,7 +845,8 @@
               "keywords": [
                 "Blitzableiter",
                 "Gewitter"
-              ]
+              ],
+              "released": true
             }
           ]
         }
@@ -911,7 +927,8 @@
               "keywords": [
                 "Kurzschluss",
                 "Sicherung"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -1054,7 +1071,8 @@
               "keywords": [
                 "Ottomotor",
                 "Dieselmotor"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -1066,7 +1084,7 @@
               "id": "os-ph-hs-k8-lbw1-ballon-auftrieb",
               "title": "Geschichte der Heißluftballons und statischer Auftrieb in der Luft",
               "pointsPerTask": 10,
-              "tasksPerRound": 5,
+              "tasksPerRound": 10,
               "keywords": [
                 "Ballon",
                 "Auftrieb"
@@ -1098,7 +1116,8 @@
               "keywords": [
                 "Kfz",
                 "Antrieb"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -1124,7 +1143,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Wetterbeobachtung"
-              ]
+              ],
+              "released": true
             }
           ]
         }
@@ -1232,7 +1252,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Motor"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-hs-k9-lb2-induktion",
@@ -1276,7 +1297,7 @@
               "id": "os-ph-hs-k9-lb3-radioaktivitaet",
               "title": "Natürliche Radioaktivität: Spontanzerfall, Eigenschaften, Wirkungen, Nachweis, Schutz",
               "pointsPerTask": 10,
-              "tasksPerRound": 5,
+              "tasksPerRound": 10,
               "keywords": [
                 "Radioaktivität"
               ],
@@ -1299,7 +1320,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Halbwertszeit"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-hs-k9-lb3-kernphysik-anwendungen",
@@ -1309,7 +1331,8 @@
               "keywords": [
                 "Medizin",
                 "Forschung"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-hs-k9-lb3-kernreaktor",
@@ -1348,7 +1371,8 @@
               "keywords": [
                 "Azimut",
                 "Sternkarte"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-hs-k9-lb4-sterne-sternbilder",
@@ -1369,7 +1393,8 @@
               "keywords": [
                 "Sonne",
                 "Sonnenaktivität"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-hs-k9-lb4-erde-mond",
@@ -1529,7 +1554,8 @@
               "keywords": [
                 "Musikinstrumente",
                 "Resonanz"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -1545,7 +1571,8 @@
               "keywords": [
                 "Film",
                 "Bildwechsel"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-hs-k9-lbw2-fernsehtechnik",

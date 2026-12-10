@@ -1,0 +1,462 @@
+/**
+ * Physik-Ergaenzungspool, Gruppe OstMw, Teil 3 (Gym ST Qualifikationsphase, mechanische Wellen):
+ *   - ph-erg-ostmw-huygens-stehende-wellen (gA)
+ *   - ph-erg-ostmw-polarisation-transversalwellen (eA)
+ *
+ * Alle Aufgaben handgeschrieben (eigene Formulierungen). dedupeKey: `ph:erg:ostmw:<slug>:<fakt>`.
+ * Schallgeschwindigkeit und Wellengeschwindigkeiten sind in den Aufgaben als gegeben angegeben.
+ */
+import { mixedVariants } from './taskHelpers'
+import type { Topic } from './types'
+import { K, ce, click, cloze, draw, eqs, mc, ms, pm, pt, slider, srt, val, withScenarioGroups } from './physikErgOstMwKit'
+import { cdSamplesFromFunction, cdVariant } from './physikErgWidgetKit'
+
+// ─── ph-erg-ostmw-huygens-stehende-wellen ──────────────────────────────────────
+
+const h = K('huygens')
+
+const huygens: Topic['generate'] = mixedVariants(
+  mc({
+    key: h('prinzip'),
+    q: 'Was besagt das Huygens’sche Prinzip?',
+    right: 'Jeder Punkt einer Wellenfront ist Ausgangspunkt einer Elementarwelle; die neue Wellenfront ist die Einhüllende aller Elementarwellen.',
+    wrong: [
+      'Jede Wellenfront bewegt sich geradlinig weiter und wird von Hindernissen nie beeinflusst.',
+      'Zwei Wellen löschen sich an jedem Ort der Überlagerung vollständig aus.',
+      'Jede Elementarwelle breitet sich nur in Ausbreitungsrichtung der Gesamtwelle aus.',
+    ],
+    why: 'Nach Huygens sendet jeder Punkt einer Wellenfront Kreis- bzw. Kugelwellen mit derselben Ausbreitungsgeschwindigkeit aus. Nach der Zeit Δt ergibt sich die neue Front als gemeinsame Tangente (Einhüllende) dieser Elementarwellen mit dem Radius c·Δt.',
+    fw: 'Das Prinzip erklärt Reflexion, Brechung und Beugung von Wellen mit demselben Grundgedanken.',
+  }),
+  ms({
+    key: h('stehende-aussagen'),
+    q: 'Welche Aussagen über stehende Wellen sind richtig?',
+    right: [
+      'Eine stehende Welle entsteht durch Überlagerung einer hin- und einer rücklaufenden Welle gleicher Frequenz und Amplitude.',
+      'Der Abstand zweier benachbarter Knoten beträgt eine halbe Wellenlänge.',
+      'An den Knoten ist der Ausschlag zu jeder Zeit null.',
+    ],
+    wrong: [
+      'Eine stehende Welle transportiert Energie in Ausbreitungsrichtung.',
+      'Der Abstand zwischen einem Knoten und dem nächsten Bauch beträgt eine halbe Wellenlänge.',
+      'Alle Punkte einer stehenden Welle schwingen mit derselben Amplitude.',
+    ],
+    why: 'Bei der Überlagerung entstehen feste Knoten (Ausschlag immer null) und Bäuche (maximale Amplitude). Benachbarte Knoten haben den Abstand λ/2, ein Knoten und der nächste Bauch den Abstand λ/4. Es wird im Mittel keine Energie transportiert.',
+    fw: 'Stehende Wellen kommen bei Saiteninstrumenten und Pfeifen vor, aber auch bei Mikrowellen im Herd und bei Lasern im Resonator.',
+  }),
+  mc({
+    key: h('brechung'),
+    q: 'Eine ebene Welle trifft schräg auf ein Medium, in dem sich die Welle langsamer ausbreitet. Wie erklärt das Huygens’sche Prinzip die Richtungsänderung der Wellenfront?',
+    right: 'Die Elementarwellen im neuen Medium haben in derselben Zeit einen kleineren Radius, die Einhüllende liegt dadurch schräger zur Grenzfläche.',
+    wrong: [
+      'Die Elementarwellen im neuen Medium haben einen größeren Radius, daher knickt die Front weg vom Lot.',
+      'Die Elementarwellen verschwinden an der Grenzfläche und werden neu erzeugt.',
+      'Die Wellenfront wird nicht gebogen, sondern nur schwächer.',
+    ],
+    why: 'Die Front erreicht die Grenzfläche an verschiedenen Stellen zu verschiedenen Zeiten. Von dort aus laufen Elementarwellen im neuen Medium mit der kleineren Geschwindigkeit, also mit kleinerem Radius. Die Tangente an sie steht flacher zur Grenzfläche: Die Welle wird zum Lot hin gebrochen.',
+    fw: 'Aus dieser Konstruktion folgt das Brechungsgesetz sin α : sin β = c₁ : c₂.',
+  }),
+  mc({
+    key: h('beugung'),
+    q: 'Eine ebene Welle trifft auf einen Spalt, dessen Breite etwa so groß wie die Wellenlänge ist. Was beobachtet man hinter dem Spalt?',
+    right: 'Die Welle breitet sich hinter dem Spalt fast kreisförmig in den Schattenraum aus (Beugung).',
+    wrong: [
+      'Die Welle läuft als gerades Bündel mit der Breite des Spalts weiter.',
+      'Die Welle wird vollständig reflektiert und läuft zurück.',
+      'Die Welle verschwindet, weil der Spalt zu schmal ist.',
+    ],
+    why: 'Der schmale Spalt lässt nur wenige Elementarwellen durch. Ihr Zusammenwirken ist praktisch eine einzige Kreiswelle mit dem Spalt als Zentrum. Je schmaler der Spalt im Vergleich zur Wellenlänge, desto stärker ist die Beugung.',
+    fw: 'Deshalb hört man hinter einer Ecke, aber sieht nicht um die Ecke: Schall hat Wellenlängen von Dezimetern bis Metern, Licht nur einige hundert Nanometer.',
+  }),
+  val({
+    key: h('saite-grundton'),
+    q: 'Eine beidseitig eingespannte Saite ist 0,6 m lang. Die Wellen laufen auf ihr mit 240 m/s. Wie groß ist die Frequenz des Grundtons?',
+    value: 200,
+    unit: 'Hz',
+    kind: 'integer',
+    why: 'Beim Grundton passt eine halbe Wellenlänge auf die Saite: λ = 2·L = 1,2 m. Die Frequenz ist f = c : λ = 240 m/s : 1,2 m = 200 Hz.',
+    fw: 'Bei beidseitig fest eingespannten Saiten liegen an beiden Enden Knoten, deshalb passt auf die Länge eine ganze Zahl halber Wellenlängen: L = n·λ/2.',
+  }),
+  val({
+    key: h('rohr-offen'),
+    q: 'Eine beidseitig offene Orgelpfeife ist 0,68 m lang. Die Schallgeschwindigkeit beträgt 340 m/s. Wie groß ist die Grundfrequenz?',
+    value: 250,
+    unit: 'Hz',
+    kind: 'integer',
+    why: 'In einer beidseitig offenen Pfeife hat die Grundschwingung an beiden Enden Bäuche, es passt also eine halbe Wellenlänge hinein: λ = 2·L = 1,36 m. Damit ist f = 340 m/s : 1,36 m = 250 Hz.',
+    fw: 'Bei offenen Enden liegen Schwingungsbäuche, bei geschlossenen Enden Knoten der Luftbewegung.',
+  }),
+  val({
+    key: h('rohr-gedackt'),
+    q: 'Eine einseitig geschlossene (gedackte) Pfeife ist 0,34 m lang (c = 340 m/s). Ihr Grundton hat 250 Hz. Wie groß ist die Frequenz des ersten Obertons? (In einer gedackten Pfeife sind nur ungeradzahlige Vielfache des Grundtons möglich.)',
+    value: 750,
+    unit: 'Hz',
+    kind: 'integer',
+    why: 'Das geschlossene Ende ist ein Knoten, das offene Ende ein Bauch. Die möglichen Frequenzen sind f = (2n − 1)·c : (4·L), also 250 Hz, 750 Hz, 1250 Hz, … Der erste Oberton ist der dreifache Grundton: 750 Hz.',
+    fw: 'Der Klang einer gedackten Pfeife ist deshalb dumpfer als der einer offenen Pfeife gleicher Länge: Sie klingt eine Oktave tiefer und hat nur ungerade Obertöne.',
+  }),
+  val({
+    key: h('knotenabstand'),
+    q: 'Auf einem Seil entsteht eine stehende Welle mit der Frequenz 20 Hz. Die Wellen laufen mit 10 m/s. Wie groß ist der Abstand zweier benachbarter Knoten?',
+    value: 25,
+    unit: 'cm',
+    kind: 'integer',
+    why: 'Wellenlänge: λ = c : f = 10 m/s : 20 Hz = 0,5 m. Benachbarte Knoten haben den Abstand λ/2 = 0,25 m = 25 cm.',
+    fw: 'Aus dem Knotenabstand einer stehenden Welle kann man die Wellenlänge messen, auch ohne die Ausbreitungsgeschwindigkeit zu kennen.',
+  }),
+  eqs({
+    key: h('gleichung-baeuche'),
+    q: 'Auf einem 90 cm langen Seil mit festen Enden bildet sich eine stehende Welle mit λ/2 = 30 cm. Mit der Anzahl n der Bäuche gilt L = n · λ/2, also 30·n = 90. Löse nach n.',
+    start: { ax: 30, b: 0, cx: 0, d: 90 },
+    buttons: [
+      { kind: 'div', n: 30 },
+      { kind: 'mul', n: 30 },
+      { kind: 'sub', n: 30 },
+      { kind: 'add', n: 90 },
+    ],
+    ops: [{ kind: 'div', n: 30 }],
+    x: 3,
+    why: 'Teile beide Seiten durch 30: n = 3. Es bilden sich drei Bäuche (und vier Knoten, mit den beiden Enden).',
+    fw: 'Bei fester Länge sind nur bestimmte Wellenlängen möglich: λ = 2·L : n. Das sind die Eigenschwingungen der Saite.',
+    instruction: 'Tippe die Umformung, bis n (als x) allein steht:',
+  }),
+  slider({
+    key: h('regler-saitenlaenge'),
+    q: 'Auf einer Gitarrensaite laufen die Wellen mit 200 m/s. Welche Saitenlänge in Zentimetern ist nötig, damit der Grundton 250 Hz hat?',
+    label: 'Saitenlänge in cm',
+    min: 0,
+    max: 100,
+    step: 5,
+    start: 60,
+    correct: 40,
+    instruction: 'Stelle die Saitenlänge ein:',
+    solution: 'L = 40 cm',
+    why: 'λ = c : f = 200 m/s : 250 Hz = 0,8 m. Für den Grundton gilt L = λ/2 = 0,4 m = 40 cm.',
+    fw: 'Kürzere Saiten haben höhere Grundfrequenzen. Gitarristen verkürzen die schwingende Länge, indem sie die Saite auf den Bund drücken.',
+  }),
+  click({
+    key: h('klick-baeuche'),
+    q: 'Auf einem 6 m langen Seil mit festen Enden steht eine Welle mit λ = 4 m. Die Skala zeigt die Ruhelage des Seils in Metern. Tippe die drei Stellen an, an denen Schwingungsbäuche liegen.',
+    points: [
+      { x: 1, y: 0 },
+      { x: 3, y: 0 },
+      { x: 5, y: 0 },
+    ],
+    xRange: [0, 6],
+    yRange: [0, 2],
+    cell: 40,
+    instruction: 'Tippe die drei Bauchpositionen auf der Ruhelage an:',
+    solution: 'x = 1 m, 3 m und 5 m',
+    why: 'Die Knoten liegen im Abstand λ/2 = 2 m bei 0, 2, 4 und 6 m. Mitten zwischen zwei Knoten liegen die Bäuche bei 1 m, 3 m und 5 m.',
+    fw: 'Zwischen zwei Knoten liegt immer genau ein Bauch. Die Gesamtlänge des Seils ist hier drei halbe Wellenlängen: 6 m = 3 · 2 m.',
+  }),
+  draw({
+    key: h('knoten-setzen'),
+    q: 'Auf einem 8 m langen Seil mit festen Enden steht eine Welle mit λ = 4 m. Setze Punkte an alle Knoten (einschließlich der beiden Enden) auf die Ruhelage in Höhe y = 1.',
+    xMax: 8,
+    yMax: 2,
+    objects: [pt('k0', 0, 1), pt('k1', 2, 1), pt('k2', 4, 1), pt('k3', 6, 1), pt('k4', 8, 1)],
+    tools: ['select', 'point', 'delete'],
+    instruction: 'Setze fünf Punkte auf die Ruhelage:',
+    solution: 'Knoten bei x = 0, 2, 4, 6, 8 m',
+    why: 'Der Knotenabstand ist λ/2 = 2 m. Auf 8 m Länge liegen Knoten bei 0, 2, 4, 6 und 8 m, das sind 5 Knoten und 4 Bäuche.',
+    fw: 'Mit n Bäuchen hat eine Saite n + 1 Knoten, wenn man die Enden mitzählt.',
+  }),
+  cloze({
+    key: h('luecke-huygens'),
+    q: 'Ergänze das Huygens’sche Prinzip.',
+    segments: [
+      'Jeder Punkt einer Wellenfront ist Ausgangspunkt einer ',
+      '. Die neue Wellenfront ist die ',
+      ' aller Elementarwellen.',
+    ],
+    accepted: [['Elementarwelle', 'Kreiswelle', 'Kugelwelle'], ['Einhüllende', 'Umhüllende', 'Tangente']],
+    solution: 'Elementarwelle; Einhüllende',
+    why: 'Die Elementarwellen laufen in alle Richtungen mit der Ausbreitungsgeschwindigkeit. Ihre gemeinsame Tangente bildet nach der Zeit Δt die neue Front.',
+    fw: 'Christiaan Huygens formulierte das Prinzip 1678. Fresnel ergänzte später die Interferenz der Elementarwellen.',
+  }),
+  cloze({
+    key: h('luecke-enden'),
+    q: 'Ergänze die Reflexion von Seilwellen.',
+    segments: [
+      'Am festen Ende eines Seils entsteht bei der Reflexion ein ',
+      ' (der Ausschlag ist dort immer null), am losen Ende ein ',
+      '.',
+    ],
+    accepted: [['Knoten'], ['Bauch', 'Schwingungsbauch']],
+    solution: 'Knoten; Bauch',
+    why: 'Am festen Ende kann das Seil nicht ausschlagen, die reflektierte Welle springt in der Phase um 180°. Am losen Ende bleibt die Phase erhalten und der Ausschlag ist maximal.',
+    fw: 'Dasselbe gilt für Rohre: Am geschlossenen Ende liegt ein Knoten, am offenen ein Bauch der Luftbewegung.',
+  }),
+  pm({
+    key: h('erscheinung-erklaerung'),
+    q: 'Ordne jede Erscheinung der passenden Erklärung zu.',
+    pairs: [
+      ['Reflexion einer Welle', 'Elementarwellen an der Wand, Einfallswinkel gleich Reflexionswinkel'],
+      ['Brechung einer Welle', 'Elementarwellen mit anderer Geschwindigkeit im neuen Medium'],
+      ['Beugung am Spalt', 'Elementarwellen laufen in den Schattenraum hinein'],
+      ['stehende Welle', 'Überlagerung von hin- und rücklaufender Welle'],
+    ],
+    why: 'Das Huygens’sche Prinzip erklärt Reflexion, Brechung und Beugung mit Elementarwellen. Die stehende Welle entsteht dagegen durch Interferenz zweier gegenläufiger Wellen.',
+    fw: 'Alle Wellenphänomene lassen sich auf Ausbreitung und Überlagerung zurückführen.',
+  }),
+  ce({
+    key: h('ursache-wirkung'),
+    q: 'Ordne jeder Änderung die Wirkung auf Beugung und Schwingung zu.',
+    leftTitle: 'Änderung',
+    rightTitle: 'Wirkung',
+    pairs: [
+      ['Der Spalt wird viel breiter als die Wellenlänge.', 'Die Welle läuft fast geradlinig weiter.'],
+      ['Die Wellenlänge wird größer, der Spalt bleibt gleich.', 'Die Beugung wird stärker.'],
+      ['Die Saite wird kürzer.', 'Der Grundton wird höher.'],
+      ['Die Saite wird stärker gespannt.', 'Die Wellen laufen schneller, der Grundton wird höher.'],
+    ],
+    why: 'Starke Beugung tritt auf, wenn die Öffnung etwa so groß wie die Wellenlänge ist oder kleiner. Für den Grundton gilt f = c : (2L): kürzere Saite oder größere Wellengeschwindigkeit ergibt eine höhere Frequenz.',
+    fw: 'Beim Stimmen spannt man die Saite stärker, dadurch steigt die Wellengeschwindigkeit und mit ihr die Frequenz.',
+  }),
+  srt({
+    key: h('sort-konstruktion'),
+    q: 'Ordne die Schritte zur Konstruktion einer neuen Wellenfront nach Huygens.',
+    inOrder: [
+      'Auf der gegebenen Wellenfront mehrere Punkte als Zentren auswählen',
+      'Um jedes Zentrum einen Kreis mit dem Radius c·Δt zeichnen',
+      'Die gemeinsame Tangente an alle Kreise zeichnen',
+      'Die Tangente als neue Wellenfront nach der Zeit Δt kennzeichnen',
+    ],
+    why: 'Man wählt Zentren, zeichnet die Elementarwellen nach der Zeit Δt (Radius c·Δt) und verbindet sie durch die Einhüllende. Diese ist die neue Wellenfront.',
+    fw: 'Je mehr Zentren man wählt, desto genauer wird die Konstruktion.',
+  }),
+)
+
+const huygensGroups: Record<string, string> = {
+  [h('saite-grundton')]: h('szenario-saite'),
+  [h('regler-saitenlaenge')]: h('szenario-saite'),
+  [h('rohr-offen')]: h('szenario-rohr'),
+  [h('rohr-gedackt')]: h('szenario-rohr'),
+  [h('klick-baeuche')]: h('szenario-seil'),
+  [h('knoten-setzen')]: h('szenario-seil'),
+  [h('knotenabstand')]: h('szenario-knotenabstand'),
+  [h('stehende-aussagen')]: h('szenario-knotenabstand'),
+  [h('prinzip')]: h('szenario-prinzip'),
+  [h('luecke-huygens')]: h('szenario-prinzip'),
+}
+
+export const OSTMW_HUYGENS: Topic['generate'] = withScenarioGroups(huygensGroups, huygens)
+
+// ─── ph-erg-ostmw-polarisation-transversalwellen ───────────────────────────────
+
+const t = K('poltrans')
+
+const poltrans: Topic['generate'] = mixedVariants(
+  mc({
+    key: t('nur-transversal'),
+    q: 'Welche Wellen lassen sich polarisieren?',
+    right: 'Nur Transversalwellen, weil sie senkrecht zur Ausbreitungsrichtung schwingen und dabei eine Schwingungsebene haben können.',
+    wrong: [
+      'Nur Longitudinalwellen, weil sie in Ausbreitungsrichtung schwingen.',
+      'Alle Wellen gleichermaßen, unabhängig von der Schwingungsrichtung.',
+      'Nur Wellen mit sehr hoher Frequenz.',
+    ],
+    why: 'Bei Transversalwellen gibt es senkrecht zur Ausbreitungsrichtung viele mögliche Schwingungsrichtungen. Ein Polarisator wählt eine aus. Bei Longitudinalwellen gibt es nur die Ausbreitungsrichtung selbst, dort kann man nichts filtern.',
+    fw: 'Dass Licht polarisiert werden kann, war ein wichtiger Beleg dafür, dass Licht eine Transversalwelle ist.',
+  }),
+  mc({
+    key: t('schall'),
+    q: 'Man lässt Schall durch ein Lochgitter laufen und dreht das Gitter um die Ausbreitungsachse. Was ändert sich an der Schallintensität dahinter?',
+    right: 'Nichts: Schall ist eine Longitudinalwelle und nicht polarisierbar.',
+    wrong: [
+      'Sie ist bei einer bestimmten Stellung am größten und bei der um 90° gedrehten am kleinsten.',
+      'Sie nimmt mit dem Drehwinkel linear zu.',
+      'Sie ist null, sobald das Gitter schräg steht.',
+    ],
+    why: 'Bei einer Longitudinalwelle schwingen die Teilchen in Ausbreitungsrichtung. Ein Gitter kann keine Schwingungsrichtung ausblenden, die senkrecht zur Ausbreitung steht. Deshalb ändert die Drehung nichts. Das ist ein Beleg, dass Schall longitudinal ist.',
+    fw: 'Bei Licht bewirkt das Drehen eines zweiten Polarisators dagegen deutliche Intensitätsänderungen.',
+  }),
+  mc({
+    key: t('seil-spalt'),
+    q: 'Eine Seilwelle schwingt senkrecht (auf und ab) und läuft auf einen waagerechten Spalt zu, der aus zwei Latten besteht. Was passiert?',
+    right: 'Die Welle wird fast vollständig gesperrt, weil der Spalt nur waagerechte Schwingungen durchlässt.',
+    wrong: [
+      'Die Welle läuft ungehindert durch, denn der Spalt ist breit genug.',
+      'Die Welle wird zur Longitudinalwelle.',
+      'Die Welle schwingt danach waagerecht mit derselben Amplitude.',
+    ],
+    why: 'Das Seil kann nur in der Ebene schwingen, die der Spalt offen lässt. Eine senkrechte Schwingung stößt an die waagerechten Latten und wird gesperrt. Ein senkrechter Spalt würde sie durchlassen.',
+    fw: 'Der Seilversuch ist das mechanische Modell eines Polarisationsfilters.',
+  }),
+  ms({
+    key: t('aussagen'),
+    q: 'Welche Aussagen über Polarisator, Analysator und das Malus-Gesetz sind richtig?',
+    right: [
+      'Der Analysator ist ein zweiter Polarisator, mit dem man die Polarisation prüft.',
+      'Unpolarisiertes Licht verliert beim Durchgang durch einen idealen Polarisator die Hälfte seiner Intensität.',
+      'Bei gekreuzten Polarisatoren (90°) wird kein Licht durchgelassen.',
+    ],
+    wrong: [
+      'Das Malus-Gesetz lautet I = I₀ · cos φ.',
+      'Bei parallelen Durchlassrichtungen wird die Intensität halbiert.',
+      'Ein Polarisator verändert die Frequenz des Lichts.',
+    ],
+    why: 'Der Analysator prüft die Schwingungsebene. Unpolarisiertes Licht wird beim idealen Polarisator auf die Hälfte reduziert, danach gilt das Malus-Gesetz I = I₀·cos²φ. Bei φ = 0 wird alles durchgelassen, bei φ = 90° nichts. Die Frequenz bleibt gleich.',
+    fw: 'Das Gesetz geht auf Étienne Louis Malus zurück, der 1808 die Polarisation durch Reflexion entdeckte.',
+  }),
+  val({
+    key: t('malus-60'),
+    q: 'Linear polarisiertes Licht der Intensität 80 W/m² trifft auf einen Analysator, dessen Durchlassrichtung um 60° gegen die Polarisationsebene gedreht ist (cos 60° = 0,5). Wie groß ist die Intensität hinter dem Analysator?',
+    value: 20,
+    unit: 'W/m²',
+    kind: 'integer',
+    why: 'Nach Malus: I = I₀ · cos²φ = 80 W/m² · 0,5² = 80 W/m² · 0,25 = 20 W/m².',
+    fw: 'Die Amplitude wird mit cos φ multipliziert, die Intensität (proportional zum Quadrat der Amplitude) mit cos²φ.',
+  }),
+  val({
+    key: t('malus-30'),
+    q: 'Linear polarisiertes Licht (200 W/m²) trifft unter 30° auf die Durchlassrichtung eines Analysators (cos 30° = √3/2, also cos²30° = 0,75). Welche Intensität hat das Licht danach?',
+    value: 150,
+    unit: 'W/m²',
+    kind: 'integer',
+    why: 'I = I₀ · cos²30° = 200 W/m² · 0,75 = 150 W/m².',
+    fw: 'Schon bei 30° gehen 25 % der Intensität verloren.',
+  }),
+  val({
+    key: t('unpolarisiert'),
+    q: 'Unpolarisiertes Licht der Intensität 100 W/m² trifft auf einen idealen Polarisator. Welche Intensität hat das Licht danach?',
+    value: 50,
+    unit: 'W/m²',
+    kind: 'integer',
+    why: 'Im unpolarisierten Licht sind alle Schwingungsrichtungen gleich verteilt. Im Mittel liegt die Hälfte der Intensität in der Durchlassrichtung: 100 W/m² : 2 = 50 W/m².',
+    fw: 'Die Hälfte der Intensität geht verloren, der Rest ist linear polarisiert.',
+  }),
+  slider({
+    key: t('regler-halb'),
+    q: 'Linear polarisiertes Licht trifft auf einen drehbaren Analysator. Bei welchem Drehwinkel zwischen Polarisationsebene und Durchlassrichtung wird genau die halbe Intensität durchgelassen?',
+    label: 'Winkel φ in Grad',
+    min: 0,
+    max: 90,
+    step: 5,
+    start: 0,
+    correct: 45,
+    instruction: 'Stelle den Winkel ein:',
+    solution: 'φ = 45°',
+    why: 'Es soll cos²φ = 0,5 gelten, also cos φ = √0,5 ≈ 0,707. Das ist bei φ = 45° der Fall.',
+    fw: 'Bei 45° hat die Amplitude noch etwa 71 % des Anfangswerts, die Intensität aber nur 50 %.',
+  }),
+  slider({
+    key: t('regler-viertel'),
+    q: 'Linear polarisiertes Licht trifft auf einen drehbaren Analysator. Bei welchem Winkel zwischen Polarisationsebene und Durchlassrichtung wird genau ein Viertel der Intensität durchgelassen?',
+    label: 'Winkel φ in Grad',
+    min: 0,
+    max: 90,
+    step: 5,
+    start: 0,
+    correct: 60,
+    instruction: 'Stelle den Winkel ein:',
+    solution: 'φ = 60°',
+    why: 'Es soll cos²φ = 0,25 gelten, also cos φ = 0,5. Das ist bei φ = 60° der Fall.',
+    fw: 'Zwischen 0° und 90° nimmt die Intensität monoton von 100 % auf 0 % ab.',
+  }),
+  cdVariant({
+    key: t('kurve-zeichnen'),
+    question: 'Linear polarisiertes Licht der Intensität I₀ = 4 Einheiten trifft auf einen Analysator, dessen Durchlassrichtung um den Winkel φ gegen die Polarisationsrichtung gedreht ist. Zeichne den Verlauf der Intensität hinter dem Analysator für φ von 0° bis 90°.',
+    xAxis: { min: 0, max: 90, step: 15, label: 'Winkel φ in °' },
+    yAxis: { min: 0, max: 4, step: 1, label: 'Intensität in Einheiten' },
+    target: { type: 'samples', points: cdSamplesFromFunction((p) => 4 * Math.cos((p * Math.PI) / 180) ** 2, 0, 90, 46) },
+    keyXs: [30, 60],
+    tolerance: { abs: 0.35 },
+    features: [
+      { type: 'startsAt', y: 4, tol: 0.4 },
+      { type: 'endsAt', y: 0, tol: 0.4 },
+      { type: 'monotonic', dir: 'decreasing', from: 0, to: 90 },
+    ],
+    solution: 'Fallende Kurve durch 4 Einheiten bei 0°, 3 bei 30°, 2 bei 45°, 1 bei 60° und 0 bei 90°.',
+    explanation: 'Nach dem Gesetz von Malus gilt I = I₀ · cos²φ. cos²0° = 1 → 4 Einheiten. cos²30° = 0,75 → 3 Einheiten. cos²45° = 0,5 → 2 Einheiten. cos²60° = 0,25 → 1 Einheit. cos²90° = 0 → 0 Einheiten. Die Kurve verläuft anfangs flach, in der Mitte am steilsten und läuft dann wieder flach aus.',
+    fw: 'Die Kurve I(φ) = I₀·cos²φ ist eine Welle mit der Periode 180°. Ihr Maximum liegt bei 0° und 180°, das Minimum bei 90°.',
+  }),
+  click({
+    key: t('klick-45'),
+    q: 'Das Diagramm zeigt den Winkel φ in Schritten von 15° (x = 0 bis 6) und die Intensität in Einheiten mit I₀ = 4. Tippe den Punkt der Kurve I = I₀·cos²φ für φ = 45° an.',
+    points: [{ x: 3, y: 2 }],
+    xRange: [0, 6],
+    yRange: [0, 4],
+    cell: 40,
+    instruction: 'Tippe den Punkt für φ = 45° an:',
+    solution: '(3 | 2)',
+    why: 'φ = 45° entspricht x = 3. cos²45° = 0,5, also I = 0,5 · 4 = 2 Einheiten. Der Punkt ist (3 | 2).',
+    fw: 'Bei 45° ist die durchgelassene Intensität genau halb so groß wie die einfallende polarisierte.',
+  }),
+  cloze({
+    key: t('luecke-polarisation'),
+    q: 'Ergänze die Aussagen zur Polarisation.',
+    segments: [
+      'Nur ',
+      'wellen sind polarisierbar. Ein Polarisator lässt nur Schwingungen in einer bestimmten ',
+      ' durch. Schall ist eine ',
+      'welle und deshalb nicht polarisierbar.',
+    ],
+    accepted: [['Transversal'], ['Ebene', 'Richtung', 'Schwingungsebene'], ['Longitudinal', 'Längs']],
+    solution: 'Transversal; Ebene; Longitudinal',
+    why: 'Bei Transversalwellen steht die Schwingung senkrecht zur Ausbreitung, dort kann ein Filter eine Richtung auswählen. Bei Längswellen schwingt die Materie in Ausbreitungsrichtung, es gibt keine auswählbare Querrichtung.',
+    fw: 'Die Polarisierbarkeit unterscheidet Transversal- von Longitudinalwellen.',
+  }),
+  cloze({
+    key: t('luecke-malus'),
+    q: 'Ergänze das Malus-Gesetz.',
+    segments: [
+      'Für die Intensität hinter dem Analysator gilt I = I₀ · ',
+      ' (φ). Stehen Polarisator und Analysator senkrecht aufeinander (gekreuzt), ist die Intensität ',
+      '.',
+    ],
+    accepted: [['cos²', 'cos^2', 'cos2', 'cos ²', 'cos hoch 2'], ['null', '0', 'gleich null']],
+    solution: 'cos²; null',
+    why: 'Die Amplitude wird mit cos φ multipliziert, die Intensität mit cos²φ. Bei φ = 90° ist cos φ = 0, also I = 0.',
+    fw: 'Gekreuzte Polarisatoren sperren Licht vollständig. Das nutzt man in Experimenten und LCD-Anzeigen.',
+  }),
+  pm({
+    key: t('anwendungen'),
+    q: 'Ordne jeder Anwendung ihr Prinzip zu.',
+    pairs: [
+      ['Polarisationsfilter an der Kamera', 'dämpft polarisiertes Reflexlicht, z. B. von Wasseroberflächen'],
+      ['3D-Brille im Kino', 'verschieden polarisierte Bilder für linkes und rechtes Auge'],
+      ['Spannungsoptik', 'mechanische Spannungen verändern die Polarisation im durchsichtigen Werkstück'],
+      ['Seilwelle durch einen Spalt', 'nur eine Schwingungsebene wird durchgelassen'],
+    ],
+    why: 'Polarisationsfilter unterdrücken Licht bestimmter Schwingungsebenen. Bei der Kamera filtert man gespiegeltes, überwiegend polarisiertes Licht heraus. Die 3D-Brille trennt die Bilder durch zwei unterschiedlich polarisierte Gläser. Bei der Spannungsoptik sieht man Spannungen als Farbmuster zwischen zwei Polarisatoren.',
+    fw: 'Polarisation von reflektiertem Licht ist besonders stark beim Brewster-Winkel, tan α = n.',
+  }),
+  ce({
+    key: t('ursache-wirkung'),
+    q: 'Ordne jeder Versuchsanordnung die Beobachtung zu.',
+    leftTitle: 'Anordnung',
+    rightTitle: 'Beobachtung',
+    pairs: [
+      ['Zwei Polarisationsfilter mit parallelen Durchlassrichtungen', 'Das Licht geht (fast) ungeschwächt durch.'],
+      ['Zwei Polarisationsfilter, um 90° gedreht', 'Es kommt kein Licht durch.'],
+      ['Ein dritter Filter unter 45° zwischen den gekreuzten Filtern', 'Es kommt wieder Licht durch.'],
+      ['Schallwelle durch ein drehbares Lochgitter', 'Die Intensität bleibt beim Drehen gleich.'],
+    ],
+    why: 'Parallele Filter lassen das Licht durch, gekreuzte sperren es. Ein 45°-Filter dazwischen dreht die Schwingungsebene schrittweise, jeder Schritt lässt cos²45° = 0,5 durch. Schall ist nicht polarisierbar.',
+    fw: 'Der Versuch mit drei Filtern überrascht: Ein zusätzlicher Filter lässt mehr Licht durch, weil er die Schwingungsebene dreht.',
+  }),
+  srt({
+    key: t('sort-winkel'),
+    q: 'Linear polarisiertes Licht trifft auf einen Analysator. Ordne die Winkel zwischen Polarisationsebene und Durchlassrichtung nach der durchgelassenen Intensität, die kleinste zuerst.',
+    inOrder: ['90°', '60°', '30°', '0°'],
+    why: 'I = I₀·cos²φ: bei 90° ist I = 0, bei 60° ist I = 0,25·I₀, bei 30° ist I = 0,75·I₀, bei 0° ist I = I₀.',
+    fw: 'Je kleiner der Winkel zur Durchlassrichtung, desto mehr Intensität geht durch.',
+  }),
+)
+
+const poltransGroups: Record<string, string> = {
+  [t('malus-60')]: t('szenario-malus-60'),
+  [t('regler-viertel')]: t('szenario-malus-60'),
+  [t('kurve-zeichnen')]: t('szenario-kurve'),
+  [t('klick-45')]: t('szenario-kurve'),
+  [t('malus-30')]: t('szenario-malus-30'),
+  [t('sort-winkel')]: t('szenario-malus-30'),
+  [t('regler-halb')]: t('szenario-halb'),
+  [t('luecke-malus')]: t('szenario-halb'),
+  [t('schall')]: t('szenario-schall'),
+  [t('luecke-polarisation')]: t('szenario-schall'),
+}
+
+export const OSTMW_POLTRANS: Topic['generate'] = withScenarioGroups(poltransGroups, poltrans)

@@ -20,6 +20,7 @@ Helfer in `src/curriculum/measureTaskHelpers.ts` und `interactionTaskHelpers.ts`
 - `angleProtractorTask` (`mode: 'measure' | 'draw'`): Winkel mit dem Geodreieck messen oder zeichnen.
 - `rulerMeasureTask` (`mode: 'measure' | 'draw'`): Strecken mit dem Lineal messen oder abtragen.
 - `meterReadTask` (`instrument: 'amperemeter' | 'voltmeter' | 'kraftmesser' | 'thermometer'`, `mode: 'read' | 'set'`): analoges Zeigermessgerät (Bogen-/Federwaage-/Thermometer-Skala) ablesen oder den Zeiger auf einen Wert ziehen; Physik (Strom, Spannung, Kraft, Temperatur), nie als `paramSliderTask` nachbauen.
+- `stopwatchTask` (`mode: 'read' | 'set' | 'measure'`, `resolution: 0.2 | 0.1`, `animation: move | fall | pendulum | signal`): Stoppuhr ablesen, stellen oder einen animierten Ablauf live messen (Toleranz ±0,3 s); Physik Zeitmessung, nie als `valueTask` mit Zeitangabe im Text nachbauen; Folgewert (v, g) als eigener `valueTask`.
 - `rayDiagramTask` (`element: 'planeMirror' | 'convexLens' | 'concaveMirror'`, `mode: 'construct' | 'image'`): optische Bank auf dem Raster; Strahlengang vervollständigen (Parallel-/Brennpunkt-/Mittelpunktstrahl, Reflexion) oder den Bildpunkt markieren; Physik Optik (Spiegel, Sammellinse), nie als Zeichnen im Koordinatensystem nachbauen.
 - `circuitBuildTask` (`stock`, `requires`, `reference`, `liveSim?`; Helfer in `circuitTaskHelpers.ts`): Schaltung aus Schaltzeichen-Kacheln (Batterie, Lampe, Schalter, Taster, Umschalter, Widerstand, Amperemeter, Voltmeter, Klingel, Motor, LED, Sicherung, Leitung/Ecke/T) auf dem Steckbrett aufbauen; geprüft über die Netz-Topologie (Reihe, parallel, geschlossener Kreis, Logik UND/ODER/Wechselschaltung, Kurzschluss immer falsch); Physik Elektrik, nie als `dragDropSlotsTask`/Zuordnung nachbauen.
 - `compassArcTask`: Zirkel/Kreis-Werkzeug im Koordinateneditor (Kreise, Bögen, Abstände abtragen).
@@ -32,6 +33,7 @@ Helfer in `src/curriculum/measureTaskHelpers.ts` und `interactionTaskHelpers.ts`
 - `treeDiagramTask`: Baumdiagramm, Wahrscheinlichkeiten an Ästen und Blättern eintragen.
 - `barChartTask`: Säulendiagramm zeichnen (Säulenhöhen ziehen).
 - `pieChartTask`: Kreisdiagramm zeichnen (Sektorgrenzen ziehen).
+- `curveDrawTask`: Kurve/Graph freihand oder über Stützpunkte zeichnen, geprüft über Toleranzband + Merkmale (Monotonie, Extremum, Punkte); für Physik-Diagramme (s-t, v-t, Abkühlkurve, Resonanzkurve, p-V-Isotherme, Schwingung) und Mathe-Funktionsgraphen; nie als coordinateClick mit Einzelpunkten nachbauen.
 - `clockTask` (`mode: 'setTime' | 'angle'`): Uhrzeit einstellen oder Winkel zwischen Zeigern bestimmen.
 - `symmetryDrawTask`: symmetrische Figur auf dem Gitter ergänzen.
 - Erkundungs-Tafelbild (`fachwissen.explore` mit `boardId` aus `src/lib/exploreBoards.ts`): nicht bewertet, nur zum Entdecken im Fachwissen; Sichtbarkeit nur Prüfer/Entwickler bei gesperrten Themen.

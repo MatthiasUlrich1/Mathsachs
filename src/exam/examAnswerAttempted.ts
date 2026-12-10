@@ -1,5 +1,6 @@
 import type { Task, UserInput } from '../curriculum/types'
 import { bcTouched } from '../lib/barChartLogic'
+import { cdTouched } from '../lib/curveDrawLogic'
 import { ckTouched } from '../lib/clockLogic'
 import { symTouched } from '../lib/symmetryDrawLogic'
 import { pcTouched } from '../lib/pieChartLogic'
@@ -55,6 +56,9 @@ export function examAnswerAttempted(_task: Task, input: UserInput): boolean {
     case 'meterRead':
       // The resting/start needle alone is not an attempt.
       return input.touched && input.value !== null
+    case 'stopwatch':
+      // Untouched, reset or still running watches are not an attempt.
+      return input.touched && input.seconds !== null
     case 'rayDiagram':
       // Resting handles (hit points) and an unplaced marker are not an attempt.
       return input.ends.some((e) => e !== null) || input.point !== null
@@ -90,6 +94,9 @@ export function examAnswerAttempted(_task: Task, input: UserInput): boolean {
     case 'barChart':
       // Untouched = no bar moved (bars at their start height are not an answer).
       return bcTouched(input.values)
+    case 'curveDraw':
+      // Untouched = nothing drawn (an empty curve is not an answer).
+      return cdTouched(input.curve)
     case 'numberLine':
     case 'paramSlider':
       // Defaults look "filled" — only score when the caller locks the task (leave/submit).

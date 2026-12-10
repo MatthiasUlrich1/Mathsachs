@@ -22,6 +22,8 @@ export type SourceRef = string
 
 export interface PackTopicMapping {
   sources: SourceRef[]
+  /** Optionale Mischgewichte, gleiche Reihenfolge/Laenge wie `sources` (Physik-Packs); Standard 1 je Quelle. */
+  weights?: number[]
   /** Quellen mit Master-`difficulty` über diesem Wert werden ausgeschlossen. */
   maxDifficulty?: 1 | 2 | 3
   /** Wiederholung desselben Masters im Pack (Lehrplan verlangt es); braucht `note`. */

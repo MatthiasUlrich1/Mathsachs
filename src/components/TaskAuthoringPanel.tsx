@@ -119,6 +119,8 @@ function defaultPropsFor(type: AuthoringElementType): Record<string, unknown> {
         value: 1.4,
         range: 'Messbereich 0 … 3 A',
       }
+    case 'stopwatch':
+      return { mode: 'read', resolution: 0.2, value: 12.4, duration: 4, animKind: 'move', distanceLabel: 's = 20 m', periods: 10 }
     case 'rayDiagram':
       return {
         element: 'convexLens',
@@ -153,6 +155,17 @@ function defaultPropsFor(type: AuthoringElementType): Record<string, unknown> {
       return { cols: 8, rows: 6, axisKind: 'vertical', at: 4, pointX: 4, pointY: 3, given: '3,1; 2,2; 3,2; 1,3; 2,3; 3,3' }
     case 'clock':
       return { mode: 'setTime', time: '7:25', angle: 90, minuteSnap: 5 }
+    case 'curveDraw':
+      return {
+        xMin: 0, xMax: 4, xStep: 1, xLabel: 'Zeit t in s',
+        yMin: 0, yMax: 80, yStep: 10, yLabel: 'Strecke s in m',
+        checkMode: 'target',
+        points: '0 = 0\n1 = 5\n2 = 20\n3 = 45\n4 = 80',
+        features: '',
+        tolerance: '',
+        keyXs: '',
+        coverage: '',
+      }
     case 'pieChart':
       return { snapPercent: 5, items: 'Fußball = 40\nSchwimmen = 30\nTanzen = 30' }
     case 'numberLineMulti':
@@ -1062,6 +1075,54 @@ function ElementPropsForm({
           {field('otherMinorStep', 'Zweite Skala: Nebenstrich-Abstand')}
         </>
       )
+    case 'stopwatch': {
+      const swMode = propStr(draft, 'mode', 'read')
+      const swKind = propStr(draft, 'animKind', 'move')
+      return (
+        <>
+          <div className="field">
+            <label className="field__label" htmlFor="prop-mode">
+              Modus
+            </label>
+            <select
+              id="prop-mode"
+              value={swMode}
+              onChange={(e) => setDraft(setProp(draft, 'mode', e.target.value))}
+            >
+              <option value="read">Zeit an der Stoppuhr ablesen und eintragen</option>
+              <option value="set">Zeiger auf die Zeit ziehen</option>
+              <option value="measure">Ablauf live mit der Stoppuhr messen</option>
+            </select>
+          </div>
+          {field('resolution', 'Teilung der Sekundenskala in s (0,2 oder 0,1; leer = 0,2)')}
+          {swMode !== 'measure' && field('value', 'Zeit in s (Zeigerstand bzw. gesuchte Zeit, z. B. 95,3)')}
+          {swMode === 'measure' && field('duration', 'Dauer des Ablaufs in s (1,5–120)')}
+          {swMode === 'measure' && (
+            <div className="field">
+              <label className="field__label" htmlFor="prop-animKind">
+                Ablauf
+              </label>
+              <select
+                id="prop-animKind"
+                value={swKind}
+                onChange={(e) => setDraft(setProp(draft, 'animKind', e.target.value))}
+              >
+                <option value="move">Gleichförmige Bewegung zwischen zwei Marken</option>
+                <option value="fall">Fallende / rollende Kugel</option>
+                <option value="pendulum">Pendel (n Perioden)</option>
+                <option value="signal">Blitz und Knall (Laufzeit)</option>
+              </select>
+            </div>
+          )}
+          {swMode === 'measure' && (swKind === 'move' || swKind === 'fall') && field('distanceLabel', 'Beschriftung der Strecke (z. B. s = 20 m, höchstens 14 Zeichen)')}
+          {swMode === 'measure' && swKind === 'fall' && field('rolling', 'Kugel rollt eine Rampe hinab (ja oder leer)')}
+          {swMode === 'measure' && swKind === 'pendulum' && field('periods', 'Anzahl der Perioden (1–20)')}
+          {swMode === 'measure' && swKind === 'signal' && field('labelA', 'Beschriftung Lampe (leer = Lichtblitz, höchstens 12 Zeichen)')}
+          {swMode === 'measure' && swKind === 'signal' && field('labelB', 'Beschriftung Schall (leer = Knall, höchstens 12 Zeichen)')}
+          {field('tolerance', 'Toleranz in s (leer = halbe Teilung bzw. 0,3 s beim Messen)')}
+        </>
+      )
+    }
     case 'rayDiagram':
       return (
         <>
@@ -1243,6 +1304,37 @@ function ElementPropsForm({
             field('time', 'Gesuchte Uhrzeit (z. B. 7:25, nicht 12:00; die Uhr ist analog, 7:25 und 19:25 gelten gleich)')
           )}
           {field('minuteSnap', 'Schrittweite des Minutenzeigers (1 oder 5; leer = 5)')}
+        </>
+      )
+    case 'curveDraw':
+      return (
+        <>
+          {field('xLabel', 'Titel der x-Achse mit Einheit, z. B. „Zeit t in s“ (höchstens 28 Zeichen)')}
+          {field('xMin', 'x-Achse: Anfang')}
+          {field('xMax', 'x-Achse: Ende')}
+          {field('xStep', 'x-Achse: Schrittweite (2–24 Schritte)')}
+          {field('yLabel', 'Titel der y-Achse mit Einheit, z. B. „Strecke s in m“ (höchstens 28 Zeichen)')}
+          {field('yMin', 'y-Achse: Anfang')}
+          {field('yMax', 'y-Achse: Ende')}
+          {field('yStep', 'y-Achse: Schrittweite (2–24 Schritte)')}
+          <div className="field">
+            <label className="field__label" htmlFor="prop-checkMode">
+              Prüfung
+            </label>
+            <select
+              id="prop-checkMode"
+              value={propStr(draft, 'checkMode', 'target')}
+              onChange={(e) => setDraft(setProp(draft, 'checkMode', e.target.value))}
+            >
+              <option value="target">Sollkurve (Punkte) mit Toleranzband, Merkmale zusätzlich</option>
+              <option value="features">Nur Merkmale (Punkte sind die Beispielkurve)</option>
+            </select>
+          </div>
+          {field('points', 'Punkte der Soll- bzw. Beispielkurve, einer pro Zeile als „x = y“ (x streng steigend, mit linearer Verbindung)', true)}
+          {field('features', 'Merkmale, eines pro Zeile: „steigend 0-40“, „fallend 60-100“, „maximum 50 ±5“, „minimum 20 ±3“, „hochpunkte 1“, „durch 0 | 0“, „start 80“, „ende 24 ±3“, „naehert 24 ±2“, „waagerecht 7-13“', true)}
+          {field('tolerance', 'Toleranz in y-Einheiten (leer = 6 % der y-Achse)')}
+          {field('keyXs', 'Zusätzliche Prüf-x-Werte, durch Leerzeichen getrennt (z. B. Beginn eines Plateaus; optional)')}
+          {field('coverage', 'Abdeckung des x-Bereichs in Prozent (leer = 90)')}
         </>
       )
     case 'pieChart':

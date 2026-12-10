@@ -4,9 +4,9 @@
   "region": "Sachsen-Anhalt",
   "school": "Sekundarschule",
   "subject": "Physik",
-  "version": "1.0.0",
-  "changelog": "Klassen 6–9 (HSA). Aufgaben aus dem Pool Gymnasium Sachsen · Physik; Themen ohne passende Aufgaben bleiben leer.",
-  "contentHash": "b10ca2ae",
+  "version": "1.1.0",
+  "changelog": "Klassen 6–9 (HSA). Aufgaben aus dem Pool Gymnasium Sachsen · Physik, ergänzt um eigene Ergänzungsthemen für Lehrplaninhalte ohne Gym-Gegenstück.",
+  "contentHash": "3463a011",
   "official": [
     {
       "id": "sks-hs-physik-klasse-6",
@@ -101,7 +101,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Hohlspiegel"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-hs-k6-licht-brechung",
@@ -223,7 +224,8 @@
               "keywords": [
                 "Durchschnittsgeschwindigkeit",
                 "ungleichförmig"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-hs-k6-bew6-relativitaet",
@@ -233,7 +235,8 @@
               "keywords": [
                 "Relativität",
                 "Größenordnung"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -294,7 +297,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Wärmequelle"
-              ]
+              ],
+              "released": true
             }
           ]
         }
@@ -570,7 +574,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Elektromotor"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-hs-k7-elektrik-sicherheit",
@@ -703,7 +708,8 @@
                 "Arbeit",
                 "Energie",
                 "Joule"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-hs-k8-energie-epot-ekin",
@@ -713,7 +719,8 @@
               "keywords": [
                 "potentielle Energie",
                 "kinetische Energie"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-hs-k8-energie-energieerhaltung",
@@ -723,7 +730,8 @@
               "keywords": [
                 "Energieerhaltung",
                 "Mechanik"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -807,7 +815,8 @@
                 "Wetter",
                 "Nebel",
                 "Hagel"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-hs-k8-waerme78-treibhaus",
@@ -840,7 +849,8 @@
               "keywords": [
                 "Motor",
                 "Perpetuum mobile"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -921,7 +931,8 @@
                 "Leistung",
                 "Arbeit",
                 "P=U·I"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-hs-k8-elektrik-spannungsquellen",
@@ -931,7 +942,8 @@
               "keywords": [
                 "Spannungsquelle",
                 "Klemmspannung"
-              ]
+              ],
+              "released": true
             }
           ]
         }
@@ -963,7 +975,8 @@
               "keywords": [
                 "Punktmasse",
                 "Bezugssystem"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-hs-k9-bew-bewegungsarten",
@@ -1098,7 +1111,7 @@
               "id": "sks-ph-hs-k9-eenergie-versorgung",
               "title": "Energieumwandlung und Kraftwerke",
               "pointsPerTask": 10,
-              "tasksPerRound": 9,
+              "tasksPerRound": 10,
               "keywords": [
                 "Kraftwerk",
                 "Energieversorgung"
@@ -1186,7 +1199,8 @@
               "keywords": [
                 "Atom",
                 "Atommodell"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "sks-ph-hs-k9-strahlung-em-spektrum",
@@ -1229,7 +1243,7 @@
               "id": "sks-ph-hs-k9-strahlung-radioaktivitaet",
               "title": "Natürliche Radioaktivität",
               "pointsPerTask": 10,
-              "tasksPerRound": 5,
+              "tasksPerRound": 10,
               "keywords": [
                 "Radioaktivität",
                 "radioaktive Stoffe"
@@ -1269,7 +1283,8 @@
               "keywords": [
                 "Ionisation",
                 "Strahlenschutz"
-              ]
+              ],
+              "released": true
             }
           ]
         }

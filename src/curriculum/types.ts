@@ -59,6 +59,8 @@ export type UserInput =
   | { kind: 'rulerMeasure'; length: number | null; touched: boolean }
   /** Pointer instrument (Amperemeter, Voltmeter, Kraftmesser, Thermometer): value read or set; untouched = not attempted. */
   | { kind: 'meterRead'; value: number | null; touched: boolean }
+  /** Stopwatch (read / set / measure): total time in seconds; untouched or running = not attempted (null). */
+  | { kind: 'stopwatch'; seconds: number | null; touched: boolean }
   /** Ray diagram: construct mode = end point per requested ray (null = not drawn); image mode = marked image point. */
   | { kind: 'rayDiagram'; ends: Array<{ x: number; y: number } | null>; point: { x: number; y: number } | null }
   /** Circuit builder: parts placed on the breadboard (cell, quarter turns, switch position); empty = untouched. */
@@ -77,6 +79,8 @@ export type UserInput =
   | { kind: 'treeDiagram'; branches: Record<string, string>; leaves: Record<string, string> }
   /** Bar chart: one height per category, `null` for a bar that was never moved. */
   | { kind: 'barChart'; values: Array<number | null> }
+  /** Curve drawing: the drawn graph as polyline in data coordinates (empty = untouched); `anchors` are the support points of the Stützpunkte mode. */
+  | { kind: 'curveDraw'; mode: 'draw' | 'points'; curve: Array<[number, number]>; anchors?: Array<[number, number]> }
   /** Pie chart: the share (percent) of every sector, `null` while no boundary was moved. */
   | { kind: 'pieChart'; percents: number[] | null }
   /** Clock: hour 0..11 (0 = 12 o'clock) and minute 0..59 of the hands; `touched` is false until a hand was moved (the start shows 12:00). */
@@ -124,6 +128,7 @@ export const emptyInput = (
   if (kind === 'angleProtractor') return { kind: 'angleProtractor', degrees: null, touched: false }
   if (kind === 'rulerMeasure') return { kind: 'rulerMeasure', length: null, touched: false }
   if (kind === 'meterRead') return { kind: 'meterRead', value: null, touched: false }
+  if (kind === 'stopwatch') return { kind: 'stopwatch', seconds: null, touched: false }
   if (kind === 'rayDiagram') return { kind: 'rayDiagram', ends: [], point: null }
   if (kind === 'circuitBuild') return { kind: 'circuitBuild', tiles: [] }
   if (kind === 'fractionModel') return { kind: 'fractionModel', den: 4, shaded: [] }
@@ -134,6 +139,7 @@ export const emptyInput = (
   if (kind === 'treeDiagram') return { kind: 'treeDiagram', branches: {}, leaves: {} }
   if (kind === 'barChart') return { kind: 'barChart', values: [] }
   if (kind === 'pieChart') return { kind: 'pieChart', percents: null }
+  if (kind === 'curveDraw') return { kind: 'curveDraw', mode: 'draw', curve: [] }
   if (kind === 'clock') return { kind: 'clock', h: 0, m: 0, touched: false }
   if (kind === 'symmetryDraw') return { kind: 'symmetryDraw', cells: [] }
   if (kind === 'equationSteps') return { kind: 'equationSteps', ops: [] }
@@ -163,6 +169,7 @@ export interface InteractiveConfig {
     | 'angleProtractor'
     | 'rulerMeasure'
     | 'meterRead'
+    | 'stopwatch'
     | 'rayDiagram'
     | 'circuitBuild'
     | 'fractionModel'
@@ -173,6 +180,7 @@ export interface InteractiveConfig {
     | 'treeDiagram'
     | 'barChart'
     | 'pieChart'
+    | 'curveDraw'
     | 'clock'
     | 'symmetryDraw'
     | 'equationSteps'

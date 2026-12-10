@@ -15,6 +15,7 @@ import {
   angleProtractorTask,
   rulerMeasureTask,
   meterReadTask,
+  stopwatchTask,
   rayDiagramTask,
   circuitBuildTask,
   fractionModelTask,
@@ -25,6 +26,7 @@ import {
   treeDiagramTask,
   barChartTask,
   pieChartTask,
+  curveDrawTask,
   clockTask,
   symmetryDrawTask,
   paramSliderTask,
@@ -34,8 +36,10 @@ import {
 } from '../curriculum/taskHelpers'
 import type { ClockTaskInput, SymmetryDrawTaskInput } from '../curriculum/taskHelpers'
 import { symParseCells } from './symmetryDrawLogic'
+import { cdParseFeatureLine, cdParsePointLines, type CdFeature } from './curveDrawLogic'
 import { parseNumber } from './num'
 import type { MeterInstrument, MeterMode } from './meterGeometry'
+import type { StopwatchAnimation, StopwatchMode, StopwatchResolution } from './stopwatchGeometry'
 import type { RayElement, RayKind, RayMode } from './rayGeometry'
 import { parseCircuitReference, parseCircuitRules, parseCircuitStock } from './circuitLogic'
 import type { Task } from '../curriculum/types'
@@ -106,6 +110,7 @@ export type AuthoringElementType =
   | 'angleProtractor'
   | 'rulerMeasure'
   | 'meterRead'
+  | 'stopwatch'
   | 'rayDiagram'
   | 'circuitBuild'
   | 'fractionModel'
@@ -116,6 +121,7 @@ export type AuthoringElementType =
   | 'treeDiagram'
   | 'barChart'
   | 'pieChart'
+  | 'curveDraw'
   | 'clock'
   | 'symmetryDraw'
   | 'pairMatch'
@@ -147,6 +153,7 @@ export const AUTHORING_ELEMENT_OPTIONS: Array<{
   { id: 'angleProtractor', label: 'Winkelmesser (Geodreieck)' },
   { id: 'rulerMeasure', label: 'Lineal (Strecke messen/abtragen)' },
   { id: 'meterRead', label: 'Zeigermessgerät (Amperemeter, Voltmeter, Kraftmesser, Thermometer)' },
+  { id: 'stopwatch', label: 'Stoppuhr (ablesen, einstellen, live messen)' },
   { id: 'rayDiagram', label: 'Strahlengang (Spiegel, Sammellinse, Hohlspiegel)' },
   { id: 'circuitBuild', label: 'Schaltung aufbauen (Steckbrett mit Bauteilen)' },
   { id: 'fractionModel', label: 'Bruchmodell (Teile färben)' },
@@ -157,6 +164,7 @@ export const AUTHORING_ELEMENT_OPTIONS: Array<{
   { id: 'treeDiagram', label: 'Baumdiagramm (Wahrscheinlichkeiten eintragen)' },
   { id: 'barChart', label: 'Säulendiagramm zeichnen (Balkenhöhen ziehen)' },
   { id: 'pieChart', label: 'Kreisdiagramm zeichnen (Sektorgrenzen ziehen)' },
+  { id: 'curveDraw', label: 'Kurve zeichnen (freihand oder über Stützpunkte)' },
   { id: 'clock', label: 'Uhr (Zeiger verschieben)' },
   { id: 'symmetryDraw', label: 'Symmetrische Figur ergänzen (Felder färben)' },
 ]
@@ -508,6 +516,19 @@ export function validateDraft(draft: DraftAuthoringTask): string[] {
       }
       break
     }
+    case 'stopwatch': {
+      try {
+        stopwatchTask({
+          question: draft.task.question,
+          solution: draft.task.solution,
+          explanation: draft.display.showExplanation ? draft.task.explanation : draft.task.solution,
+          ...stopwatchInputFromProps(p),
+        })
+      } catch (e) {
+        errors.push(`Stoppuhr: ${e instanceof Error ? e.message.replace('stopwatchTask: ', '') : String(e)}`)
+      }
+      break
+    }
     case 'rayDiagram': {
       try {
         rayDiagramTask({
@@ -584,6 +605,16 @@ export function validateDraft(draft: DraftAuthoringTask): string[] {
       } catch (e) {
         errors.push(
           `Säulendiagramm: 2–6 Kategorien (höchstens 14 Zeichen) als „Name = Wert“ je Zeile, y-Achse bis zu einem Vielfachen der Schrittweite (2–20 Schritte), alle Werte Vielfache der Schrittweite, höchstens bis zum Achsenende und nicht alle 0. (${e instanceof Error ? e.message : String(e)})`,
+        )
+      }
+      break
+    }
+    case 'curveDraw': {
+      try {
+        curveDrawTask({ question: 'q', solution: 's', explanation: 'e', ...curveDrawInputFromProps(p) })
+      } catch (e) {
+        errors.push(
+          `Kurve zeichnen: Achsen mit Anfang, Ende und Schrittweite (2–24 Schritte), Punkte als „x = y“ je Zeile (x streng steigend, mindestens 2, im Bereich der Achsen), bei „nur Merkmale“ mindestens ein Merkmal je Zeile (z. B. „steigend 0-40“, „maximum 50 ±5“). (${e instanceof Error ? e.message : String(e)})`,
         )
       }
       break
@@ -909,6 +940,15 @@ export function draftToTask(draft: DraftAuthoringTask): Task {
           ...meterInputFromProps(p),
         }),
       )
+    case 'stopwatch':
+      return withVisual(
+        stopwatchTask({
+          question,
+          solution,
+          explanation: draft.display.showExplanation ? explanation : solution,
+          ...stopwatchInputFromProps(p),
+        }),
+      )
     case 'rayDiagram':
       return withVisual(
         rayDiagramTask({
@@ -941,6 +981,8 @@ export function draftToTask(draft: DraftAuthoringTask): Task {
       return withVisual(barChartTask({ question, solution, explanation, ...barChartInputFromProps(p) }))
     case 'pieChart':
       return withVisual(pieChartTask({ question, solution, explanation, ...pieChartInputFromProps(p) }))
+    case 'curveDraw':
+      return withVisual(curveDrawTask({ question, solution, explanation, ...curveDrawInputFromProps(p) }))
     case 'clock':
       return withVisual(clockTask({ question, solution, explanation, ...clockInputFromProps(p) }))
     case 'symmetryDraw':
@@ -1183,6 +1225,26 @@ ${extra}  solution: ${sol},
 })`
       break
     }
+    case 'stopwatch': {
+      const w = stopwatchInputFromProps(p)
+      const extra = [
+        w.resolution !== undefined && w.resolution !== 0.2 ? `  resolution: ${w.resolution},
+` : '',
+        'duration' in w ? `  duration: ${w.duration},
+  animation: ${JSON.stringify(w.animation)},
+` : `  value: ${(w as { value: number }).value},
+`,
+        w.tolerance !== undefined ? `  tolerance: ${w.tolerance},
+` : '',
+      ].join('')
+      call = `stopwatchTask({
+  question: ${q},
+  mode: ${JSON.stringify(w.mode)},
+${extra}  solution: ${sol},
+  explanation: ${expl},
+})`
+      break
+    }
     case 'rayDiagram': {
       const r = rayInputFromProps(p)
       const extra = [
@@ -1289,6 +1351,18 @@ ${b.time ? `  time: ${JSON.stringify(b.time)},\n` : ''}${b.angle !== undefined ?
   categories: ${JSON.stringify(b.categories)},
   percents: ${JSON.stringify(b.percents)},
 ${b.snapPercent !== 5 ? `  snapPercent: ${b.snapPercent},\n` : ''}${b.tolerance !== undefined ? `  tolerance: ${b.tolerance},\n` : ''}  solution: ${sol},
+  explanation: ${expl},
+})`
+      break
+    }
+    case 'curveDraw': {
+      const c = curveDrawInputFromProps(p)
+      const axis = (a: typeof c.xAxis): string => `{ min: ${a.min}, max: ${a.max}, step: ${a.step}${a.label ? `, label: ${JSON.stringify(a.label)}` : ''} }`
+      call = `curveDrawTask({
+  question: ${q},
+  xAxis: ${axis(c.xAxis)},
+  yAxis: ${axis(c.yAxis)},
+${c.target ? `  target: ${JSON.stringify(c.target)},\n` : `  sample: ${JSON.stringify(c.sample)},\n`}${c.features.length ? `  features: ${JSON.stringify(c.features)},\n` : ''}${c.tolerance ? `  tolerance: ${JSON.stringify(c.tolerance)},\n` : ''}${c.keyXs.length ? `  keyXs: ${JSON.stringify(c.keyXs)},\n` : ''}${c.coverage !== undefined ? `  coverage: ${c.coverage},\n` : ''}  solution: ${sol},
   explanation: ${expl},
 })`
       break
@@ -1485,6 +1559,34 @@ const meterInputFromProps = (p: Record<string, unknown>) => {
   }
 }
 
+/**
+ * Builds the stopwatchTask input of an authoring draft (everything but question/solution/explanation).
+ * Draft props are flat: mode, resolution, value (read/set), duration + animKind/distanceLabel/rolling/periods/labelA/labelB (measure), tolerance.
+ */
+const stopwatchInputFromProps = (p: Record<string, unknown>) => {
+  const num = (x: unknown): number => (typeof x === 'number' ? x : (parseNumber(String(x ?? '')) ?? Number.NaN))
+  const filled = (x: unknown) => String(x ?? '').trim() !== ''
+  const mode: StopwatchMode = p.mode === 'set' ? 'set' : p.mode === 'measure' ? 'measure' : 'read'
+  const kind = String(p.animKind ?? 'move') as StopwatchAnimation['kind']
+  const distanceLabel = String(p.distanceLabel ?? '').trim()
+  const rolling = ['ja', 'true', '1', 'x'].includes(String(p.rolling ?? '').trim().toLowerCase())
+  const labelA = String(p.labelA ?? '').trim()
+  const labelB = String(p.labelB ?? '').trim()
+  const animation: StopwatchAnimation = {
+    kind,
+    ...(distanceLabel && (kind === 'move' || kind === 'fall') ? { distanceLabel } : {}),
+    ...(kind === 'fall' && rolling ? { rolling: true } : {}),
+    ...(kind === 'pendulum' ? { periods: num(p.periods) } : {}),
+    ...(kind === 'signal' && (labelA || labelB) ? { labels: [labelA || 'Lichtblitz', labelB || 'Knall'] as [string, string] } : {}),
+  }
+  return {
+    mode,
+    resolution: (filled(p.resolution) ? num(p.resolution) : 0.2) as StopwatchResolution,
+    ...(mode === 'measure' ? { duration: num(p.duration), animation } : { value: num(p.value) }),
+    ...(filled(p.tolerance) ? { tolerance: num(p.tolerance) } : {}),
+  }
+}
+
 /** Builds the rayDiagramTask input of an authoring draft (everything but question/solution/explanation). */
 const rayInputFromProps = (p: Record<string, unknown>) => {
   const num = (x: unknown): number => (typeof x === 'number' ? x : (parseNumber(String(x ?? '')) ?? Number.NaN))
@@ -1628,6 +1730,42 @@ const barChartInputFromProps = (p: Record<string, unknown>) => {
     yMax: num(p.yMax),
     step: num(p.step),
     yLabel: String(p.yLabel ?? '').trim(),
+  }
+}
+
+/**
+ * Builds the curveDrawTask input of an authoring draft (validated beforehand). `points` are "x = y" lines;
+ * `checkMode` "features" uses them only as the sample curve and checks the feature lines (`features`, one per line).
+ */
+const curveDrawInputFromProps = (p: Record<string, unknown>) => {
+  const num = (v: unknown): number => Number(String(v ?? '').trim().replace(',', '.'))
+  const optNum = (v: unknown): number | undefined => (String(v ?? '').trim() === '' ? undefined : num(v))
+  const axis = (prefix: 'x' | 'y') => {
+    const label = String(p[`${prefix}Label`] ?? '').trim()
+    return { min: num(p[`${prefix}Min`]), max: num(p[`${prefix}Max`]), step: num(p[`${prefix}Step`]), ...(label ? { label } : {}) }
+  }
+  const points = cdParsePointLines(String(p.points ?? ''))
+  const featureLines = String(p.features ?? '').split('\n').map((l) => l.trim()).filter(Boolean)
+  const features = featureLines.map((l) => cdParseFeatureLine(l)).filter((f): f is CdFeature => f !== null)
+  if (features.length !== featureLines.length) throw new Error('Ein Merkmal wird nicht verstanden')
+  if (points.some((pt) => !Number.isFinite(pt[0]) || !Number.isFinite(pt[1]))) throw new Error('Ein Punkt ist keine Zahl')
+  const onlyFeatures = String(p.checkMode ?? 'target') === 'features'
+  const abs = optNum(p.tolerance)
+  const coveragePercent = optNum(p.coverage)
+  const keyXs = String(p.keyXs ?? '')
+    .split(/[;\n]|\s+/)
+    .map((s) => s.trim())
+    .filter(Boolean)
+    .map(num)
+  return {
+    xAxis: axis('x'),
+    yAxis: axis('y'),
+    target: onlyFeatures ? undefined : { type: 'samples' as const, points },
+    sample: points,
+    features,
+    ...(abs !== undefined ? { tolerance: { abs } } : {}),
+    keyXs: onlyFeatures ? [] : keyXs,
+    ...(coveragePercent !== undefined ? { coverage: coveragePercent / 100 } : {}),
   }
 }
 

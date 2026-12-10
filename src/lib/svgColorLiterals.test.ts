@@ -44,6 +44,7 @@ const ALLOW: Record<string, string> = {
   'src/lib/treeDiagramLogic.ts': 'treePrintSvg',
   'src/lib/symmetryDrawLogic.ts': 'symmetryPrintSvg, SYM_* for print',
   'src/lib/clockLogic.ts': 'clockPrintSvg',
+  'src/lib/curveDrawLogic.ts': 'curveDrawPrintSvg: empty coordinate system for the worksheet print',
   'src/lib/numberLineMultiLogic.ts': 'numberLineMultiPrintSvg',
   'src/lib/fractionWallLogic.ts': 'fractionWallPrintSvg',
   'src/lib/meterSvg.ts': 'meterStaticSvg: pointer instrument for the worksheet print',

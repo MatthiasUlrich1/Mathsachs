@@ -255,3 +255,30 @@ Kurze Runden (Master-Pool < 10):
 - `sks-ph-rs-k9-eenergie-versorgung` (Energieumwandlung und Kraftwerke): Runde 9
 - `sks-ph-rs-k10-strahlung-radioaktivitaet` (Natürliche Radioaktivität): Runde 5
 
+
+---
+
+## Umsetzung (Entscheidung Nutzer 03.12.2026)
+
+- **Ablage:** neuer, unsichtbarer **Physik-Ergänzungspool** (`physikErgaenzung*`, IDs `ph-erg-…`, Quellen-Referenz `physik-erg:<id>`). Er gehört zu keinem Lehrplan-Pack und erscheint nicht in Gym Sachsen. Ziel-Pack-Themen, deren Quellen nur aus dem Ergänzungspool stammen und noch nicht freigegeben sind, werden `neu: true` / `released: false` (nur Prüfer/Entwickler), bis der Nutzer freigibt.
+- **Umfang:** komplett A + B, in Wellen.
+
+| Schritt | Inhalt | Modell |
+|---|---|---|
+| U0a | Lücken-Katalog: 176 Platzhalter zu Ergänzungs-Themen bündeln (Niveau HS/RS/Gym/Oberstufe, Ziel-Pack-Themen, Lehrplan-Beleg) → `docs/lehrplan-mapping/physik-ergaenzung-katalog.md` | Sonnet |
+| U0b | Infrastruktur Ergänzungspool, Sperr-Logik, Guard-/Qualitätstests | Sonnet |
+| U1 | Inhalte je Themengruppe (Mechanik/Energie, Elektrik, Wärme/Motoren/Wetter, Optik/Schall/Astronomie, Strahlung, Wahlbereiche/Methoden, Gym-ST Jg 10 + Oberstufe) in eigenen Dateien, Regel 0c | Sonnet (parallel, je Gruppe eine Datei) |
+| U2 | Review je Gruppe, Mapping in `physikLehrplanData*.ts`, Tests, Export | Sonnet + Controller |
+| U3 (B) | Fabrik-Fallback-Themen handgeschrieben, HS-taugliche Varianten für „Vorsicht“-Zuordnungen (im Ergänzungspool, Mapping umhängen), kurze Runden auffüllen, LK-Niveaupunkte | Sonnet |
+
+## Stand U2 (10.12.2026)
+
+- Mapping aus dem Katalog (A + B + Mischungen) in `physikLehrplanDataOs/GymSt/Sks.ts` eingetragen. `PHYSIK_ERG_RELEASED_IDS` bleibt leer: reine Erg-Themen sind gesperrt (neu/released:false), Mischthemen mischen die Erg-Quelle bis zur Freigabe nicht ein (freigegebene Ansicht unverändert, Guard-Test in `physikLehrplanPacks.test.ts`).
+- Platzhalter befüllt (jetzt gesperrt spielbar): OS-HS 27, OS-RS 40, Gym ST 59, SKS-HS 15, SKS-RS 30 = 171. Verbleibende Platzhalter: 0.
+- Mischthemen (Erg-Quelle zusätzlich zur Master-Quelle, gleiche Gewichte): 69 Pack-Themen (65 + 4 Radioaktivität-Themen, siehe unten).
+- Kurze Runden (`PHYSIK_PACK_SHORT_POOLS`) unverändert: In der freigegebenen Ansicht bleibt der Master-Pool maßgeblich. Das B-Thema `ph-erg-strahl-natuerliche-radioaktivitaet` ist geschrieben (20 Identitäten, `physikErgStrahlPart3.ts`, gesperrt bis Freigabe) und als Mischquelle `physik-erg:<id>` in `os-ph-hs-k9-lb3-radioaktivitaet`, `os-ph-rs-k9-lb2-radioaktivitaet`, `sks-ph-hs-k9-strahlung-radioaktivitaet`, `sks-ph-rs-k10-strahlung-radioaktivitaet` gemappt.
+- Docs `docs/lehrplan-mapping/*-physik.md`: Platzhalter-Zeilen auf Erg-Thema umgestellt, Vermerk „gesperrt bis Freigabe“.
+
+## Freigabe (10.12.2026)
+
+Der Nutzer hat alle Themen des Physik-Ergänzungspools freigegeben (`PHYSIK_ERG_RELEASED_IDS` = alle IDs). Reine Erg-Themen sind spielbar und freigegeben, Mischthemen mischen die Erg-Quellen ein. `PHYSIK_PACK_SHORT_POOLS` ist leer (alle Runden 10 ohne Wiederholung). Release 0.31.0. Offen: U3 (B1 Fabrik-Fallback-Themen im Master, LK-Niveaupunkte).

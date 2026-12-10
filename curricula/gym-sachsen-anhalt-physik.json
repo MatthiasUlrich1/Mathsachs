@@ -4,9 +4,9 @@
   "region": "Sachsen-Anhalt",
   "school": "Gymnasium",
   "subject": "Physik",
-  "version": "1.0.0",
-  "changelog": "Klassen 6–9, Jahrgang 10 (Einführungsphase) und Qualifikationsphase (gA/eA). Aufgaben aus dem Pool Gymnasium Sachsen · Physik; Themen ohne passende Aufgaben bleiben leer.",
-  "contentHash": "df300e21",
+  "version": "1.1.0",
+  "changelog": "Klassen 6–9, Jahrgang 10 (Einführungsphase) und Qualifikationsphase (gA/eA). Aufgaben aus dem Pool Gymnasium Sachsen · Physik, ergänzt um eigene Ergänzungsthemen für Lehrplaninhalte ohne Gym-Gegenstück.",
+  "contentHash": "dad23376",
   "official": [
     {
       "id": "st-physik-klasse-6",
@@ -36,7 +36,8 @@
               "keywords": [
                 "Teilgebiete",
                 "Alltagsphänomene"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k6-naturwiss-groessen",
@@ -85,7 +86,8 @@
                 "Länge",
                 "Zeit",
                 "Plausibilität"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -152,7 +154,8 @@
               "keywords": [
                 "Hohlspiegel",
                 "diffuse Reflexion"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k6-strahlenoptik-brechung",
@@ -190,7 +193,8 @@
                 "Brennweite",
                 "Bildweite",
                 "Gegenstandsweite"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k6-strahlenoptik-kamera",
@@ -232,7 +236,8 @@
                 "Reinstoff",
                 "Stoffgemisch",
                 "Stoffeigenschaft"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k6-koerper-teilchenmodell",
@@ -313,7 +318,8 @@
               "keywords": [
                 "Durchschnittsgeschwindigkeit",
                 "ungleichförmig"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k6-koerper-wegzeit",
@@ -443,7 +449,8 @@
                 "Erdmagnetfeld",
                 "Kompass",
                 "Himmelsrichtung"
-              ]
+              ],
+              "released": true
             }
           ]
         }
@@ -490,7 +497,8 @@
               "keywords": [
                 "Wechselwirkung",
                 "Kraftwirkung"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k78-kraefte-gewichtskraft",
@@ -560,7 +568,8 @@
               "keywords": [
                 "mechanische Arbeit",
                 "Hubarbeit"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k78-kraefte-energie",
@@ -638,7 +647,8 @@
                 "Wärmewirkung",
                 "Lichtwirkung",
                 "Oersted"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k78-strom-sicherheit",
@@ -727,7 +737,8 @@
                 "Kondensieren",
                 "Erstarren",
                 "Wetterphänomene"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k78-waerme-sonnenkollektor-treibhaus",
@@ -847,7 +858,8 @@
                 "Gas",
                 "Teilchenmodell",
                 "Gasdruck"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k78-gase-zustandsaenderungen",
@@ -860,7 +872,8 @@
                 "isochor",
                 "isotherm",
                 "ideales Gas"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k78-gase-hauptsatz",
@@ -871,7 +884,8 @@
                 "Volumenarbeit",
                 "1. Hauptsatz",
                 "innere Energie"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k78-gase-verbrennungsmotor",
@@ -883,7 +897,8 @@
                 "Dieselmotor",
                 "Wirkungsgrad",
                 "Energieflussdiagramm"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k78-gase-kuehlschrank",
@@ -992,7 +1007,8 @@
               "keywords": [
                 "Potenziometer",
                 "Spannungsteiler"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k78-stromkreise-arbeit-leistung",
@@ -1028,7 +1044,8 @@
                 "Oersted",
                 "Spule",
                 "Elektromagnet"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k78-stromkreise-motor",
@@ -1039,7 +1056,8 @@
                 "UVW-Regel",
                 "Elektromotor",
                 "Gleichstrommotor"
-              ]
+              ],
+              "released": true
             }
           ]
         }
@@ -1082,7 +1100,8 @@
               "keywords": [
                 "Selbstinduktion",
                 "Rückwirkung"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k9-induktion-generator",
@@ -1196,7 +1215,8 @@
                 "Punktmasse",
                 "Bezugssystem",
                 "Relativität"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k9-mechanik-newton",
@@ -1290,7 +1310,8 @@
                 "Superpositionsprinzip",
                 "Anfangsbedingungen",
                 "Überlagerung"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k9-mechanik-arbeit-energie",
@@ -1302,7 +1323,8 @@
                 "Ekin",
                 "Hubarbeit",
                 "Beschleunigungsarbeit"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k9-mechanik-reibung",
@@ -1325,7 +1347,8 @@
                 "Reibungsarbeit",
                 "Perpetuum mobile",
                 "Energiebilanz"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k9-mechanik-leistung-wirkungsgrad",
@@ -1394,7 +1417,8 @@
               "keywords": [
                 "Fermat",
                 "Prinzip der kürzesten Zeit"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k10-optik-lichtgeschwindigkeit-medien",
@@ -1483,7 +1507,8 @@
                 "Nukleonen",
                 "Isotop",
                 "Symbolschreibweise"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k10-radioaktivitaet-strahlungsarten",
@@ -1507,7 +1532,8 @@
                 "Zerfallsgleichung",
                 "Alpha-Zerfall",
                 "Beta-Zerfall"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k10-radioaktivitaet-zerfall-stochastisch",
@@ -1518,7 +1544,8 @@
                 "Zerfall",
                 "stochastisch",
                 "Zerfallskurve"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k10-radioaktivitaet-halbwertszeit",
@@ -1529,7 +1556,8 @@
                 "Halbwertszeit",
                 "C14",
                 "Altersbestimmung"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k10-radioaktivitaet-aktivitaet",
@@ -1540,7 +1568,8 @@
                 "Aktivität",
                 "Zerfallsgesetz",
                 "Nullrate"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k10-radioaktivitaet-strahlenwirkung",
@@ -1552,7 +1581,8 @@
                 "ionisierend",
                 "Medizin",
                 "Nachweis"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k10-radioaktivitaet-kernenergie",
@@ -1582,7 +1612,8 @@
                 "Gravitationsfeld",
                 "Feldstärke",
                 "Ortsfaktor"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k10-gravitation-gravitationsgesetz",
@@ -1616,7 +1647,8 @@
                 "kosmische Geschwindigkeit",
                 "Satellit",
                 "geostationär"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -1671,7 +1703,8 @@
                 "Stefan-Boltzmann",
                 "Strahlungsleistung",
                 "Solarkonstante"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-k10-klimaphysik-klimaschutz",
@@ -1683,7 +1716,8 @@
                 "Ozean",
                 "CO₂",
                 "Bewertung"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -1800,7 +1834,8 @@
                 "Inertialsystem",
                 "Relativbewegung",
                 "Bezugssystem"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-qga-mechanik-bewegungsgesetze",
@@ -1846,7 +1881,8 @@
                 "waagerechter Wurf",
                 "Bahngleichung",
                 "Wurfweite"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-qga-mechanik-kreisbewegung",
@@ -1879,7 +1915,8 @@
               "keywords": [
                 "Impuls",
                 "Impulserhaltung"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -1920,7 +1957,8 @@
               "keywords": [
                 "Resonanz",
                 "erzwungene Schwingung"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-qga-schwingungen-wellen",
@@ -1944,7 +1982,8 @@
                 "Huygens",
                 "Polarisation",
                 "stehende Welle"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -2005,7 +2044,7 @@
               "id": "st-ph-qga-licht-lichtgeschwindigkeit",
               "title": "Lichtgeschwindigkeit in Medien und im Vakuum als Obergrenze",
               "pointsPerTask": 10,
-              "tasksPerRound": 6,
+              "tasksPerRound": 10,
               "keywords": [
                 "Lichtgeschwindigkeit",
                 "Grenzgeschwindigkeit"
@@ -2022,7 +2061,8 @@
                 "Polarisation",
                 "Streuung",
                 "dünne Schichten"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -2034,7 +2074,7 @@
               "id": "st-ph-qga-efeld-feldstaerke",
               "title": "Elektrisches Feld, Feldlinien und Feldstärke",
               "pointsPerTask": 10,
-              "tasksPerRound": 9,
+              "tasksPerRound": 10,
               "keywords": [
                 "elektrisches Feld",
                 "Feldlinien",
@@ -2130,7 +2170,8 @@
                 "Spule",
                 "Erdmagnetfeld",
                 "Feldlinien"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-qga-bfeld-flussdichte",
@@ -2140,7 +2181,8 @@
               "keywords": [
                 "Flussdichte",
                 "Tesla"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-qga-bfeld-lorentzkraft",
@@ -2251,7 +2293,7 @@
               "id": "st-ph-qga-quantenobjekte-planck-experiment",
               "title": "Experiment: Näherungswert für das Planck’sche Wirkungsquantum",
               "pointsPerTask": 10,
-              "tasksPerRound": 5,
+              "tasksPerRound": 10,
               "keywords": [
                 "Wirkungsquantum",
                 "Naturkonstante"
@@ -2309,7 +2351,8 @@
                 "Energiestufen",
                 "Orbital",
                 "Wasserstoff"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-qga-atommodell-linienspektren",
@@ -2364,7 +2407,8 @@
                 "Energiebilanz",
                 "Modellwahl",
                 "Nutzwertanalyse"
-              ]
+              ],
+              "released": true
             }
           ]
         }
@@ -2496,7 +2540,8 @@
               "keywords": [
                 "Polarisation",
                 "polarisiert"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-qea-wellen-stehende-wellen",
@@ -2585,7 +2630,8 @@
                 "Interferometer",
                 "dünne Schichten",
                 "Röntgenstrahlung"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-qea-licht-dispersion-polarisation",
@@ -2596,7 +2642,8 @@
                 "Dispersion",
                 "Polarisation",
                 "Streuung"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -2625,7 +2672,8 @@
                 "Kräftezerlegung",
                 "geneigte Ebene",
                 "Reibung"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-qea-mechanik-kinematik",
@@ -2697,7 +2745,8 @@
               "keywords": [
                 "Inertialsystem",
                 "beschleunigtes System"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -2804,7 +2853,8 @@
                 "Spule",
                 "Flussdichte",
                 "Spulenfeld"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-qea-bfeld-lorentz",
@@ -2826,7 +2876,8 @@
               "keywords": [
                 "Hall-Effekt",
                 "spezifische Ladung"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-qea-bfeld-massenspektrograph",
@@ -2906,7 +2957,8 @@
               "keywords": [
                 "Wechselspannung",
                 "Effektivwert"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-qea-wechselstrom-wechselstromwiderstaende",
@@ -2917,7 +2969,8 @@
                 "induktiver Widerstand",
                 "kapazitiver Widerstand",
                 "Zeigerdiagramm"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-qea-wechselstrom-schwingkreis",
@@ -2946,7 +2999,8 @@
                 "Galilei-Transformation",
                 "Äther",
                 "Michelson"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-qea-relativitaet-postulate",
@@ -2991,7 +3045,8 @@
                 "E = m·c²",
                 "Ruheenergie",
                 "relativistischer Impuls"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -3029,7 +3084,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Wirkungsquantum"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-qea-quantenobjekte-materiewellen",
@@ -3071,7 +3127,7 @@
               "id": "st-ph-qea-quantenobjekte-quantentheorie",
               "title": "Wesenszüge der Quantentheorie, Wellenfunktion, Delayed-Choice, Mach-Zehnder",
               "pointsPerTask": 10,
-              "tasksPerRound": 6,
+              "tasksPerRound": 10,
               "keywords": [
                 "Wellenfunktion",
                 "Verschränkung",
@@ -3095,7 +3151,8 @@
                 "Potenzialtopf",
                 "stehende Welle",
                 "Wellenfunktion"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-qea-atommodell-atommodelle",
@@ -3119,7 +3176,8 @@
                 "Orbital",
                 "Quantenzahlen",
                 "Pauli-Prinzip"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "st-ph-qea-atommodell-emission-absorption",
@@ -3154,7 +3212,8 @@
                 "Röntgenspektrum",
                 "Bremsstrahlung",
                 "charakteristische Strahlung"
-              ]
+              ],
+              "released": true
             }
           ]
         },

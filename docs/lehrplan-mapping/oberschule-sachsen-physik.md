@@ -1,5 +1,8 @@
 # Lehrplan-Mapping: Oberschule Sachsen · Physik (Pakete oberschule-sachsen-hs-physik und oberschule-sachsen-rs-physik)
 
+> Stand U2 (10.12.2026): Platzhalter sind per Ergänzungspool (`physik-erg:<id>`, Katalog: physik-ergaenzung-katalog.md) belegt und **gesperrt bis Freigabe** (neu/released:false, nur Prüfer/Entwickler). Mischthemen tragen die Erg-Quelle zusätzlich, sie wird bis zur Freigabe nicht eingemischt.
+
+
 Erstellt von Agent (rein lesend; Quellcode unverändert). Stand: 2026-12-03. Ziel-Master: Gymnasium Sachsen Physik (Klassen 6-10; Oberstufe JGS 11/12 bewusst ausgeschlossen).
 
 ## Quelle und Prüfstatus
@@ -48,19 +51,19 @@ Regeln: Klassen 6-9; HS hat kein Praktikum und keine Klasse 10. Master mit Obers
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-hs-k6-lb1-einblick-physik` | Einblick in Physik und Astronomie (Naturgesetze, Teilgebiete) | — (Platzhalter) | LP OS Physik 2025: Kl. 6, LB 1, S. 5 | Einführender Wissensinhalt ohne Aufgaben-Master. |
+| `os-ph-hs-k6-lb1-einblick-physik` | Einblick in Physik und Astronomie (Naturgesetze, Teilgebiete) | `physik-erg:ph-erg-wahl-einblick-physik-teilgebiete` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 6, LB 1, S. 5 | Einführender Wissensinhalt ohne Aufgaben-Master. |
 | `os-ph-hs-k6-lb1-lichtquellen` | Lichtquellen, beleuchtete Körper, Lichtverschmutzung | `physik-klasse-6:ph-k6-lb1-lichtquellen`, `physik-klasse-6:ph-k6-lb1-lichtverschmutzung` | LP OS Physik 2025: Kl. 6, LB 1, S. 5 | LP: historische/heutige Lichtquellen, Lichtverschmutzung (BNE). |
 | `os-ph-hs-k6-lb1-ausbreitung` | Allseitigkeit, Geradlinigkeit und Lichtdurchlässigkeit | `physik-klasse-6:ph-k6-lb1-ausbreitung`, `physik-klasse-6:ph-k6-lb1-lichtdurchlaessigkeit` | LP OS Physik 2025: Kl. 6, LB 1, S. 5 |  |
 | `os-ph-hs-k6-lb1-lichtgeschwindigkeit` | Lichtgeschwindigkeit (Zeit Sonne - Erde) | `physik-klasse-6:ph-k6-lb2-lichtgeschwindigkeit` | LP OS Physik 2025: Kl. 6, LB 1, S. 5 | Master liegt im Gym-LB2; im OS-LP steht der Inhalt in LB1 (Ausbreitungseigenschaften). |
 | `os-ph-hs-k6-lb1-schatten` | Schatten, Kern- und Halbschatten | `physik-klasse-6:ph-k6-lb1-schatten`, `physik-klasse-6:ph-k6-lb1-kernschatten`, `physik-klasse-6:ph-k6-lb1-lampenposition` | LP OS Physik 2025: Kl. 6, LB 1, S. 5 | LP: Kern- und Halbschatten mit SE. |
 | `os-ph-hs-k6-lb1-reflexion` | Reflexionsgesetz am ebenen Spiegel | `physik-klasse-6:ph-k6-lb1-spiegel` | LP OS Physik 2025: Kl. 6, LB 1, S. 5 |  |
 | `os-ph-hs-k6-lb1-strahlenverlauf` | Zeichnen von Strahlenverläufen | `physik-klasse-6:ph-k6-lb1-lichtstrahl` | LP OS Physik 2025: Kl. 6, LB 1, S. 6 |  |
-| `os-ph-hs-k6-lb1-hohlspiegel` | Hohlspiegel und Reflektoren | — (Platzhalter) | LP OS Physik 2025: Kl. 6, LB 1, S. 6 | Hohlspiegel im Gym-Master nicht vorhanden. |
+| `os-ph-hs-k6-lb1-hohlspiegel` | Hohlspiegel und Reflektoren | `physik-erg:ph-erg-optik-hohlspiegel-reflektor` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 6, LB 1, S. 6 | Hohlspiegel im Gym-Master nicht vorhanden. |
 | `os-ph-hs-k6-lb1-brechung` | Brechungsgesetz: Luft - Glas - Wasser | `physik-klasse-6:ph-k6-lb1-brechung` | LP OS Physik 2025: Kl. 6, LB 1, S. 6 | Prisma-Anteil geht über den LP hinaus (nur Brechung Luft/Glas/Wasser). |
 | `os-ph-hs-k6-lb1-sammellinsen` | Sammellinsen: Brennpunkt, Brennweite, Hauptstrahlen | `physik-klasse-6:ph-k6-lb1-sammellinse` | LP OS Physik 2025: Kl. 6, LB 1, S. 6 |  |
 | `os-ph-hs-k6-lb1-optische-geraete` | Auge, Lupe und Brille | `physik-klasse-6:ph-k6-lb1-optische-geraete`, `physik-klasse-6:ph-k6-lbw-auge` | LP OS Physik 2025: Kl. 6, LB 1, S. 6 |  |
-| `os-ph-hs-k6-lb1-fotoapparat` | Fotoapparat und Projektoren | `physik-klasse-6:ph-k6-lbw-sehen`, `physik-klasse-6:ph-k6-lb1-digitalbild` | LP OS Physik 2025: Kl. 6, LB 1, S. 6 | Digitalbild (Pixel, Sensor) geht über den LP hinaus - mit Vorsicht. |
-| `os-ph-hs-k6-lb1-sonnensystem` | Aufbau des Sonnensystems: Sonne, Erde, Mond, Anordnung der Planeten | `physik-klasse-10:ph-k10-lb2-sonnensystem` | LP OS Physik 2025: Kl. 6, LB 1, S. 6 | Gym-Klasse 10; Vorsicht: Niveau prüfen (nur Aufbau/Anordnung). Dasselbe Master-Thema wird in K9 mit allowRepeat wiederholt. |
+| `os-ph-hs-k6-lb1-fotoapparat` | Fotoapparat und Projektoren | `physik-klasse-6:ph-k6-lbw-sehen`, `physik-klasse-6:ph-k6-lb1-digitalbild` + `physik-erg:ph-erg-optik-fotoapparat-aufbau` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 6, LB 1, S. 6 | Digitalbild (Pixel, Sensor) geht über den LP hinaus - mit Vorsicht. |
+| `os-ph-hs-k6-lb1-sonnensystem` | Aufbau des Sonnensystems: Sonne, Erde, Mond, Anordnung der Planeten | `physik-klasse-10:ph-k10-lb2-sonnensystem` + `physik-erg:ph-erg-optik-sonnensystem-aufbau` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 6, LB 1, S. 6 | Gym-Klasse 10; Vorsicht: Niveau prüfen (nur Aufbau/Anordnung). Dasselbe Master-Thema wird in K9 mit allowRepeat wiederholt. |
 | `os-ph-hs-k6-lb1-mondphasen` | Mondphasen und Finsternisse | `physik-klasse-6:ph-k6-lb1-sonne-mond-erde` | LP OS Physik 2025: Kl. 6, LB 1, S. 6 | LP: Mondphasen mit BA; Finsternisse (Bemerkung). |
 | `os-ph-hs-k6-lb1-projekt` | Projekt: Periskop, Kaleidoskop, Lochkamera | `physik-klasse-6:ph-k6-lb1-winkelspiegel`, `physik-klasse-6:ph-k6-lbw-lochkamera` | LP OS Physik 2025: Kl. 6, LB 1, S. 6 | LP: Gestalten eines Projektes (Bemerkung nennt Sonnenuhr, Periskop, Kaleidoskop, Lochkamera). |
 
@@ -71,7 +74,7 @@ Regeln: Klassen 6-9; HS hat kein Praktikum und keine Klasse 10. Master mit Obers
 | `os-ph-hs-k6-lb2-bewegungsarten` | Bewegungen beurteilen: geradlinig, Kreis, Schwingung; gleichförmig/ungleichförmig | `physik-klasse-6:ph-k6-lb2-bewegungsarten` | LP OS Physik 2025: Kl. 6, LB 2, S. 6 |  |
 | `os-ph-hs-k6-lb2-geschwindigkeit` | Geschwindigkeit v = s/t und Einheiten (m/s, km/h) | `physik-klasse-6:ph-k6-lb2-geschwindigkeit`, `physik-klasse-6:ph-k6-lb2-einheiten` | LP OS Physik 2025: Kl. 6, LB 2, S. 6-7 | LP: inhaltliches Lösen, Dreisatz. |
 | `os-ph-hs-k6-lb2-weg-zeit-diagramm` | Gleichförmige Bewegung: s(t)-Diagramm | `physik-klasse-6:ph-k6-lb2-wegzeit` | LP OS Physik 2025: Kl. 6, LB 2, S. 7 |  |
-| `os-ph-hs-k6-lb2-durchschnittsgeschwindigkeit` | Durchschnittsgeschwindigkeit | — (Platzhalter) | LP OS Physik 2025: Kl. 6, LB 2, S. 7 | Kein eigener Master. |
+| `os-ph-hs-k6-lb2-durchschnittsgeschwindigkeit` | Durchschnittsgeschwindigkeit | `physik-erg:ph-erg-mech-durchschnittsgeschwindigkeit` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 6, LB 2, S. 7 | Kein eigener Master. |
 | `os-ph-hs-k6-lb2-volumen` | Körper und Stoff, Volumenbestimmung | `physik-klasse-6:ph-k6-lb2-volumen` | LP OS Physik 2025: Kl. 6, LB 2, S. 7 |  |
 | `os-ph-hs-k6-lb2-masse` | Masse und Massebestimmung | `physik-klasse-6:ph-k6-lb2-masse` | LP OS Physik 2025: Kl. 6, LB 2, S. 7 |  |
 | `os-ph-hs-k6-lb2-dichte` | Dichte ρ = m/V berechnen | `physik-klasse-6:ph-k6-lb2-dichte` | LP OS Physik 2025: Kl. 6, LB 2, S. 7 |  |
@@ -84,7 +87,7 @@ Regeln: Klassen 6-9; HS hat kein Praktikum und keine Klasse 10. Master mit Obers
 | `os-ph-hs-k6-lb3-temperaturmessung` | Temperaturmessung, Celsiusskala, t(ϑ)-Diagramm | `physik-klasse-6:ph-k6-lb3-thermometer`, `physik-klasse-6:ph-k6-lb3-messreihe` | LP OS Physik 2025: Kl. 6, LB 3, S. 7 |  |
 | `os-ph-hs-k6-lb3-aggregatzustaende` | Aggregatzustände und Teilchenvorstellung | `physik-klasse-6:ph-k6-lb2-teilchenmodell`, `physik-klasse-6:ph-k6-lb3-aggregate` | LP OS Physik 2025: Kl. 6, LB 3, S. 8 | Teilchenmodell steht im Gym-LB2. |
 | `os-ph-hs-k6-lb3-zustandsaenderungen` | Schmelzen, Erstarren, Verdampfen, Kondensieren, Sieden | `physik-klasse-6:ph-k6-lb3-schmelzen` | LP OS Physik 2025: Kl. 6, LB 3, S. 8 |  |
-| `os-ph-hs-k6-lb3-verdunsten` | Verdunsten (Parfüm, Abhängigkeiten) | `physik-klasse-6:ph-k6-lb2-diffusion` | LP OS Physik 2025: Kl. 6, LB 3, S. 8 | Vorsicht: Brown'sche Bewegung geht über den LP hinaus. |
+| `os-ph-hs-k6-lb3-verdunsten` | Verdunsten (Parfüm, Abhängigkeiten) | `physik-klasse-6:ph-k6-lb2-diffusion` + `physik-erg:ph-erg-waerme-verdunsten-verdampfen-einfach` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 6, LB 3, S. 8 | Vorsicht: Brown'sche Bewegung geht über den LP hinaus. |
 | `os-ph-hs-k6-lb3-waermeausdehnung` | Volumenänderung bei Temperaturänderung | `physik-klasse-6:ph-k6-lb3-ausdehnung` | LP OS Physik 2025: Kl. 6, LB 3, S. 8 |  |
 | `os-ph-hs-k6-lb3-anomalie` | Anomalie des Wassers | `physik-klasse-6:ph-k6-lb3-anomalie` | LP OS Physik 2025: Kl. 6, LB 3, S. 8 |  |
 
@@ -102,22 +105,22 @@ Regeln: Klassen 6-9; HS hat kein Praktikum und keine Klasse 10. Master mit Obers
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-hs-k6-lbw1-sachverhalte` | Physikalische Sachverhalte in Märchen und Geschichten finden und bewerten | — (Platzhalter) | LP OS Physik 2025: Kl. 6, Wahlbereich 1, S. 9 | Literaturbezogen; kein Master. |
-| `os-ph-hs-k6-lbw1-groessen` | Größen (Weg, Zeit, Geschwindigkeit, Masse, Volumen, Dichte) in Geschichten | — (Platzhalter) | LP OS Physik 2025: Kl. 6, Wahlbereich 1, S. 9 | Die Master dieser Größen sind im Pflichtteil vergeben. |
+| `os-ph-hs-k6-lbw1-sachverhalte` | Physikalische Sachverhalte in Märchen und Geschichten finden und bewerten | `physik-erg:ph-erg-wahl-maerchen-sachverhalte` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 6, Wahlbereich 1, S. 9 | Literaturbezogen; kein Master. |
+| `os-ph-hs-k6-lbw1-groessen` | Größen (Weg, Zeit, Geschwindigkeit, Masse, Volumen, Dichte) in Geschichten | `physik-erg:ph-erg-wahl-maerchen-groessen` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 6, Wahlbereich 1, S. 9 | Die Master dieser Größen sind im Pflichtteil vergeben. |
 
 **Wahlbereich 2: Orientierung bei Tag und Nacht** (Wahlbereich, 2 Wochen; LP S. 9)
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-hs-k6-lbw2-grundlagen` | Physikalische und astronomische Grundlagen der Orientierung (Erde, Sonne, Sterne, Satelliten) | — (Platzhalter) | LP OS Physik 2025: Kl. 6, Wahlbereich 2, S. 9 | Kein Master. |
-| `os-ph-hs-k6-lbw2-nutzen` | Orientierungshilfen nutzen: Kompass, Schattenstab, Navigation | — (Platzhalter) | LP OS Physik 2025: Kl. 6, Wahlbereich 2, S. 9 | Kein Master. |
+| `os-ph-hs-k6-lbw2-grundlagen` | Physikalische und astronomische Grundlagen der Orientierung (Erde, Sonne, Sterne, Satelliten) | `physik-erg:ph-erg-optik-orientierung-grundlagen` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 6, Wahlbereich 2, S. 9 | Kein Master. |
+| `os-ph-hs-k6-lbw2-nutzen` | Orientierungshilfen nutzen: Kompass, Schattenstab, Navigation | `physik-erg:ph-erg-optik-orientierung-kompass-navigation` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 6, Wahlbereich 2, S. 9 | Kein Master. |
 
 **Wahlbereich 3: Die Geschichte der Zeitmessung** (Wahlbereich, 2 Wochen; LP S. 9)
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-hs-k6-lbw3-verfahren` | Zeitmessverfahren und Prinzip der Zeitmessung | — (Platzhalter) | LP OS Physik 2025: Kl. 6, Wahlbereich 3, S. 9 | Kein Master. |
-| `os-ph-hs-k6-lbw3-fehler-historie` | Fehlerbetrachtung und historische Einordnung der Zeitmessung | — (Platzhalter) | LP OS Physik 2025: Kl. 6, Wahlbereich 3, S. 9 | Kein Master. |
+| `os-ph-hs-k6-lbw3-verfahren` | Zeitmessverfahren und Prinzip der Zeitmessung | `physik-erg:ph-erg-wahl-zeitmessung-verfahren` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 6, Wahlbereich 3, S. 9 | Kein Master. |
+| `os-ph-hs-k6-lbw3-fehler-historie` | Fehlerbetrachtung und historische Einordnung der Zeitmessung | `physik-erg:ph-erg-wahl-zeitmessung-fehler-historie` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 6, Wahlbereich 3, S. 9 | Kein Master. |
 
 
 #### Klasse 7 (HS)
@@ -126,11 +129,11 @@ Regeln: Klassen 6-9; HS hat kein Praktikum und keine Klasse 10. Master mit Obers
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-hs-k7-lb1-kraft` | Kraft: Form-/Bewegungsänderung, Größenvorstellung, Darstellung durch Pfeile | `physik-klasse-7:ph-k7-lb1-kraftbegriff`, `physik-klasse-7:ph-k7-lb1-kraefte` | LP OS Physik 2025: Kl. 7 HS, LB 1, S. 10 | Vorsicht: Kräfte addieren geht über die Pfeildarstellung hinaus. |
+| `os-ph-hs-k7-lb1-kraft` | Kraft: Form-/Bewegungsänderung, Größenvorstellung, Darstellung durch Pfeile | `physik-klasse-7:ph-k7-lb1-kraftbegriff`, `physik-klasse-7:ph-k7-lb1-kraefte` + `physik-erg:ph-erg-mech-kraefte-pfeil-addieren` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 7 HS, LB 1, S. 10 | Vorsicht: Kräfte addieren geht über die Pfeildarstellung hinaus. |
 | `os-ph-hs-k7-lb1-gewichtskraft-feder` | Gewichtskraft und Federkraft, Kraftmessung | `physik-klasse-7:ph-k7-lb1-gewichtskraft`, `physik-klasse-7:ph-k7-lb1-feder` | LP OS Physik 2025: Kl. 7 HS, LB 1, S. 10 | LP: 100 g entsprechen 1 N; Federkraftmesser. F = m·g nur als Faustregel. |
 | `os-ph-hs-k7-lb1-reibung` | Reibung: erwünscht, unerwünscht, vergrößern/verkleinern | `physik-klasse-7:ph-k7-lb1-reibung` | LP OS Physik 2025: Kl. 7 HS, LB 1, S. 10 |  |
-| `os-ph-hs-k7-lb1-arbeit` | Mechanische Arbeit (Hub-, Verformungsarbeit; Je-desto-Aussagen) | — (Platzhalter) | LP OS Physik 2025: Kl. 7 HS, LB 1, S. 11 | Kein Master für mechanische Arbeit. |
-| `os-ph-hs-k7-lb1-leistung` | Mechanische Leistung (Zusammenhang Leistung, Arbeit, Zeit) | — (Platzhalter) | LP OS Physik 2025: Kl. 7 HS, LB 1, S. 11 | Der generische Gym-Master leistung (P = E/t) wird in LB3 für E = P·t genutzt. |
+| `os-ph-hs-k7-lb1-arbeit` | Mechanische Arbeit (Hub-, Verformungsarbeit; Je-desto-Aussagen) | `physik-erg:ph-erg-energie-arbeit-w-fs` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 7 HS, LB 1, S. 11 | Kein Master für mechanische Arbeit. |
+| `os-ph-hs-k7-lb1-leistung` | Mechanische Leistung (Zusammenhang Leistung, Arbeit, Zeit) | `physik-erg:ph-erg-energie-leistung-p-wt` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 7 HS, LB 1, S. 11 | Der generische Gym-Master leistung (P = E/t) wird in LB3 für E = P·t genutzt. |
 | `os-ph-hs-k7-lb1-kraftumformende-einrichtungen` | Kraftumformende Einrichtungen: Hebel, Rollen, geneigte Ebene, Goldene Regel | `physik-klasse-7:ph-k7-lb1-hebel`, `physik-klasse-7:ph-k7-lbw-flasche`, `physik-klasse-7:ph-k7-lbw-kraftwandler` | LP OS Physik 2025: Kl. 7 HS, LB 1, S. 11 | Zwei Master aus dem Gym-Wahlbereich. |
 
 **LB 2: Energie, Umwelt, Mensch** (8 Ustd.; LP S. 11)
@@ -140,8 +143,8 @@ Regeln: Klassen 6-9; HS hat kein Praktikum und keine Klasse 10. Master mit Obers
 | `os-ph-hs-k7-lb2-energieformen` | Energie als Eigenschaft von Körpern, Energieformen | `physik-klasse-7:ph-k7-lb3-energieformen` | LP OS Physik 2025: Kl. 7 HS, LB 2, S. 11 |  |
 | `os-ph-hs-k7-lb2-energietraeger` | Fossile und regenerative Energieträger | `physik-klasse-9:ph-k9-lb2-erneuerbar` | LP OS Physik 2025: Kl. 7 HS, LB 2, S. 11 | Master aus Gym-Klasse 9, Inhalt steht im OS-LP in Kl. 7. |
 | `os-ph-hs-k7-lb2-energieumwandlung` | Übertragung und Umwandlung von Energie, einfache Beispiele | `physik-klasse-7:ph-k7-lb3-energie`, `physik-klasse-7:ph-k7-lb3-umwandlung` | LP OS Physik 2025: Kl. 7 HS, LB 2, S. 11 |  |
-| `os-ph-hs-k7-lb2-energieerhaltung` | Prinzip der Erhaltung der Energie | — (Platzhalter) | LP OS Physik 2025: Kl. 7 HS, LB 2, S. 11 | Kein Sek-I-Master (Energieerhaltung nur Oberstufe, ausgeschlossen). |
-| `os-ph-hs-k7-lb2-kraftwerke` | Arten und Prinzip von Kraftwerken | `physik-klasse-9:ph-k9-lb2-kraftwerk`, `physik-klasse-9:ph-k9-lb2-versorgung` | LP OS Physik 2025: Kl. 7 HS, LB 2, S. 11 |  |
+| `os-ph-hs-k7-lb2-energieerhaltung` | Prinzip der Erhaltung der Energie | `physik-erg:ph-erg-energie-energieerhaltung-prinzip` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 7 HS, LB 2, S. 11 | Kein Sek-I-Master (Energieerhaltung nur Oberstufe, ausgeschlossen). |
+| `os-ph-hs-k7-lb2-kraftwerke` | Arten und Prinzip von Kraftwerken | `physik-klasse-9:ph-k9-lb2-kraftwerk`, `physik-klasse-9:ph-k9-lb2-versorgung` + `physik-erg:ph-erg-energie-kraftwerke-energieumwandlung` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 7 HS, LB 2, S. 11 |  |
 | `os-ph-hs-k7-lb2-rationeller-umgang` | Bewusster und rationeller Umgang mit Energie | `physik-klasse-7:ph-k7-lb3-sparen` | LP OS Physik 2025: Kl. 7 HS, LB 2, S. 11 |  |
 
 **LB 3: Elektrische Leitungsvorgänge** (22 Ustd.; LP S. 12-13)
@@ -152,9 +155,9 @@ Regeln: Klassen 6-9; HS hat kein Praktikum und keine Klasse 10. Master mit Obers
 | `os-ph-hs-k7-lb3-stromstaerke` | Elektrische Stromstärke (gerichtete Bewegung von Ladungsträgern) | `physik-klasse-7:ph-k7-lb2-stromstaerke` | LP OS Physik 2025: Kl. 7 HS, LB 3, S. 12 |  |
 | `os-ph-hs-k7-lb3-spannung` | Elektrische Spannung, Gleich- und Wechselspannung | `physik-klasse-7:ph-k7-lb2-spannung` | LP OS Physik 2025: Kl. 7 HS, LB 3, S. 12 |  |
 | `os-ph-hs-k7-lb3-messen` | Stromstärke- und Spannungsmessung | `physik-klasse-7:ph-k7-lb2-messen`, `physik-klasse-7:ph-k7-lb2-strom` | LP OS Physik 2025: Kl. 7 HS, LB 3, S. 12 |  |
-| `os-ph-hs-k7-lb3-unverzweigter-stromkreis` | Unverzweigter Stromkreis: I = I1 = I2, U = U1 + U2 | `physik-klasse-7:ph-k7-lb2-reihe` | LP OS Physik 2025: Kl. 7 HS, LB 3, S. 12 | Master enthält ggf. Widerstände in Reihe - Niveau prüfen. |
+| `os-ph-hs-k7-lb3-unverzweigter-stromkreis` | Unverzweigter Stromkreis: I = I1 = I2, U = U1 + U2 | `physik-klasse-7:ph-k7-lb2-reihe` + `physik-erg:ph-erg-elek-reihenschaltung-einfach` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 7 HS, LB 3, S. 12 | Master enthält ggf. Widerstände in Reihe - Niveau prüfen. |
 | `os-ph-hs-k7-lb3-verzweigter-stromkreis` | Verzweigter Stromkreis: I = I1 + I2, U = U1 = U2 | `physik-klasse-7:ph-k7-lb2-parallel` | LP OS Physik 2025: Kl. 7 HS, LB 3, S. 12 |  |
-| `os-ph-hs-k7-lb3-elektrische-leistung` | Elektrische Leistung P = U·I | — (Platzhalter) | LP OS Physik 2025: Kl. 7 HS, LB 3, S. 12 | Kein Master für P = U·I. |
+| `os-ph-hs-k7-lb3-elektrische-leistung` | Elektrische Leistung P = U·I | `physik-erg:ph-erg-elek-elektrische-leistung-und-arbeit` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 7 HS, LB 3, S. 12 | Kein Master für P = U·I. |
 | `os-ph-hs-k7-lb3-elektrische-energie` | Elektrische Energie E = P·t und Energiekosten (kWh) | `physik-klasse-7:ph-k7-lb3-leistung` | LP OS Physik 2025: Kl. 7 HS, LB 3, S. 12-13 | Master ist generisch (P = E/t, E = P·t); elektrische Beispiele (kWh, Kosten) fehlen - Teilabdeckung. |
 
 **Wahlbereich 1: Kraftübertragung am Fahrrad** (Wahlbereich, 2 Wochen; LP S. 13)
@@ -167,15 +170,15 @@ Regeln: Klassen 6-9; HS hat kein Praktikum und keine Klasse 10. Master mit Obers
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-hs-k7-lbw2-wind-nutzung` | Nutzung der Windenergie: Windmühlen, Windkraftanlagen | `physik-klasse-9:ph-k9-lbw-wind-sonne` | LP OS Physik 2025: Kl. 7 HS, Wahlbereich 2, S. 13 | Vorsicht: Master umfasst auch Sonne. |
-| `os-ph-hs-k7-lbw2-wasser-nutzung` | Nutzung der Wasserenergie: Wasserräder, Wasserturbinen | — (Platzhalter) | LP OS Physik 2025: Kl. 7 HS, Wahlbereich 2, S. 13 | Kein Master. |
+| `os-ph-hs-k7-lbw2-wind-nutzung` | Nutzung der Windenergie: Windmühlen, Windkraftanlagen | `physik-klasse-9:ph-k9-lbw-wind-sonne` + `physik-erg:ph-erg-energie-windenergie-windmuehle` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 7 HS, Wahlbereich 2, S. 13 | Vorsicht: Master umfasst auch Sonne. |
+| `os-ph-hs-k7-lbw2-wasser-nutzung` | Nutzung der Wasserenergie: Wasserräder, Wasserturbinen | `physik-erg:ph-erg-energie-wasserkraft-wasserrad` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 7 HS, Wahlbereich 2, S. 13 | Kein Master. |
 
 **Wahlbereich 3: Naturgewalten Blitz und Donner** (Wahlbereich, 2 Wochen; LP S. 13)
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-hs-k7-lbw3-entstehung` | Entstehung von Blitz und Donner, Entfernung von Gewittern | — (Platzhalter) | LP OS Physik 2025: Kl. 7 HS, Wahlbereich 3, S. 13 | Kein Master. |
-| `os-ph-hs-k7-lbw3-schutz` | Schutzmaßnahmen: Verhalten bei Gewitter, Blitzableiter | — (Platzhalter) | LP OS Physik 2025: Kl. 7 HS, Wahlbereich 3, S. 13 | Kein Master. |
+| `os-ph-hs-k7-lbw3-entstehung` | Entstehung von Blitz und Donner, Entfernung von Gewittern | `physik-erg:ph-erg-waerme-blitz-donner-entstehung` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 7 HS, Wahlbereich 3, S. 13 | Kein Master. |
+| `os-ph-hs-k7-lbw3-schutz` | Schutzmaßnahmen: Verhalten bei Gewitter, Blitzableiter | `physik-erg:ph-erg-waerme-blitz-donner-schutz` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 7 HS, Wahlbereich 3, S. 13 | Kein Master. |
 
 
 #### Klasse 8 (HS)
@@ -184,11 +187,11 @@ Regeln: Klassen 6-9; HS hat kein Praktikum und keine Klasse 10. Master mit Obers
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-hs-k8-lb1-leitungsmodell` | Leitungsmodell für Metalle: Metallgitter, freie Elektronen | `physik-klasse-7:ph-k7-lb2-leitung` | LP OS Physik 2025: Kl. 8 HS, LB 1, S. 14 | Vorsicht: Master enthält auch Flüssigkeiten/Gase. |
+| `os-ph-hs-k8-lb1-leitungsmodell` | Leitungsmodell für Metalle: Metallgitter, freie Elektronen | `physik-klasse-7:ph-k7-lb2-leitung` + `physik-erg:ph-erg-elek-leitungsmodell-metall-einfach` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 8 HS, LB 1, S. 14 | Vorsicht: Master enthält auch Flüssigkeiten/Gase. |
 | `os-ph-hs-k8-lb1-widerstand` | Elektrischer Widerstand, Temperaturabhängigkeit | `physik-klasse-8:ph-k8-lb3-widerstand`, `physik-klasse-6:ph-k6-lb4-widerstand` | LP OS Physik 2025: Kl. 8 HS, LB 1, S. 14 | K6-Master (Gym) als einfache Einführungsquelle. |
 | `os-ph-hs-k8-lb1-berechnung` | Zusammenhang I, U, R: einfache Berechnungen (Ohm'sches Gesetz als Differenzierung) | `physik-klasse-8:ph-k8-lb3-ohmgesetz` | LP OS Physik 2025: Kl. 8 HS, LB 1, S. 14 | Ohm'sches Gesetz nur Differenzierung - maxDifficulty niedrig halten. |
 | `os-ph-hs-k8-lb1-leiterwiderstand` | Widerstand eines Leiters: Länge, Querschnittsfläche, Stoff | `physik-klasse-8:ph-k8-lb3-widerstandgesetz` | LP OS Physik 2025: Kl. 8 HS, LB 1, S. 15 | LP: nur qualitative Aussagen; R = ρ·l/A nicht verlangen. |
-| `os-ph-hs-k8-lb1-kurzschluss-sicherungen` | Kurzschluss und Sicherungen | — (Platzhalter) | LP OS Physik 2025: Kl. 8 HS, LB 1, S. 15 | Der K6-Master gefahren ist vergeben; kein K8-Master. |
+| `os-ph-hs-k8-lb1-kurzschluss-sicherungen` | Kurzschluss und Sicherungen | `physik-erg:ph-erg-elek-kurzschluss-sicherungen` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 8 HS, LB 1, S. 15 | Der K6-Master gefahren ist vergeben; kein K8-Master. |
 
 **LB 2: Druck und seine Wirkungen** (10 Ustd.; LP S. 15)
 
@@ -208,29 +211,29 @@ Regeln: Klassen 6-9; HS hat kein Praktikum und keine Klasse 10. Master mit Obers
 |---|---|---|---|---|
 | `os-ph-hs-k8-lb3-temperaturskalen` | Temperatur und Teilchenbewegung, absolute Temperatur T in K | `physik-klasse-6:ph-k6-lb3-teilchenbewegung`, `physik-klasse-6:ph-k6-lb3-kelvin` | LP OS Physik 2025: Kl. 8 HS, LB 3, S. 16 | K6-Master (Gym); Inhalt steht im OS-LP in K8. |
 | `os-ph-hs-k8-lb3-waermeuebertragung` | Wärme, Wärmequellen und Wärmeübertragung (Leitung, Strömung, Strahlung) | `physik-klasse-8:ph-k8-lb2-waerme`, `physik-klasse-8:ph-k8-lb2-leitung` | LP OS Physik 2025: Kl. 8 HS, LB 3, S. 16 |  |
-| `os-ph-hs-k8-lb3-waermezufuhr` | Wärmezufuhr und Temperaturerhöhung (Q = c·m·ΔT als Differenzierung) | `physik-klasse-8:ph-k8-lb2-spezwaerme` | LP OS Physik 2025: Kl. 8 HS, LB 3, S. 16 | Vorsicht: Rechnung nur Differenzierung. |
+| `os-ph-hs-k8-lb3-waermezufuhr` | Wärmezufuhr und Temperaturerhöhung (Q = c·m·ΔT als Differenzierung) | `physik-klasse-8:ph-k8-lb2-spezwaerme` + `physik-erg:ph-erg-waerme-waermemenge-einfach` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 8 HS, LB 3, S. 16 | Vorsicht: Rechnung nur Differenzierung. |
 | `os-ph-hs-k8-lb3-waermedaemmung` | Wärmedämmung | `physik-klasse-6:ph-k6-lbw-daemmung`, `physik-klasse-6:ph-k6-lbw-daemmstoff` | LP OS Physik 2025: Kl. 8 HS, LB 3, S. 16 |  |
-| `os-ph-hs-k8-lb3-waermekraftmaschinen` | Viertakt-Otto- und Dieselmotor, Umweltverträglichkeit, Wirtschaftlichkeit | — (Platzhalter) | LP OS Physik 2025: Kl. 8 HS, LB 3, S. 16 | Kein Master. |
+| `os-ph-hs-k8-lb3-waermekraftmaschinen` | Viertakt-Otto- und Dieselmotor, Umweltverträglichkeit, Wirtschaftlichkeit | `physik-erg:ph-erg-waerme-otto-diesel-viertakt` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 8 HS, LB 3, S. 16 | Kein Master. |
 
 **Wahlbereich 1: Grundlagen der Ballonfahrt** (Wahlbereich, 2 Wochen; LP S. 16)
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-hs-k8-lbw1-ballon-auftrieb` | Geschichte der Heißluftballons und statischer Auftrieb in der Luft | `physik-klasse-8:ph-k8-lbw-ballon` | LP OS Physik 2025: Kl. 8 HS, Wahlbereich 1, S. 16 |  |
+| `os-ph-hs-k8-lbw1-ballon-auftrieb` | Geschichte der Heißluftballons und statischer Auftrieb in der Luft | `physik-klasse-8:ph-k8-lbw-ballon` + `physik-erg:ph-erg-mech-auftrieb-heissluftballon` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 8 HS, Wahlbereich 1, S. 16 |  |
 | `os-ph-hs-k8-lbw1-heissluftballon` | Aufbau und Wirkungsweise eines Heißluftballons | `physik-klasse-8:ph-k8-lbw-ballondichte` | LP OS Physik 2025: Kl. 8 HS, Wahlbereich 1, S. 16 |  |
 
 **Wahlbereich 2: Physik an Kraftfahrzeugen** (Wahlbereich, 2 Wochen; LP S. 17)
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-hs-k8-lbw2-baugruppen` | Aufbau und Funktion ausgewählter Baugruppen, Antriebe im Vergleich | — (Platzhalter) | LP OS Physik 2025: Kl. 8 HS, Wahlbereich 2, S. 17 | Kein Master. |
+| `os-ph-hs-k8-lbw2-baugruppen` | Aufbau und Funktion ausgewählter Baugruppen, Antriebe im Vergleich | `physik-erg:ph-erg-waerme-kfz-baugruppen-antriebe` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 8 HS, Wahlbereich 2, S. 17 | Kein Master. |
 
 **Wahlbereich 3: Kleine Wetterkunde** (Wahlbereich, 2 Wochen; LP S. 17)
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-hs-k8-lbw3-wetterphaenomene` | Wetterphänomene und ihre Entstehung | `physik-klasse-8:ph-k8-lb2-klima` | LP OS Physik 2025: Kl. 8 HS, Wahlbereich 3, S. 17 | Vorsicht: Master ist Klima (Einblick) - Teilabdeckung. |
-| `os-ph-hs-k8-lbw3-wetterbeobachtung` | Wetterbeobachtung und Wettervorhersage (Messgrößen, einfache Messgeräte) | — (Platzhalter) | LP OS Physik 2025: Kl. 8 HS, Wahlbereich 3, S. 17 | Kein Master. |
+| `os-ph-hs-k8-lbw3-wetterphaenomene` | Wetterphänomene und ihre Entstehung | `physik-klasse-8:ph-k8-lb2-klima` + `physik-erg:ph-erg-waerme-wetter-klima-einfach` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 8 HS, Wahlbereich 3, S. 17 | Vorsicht: Master ist Klima (Einblick) - Teilabdeckung. |
+| `os-ph-hs-k8-lbw3-wetterbeobachtung` | Wetterbeobachtung und Wettervorhersage (Messgrößen, einfache Messgeräte) | `physik-erg:ph-erg-waerme-wetterbeobachtung` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 8 HS, Wahlbereich 3, S. 17 | Kein Master. |
 
 
 #### Klasse 9 (HS)
@@ -239,7 +242,7 @@ Regeln: Klassen 6-9; HS hat kein Praktikum und keine Klasse 10. Master mit Obers
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-hs-k9-lb1-leitungsmodell-halbleiter` | Leitungsmodell für Halbleiter: Aufbau, Elektronen und Löcher | `physik-klasse-9:ph-k9-lb1-halbleiter` | LP OS Physik 2025: Kl. 9 HS, LB 1, S. 18 | Vorsicht: Master geht auf Dotierung/pn-Übergang (laut LP nur Differenzierung) - Niveau prüfen. |
+| `os-ph-hs-k9-lb1-leitungsmodell-halbleiter` | Leitungsmodell für Halbleiter: Aufbau, Elektronen und Löcher | `physik-klasse-9:ph-k9-lb1-halbleiter` + `physik-erg:ph-erg-elek-halbleiter-einfach` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 9 HS, LB 1, S. 18 | Vorsicht: Master geht auf Dotierung/pn-Übergang (laut LP nur Differenzierung) - Niveau prüfen. |
 | `os-ph-hs-k9-lb1-widerstandsaenderung` | Widerstandsänderung durch Licht und Temperatur (Fotowiderstand, Heißleiter) | `physik-klasse-8:ph-k8-lb3-ntc-ptc` | LP OS Physik 2025: Kl. 9 HS, LB 1, S. 18 | Fotowiderstand fehlt; PTC geht über den LP hinaus. |
 | `os-ph-hs-k9-lb1-gleichrichterdiode` | Gleichrichterdiode: Sperr- und Durchlassrichtung | `physik-klasse-9:ph-k9-lb1-diode`, `physik-klasse-9:ph-k9-lb1-elektronik` | LP OS Physik 2025: Kl. 9 HS, LB 1, S. 19 |  |
 | `os-ph-hs-k9-lb1-leuchtdiode` | Leuchtdiode: Polarität, Umwandlung in Lichtenergie | `physik-klasse-9:ph-k9-lb1-led` | LP OS Physik 2025: Kl. 9 HS, LB 1, S. 19 |  |
@@ -249,20 +252,20 @@ Regeln: Klassen 6-9; HS hat kein Praktikum und keine Klasse 10. Master mit Obers
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-hs-k9-lb2-magnetische-wirkung` | Magnetische Wirkung des Stromes, Elektromagnet | `physik-klasse-7:ph-k7-lb1-magnet` | LP OS Physik 2025: Kl. 9 HS, LB 2, S. 19 | Vorsicht: Master Magnetische Kräfte (K7), Elektromagnet nicht explizit. |
-| `os-ph-hs-k9-lb2-gleichstrommotor` | Gleichstrommotor: Aufbau, Wirkprinzip, Anwendung | — (Platzhalter) | LP OS Physik 2025: Kl. 9 HS, LB 2, S. 19 | Kein Master. |
+| `os-ph-hs-k9-lb2-magnetische-wirkung` | Magnetische Wirkung des Stromes, Elektromagnet | `physik-klasse-7:ph-k7-lb1-magnet` + `physik-erg:ph-erg-elek-elektromagnet-einfach` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 9 HS, LB 2, S. 19 | Vorsicht: Master Magnetische Kräfte (K7), Elektromagnet nicht explizit. |
+| `os-ph-hs-k9-lb2-gleichstrommotor` | Gleichstrommotor: Aufbau, Wirkprinzip, Anwendung | `physik-erg:ph-erg-elek-elektromotor-gleichstrom` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 9 HS, LB 2, S. 19 | Kein Master. |
 | `os-ph-hs-k9-lb2-induktion` | Elektromagnetische Induktion, Induktionsvorgang | `physik-klasse-9:ph-k9-lb2-induktion` | LP OS Physik 2025: Kl. 9 HS, LB 2, S. 19 |  |
 | `os-ph-hs-k9-lb2-wechselstromgenerator` | Wechselstromgenerator: Aufbau, Wirkprinzip, Anwendung | `physik-klasse-9:ph-k9-lb2-generator` | LP OS Physik 2025: Kl. 9 HS, LB 2, S. 19 |  |
-| `os-ph-hs-k9-lb2-transformator` | Transformator: Aufbau, Wirkprinzip, Anwendung | `physik-klasse-9:ph-k9-lb2-transformator` | LP OS Physik 2025: Kl. 9 HS, LB 2, S. 19 | Hochspannungs-Anteil mit Vorsicht. |
+| `os-ph-hs-k9-lb2-transformator` | Transformator: Aufbau, Wirkprinzip, Anwendung | `physik-klasse-9:ph-k9-lb2-transformator` + `physik-erg:ph-erg-elek-transformator-einfach` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 9 HS, LB 2, S. 19 | Hochspannungs-Anteil mit Vorsicht. |
 
 **LB 3: Kernumwandlungen - Nutzen und Gefahren** (7 Ustd.; LP S. 19-20)
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-hs-k9-lb3-radioaktivitaet` | Natürliche Radioaktivität: Spontanzerfall, Eigenschaften, Wirkungen, Nachweis, Schutz | `physik-klasse-9:ph-k9-lbw-radioaktivitaet` | LP OS Physik 2025: Kl. 9 HS, LB 3, S. 19 |  |
+| `os-ph-hs-k9-lb3-radioaktivitaet` | Natürliche Radioaktivität: Spontanzerfall, Eigenschaften, Wirkungen, Nachweis, Schutz | `physik-klasse-9:ph-k9-lbw-radioaktivitaet` + `physik-erg:ph-erg-strahl-natuerliche-radioaktivitaet` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 9 HS, LB 3, S. 19 |  |
 | `os-ph-hs-k9-lb3-strahlungsarten` | Alpha-, Beta-, Gamma-Strahlung (Differenzierung) | `physik-klasse-9:ph-k9-lbw-strahlung` | LP OS Physik 2025: Kl. 9 HS, LB 3, S. 19 | LP: Differenzierung. |
-| `os-ph-hs-k9-lb3-halbwertszeit` | Halbwertszeit | — (Platzhalter) | LP OS Physik 2025: Kl. 9 HS, LB 3, S. 19 | Nur Oberstufen-Master vorhanden (ausgeschlossen). |
-| `os-ph-hs-k9-lb3-kernphysik-anwendungen` | Künstliche Kernumwandlungen, Forschung und Medizintechnik | — (Platzhalter) | LP OS Physik 2025: Kl. 9 HS, LB 3, S. 19 | Nur Oberstufen-Master vorhanden (ausgeschlossen). |
+| `os-ph-hs-k9-lb3-halbwertszeit` | Halbwertszeit | `physik-erg:ph-erg-strahl-halbwertszeit` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 9 HS, LB 3, S. 19 | Nur Oberstufen-Master vorhanden (ausgeschlossen). |
+| `os-ph-hs-k9-lb3-kernphysik-anwendungen` | Künstliche Kernumwandlungen, Forschung und Medizintechnik | `physik-erg:ph-erg-strahl-kernumwandlung-anwendungen` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 9 HS, LB 3, S. 19 | Nur Oberstufen-Master vorhanden (ausgeschlossen). |
 | `os-ph-hs-k9-lb3-kernreaktor` | Energiewirtschaft: Kernreaktor, Vor- und Nachteile | `physik-klasse-9:ph-k9-lb2-kernenergie` | LP OS Physik 2025: Kl. 9 HS, LB 3, S. 20 |  |
 
 **LB 4: Kosmos, Erde und Mensch** (14 Ustd.; LP S. 20-21)
@@ -270,12 +273,12 @@ Regeln: Klassen 6-9; HS hat kein Praktikum und keine Klasse 10. Master mit Obers
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
 | `os-ph-hs-k9-lb4-weltbilder` | Geschichte der Astronomie: Altertum, geo- und heliozentrisches Weltbild | `physik-klasse-10:ph-k10-lb2-weltbild` | LP OS Physik 2025: Kl. 9 HS, LB 4, S. 20 | Gym-Klasse 10. |
-| `os-ph-hs-k9-lb4-horizontsystem` | Orientierung am Sternenhimmel: Horizont, Zenit, Azimut und Höhe, drehbare Sternkarte | — (Platzhalter) | LP OS Physik 2025: Kl. 9 HS, LB 4, S. 20 | Kein Master. |
-| `os-ph-hs-k9-lb4-sterne-sternbilder` | Sterne und Sternbilder (Beobachtungsaufgabe) | `physik-klasse-10:ph-k10-lb2-beobachtung` | LP OS Physik 2025: Kl. 9 HS, LB 4, S. 20 | Vorsicht: Master Astronomische Beobachtung - Teilabdeckung. |
-| `os-ph-hs-k9-lb4-sonne-als-stern` | Sonne als Stern: Sonnenaktivität, Wirkungen auf die Erde | — (Platzhalter) | LP OS Physik 2025: Kl. 9 HS, LB 4, S. 20 | Kein Master (HRD ist zu hoch). |
+| `os-ph-hs-k9-lb4-horizontsystem` | Orientierung am Sternenhimmel: Horizont, Zenit, Azimut und Höhe, drehbare Sternkarte | `physik-erg:ph-erg-optik-horizontsystem-sternkarte` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 9 HS, LB 4, S. 20 | Kein Master. |
+| `os-ph-hs-k9-lb4-sterne-sternbilder` | Sterne und Sternbilder (Beobachtungsaufgabe) | `physik-klasse-10:ph-k10-lb2-beobachtung` + `physik-erg:ph-erg-optik-sternbilder-beobachtung` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 9 HS, LB 4, S. 20 | Vorsicht: Master Astronomische Beobachtung - Teilabdeckung. |
+| `os-ph-hs-k9-lb4-sonne-als-stern` | Sonne als Stern: Sonnenaktivität, Wirkungen auf die Erde | `physik-erg:ph-erg-optik-sonne-als-stern` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 9 HS, LB 4, S. 20 | Kein Master (HRD ist zu hoch). |
 | `os-ph-hs-k9-lb4-erde-mond` | Erde und Mond: Eigenschaften, Finsternisse | `physik-klasse-10:ph-k10-lb2-mond` | LP OS Physik 2025: Kl. 9 HS, LB 4, S. 20 |  |
 | `os-ph-hs-k9-lb4-planeten` | Planeten, Planetoiden, Kometen, Meteoriten | `physik-klasse-10:ph-k10-lb2-sonnensystem` | LP OS Physik 2025: Kl. 9 HS, LB 4, S. 20 | allowRepeat: Wiederholung von Kl. 6, LB 1 (LP-Verweis in Kl. 9 LB 4: "Kl. 6, LB 1"). |
-| `os-ph-hs-k9-lb4-kepler` | Kepler'sche Gesetze (Gravitation als Differenzierung) | `physik-klasse-10:ph-k10-lb2-kepler`, `physik-klasse-10:ph-k10-lb2-gravitation` | LP OS Physik 2025: Kl. 9 HS, LB 4, S. 21 | Gravitationsgesetz nur Differenzierung; Niveau prüfen. |
+| `os-ph-hs-k9-lb4-kepler` | Kepler'sche Gesetze (Gravitation als Differenzierung) | `physik-klasse-10:ph-k10-lb2-kepler`, `physik-klasse-10:ph-k10-lb2-gravitation` + `physik-erg:ph-erg-optik-planetenbewegung-einfach` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 9 HS, LB 4, S. 21 | Gravitationsgesetz nur Differenzierung; Niveau prüfen. |
 
 **LB 5: Bewegungen und ihre Ursachen** (14 Ustd.; LP S. 21-22)
 
@@ -285,24 +288,24 @@ Regeln: Klassen 6-9; HS hat kein Praktikum und keine Klasse 10. Master mit Obers
 | `os-ph-hs-k9-lb5-kreisbewegung` | Gleichförmige Kreisbewegung | `physik-klasse-9:ph-k9-lbw-kurven` | LP OS Physik 2025: Kl. 9 HS, LB 5, S. 21 |  |
 | `os-ph-hs-k9-lb5-beschleunigung` | Beschleunigte und verzögerte Bewegungen, Beschleunigung | `physik-klasse-9:ph-k9-lb3-beschleunigung`, `physik-klasse-9:ph-k9-lb3-bewegung` | LP OS Physik 2025: Kl. 9 HS, LB 5, S. 21 | v = a·t nur Differenzierung. |
 | `os-ph-hs-k9-lb5-bewegungsdiagramme` | v(t)-Diagramm, Momentan- und Durchschnittsgeschwindigkeit | `physik-klasse-9:ph-k9-lb3-diagramme` | LP OS Physik 2025: Kl. 9 HS, LB 5, S. 21 | Momentan-/Durchschnittsgeschwindigkeit nur teilweise. |
-| `os-ph-hs-k9-lb5-freier-fall` | Freier Fall (nur Bemerkung im LP) | `physik-klasse-9:ph-k9-lb3-freiefall` | LP OS Physik 2025: Kl. 9 HS, LB 5, S. 21 | Vorsicht: im HS-LP nur als Bemerkung genannt; Niveau prüfen. |
+| `os-ph-hs-k9-lb5-freier-fall` | Freier Fall (nur Bemerkung im LP) | `physik-klasse-9:ph-k9-lb3-freiefall` + `physik-erg:ph-erg-mech-freier-fall-einfach` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 9 HS, LB 5, S. 21 | Vorsicht: im HS-LP nur als Bemerkung genannt; Niveau prüfen. |
 | `os-ph-hs-k9-lb5-bremsweg` | Zusammenhang von Geschwindigkeit und Bremsweg | `physik-klasse-10:ph-k10-lb1n-verkehr` | LP OS Physik 2025: Kl. 9 HS, LB 5, S. 21 | Gym-Klasse 10. |
 | `os-ph-hs-k9-lb5-traegheitsgesetz` | Trägheitsgesetz | `physik-klasse-10:ph-k10-lb1n-traegheit` | LP OS Physik 2025: Kl. 9 HS, LB 5, S. 21 | Gym-Klasse 10. |
 | `os-ph-hs-k9-lb5-schwingungsgroessen` | Mechanische Schwingungen: Amplitude, Periodendauer, Frequenz | `physik-klasse-10:ph-k10-lb1-amplitude`, `physik-klasse-10:ph-k10-lb1-frequenz` | LP OS Physik 2025: Kl. 9 HS, LB 5, S. 21 | Gym-Klasse 10. |
 | `os-ph-hs-k9-lb5-fadenpendel` | Fadenpendel | `physik-klasse-10:ph-k10-lb1-pendel` | LP OS Physik 2025: Kl. 9 HS, LB 5, S. 21 | T = 2π√(l/g) nur Differenzierung. |
-| `os-ph-hs-k9-lb5-schall` | Schall: Eigenschaften, Ausbreitung, Lärmschutz | `physik-klasse-10:ph-k10-lb1-welle` | LP OS Physik 2025: Kl. 9 HS, LB 5, S. 22 | Vorsicht: Master Wellengeschwindigkeit; Schall/Lärmschutz nur teilweise. |
+| `os-ph-hs-k9-lb5-schall` | Schall: Eigenschaften, Ausbreitung, Lärmschutz | `physik-klasse-10:ph-k10-lb1-welle` + `physik-erg:ph-erg-schall-hoerbereiche-laerm` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 9 HS, LB 5, S. 22 | Vorsicht: Master Wellengeschwindigkeit; Schall/Lärmschutz nur teilweise. |
 
 **Wahlbereich 1: Vielfalt der Musikinstrumente** (Wahlbereich, 2 Wochen; LP S. 22)
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-hs-k9-lbw1-schallerzeugung` | Schallerzeugung, Resonanz, Bau einfacher Musikinstrumente | — (Platzhalter) | LP OS Physik 2025: Kl. 9 HS, Wahlbereich 1, S. 22 | Kein Master (Akustik nur Oberstufe, ausgeschlossen). |
+| `os-ph-hs-k9-lbw1-schallerzeugung` | Schallerzeugung, Resonanz, Bau einfacher Musikinstrumente | `physik-erg:ph-erg-schall-schallerzeugung-schallquellen`, `physik-erg:ph-erg-schall-resonanz-erzwungene-schwingung`, `physik-erg:ph-erg-schall-musikinstrumente-bau` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 9 HS, Wahlbereich 1, S. 22 | Kein Master (Akustik nur Oberstufe, ausgeschlossen). |
 
 **Wahlbereich 2: Wie die Bilder laufen lernten** (Wahlbereich, 2 Wochen; LP S. 22)
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-hs-k9-lbw2-filmtechnik` | Grundlagen der Filmtechnik | — (Platzhalter) | LP OS Physik 2025: Kl. 9 HS, Wahlbereich 2, S. 22 | Kein Master. |
+| `os-ph-hs-k9-lbw2-filmtechnik` | Grundlagen der Filmtechnik | `physik-erg:ph-erg-optik-filmtechnik` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 9 HS, Wahlbereich 2, S. 22 | Kein Master. |
 | `os-ph-hs-k9-lbw2-fernsehtechnik` | Grundlagen der Fernsehtechnik, Elektronenstrahlröhre | `physik-klasse-10:ph-k10-lbw-fernsehen` | LP OS Physik 2025: Kl. 9 HS, Wahlbereich 2, S. 22 |  |
 | `os-ph-hs-k9-lbw2-bildschirmtechnik` | Moderne Bildschirmtechnik: Bildpunkte, Auflösung | `physik-klasse-10:ph-k10-lbw-pixel` | LP OS Physik 2025: Kl. 9 HS, Wahlbereich 2, S. 22 |  |
 
@@ -2384,19 +2387,19 @@ Regeln: Klassen 6-10 (K6 identisch mit HS). K10 enthält Informationsübertragun
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-rs-k6-lb1-einblick-physik` | Einblick in Physik und Astronomie (Naturgesetze, Teilgebiete) | — (Platzhalter) | LP OS Physik 2025: Kl. 6, LB 1, S. 5 | Einführender Wissensinhalt ohne Aufgaben-Master. |
+| `os-ph-rs-k6-lb1-einblick-physik` | Einblick in Physik und Astronomie (Naturgesetze, Teilgebiete) | `physik-erg:ph-erg-wahl-einblick-physik-teilgebiete` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 6, LB 1, S. 5 | Einführender Wissensinhalt ohne Aufgaben-Master. |
 | `os-ph-rs-k6-lb1-lichtquellen` | Lichtquellen, beleuchtete Körper, Lichtverschmutzung | `physik-klasse-6:ph-k6-lb1-lichtquellen`, `physik-klasse-6:ph-k6-lb1-lichtverschmutzung` | LP OS Physik 2025: Kl. 6, LB 1, S. 5 | LP: historische/heutige Lichtquellen, Lichtverschmutzung (BNE). |
 | `os-ph-rs-k6-lb1-ausbreitung` | Allseitigkeit, Geradlinigkeit und Lichtdurchlässigkeit | `physik-klasse-6:ph-k6-lb1-ausbreitung`, `physik-klasse-6:ph-k6-lb1-lichtdurchlaessigkeit` | LP OS Physik 2025: Kl. 6, LB 1, S. 5 |  |
 | `os-ph-rs-k6-lb1-lichtgeschwindigkeit` | Lichtgeschwindigkeit (Zeit Sonne - Erde) | `physik-klasse-6:ph-k6-lb2-lichtgeschwindigkeit` | LP OS Physik 2025: Kl. 6, LB 1, S. 5 | Master liegt im Gym-LB2; im OS-LP steht der Inhalt in LB1 (Ausbreitungseigenschaften). |
 | `os-ph-rs-k6-lb1-schatten` | Schatten, Kern- und Halbschatten | `physik-klasse-6:ph-k6-lb1-schatten`, `physik-klasse-6:ph-k6-lb1-kernschatten`, `physik-klasse-6:ph-k6-lb1-lampenposition` | LP OS Physik 2025: Kl. 6, LB 1, S. 5 | LP: Kern- und Halbschatten mit SE. |
 | `os-ph-rs-k6-lb1-reflexion` | Reflexionsgesetz am ebenen Spiegel | `physik-klasse-6:ph-k6-lb1-spiegel` | LP OS Physik 2025: Kl. 6, LB 1, S. 5 |  |
 | `os-ph-rs-k6-lb1-strahlenverlauf` | Zeichnen von Strahlenverläufen | `physik-klasse-6:ph-k6-lb1-lichtstrahl` | LP OS Physik 2025: Kl. 6, LB 1, S. 6 |  |
-| `os-ph-rs-k6-lb1-hohlspiegel` | Hohlspiegel und Reflektoren | — (Platzhalter) | LP OS Physik 2025: Kl. 6, LB 1, S. 6 | Hohlspiegel im Gym-Master nicht vorhanden. |
+| `os-ph-rs-k6-lb1-hohlspiegel` | Hohlspiegel und Reflektoren | `physik-erg:ph-erg-optik-hohlspiegel-reflektor` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 6, LB 1, S. 6 | Hohlspiegel im Gym-Master nicht vorhanden. |
 | `os-ph-rs-k6-lb1-brechung` | Brechungsgesetz: Luft - Glas - Wasser | `physik-klasse-6:ph-k6-lb1-brechung` | LP OS Physik 2025: Kl. 6, LB 1, S. 6 | Prisma-Anteil geht über den LP hinaus (nur Brechung Luft/Glas/Wasser). |
 | `os-ph-rs-k6-lb1-sammellinsen` | Sammellinsen: Brennpunkt, Brennweite, Hauptstrahlen | `physik-klasse-6:ph-k6-lb1-sammellinse` | LP OS Physik 2025: Kl. 6, LB 1, S. 6 |  |
 | `os-ph-rs-k6-lb1-optische-geraete` | Auge, Lupe und Brille | `physik-klasse-6:ph-k6-lb1-optische-geraete`, `physik-klasse-6:ph-k6-lbw-auge` | LP OS Physik 2025: Kl. 6, LB 1, S. 6 |  |
-| `os-ph-rs-k6-lb1-fotoapparat` | Fotoapparat und Projektoren | `physik-klasse-6:ph-k6-lbw-sehen`, `physik-klasse-6:ph-k6-lb1-digitalbild` | LP OS Physik 2025: Kl. 6, LB 1, S. 6 | Digitalbild (Pixel, Sensor) geht über den LP hinaus - mit Vorsicht. |
-| `os-ph-rs-k6-lb1-sonnensystem` | Aufbau des Sonnensystems: Sonne, Erde, Mond, Anordnung der Planeten | `physik-klasse-10:ph-k10-lb2-sonnensystem` | LP OS Physik 2025: Kl. 6, LB 1, S. 6 | Gym-Klasse 10; Vorsicht: Niveau prüfen (nur Aufbau/Anordnung). Dasselbe Master-Thema wird in K9 mit allowRepeat wiederholt. |
+| `os-ph-rs-k6-lb1-fotoapparat` | Fotoapparat und Projektoren | `physik-klasse-6:ph-k6-lbw-sehen`, `physik-klasse-6:ph-k6-lb1-digitalbild` + `physik-erg:ph-erg-optik-fotoapparat-aufbau` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 6, LB 1, S. 6 | Digitalbild (Pixel, Sensor) geht über den LP hinaus - mit Vorsicht. |
+| `os-ph-rs-k6-lb1-sonnensystem` | Aufbau des Sonnensystems: Sonne, Erde, Mond, Anordnung der Planeten | `physik-klasse-10:ph-k10-lb2-sonnensystem` + `physik-erg:ph-erg-optik-sonnensystem-aufbau` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 6, LB 1, S. 6 | Gym-Klasse 10; Vorsicht: Niveau prüfen (nur Aufbau/Anordnung). Dasselbe Master-Thema wird in K9 mit allowRepeat wiederholt. |
 | `os-ph-rs-k6-lb1-mondphasen` | Mondphasen und Finsternisse | `physik-klasse-6:ph-k6-lb1-sonne-mond-erde` | LP OS Physik 2025: Kl. 6, LB 1, S. 6 | LP: Mondphasen mit BA; Finsternisse (Bemerkung). |
 | `os-ph-rs-k6-lb1-projekt` | Projekt: Periskop, Kaleidoskop, Lochkamera | `physik-klasse-6:ph-k6-lb1-winkelspiegel`, `physik-klasse-6:ph-k6-lbw-lochkamera` | LP OS Physik 2025: Kl. 6, LB 1, S. 6 | LP: Gestalten eines Projektes (Bemerkung nennt Sonnenuhr, Periskop, Kaleidoskop, Lochkamera). |
 
@@ -2407,7 +2410,7 @@ Regeln: Klassen 6-10 (K6 identisch mit HS). K10 enthält Informationsübertragun
 | `os-ph-rs-k6-lb2-bewegungsarten` | Bewegungen beurteilen: geradlinig, Kreis, Schwingung; gleichförmig/ungleichförmig | `physik-klasse-6:ph-k6-lb2-bewegungsarten` | LP OS Physik 2025: Kl. 6, LB 2, S. 6 |  |
 | `os-ph-rs-k6-lb2-geschwindigkeit` | Geschwindigkeit v = s/t und Einheiten (m/s, km/h) | `physik-klasse-6:ph-k6-lb2-geschwindigkeit`, `physik-klasse-6:ph-k6-lb2-einheiten` | LP OS Physik 2025: Kl. 6, LB 2, S. 6-7 | LP: inhaltliches Lösen, Dreisatz. |
 | `os-ph-rs-k6-lb2-weg-zeit-diagramm` | Gleichförmige Bewegung: s(t)-Diagramm | `physik-klasse-6:ph-k6-lb2-wegzeit` | LP OS Physik 2025: Kl. 6, LB 2, S. 7 |  |
-| `os-ph-rs-k6-lb2-durchschnittsgeschwindigkeit` | Durchschnittsgeschwindigkeit | — (Platzhalter) | LP OS Physik 2025: Kl. 6, LB 2, S. 7 | Kein eigener Master. |
+| `os-ph-rs-k6-lb2-durchschnittsgeschwindigkeit` | Durchschnittsgeschwindigkeit | `physik-erg:ph-erg-mech-durchschnittsgeschwindigkeit` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 6, LB 2, S. 7 | Kein eigener Master. |
 | `os-ph-rs-k6-lb2-volumen` | Körper und Stoff, Volumenbestimmung | `physik-klasse-6:ph-k6-lb2-volumen` | LP OS Physik 2025: Kl. 6, LB 2, S. 7 |  |
 | `os-ph-rs-k6-lb2-masse` | Masse und Massebestimmung | `physik-klasse-6:ph-k6-lb2-masse` | LP OS Physik 2025: Kl. 6, LB 2, S. 7 |  |
 | `os-ph-rs-k6-lb2-dichte` | Dichte ρ = m/V berechnen | `physik-klasse-6:ph-k6-lb2-dichte` | LP OS Physik 2025: Kl. 6, LB 2, S. 7 |  |
@@ -2420,7 +2423,7 @@ Regeln: Klassen 6-10 (K6 identisch mit HS). K10 enthält Informationsübertragun
 | `os-ph-rs-k6-lb3-temperaturmessung` | Temperaturmessung, Celsiusskala, t(ϑ)-Diagramm | `physik-klasse-6:ph-k6-lb3-thermometer`, `physik-klasse-6:ph-k6-lb3-messreihe` | LP OS Physik 2025: Kl. 6, LB 3, S. 7 |  |
 | `os-ph-rs-k6-lb3-aggregatzustaende` | Aggregatzustände und Teilchenvorstellung | `physik-klasse-6:ph-k6-lb2-teilchenmodell`, `physik-klasse-6:ph-k6-lb3-aggregate` | LP OS Physik 2025: Kl. 6, LB 3, S. 8 | Teilchenmodell steht im Gym-LB2. |
 | `os-ph-rs-k6-lb3-zustandsaenderungen` | Schmelzen, Erstarren, Verdampfen, Kondensieren, Sieden | `physik-klasse-6:ph-k6-lb3-schmelzen` | LP OS Physik 2025: Kl. 6, LB 3, S. 8 |  |
-| `os-ph-rs-k6-lb3-verdunsten` | Verdunsten (Parfüm, Abhängigkeiten) | `physik-klasse-6:ph-k6-lb2-diffusion` | LP OS Physik 2025: Kl. 6, LB 3, S. 8 | Vorsicht: Brown'sche Bewegung geht über den LP hinaus. |
+| `os-ph-rs-k6-lb3-verdunsten` | Verdunsten (Parfüm, Abhängigkeiten) | `physik-klasse-6:ph-k6-lb2-diffusion` + `physik-erg:ph-erg-waerme-verdunsten-verdampfen-einfach` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 6, LB 3, S. 8 | Vorsicht: Brown'sche Bewegung geht über den LP hinaus. |
 | `os-ph-rs-k6-lb3-waermeausdehnung` | Volumenänderung bei Temperaturänderung | `physik-klasse-6:ph-k6-lb3-ausdehnung` | LP OS Physik 2025: Kl. 6, LB 3, S. 8 |  |
 | `os-ph-rs-k6-lb3-anomalie` | Anomalie des Wassers | `physik-klasse-6:ph-k6-lb3-anomalie` | LP OS Physik 2025: Kl. 6, LB 3, S. 8 |  |
 
@@ -2438,22 +2441,22 @@ Regeln: Klassen 6-10 (K6 identisch mit HS). K10 enthält Informationsübertragun
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-rs-k6-lbw1-sachverhalte` | Physikalische Sachverhalte in Märchen und Geschichten finden und bewerten | — (Platzhalter) | LP OS Physik 2025: Kl. 6, Wahlbereich 1, S. 9 | Literaturbezogen; kein Master. |
-| `os-ph-rs-k6-lbw1-groessen` | Größen (Weg, Zeit, Geschwindigkeit, Masse, Volumen, Dichte) in Geschichten | — (Platzhalter) | LP OS Physik 2025: Kl. 6, Wahlbereich 1, S. 9 | Die Master dieser Größen sind im Pflichtteil vergeben. |
+| `os-ph-rs-k6-lbw1-sachverhalte` | Physikalische Sachverhalte in Märchen und Geschichten finden und bewerten | `physik-erg:ph-erg-wahl-maerchen-sachverhalte` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 6, Wahlbereich 1, S. 9 | Literaturbezogen; kein Master. |
+| `os-ph-rs-k6-lbw1-groessen` | Größen (Weg, Zeit, Geschwindigkeit, Masse, Volumen, Dichte) in Geschichten | `physik-erg:ph-erg-wahl-maerchen-groessen` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 6, Wahlbereich 1, S. 9 | Die Master dieser Größen sind im Pflichtteil vergeben. |
 
 **Wahlbereich 2: Orientierung bei Tag und Nacht** (Wahlbereich, 2 Wochen; LP S. 9)
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-rs-k6-lbw2-grundlagen` | Physikalische und astronomische Grundlagen der Orientierung (Erde, Sonne, Sterne, Satelliten) | — (Platzhalter) | LP OS Physik 2025: Kl. 6, Wahlbereich 2, S. 9 | Kein Master. |
-| `os-ph-rs-k6-lbw2-nutzen` | Orientierungshilfen nutzen: Kompass, Schattenstab, Navigation | — (Platzhalter) | LP OS Physik 2025: Kl. 6, Wahlbereich 2, S. 9 | Kein Master. |
+| `os-ph-rs-k6-lbw2-grundlagen` | Physikalische und astronomische Grundlagen der Orientierung (Erde, Sonne, Sterne, Satelliten) | `physik-erg:ph-erg-optik-orientierung-grundlagen` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 6, Wahlbereich 2, S. 9 | Kein Master. |
+| `os-ph-rs-k6-lbw2-nutzen` | Orientierungshilfen nutzen: Kompass, Schattenstab, Navigation | `physik-erg:ph-erg-optik-orientierung-kompass-navigation` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 6, Wahlbereich 2, S. 9 | Kein Master. |
 
 **Wahlbereich 3: Die Geschichte der Zeitmessung** (Wahlbereich, 2 Wochen; LP S. 9)
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-rs-k6-lbw3-verfahren` | Zeitmessverfahren und Prinzip der Zeitmessung | — (Platzhalter) | LP OS Physik 2025: Kl. 6, Wahlbereich 3, S. 9 | Kein Master. |
-| `os-ph-rs-k6-lbw3-fehler-historie` | Fehlerbetrachtung und historische Einordnung der Zeitmessung | — (Platzhalter) | LP OS Physik 2025: Kl. 6, Wahlbereich 3, S. 9 | Kein Master. |
+| `os-ph-rs-k6-lbw3-verfahren` | Zeitmessverfahren und Prinzip der Zeitmessung | `physik-erg:ph-erg-wahl-zeitmessung-verfahren` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 6, Wahlbereich 3, S. 9 | Kein Master. |
+| `os-ph-rs-k6-lbw3-fehler-historie` | Fehlerbetrachtung und historische Einordnung der Zeitmessung | `physik-erg:ph-erg-wahl-zeitmessung-fehler-historie` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 6, Wahlbereich 3, S. 9 | Kein Master. |
 
 
 #### Klasse 7 (RS)
@@ -2466,11 +2469,11 @@ Regeln: Klassen 6-10 (K6 identisch mit HS). K10 enthält Informationsübertragun
 | `os-ph-rs-k7-lb1-gewichtskraft` | Gewichtskraft und Zusammenhang zwischen Masse und Gewichtskraft | `physik-klasse-7:ph-k7-lb1-gewichtskraft` | LP OS Physik 2025: Kl. 7 RS, LB 1, S. 23 |  |
 | `os-ph-rs-k7-lb1-federkraft` | Federkraft und Kraftmessung (SE) | `physik-klasse-7:ph-k7-lb1-feder` | LP OS Physik 2025: Kl. 7 RS, LB 1, S. 23 |  |
 | `os-ph-rs-k7-lb1-reibung` | Wirkungen der Reibung: erwünscht/unerwünscht, vergrößern/verkleinern | `physik-klasse-7:ph-k7-lb1-reibung` | LP OS Physik 2025: Kl. 7 RS, LB 1, S. 23 |  |
-| `os-ph-rs-k7-lb1-arbeit` | Mechanische Arbeit W = F·s (Hub-, Verformungsarbeit) | — (Platzhalter) | LP OS Physik 2025: Kl. 7 RS, LB 1, S. 24 | Kein Master für mechanische Arbeit. |
-| `os-ph-rs-k7-lb1-leistung` | Mechanische Leistung P = W/t | — (Platzhalter) | LP OS Physik 2025: Kl. 7 RS, LB 1, S. 24 | Der generische Gym-Master leistung (P = E/t) wird in LB3 für E = P·t genutzt. |
+| `os-ph-rs-k7-lb1-arbeit` | Mechanische Arbeit W = F·s (Hub-, Verformungsarbeit) | `physik-erg:ph-erg-energie-arbeit-w-fs` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 7 RS, LB 1, S. 24 | Kein Master für mechanische Arbeit. |
+| `os-ph-rs-k7-lb1-leistung` | Mechanische Leistung P = W/t | `physik-erg:ph-erg-energie-leistung-p-wt` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 7 RS, LB 1, S. 24 | Der generische Gym-Master leistung (P = E/t) wird in LB3 für E = P·t genutzt. |
 | `os-ph-rs-k7-lb1-hebel` | Kräfte bei Hebeln | `physik-klasse-7:ph-k7-lb1-hebel` | LP OS Physik 2025: Kl. 7 RS, LB 1, S. 24 |  |
 | `os-ph-rs-k7-lb1-rollen` | Kräfte bei Rollen | `physik-klasse-7:ph-k7-lbw-flasche` | LP OS Physik 2025: Kl. 7 RS, LB 1, S. 24 | Master aus dem Gym-Wahlbereich. |
-| `os-ph-rs-k7-lb1-goldene-regel` | Goldene Regel der Mechanik, geneigte Ebene, Vergleich der Arbeit | `physik-klasse-7:ph-k7-lbw-kraftwandler` | LP OS Physik 2025: Kl. 7 RS, LB 1, S. 24 | Vorsicht: Master Kraftwandler früher und heute - Teilabdeckung. |
+| `os-ph-rs-k7-lb1-goldene-regel` | Goldene Regel der Mechanik, geneigte Ebene, Vergleich der Arbeit | `physik-klasse-7:ph-k7-lbw-kraftwandler` + `physik-erg:ph-erg-mech-goldene-regel-kraftwandler` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 7 RS, LB 1, S. 24 | Vorsicht: Master Kraftwandler früher und heute - Teilabdeckung. |
 
 **LB 2: Energie, Umwelt, Mensch** (8 Ustd.; LP S. 24)
 
@@ -2479,43 +2482,43 @@ Regeln: Klassen 6-10 (K6 identisch mit HS). K10 enthält Informationsübertragun
 | `os-ph-rs-k7-lb2-energieformen` | Energie als Eigenschaft von Körpern, Energieformen | `physik-klasse-7:ph-k7-lb3-energieformen` | LP OS Physik 2025: Kl. 7 RS, LB 2, S. 24 |  |
 | `os-ph-rs-k7-lb2-energietraeger` | Fossile und regenerative Energieträger | `physik-klasse-9:ph-k9-lb2-erneuerbar` | LP OS Physik 2025: Kl. 7 RS, LB 2, S. 24 | Master aus Gym-Klasse 9. |
 | `os-ph-rs-k7-lb2-energieumwandlung` | Energieumwandlung und -übertragung | `physik-klasse-7:ph-k7-lb3-energie`, `physik-klasse-7:ph-k7-lb3-umwandlung` | LP OS Physik 2025: Kl. 7 RS, LB 2, S. 24 |  |
-| `os-ph-rs-k7-lb2-kraftwerke` | Arten und Prinzipien von Kraftwerken | `physik-klasse-9:ph-k9-lb2-kraftwerk`, `physik-klasse-9:ph-k9-lb2-versorgung` | LP OS Physik 2025: Kl. 7 RS, LB 2, S. 24 |  |
+| `os-ph-rs-k7-lb2-kraftwerke` | Arten und Prinzipien von Kraftwerken | `physik-klasse-9:ph-k9-lb2-kraftwerk`, `physik-klasse-9:ph-k9-lb2-versorgung` + `physik-erg:ph-erg-energie-kraftwerke-energieumwandlung` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 7 RS, LB 2, S. 24 |  |
 | `os-ph-rs-k7-lb2-wirkungsgrad` | Wirkungsgrad | `physik-klasse-7:ph-k7-lb3-wirkungsgrad` | LP OS Physik 2025: Kl. 7 RS, LB 2, S. 24 | Der zweite Wirkungsgrad-Master (K9) wird in K8 LB3 genutzt. |
-| `os-ph-rs-k7-lb2-energieerhaltung` | Energieerhaltungssatz | — (Platzhalter) | LP OS Physik 2025: Kl. 7 RS, LB 2, S. 24 | Kein Sek-I-Master (Energieerhaltung nur Oberstufe, ausgeschlossen). |
+| `os-ph-rs-k7-lb2-energieerhaltung` | Energieerhaltungssatz | `physik-erg:ph-erg-energie-energieerhaltung-prinzip` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 7 RS, LB 2, S. 24 | Kein Sek-I-Master (Energieerhaltung nur Oberstufe, ausgeschlossen). |
 
 **LB 3: Elektrische Leitungsvorgänge** (20 Ustd.; LP S. 25)
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
 | `os-ph-rs-k7-lb3-ladungstrennung` | Ladungstrennung durch Reibung | `physik-klasse-7:ph-k7-lb1-elektrostatik` | LP OS Physik 2025: Kl. 7 RS, LB 3, S. 25 |  |
-| `os-ph-rs-k7-lb3-leitungsmodell` | Elektrisches Leitungsmodell | `physik-klasse-7:ph-k7-lb2-leitung` | LP OS Physik 2025: Kl. 7 RS, LB 3, S. 25 | Vorsicht: Master enthält auch Flüssigkeiten/Gase. |
+| `os-ph-rs-k7-lb3-leitungsmodell` | Elektrisches Leitungsmodell | `physik-klasse-7:ph-k7-lb2-leitung` + `physik-erg:ph-erg-elek-leitungsmodell-metall-einfach` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 7 RS, LB 3, S. 25 | Vorsicht: Master enthält auch Flüssigkeiten/Gase. |
 | `os-ph-rs-k7-lb3-stromstaerke` | Elektrische Stromstärke und Stromstärkemessung | `physik-klasse-7:ph-k7-lb2-stromstaerke` | LP OS Physik 2025: Kl. 7 RS, LB 3, S. 25 |  |
 | `os-ph-rs-k7-lb3-spannung` | Elektrische Spannung, Gleich- und Wechselspannung | `physik-klasse-7:ph-k7-lb2-spannung` | LP OS Physik 2025: Kl. 7 RS, LB 3, S. 25 |  |
 | `os-ph-rs-k7-lb3-messen` | Spannungs- und Stromstärkemessung (SE) | `physik-klasse-7:ph-k7-lb2-messen`, `physik-klasse-7:ph-k7-lb2-strom` | LP OS Physik 2025: Kl. 7 RS, LB 3, S. 25 |  |
-| `os-ph-rs-k7-lb3-unverzweigter-stromkreis` | Unverzweigter Stromkreis: I = I1 = I2, U = U1 + U2 | `physik-klasse-7:ph-k7-lb2-reihe` | LP OS Physik 2025: Kl. 7 RS, LB 3, S. 25 | Master enthält ggf. Widerstände in Reihe - Niveau prüfen. |
+| `os-ph-rs-k7-lb3-unverzweigter-stromkreis` | Unverzweigter Stromkreis: I = I1 = I2, U = U1 + U2 | `physik-klasse-7:ph-k7-lb2-reihe` + `physik-erg:ph-erg-elek-reihenschaltung-einfach` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 7 RS, LB 3, S. 25 | Master enthält ggf. Widerstände in Reihe - Niveau prüfen. |
 | `os-ph-rs-k7-lb3-verzweigter-stromkreis` | Verzweigter Stromkreis: I = I1 + I2, U = U1 = U2 | `physik-klasse-7:ph-k7-lb2-parallel` | LP OS Physik 2025: Kl. 7 RS, LB 3, S. 25 |  |
-| `os-ph-rs-k7-lb3-elektrische-leistung` | Elektrische Leistung P = U·I | — (Platzhalter) | LP OS Physik 2025: Kl. 7 RS, LB 3, S. 25 | Kein Master für P = U·I. |
+| `os-ph-rs-k7-lb3-elektrische-leistung` | Elektrische Leistung P = U·I | `physik-erg:ph-erg-elek-elektrische-leistung-und-arbeit` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 7 RS, LB 3, S. 25 | Kein Master für P = U·I. |
 | `os-ph-rs-k7-lb3-elektrische-energie` | Elektrische Energie E = P·t, Energiekosten, rationeller Umgang | `physik-klasse-7:ph-k7-lb3-leistung`, `physik-klasse-7:ph-k7-lb3-sparen` | LP OS Physik 2025: Kl. 7 RS, LB 3, S. 25 | Leistung-Master ist generisch (E = P·t); elektrische Beispiele (kWh) fehlen - Teilabdeckung. |
 
 **Wahlbereich 1: Naturgewalten Blitz und Donner** (Wahlbereich, 2 Wochen; LP S. 25)
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-rs-k7-lbw1-entstehung` | Entstehung von Blitz und Donner, Entfernung von Gewittern | — (Platzhalter) | LP OS Physik 2025: Kl. 7 RS, Wahlbereich 1, S. 25 | Kein Master. |
-| `os-ph-rs-k7-lbw1-schutz` | Schutzmaßnahmen: Verhalten bei Gewitter, Blitzableiter | — (Platzhalter) | LP OS Physik 2025: Kl. 7 RS, Wahlbereich 1, S. 25 | Kein Master. |
+| `os-ph-rs-k7-lbw1-entstehung` | Entstehung von Blitz und Donner, Entfernung von Gewittern | `physik-erg:ph-erg-waerme-blitz-donner-entstehung` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 7 RS, Wahlbereich 1, S. 25 | Kein Master. |
+| `os-ph-rs-k7-lbw1-schutz` | Schutzmaßnahmen: Verhalten bei Gewitter, Blitzableiter | `physik-erg:ph-erg-waerme-blitz-donner-schutz` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 7 RS, Wahlbereich 1, S. 25 | Kein Master. |
 
 **Wahlbereich 2: Einfache Maschinen** (Wahlbereich, 2 Wochen; LP S. 26)
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-rs-k7-lbw2-getriebe` | Umwandlung von Drehbewegungen in geradlinige Bewegungen, einfache Getriebe | — (Platzhalter) | LP OS Physik 2025: Kl. 7 RS, Wahlbereich 2, S. 26 | Kein Master (Hebel und Flaschenzug sind in LB1 vergeben). |
+| `os-ph-rs-k7-lbw2-getriebe` | Umwandlung von Drehbewegungen in geradlinige Bewegungen, einfache Getriebe | `physik-erg:ph-erg-mech-getriebe-drehbewegung` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 7 RS, Wahlbereich 2, S. 26 | Kein Master (Hebel und Flaschenzug sind in LB1 vergeben). |
 
 **Wahlbereich 3: Körper im Gleichgewicht** (Wahlbereich, 2 Wochen; LP S. 26)
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-rs-k7-lbw3-gleichgewichtsarten` | Gleichgewichtsarten: stabil, labil, indifferent | — (Platzhalter) | LP OS Physik 2025: Kl. 7 RS, Wahlbereich 3, S. 26 | Kein Master. |
-| `os-ph-rs-k7-lbw3-schwerpunkt` | Schwerpunkt regelmäßiger und unregelmäßiger Körper, stabile Konstruktionen | — (Platzhalter) | LP OS Physik 2025: Kl. 7 RS, Wahlbereich 3, S. 26 | Kein Master. |
+| `os-ph-rs-k7-lbw3-gleichgewichtsarten` | Gleichgewichtsarten: stabil, labil, indifferent | `physik-erg:ph-erg-mech-gleichgewichtsarten` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 7 RS, Wahlbereich 3, S. 26 | Kein Master. |
+| `os-ph-rs-k7-lbw3-schwerpunkt` | Schwerpunkt regelmäßiger und unregelmäßiger Körper, stabile Konstruktionen | `physik-erg:ph-erg-mech-schwerpunkt` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 7 RS, Wahlbereich 3, S. 26 | Kein Master. |
 
 
 #### Klasse 8 (RS)
@@ -2528,7 +2531,7 @@ Regeln: Klassen 6-10 (K6 identisch mit HS). K10 enthält Informationsübertragun
 | `os-ph-rs-k8-lb1-widerstand` | Elektrischer Widerstand R = U/I, Zusammenhang I, U, R | `physik-klasse-8:ph-k8-lb3-widerstand`, `physik-klasse-6:ph-k6-lb4-widerstand` | LP OS Physik 2025: Kl. 8 RS, LB 1, S. 27 | K6-Master (Gym) als Einführungsquelle. |
 | `os-ph-rs-k8-lb1-berechnung` | Berechnung von Widerstand, Spannung und Stromstärke | `physik-klasse-8:ph-k8-lb3-ohmgesetz` | LP OS Physik 2025: Kl. 8 RS, LB 1, S. 28 |  |
 | `os-ph-rs-k8-lb1-leiterwiderstand` | Abhängigkeit des Widerstandes von Länge, Querschnittsfläche und Stoff | `physik-klasse-8:ph-k8-lb3-widerstandgesetz` | LP OS Physik 2025: Kl. 8 RS, LB 1, S. 28 | R = ρ·l/A nur Differenzierung. |
-| `os-ph-rs-k8-lb1-kurzschluss-sicherungen` | Kurzschluss und Sicherungen | — (Platzhalter) | LP OS Physik 2025: Kl. 8 RS, LB 1, S. 28 | Kein K8-Master. |
+| `os-ph-rs-k8-lb1-kurzschluss-sicherungen` | Kurzschluss und Sicherungen | `physik-erg:ph-erg-elek-kurzschluss-sicherungen` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 8 RS, LB 1, S. 28 | Kein K8-Master. |
 | `os-ph-rs-k8-lb1-bauelemente` | Festwiderstände und verstellbare Widerstände | `physik-klasse-8:ph-k8-lb3-bauelemente` | LP OS Physik 2025: Kl. 8 RS, LB 1, S. 28 |  |
 | `os-ph-rs-k8-lb1-vorwiderstand` | Vorwiderstände mit Berechnung | `physik-klasse-8:ph-k8-lb3-reihenschaltung` | LP OS Physik 2025: Kl. 8 RS, LB 1, S. 28 | Master Widerstände in Reihe passt zur Berechnung des Vorwiderstands. |
 
@@ -2555,7 +2558,7 @@ Regeln: Klassen 6-10 (K6 identisch mit HS). K10 enthält Informationsübertragun
 | `os-ph-rs-k8-lb3-waermemenge` | Wärme, Masse, Temperaturdifferenz und Stoff: Q = c·m·ΔT | `physik-klasse-8:ph-k8-lb2-spezwaerme`, `physik-klasse-8:ph-k8-lb2-mischen` | LP OS Physik 2025: Kl. 8 RS, LB 3, S. 29 | Mischungstemperatur als Anwendung der Q-Formel (nicht explizit im LP). |
 | `os-ph-rs-k8-lb3-wirkungsgrad` | Wirkungsgrad mit Berechnung | `physik-klasse-9:ph-k9-lb2-wirkungsgrad` | LP OS Physik 2025: Kl. 8 RS, LB 3, S. 29 | Master aus Gym-Klasse 9. |
 | `os-ph-rs-k8-lb3-umwandlungswaerme` | Aggregatzustandsänderungen und Umwandlungswärme, ϑ(t)-Diagramm | `physik-klasse-8:ph-k8-lb2-umwandlungswaerme` | LP OS Physik 2025: Kl. 8 RS, LB 3, S. 29 |  |
-| `os-ph-rs-k8-lb3-waermekraftmaschinen` | Viertakt-Otto- und Dieselmotor, Energieumwandlungen, Umweltverträglichkeit | — (Platzhalter) | LP OS Physik 2025: Kl. 8 RS, LB 3, S. 29 | Kein Master. |
+| `os-ph-rs-k8-lb3-waermekraftmaschinen` | Viertakt-Otto- und Dieselmotor, Energieumwandlungen, Umweltverträglichkeit | `physik-erg:ph-erg-waerme-otto-diesel-viertakt` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 8 RS, LB 3, S. 29 | Kein Master. |
 | `os-ph-rs-k8-lb3-klimaphysik` | Klimaphysik: natürlicher und anthropogener Treibhauseffekt | `physik-klasse-8:ph-k8-lb2-treibhaus`, `physik-klasse-8:ph-k8-lb2-klima` | LP OS Physik 2025: Kl. 8 RS, LB 3, S. 29 |  |
 
 **Wahlbereich 1: Physik des Fliegens** (Wahlbereich, 2 Wochen; LP S. 30)
@@ -2569,14 +2572,14 @@ Regeln: Klassen 6-10 (K6 identisch mit HS). K10 enthält Informationsübertragun
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-rs-k8-lbw2-messprinzipien` | Messprinzipien und ausgewähltes Messverfahren | `physik-klasse-8:ph-k8-lbw-messen` | LP OS Physik 2025: Kl. 8 RS, Wahlbereich 2, S. 30 |  |
+| `os-ph-rs-k8-lbw2-messprinzipien` | Messprinzipien und ausgewähltes Messverfahren | `physik-klasse-8:ph-k8-lbw-messen` + `physik-erg:ph-erg-wahl-kalibrierung-sensoren` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 8 RS, Wahlbereich 2, S. 30 |  |
 | `os-ph-rs-k8-lbw2-sensoren` | Sensoren (Temperatur, Druck, Impulse) | `physik-klasse-8:ph-k8-lbw-sensor` | LP OS Physik 2025: Kl. 8 RS, Wahlbereich 2, S. 30 |  |
 
 **Wahlbereich 3: Physik an Kraftfahrzeugen** (Wahlbereich, 2 Wochen; LP S. 30)
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-rs-k8-lbw3-kfz-technik` | Arten von Kraftfahrzeugen, Baugruppen und Geschichte | — (Platzhalter) | LP OS Physik 2025: Kl. 8 RS, Wahlbereich 3, S. 30 | Kein Master. |
+| `os-ph-rs-k8-lbw3-kfz-technik` | Arten von Kraftfahrzeugen, Baugruppen und Geschichte | `physik-erg:ph-erg-waerme-kfz-baugruppen-antriebe` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 8 RS, Wahlbereich 3, S. 30 | Kein Master. |
 
 
 #### Klasse 9 (RS)
@@ -2585,7 +2588,7 @@ Regeln: Klassen 6-10 (K6 identisch mit HS). K10 enthält Informationsübertragun
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-rs-k9-lb1-eigenleitung` | Eigenleitung in Halbleitern: Aufbau, Ladungsträger | — (Platzhalter) | LP OS Physik 2025: Kl. 9 RS, LB 1, S. 31 | Gym-Master halbleiter behandelt Dotierung/pn-Übergang und ist in n-/p-Leitung vergeben. |
+| `os-ph-rs-k9-lb1-eigenleitung` | Eigenleitung in Halbleitern: Aufbau, Ladungsträger | `physik-erg:ph-erg-elek-eigenleitung-halbleiter` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 9 RS, LB 1, S. 31 | Gym-Master halbleiter behandelt Dotierung/pn-Übergang und ist in n-/p-Leitung vergeben. |
 | `os-ph-rs-k9-lb1-widerstandsaenderung` | Widerstandsänderung mit SE: Fotowiderstand, Heißleiter | `physik-klasse-8:ph-k8-lb3-ntc-ptc` | LP OS Physik 2025: Kl. 9 RS, LB 1, S. 31 | Fotowiderstand fehlt. |
 | `os-ph-rs-k9-lb1-dotierte-halbleiter` | n-Leitung, p-Leitung in dotierten Halbleitern | `physik-klasse-9:ph-k9-lb1-halbleiter` | LP OS Physik 2025: Kl. 9 RS, LB 1, S. 32 |  |
 | `os-ph-rs-k9-lb1-halbleiterdiode` | Halbleiterdiode: Aufbau, Sperr- und Durchlassrichtung | `physik-klasse-9:ph-k9-lb1-diode`, `physik-klasse-9:ph-k9-lb1-elektronik` | LP OS Physik 2025: Kl. 9 RS, LB 1, S. 32 |  |
@@ -2596,10 +2599,10 @@ Regeln: Klassen 6-10 (K6 identisch mit HS). K10 enthält Informationsübertragun
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-rs-k9-lb2-radioaktivitaet` | Natürliche Radioaktivität: Eigenschaften, Wirkungen, Nachweis, Schutz | `physik-klasse-9:ph-k9-lbw-radioaktivitaet` | LP OS Physik 2025: Kl. 9 RS, LB 2, S. 32 |  |
+| `os-ph-rs-k9-lb2-radioaktivitaet` | Natürliche Radioaktivität: Eigenschaften, Wirkungen, Nachweis, Schutz | `physik-klasse-9:ph-k9-lbw-radioaktivitaet` + `physik-erg:ph-erg-strahl-natuerliche-radioaktivitaet` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 9 RS, LB 2, S. 32 |  |
 | `os-ph-rs-k9-lb2-strahlungsarten` | Alpha-, Beta-, Gamma-Strahlung | `physik-klasse-9:ph-k9-lbw-strahlung` | LP OS Physik 2025: Kl. 9 RS, LB 2, S. 32 |  |
-| `os-ph-rs-k9-lb2-halbwertszeit` | Halbwertszeit und Zerfallsgleichung | — (Platzhalter) | LP OS Physik 2025: Kl. 9 RS, LB 2, S. 32 | Nur Oberstufen-Master vorhanden (ausgeschlossen). |
-| `os-ph-rs-k9-lb2-kernphysik-anwendungen` | Künstliche Kernumwandlungen, Forschung und Medizintechnik | — (Platzhalter) | LP OS Physik 2025: Kl. 9 RS, LB 2, S. 32 | Nur Oberstufen-Master vorhanden (ausgeschlossen). |
+| `os-ph-rs-k9-lb2-halbwertszeit` | Halbwertszeit und Zerfallsgleichung | `physik-erg:ph-erg-strahl-halbwertszeit`, `physik-erg:ph-erg-strahl-zerfallsgleichungen` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 9 RS, LB 2, S. 32 | Nur Oberstufen-Master vorhanden (ausgeschlossen). |
+| `os-ph-rs-k9-lb2-kernphysik-anwendungen` | Künstliche Kernumwandlungen, Forschung und Medizintechnik | `physik-erg:ph-erg-strahl-kernumwandlung-anwendungen` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 9 RS, LB 2, S. 32 | Nur Oberstufen-Master vorhanden (ausgeschlossen). |
 | `os-ph-rs-k9-lb2-kernkraftwerk` | Kernkraftwerk: Aufbau, Wirkungsweise, Vor- und Nachteile | `physik-klasse-9:ph-k9-lb2-kernenergie` | LP OS Physik 2025: Kl. 9 RS, LB 2, S. 32 |  |
 
 **LB 3: Kosmos, Erde und Mensch** (14 Ustd.; LP S. 33)
@@ -2607,16 +2610,16 @@ Regeln: Klassen 6-10 (K6 identisch mit HS). K10 enthält Informationsübertragun
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
 | `os-ph-rs-k9-lb3-weltbilder` | Geschichte der Astronomie: Altertum, geo- und heliozentrisches Weltbild | `physik-klasse-10:ph-k10-lb2-weltbild` | LP OS Physik 2025: Kl. 9 RS, LB 3, S. 33 | Gym-Klasse 10. |
-| `os-ph-rs-k9-lb3-horizontsystem` | Orientierung am Sternenhimmel: Horizont, Zenit, Meridian, Azimut und Höhe, drehbare Sternkarte | — (Platzhalter) | LP OS Physik 2025: Kl. 9 RS, LB 3, S. 33 | Kein Master. |
-| `os-ph-rs-k9-lb3-sterne-sternbilder` | Sterne und Sternbilder (Beobachtungsaufgabe) | `physik-klasse-10:ph-k10-lb2-beobachtung` | LP OS Physik 2025: Kl. 9 RS, LB 3, S. 33 | Vorsicht: Master Astronomische Beobachtung - Teilabdeckung. |
-| `os-ph-rs-k9-lb3-sonne-als-stern` | Sonne als Stern: Sonnenaktivität, Wirkungen auf die Erde | — (Platzhalter) | LP OS Physik 2025: Kl. 9 RS, LB 3, S. 33 | Kein Master. |
+| `os-ph-rs-k9-lb3-horizontsystem` | Orientierung am Sternenhimmel: Horizont, Zenit, Meridian, Azimut und Höhe, drehbare Sternkarte | `physik-erg:ph-erg-optik-horizontsystem-sternkarte` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 9 RS, LB 3, S. 33 | Kein Master. |
+| `os-ph-rs-k9-lb3-sterne-sternbilder` | Sterne und Sternbilder (Beobachtungsaufgabe) | `physik-klasse-10:ph-k10-lb2-beobachtung` + `physik-erg:ph-erg-optik-sternbilder-beobachtung` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 9 RS, LB 3, S. 33 | Vorsicht: Master Astronomische Beobachtung - Teilabdeckung. |
+| `os-ph-rs-k9-lb3-sonne-als-stern` | Sonne als Stern: Sonnenaktivität, Wirkungen auf die Erde | `physik-erg:ph-erg-optik-sonne-als-stern` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 9 RS, LB 3, S. 33 | Kein Master. |
 | `os-ph-rs-k9-lb3-erde-mond` | Erde und Mond: Eigenschaften, Gezeiten, Finsternisse | `physik-klasse-10:ph-k10-lb2-mond` | LP OS Physik 2025: Kl. 9 RS, LB 3, S. 33 | Gezeiten fehlen im Master. |
 | `os-ph-rs-k9-lb3-planeten` | Planeten, Planetoiden, Kometen, Meteoriten | `physik-klasse-10:ph-k10-lb2-sonnensystem` | LP OS Physik 2025: Kl. 9 RS, LB 3, S. 33 | allowRepeat: Wiederholung von Kl. 6, LB 1 (LP-Verweis in Kl. 9 LB 3: "Kl. 6, LB 1"). |
 | `os-ph-rs-k9-lb3-kepler` | Bewegungen der Planeten: Kepler'sche Gesetze | `physik-klasse-10:ph-k10-lb2-kepler` | LP OS Physik 2025: Kl. 9 RS, LB 3, S. 33 |  |
 | `os-ph-rs-k9-lb3-gravitation` | Gravitationsgesetz | `physik-klasse-10:ph-k10-lb2-gravitation` | LP OS Physik 2025: Kl. 9 RS, LB 3, S. 33 |  |
 | `os-ph-rs-k9-lb3-weltall` | Einteilung des Weltalls, Galaxien, Entfernungen und Lichtjahr | `physik-klasse-10:ph-k10-lb2-lichtjahr` | LP OS Physik 2025: Kl. 9 RS, LB 3, S. 33 | LP-Bemerkung: Einteilung des Weltalls; Galaxien. |
-| `os-ph-rs-k9-lb3-sternentwicklung` | Entstehung und Entwicklung von Sternen | `physik-klasse-10:ph-k10-lb2-hrd` | LP OS Physik 2025: Kl. 9 RS, LB 3, S. 33 | Vorsicht: HRD geht über das LP-Niveau (nur Entwicklung von Sternen) hinaus. |
-| `os-ph-rs-k9-lb3-weltall-entstehung` | Entstehung des Weltalls, Stellung des Menschen im Weltall | — (Platzhalter) | LP OS Physik 2025: Kl. 9 RS, LB 3, S. 33 | Kein Master. |
+| `os-ph-rs-k9-lb3-sternentwicklung` | Entstehung und Entwicklung von Sternen | `physik-klasse-10:ph-k10-lb2-hrd` + `physik-erg:ph-erg-optik-sternentwicklung-einfach` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 9 RS, LB 3, S. 33 | Vorsicht: HRD geht über das LP-Niveau (nur Entwicklung von Sternen) hinaus. |
+| `os-ph-rs-k9-lb3-weltall-entstehung` | Entstehung des Weltalls, Stellung des Menschen im Weltall | `physik-erg:ph-erg-optik-weltall-entstehung` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 9 RS, LB 3, S. 33 | Kein Master. |
 
 **LB 4: Bewegungen und ihre Ursachen** (20 Ustd.; LP S. 34)
 
@@ -2628,30 +2631,30 @@ Regeln: Klassen 6-10 (K6 identisch mit HS). K10 enthält Informationsübertragun
 | `os-ph-rs-k9-lb4-beschleunigung` | Beschleunigung, v = a·t, s = a/2·t² | `physik-klasse-9:ph-k9-lb3-beschleunigung`, `physik-klasse-9:ph-k9-lb3-bewegung` | LP OS Physik 2025: Kl. 9 RS, LB 4, S. 34 |  |
 | `os-ph-rs-k9-lb4-freier-fall` | Freier Fall: Fallbeschleunigung, Gültigkeitsbedingungen | `physik-klasse-9:ph-k9-lb3-freiefall` | LP OS Physik 2025: Kl. 9 RS, LB 4, S. 34 |  |
 | `os-ph-rs-k9-lb4-traegheitsgesetz` | Trägheitsgesetz | `physik-klasse-10:ph-k10-lb1n-traegheit` | LP OS Physik 2025: Kl. 9 RS, LB 4, S. 34 | Gym-Klasse 10. |
-| `os-ph-rs-k9-lb4-wechselwirkungsgesetz` | Wechselwirkungsgesetz | `physik-klasse-10:ph-k10-lb1n-newton` | LP OS Physik 2025: Kl. 9 RS, LB 4, S. 34 | Vorsicht: Master ist Überblick über die Newton'schen Gesetze. |
+| `os-ph-rs-k9-lb4-wechselwirkungsgesetz` | Wechselwirkungsgesetz | `physik-klasse-10:ph-k10-lb1n-newton` + `physik-erg:ph-erg-mech-wechselwirkung-folgen` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 9 RS, LB 4, S. 34 | Vorsicht: Master ist Überblick über die Newton'schen Gesetze. |
 | `os-ph-rs-k9-lb4-grundgesetz` | Newton'sches Grundgesetz F = m·a | `physik-klasse-10:ph-k10-lb1n-fma` | LP OS Physik 2025: Kl. 9 RS, LB 4, S. 34 | Gym-Klasse 10. |
 | `os-ph-rs-k9-lb4-schwingungsgroessen` | Mechanische Schwingungen: Ursachen, Amplitude, Periodendauer, Frequenz | `physik-klasse-10:ph-k10-lb1-amplitude`, `physik-klasse-10:ph-k10-lb1-frequenz` | LP OS Physik 2025: Kl. 9 RS, LB 4, S. 34 | Gym-Klasse 10. |
 | `os-ph-rs-k9-lb4-fadenpendel` | Fadenpendel T = 2π√(l/g), y(t)-Diagramm | `physik-klasse-10:ph-k10-lb1-pendel` | LP OS Physik 2025: Kl. 9 RS, LB 4, S. 34 |  |
 | `os-ph-rs-k9-lb4-federschwinger` | Federschwinger, rücktreibende Kraft | `physik-klasse-10:ph-k10-lb1-feder` | LP OS Physik 2025: Kl. 9 RS, LB 4, S. 34 | LP-Bemerkung: Trägheit des Schwingers, rücktreibende Kraft. |
-| `os-ph-rs-k9-lb4-schwingungsenergie` | Energieumwandlungen bei Schwingungen, gedämpfte/ungedämpfte Schwingungen | — (Platzhalter) | LP OS Physik 2025: Kl. 9 RS, LB 4, S. 34 | Kein Sek-I-Master (Dämpfung nur Oberstufe, ausgeschlossen). |
+| `os-ph-rs-k9-lb4-schwingungsenergie` | Energieumwandlungen bei Schwingungen, gedämpfte/ungedämpfte Schwingungen | `physik-erg:ph-erg-mech-schwingungsenergie` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 9 RS, LB 4, S. 34 | Kein Sek-I-Master (Dämpfung nur Oberstufe, ausgeschlossen). |
 
 **Wahlbereich 1: Utopische Physik** (Wahlbereich, 2 Wochen; LP S. 35)
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-rs-k9-lbw1-science-fiction` | Physikalische Sachverhalte in Science-Fiction finden und bewerten | — (Platzhalter) | LP OS Physik 2025: Kl. 9 RS, Wahlbereich 1, S. 35 | Kein Master. |
+| `os-ph-rs-k9-lbw1-science-fiction` | Physikalische Sachverhalte in Science-Fiction finden und bewerten | `physik-erg:ph-erg-wahl-utopische-physik-science-fiction` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 9 RS, Wahlbereich 1, S. 35 | Kein Master. |
 
 **Wahlbereich 2: Leitungsvorgänge in Röhren** (Wahlbereich, 2 Wochen; LP S. 35)
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-rs-k9-lbw2-roehren` | Elektronenstrahlröhre, Bildröhre, Röntgenröhre, gasgefüllte Röhren | — (Platzhalter) | LP OS Physik 2025: Kl. 9 RS, Wahlbereich 2, S. 35 | Nur Oberstufen-Master vorhanden (ausgeschlossen). |
+| `os-ph-rs-k9-lbw2-roehren` | Elektronenstrahlröhre, Bildröhre, Röntgenröhre, gasgefüllte Röhren | `physik-erg:ph-erg-elek-roehren-elektronenstrahl` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 9 RS, Wahlbereich 2, S. 35 | Nur Oberstufen-Master vorhanden (ausgeschlossen). |
 
 **Wahlbereich 3: Werfen und Springen - zusammengesetzte Bewegungen** (Wahlbereich, 2 Wochen; LP S. 35)
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-rs-k9-lbw3-wuerfe` | Überlagerung von Bewegungen, senkrechter, waagerechter und schräger Wurf | — (Platzhalter) | LP OS Physik 2025: Kl. 9 RS, Wahlbereich 3, S. 35 | Nur Oberstufen-Master vorhanden (ausgeschlossen). |
+| `os-ph-rs-k9-lbw3-wuerfe` | Überlagerung von Bewegungen, senkrechter, waagerechter und schräger Wurf | `physik-erg:ph-erg-mech-wuerfe-ueberlagerung` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 9 RS, Wahlbereich 3, S. 35 | Nur Oberstufen-Master vorhanden (ausgeschlossen). |
 
 
 #### Klasse 10 (RS)
@@ -2661,7 +2664,7 @@ Regeln: Klassen 6-10 (K6 identisch mit HS). K10 enthält Informationsübertragun
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
 | `os-ph-rs-k10-lb1-magnetfeld` | Magnetisches Feld: Eigenschaften und Feldlinienmodell | `physik-klasse-7:ph-k7-lb1-magnet`, `physik-klasse-7:ph-k7-lb1-feldlinien` | LP OS Physik 2025: Kl. 10 RS, LB 1, S. 36 | Gym-Klasse 7. |
-| `os-ph-rs-k10-lb1-gleichstrommotor` | Gleichstrommotor: Aufbau, Wirkungsweise, Anwendung | — (Platzhalter) | LP OS Physik 2025: Kl. 10 RS, LB 1, S. 36 | Kein Master. |
+| `os-ph-rs-k10-lb1-gleichstrommotor` | Gleichstrommotor: Aufbau, Wirkungsweise, Anwendung | `physik-erg:ph-erg-elek-elektromotor-gleichstrom` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 10 RS, LB 1, S. 36 | Kein Master. |
 | `os-ph-rs-k10-lb1-induktionsgesetz` | Induktionsgesetz, Abhängigkeit der Induktionsspannung | `physik-klasse-9:ph-k9-lb2-induktion` | LP OS Physik 2025: Kl. 10 RS, LB 1, S. 36 |  |
 | `os-ph-rs-k10-lb1-wechselstromgenerator` | Wechselstromgenerator: Aufbau, Wirkungsweise, Anwendung | `physik-klasse-9:ph-k9-lb2-generator` | LP OS Physik 2025: Kl. 10 RS, LB 1, S. 36 |  |
 | `os-ph-rs-k10-lb1-transformator` | Transformator: U1/U2 = N1/N2, I1/I2 = N2/N1 | `physik-klasse-9:ph-k9-lb2-transformator` | LP OS Physik 2025: Kl. 10 RS, LB 1, S. 36 |  |
@@ -2670,8 +2673,8 @@ Regeln: Klassen 6-10 (K6 identisch mit HS). K10 enthält Informationsübertragun
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-rs-k10-lb2-schallwellen` | Schallwellen: Entstehung, Amplitude, Frequenz, Reflexion, Beugung | `physik-klasse-10:ph-k10-lb1-schwingung` | LP OS Physik 2025: Kl. 10 RS, LB 2, S. 37 | Vorsicht: Master Schwingungen und Wellen - Teilabdeckung für Schall. |
-| `os-ph-rs-k10-lb2-schallgeschwindigkeit` | Berechnungen mit Schallgeschwindigkeit s = v·t | `physik-klasse-10:ph-k10-lb1-welle` | LP OS Physik 2025: Kl. 10 RS, LB 2, S. 37 | Vorsicht: Master Wellengeschwindigkeit, nicht explizit Schall. |
+| `os-ph-rs-k10-lb2-schallwellen` | Schallwellen: Entstehung, Amplitude, Frequenz, Reflexion, Beugung | `physik-klasse-10:ph-k10-lb1-schwingung` + `physik-erg:ph-erg-schall-schallausbreitung` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 10 RS, LB 2, S. 37 | Vorsicht: Master Schwingungen und Wellen - Teilabdeckung für Schall. |
+| `os-ph-rs-k10-lb2-schallgeschwindigkeit` | Berechnungen mit Schallgeschwindigkeit s = v·t | `physik-klasse-10:ph-k10-lb1-welle` + `physik-erg:ph-erg-schall-schallgeschwindigkeit` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 10 RS, LB 2, S. 37 | Vorsicht: Master Wellengeschwindigkeit, nicht explizit Schall. |
 | `os-ph-rs-k10-lb2-hertzsche-wellen` | Hertz'sche Wellen: Ausbreitung von elektrischen und magnetischen Feldern | `physik-klasse-10:ph-k10-lb4-hertz`, `physik-klasse-10:ph-k10-lb4-em` | LP OS Physik 2025: Kl. 10 RS, LB 2, S. 37 |  |
 | `os-ph-rs-k10-lb2-wellengleichung` | Frequenz, Wellenlänge, Ausbreitungsgeschwindigkeit c = λ·f | `physik-klasse-10:ph-k10-lb3-cf` | LP OS Physik 2025: Kl. 10 RS, LB 2, S. 37 |  |
 | `os-ph-rs-k10-lb2-funk` | Funk: Sender, Empfänger, Modulation, Medien | `physik-klasse-10:ph-k10-lb4-antennen`, `physik-klasse-10:ph-k10-lb4-radio`, `physik-klasse-10:ph-k10-lbw-medien` | LP OS Physik 2025: Kl. 10 RS, LB 2, S. 37 |  |
@@ -2683,12 +2686,12 @@ Regeln: Klassen 6-10 (K6 identisch mit HS). K10 enthält Informationsübertragun
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-rs-k10-lb3-wellencharakter` | Wellencharakter des Lichtes: Interferenz durch Beugung | `physik-klasse-10:ph-k10-lb3-licht`, `physik-klasse-10:ph-k10-lb3-interferenz`, `physik-klasse-10:ph-k10-lb3-beugung` | LP OS Physik 2025: Kl. 10 RS, LB 3, S. 38 | Vorsicht: Beugung am Spalt/Gitter ggf. über dem Niveau. |
+| `os-ph-rs-k10-lb3-wellencharakter` | Wellencharakter des Lichtes: Interferenz durch Beugung | `physik-klasse-10:ph-k10-lb3-licht`, `physik-klasse-10:ph-k10-lb3-interferenz`, `physik-klasse-10:ph-k10-lb3-beugung` + `physik-erg:ph-erg-optik-wellencharakter-licht-einfach` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 10 RS, LB 3, S. 38 | Vorsicht: Beugung am Spalt/Gitter ggf. über dem Niveau. |
 | `os-ph-rs-k10-lb3-lichtzerlegung` | Zerlegung weißen Lichtes durch Brechung, Wellenlänge und Farbe | `physik-klasse-10:ph-k10-lb3-dispersion`, `physik-klasse-6:ph-k6-lbw-spektrum` | LP OS Physik 2025: Kl. 10 RS, LB 3, S. 38 |  |
 | `os-ph-rs-k10-lb3-uv-ir` | Ultraviolettes und infrarotes Licht | `physik-klasse-10:ph-k10-lb3-em-spektrum` | LP OS Physik 2025: Kl. 10 RS, LB 3, S. 38 |  |
-| `os-ph-rs-k10-lb3-strahlenmodell` | Grenzen des Strahlenmodells | `physik-klasse-10:ph-k10-lb3-strahl` | LP OS Physik 2025: Kl. 10 RS, LB 3, S. 38 | Vorsicht: Master Licht als Strahl - Teilabdeckung. |
-| `os-ph-rs-k10-lb3-spektralanalyse` | Spektralanalyse (Emissions- und Absorptionsspektrum) | — (Platzhalter) | LP OS Physik 2025: Kl. 10 RS, LB 3, S. 38 | Nur Oberstufen-Master vorhanden (Linienspektren, ausgeschlossen). |
-| `os-ph-rs-k10-lb3-regenbogen` | Regenbogen | — (Platzhalter) | LP OS Physik 2025: Kl. 10 RS, LB 3, S. 38 | Nur Oberstufen-Master vorhanden (ausgeschlossen). |
+| `os-ph-rs-k10-lb3-strahlenmodell` | Grenzen des Strahlenmodells | `physik-klasse-10:ph-k10-lb3-strahl` + `physik-erg:ph-erg-optik-lichtstrahl-strahlenmodell` (gesperrt bis Freigabe, nicht eingemischt) | LP OS Physik 2025: Kl. 10 RS, LB 3, S. 38 | Vorsicht: Master Licht als Strahl - Teilabdeckung. |
+| `os-ph-rs-k10-lb3-spektralanalyse` | Spektralanalyse (Emissions- und Absorptionsspektrum) | `physik-erg:ph-erg-optik-spektrum-lichtentstehung` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 10 RS, LB 3, S. 38 | Nur Oberstufen-Master vorhanden (Linienspektren, ausgeschlossen). |
+| `os-ph-rs-k10-lb3-regenbogen` | Regenbogen | `physik-erg:ph-erg-optik-regenbogen-naturphaenomene` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 10 RS, LB 3, S. 38 | Nur Oberstufen-Master vorhanden (ausgeschlossen). |
 | `os-ph-rs-k10-lb3-farbmischung` | Additive und subtraktive Farbmischung | `physik-klasse-6:ph-k6-lbw-farben`, `physik-klasse-6:ph-k6-lbw-filter` | LP OS Physik 2025: Kl. 10 RS, LB 3, S. 38 |  |
 | `os-ph-rs-k10-lb3-strahlungshaushalt` | Einblick in den Strahlungshaushalt der Erde | `physik-klasse-8:ph-k8-lb2-treibhaus` | LP OS Physik 2025: Kl. 10 RS, LB 3, S. 38 | allowRepeat: LP-Verweis "Kl. 8, LB 3" (Erderwärmung, Klimawandel). |
 
@@ -2698,9 +2701,9 @@ Regeln: Klassen 6-10 (K6 identisch mit HS). K10 enthält Informationsübertragun
 |---|---|---|---|---|
 | `os-ph-rs-k10-lb4-ziel-bedingungen` | Ziel eines Experiments, experimentelle Bedingungen, Variablen | `physik-klasse-8:ph-k8-lb4-frage`, `physik-klasse-8:ph-k8-lb4-variablen` | LP OS Physik 2025: Kl. 10 RS, LB 4, S. 38 | Gym-Klasse 8. |
 | `os-ph-rs-k10-lb4-arbeitsschritte` | Arbeitsschritte beim Experimentieren: planen, durchführen | `physik-klasse-10:ph-k10-lb5-planung`, `physik-klasse-10:ph-k10-lb5-praktikum` | LP OS Physik 2025: Kl. 10 RS, LB 4, S. 38 |  |
-| `os-ph-rs-k10-lb4-dichtebestimmung` | SE Dichtebestimmung (feste Körper und Flüssigkeiten) | — (Platzhalter) | LP OS Physik 2025: Kl. 10 RS, LB 4, S. 38 | Dichte-Master sind in K6 vergeben (Kl. 6 LB 2). |
-| `os-ph-rs-k10-lb4-black-box` | Black-Box-Experiment | — (Platzhalter) | LP OS Physik 2025: Kl. 10 RS, LB 4, S. 38 | Kein Master. |
-| `os-ph-rs-k10-lb4-wirkungsgrad-experiment` | SE Wirkungsgrad (elektrisch, thermisch, mechanisch) | — (Platzhalter) | LP OS Physik 2025: Kl. 10 RS, LB 4, S. 38 | Wirkungsgrad-Master sind in K7/K8 vergeben. |
+| `os-ph-rs-k10-lb4-dichtebestimmung` | SE Dichtebestimmung (feste Körper und Flüssigkeiten) | `physik-erg:ph-erg-wahl-se-dichtebestimmung` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 10 RS, LB 4, S. 38 | Dichte-Master sind in K6 vergeben (Kl. 6 LB 2). |
+| `os-ph-rs-k10-lb4-black-box` | Black-Box-Experiment | `physik-erg:ph-erg-wahl-black-box-experiment` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 10 RS, LB 4, S. 38 | Kein Master. |
+| `os-ph-rs-k10-lb4-wirkungsgrad-experiment` | SE Wirkungsgrad (elektrisch, thermisch, mechanisch) | `physik-erg:ph-erg-wahl-se-wirkungsgrad` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 10 RS, LB 4, S. 38 | Wirkungsgrad-Master sind in K7/K8 vergeben. |
 | `os-ph-rs-k10-lb4-messung-auswertung` | Messen, Protokollieren und Auswerten, digitale Messwerterfassung | `physik-klasse-10:ph-k10-lb5-messung`, `physik-klasse-10:ph-k10-lb5-auswertung`, `physik-klasse-8:ph-k8-lb4-messreihe` | LP OS Physik 2025: Kl. 10 RS, LB 4, S. 38 |  |
 | `os-ph-rs-k10-lb4-fehlerbetrachtung` | Fehlerbetrachtung | `physik-klasse-10:ph-k10-lb5-fehler`, `physik-klasse-8:ph-k8-lb4-fehler` | LP OS Physik 2025: Kl. 10 RS, LB 4, S. 38 |  |
 
@@ -2708,19 +2711,19 @@ Regeln: Klassen 6-10 (K6 identisch mit HS). K10 enthält Informationsübertragun
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-rs-k10-lbw1-relativitaet` | Relativitätsprinzip und Relativitätstheorie: Relativität der Bewegung, Lichtgeschwindigkeit, Zeit und Länge, Masse - Energie | — (Platzhalter) | LP OS Physik 2025: Kl. 10 RS, Wahlbereich 1, S. 38 | Nur Oberstufen-Master vorhanden (ausgeschlossen). |
+| `os-ph-rs-k10-lbw1-relativitaet` | Relativitätsprinzip und Relativitätstheorie: Relativität der Bewegung, Lichtgeschwindigkeit, Zeit und Länge, Masse - Energie | `physik-erg:ph-erg-wahl-relativitaet-einblick` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 10 RS, Wahlbereich 1, S. 38 | Nur Oberstufen-Master vorhanden (ausgeschlossen). |
 
 **Wahlbereich 2: Reise zu den Sternen** (Wahlbereich, 2 Wochen; LP S. 39)
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-rs-k10-lbw2-raumfahrt` | Raumfahrt: physikalische Grundlagen, Geschichte, aktuelle Missionen | — (Platzhalter) | LP OS Physik 2025: Kl. 10 RS, Wahlbereich 2, S. 39 | Kein Master. |
+| `os-ph-rs-k10-lbw2-raumfahrt` | Raumfahrt: physikalische Grundlagen, Geschichte, aktuelle Missionen | `physik-erg:ph-erg-optik-raumfahrt` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 10 RS, Wahlbereich 2, S. 39 | Kein Master. |
 
 **Wahlbereich 3: Sinnliche Physik** (Wahlbereich, 2 Wochen; LP S. 39)
 
 | Pack-Thema-ID | Titel | Master-Quellen | Lehrplan-Quelle | Bemerkung |
 |---|---|---|---|---|
-| `os-ph-rs-k10-lbw3-sinnliche-physik` | Physikalische Phänomene und Paradoxa unter Einbeziehung aller Sinne, Experimentalvortrag | — (Platzhalter) | LP OS Physik 2025: Kl. 10 RS, Wahlbereich 3, S. 39 | Kein Master. |
+| `os-ph-rs-k10-lbw3-sinnliche-physik` | Physikalische Phänomene und Paradoxa unter Einbeziehung aller Sinne, Experimentalvortrag | `physik-erg:ph-erg-wahl-sinnliche-physik` (gesperrt bis Freigabe) | LP OS Physik 2025: Kl. 10 RS, Wahlbereich 3, S. 39 | Kein Master. |
 
 
 ### Fehlende Inhalte (Platzhalter) Realschulbildungsgang

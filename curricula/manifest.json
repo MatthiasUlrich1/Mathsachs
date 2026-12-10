@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:08:26.361Z",
+  "updatedAt": "2026-12-10T15:08:05.368Z",
   "packs": [
     {
       "id": "gym-sachsen",
@@ -106,10 +106,10 @@
       "region": "Sachsen",
       "school": "Oberschule",
       "subject": "Physik",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/oberschule-sachsen-hs-physik.json",
-      "size": 52356,
-      "changelog": "Klassen 6–9 (Hauptschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Physik; Themen ohne passende Aufgaben bleiben leer."
+      "size": 53260,
+      "changelog": "Klassen 6–9 (Hauptschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Physik, ergänzt um eigene Ergänzungsthemen für Lehrplaninhalte ohne Gym-Gegenstück."
     },
     {
       "id": "oberschule-sachsen-rs-physik",
@@ -117,10 +117,10 @@
       "region": "Sachsen",
       "school": "Oberschule",
       "subject": "Physik",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/oberschule-sachsen-rs-physik.json",
-      "size": 67518,
-      "changelog": "Klassen 6–10 (Realschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Physik; Themen ohne passende Aufgaben bleiben leer."
+      "size": 68837,
+      "changelog": "Klassen 6–10 (Realschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Physik, ergänzt um eigene Ergänzungsthemen für Lehrplaninhalte ohne Gym-Gegenstück."
     },
     {
       "id": "gym-sachsen-anhalt-physik",
@@ -128,10 +128,10 @@
       "region": "Sachsen-Anhalt",
       "school": "Gymnasium",
       "subject": "Physik",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/gym-sachsen-anhalt-physik.json",
-      "size": 108045,
-      "changelog": "Klassen 6–9, Jahrgang 10 (Einführungsphase) und Qualifikationsphase (gA/eA). Aufgaben aus dem Pool Gymnasium Sachsen · Physik; Themen ohne passende Aufgaben bleiben leer."
+      "size": 109973,
+      "changelog": "Klassen 6–9, Jahrgang 10 (Einführungsphase) und Qualifikationsphase (gA/eA). Aufgaben aus dem Pool Gymnasium Sachsen · Physik, ergänzt um eigene Ergänzungsthemen für Lehrplaninhalte ohne Gym-Gegenstück."
     },
     {
       "id": "sekundarschule-sachsen-anhalt-hs-physik",
@@ -139,10 +139,10 @@
       "region": "Sachsen-Anhalt",
       "school": "Sekundarschule",
       "subject": "Physik",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/sekundarschule-sachsen-anhalt-hs-physik.json",
-      "size": 41608,
-      "changelog": "Klassen 6–9 (HSA). Aufgaben aus dem Pool Gymnasium Sachsen · Physik; Themen ohne passende Aufgaben bleiben leer."
+      "size": 42126,
+      "changelog": "Klassen 6–9 (HSA). Aufgaben aus dem Pool Gymnasium Sachsen · Physik, ergänzt um eigene Ergänzungsthemen für Lehrplaninhalte ohne Gym-Gegenstück."
     },
     {
       "id": "sekundarschule-sachsen-anhalt-rs-physik",
@@ -150,10 +150,10 @@
       "region": "Sachsen-Anhalt",
       "school": "Sekundarschule",
       "subject": "Physik",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/sekundarschule-sachsen-anhalt-rs-physik.json",
-      "size": 57210,
-      "changelog": "Klassen 6–10 (RSA). Aufgaben aus dem Pool Gymnasium Sachsen · Physik; Themen ohne passende Aufgaben bleiben leer."
+      "size": 58208,
+      "changelog": "Klassen 6–10 (RSA). Aufgaben aus dem Pool Gymnasium Sachsen · Physik, ergänzt um eigene Ergänzungsthemen für Lehrplaninhalte ohne Gym-Gegenstück."
     }
   ]
 }

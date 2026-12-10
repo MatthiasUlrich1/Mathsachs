@@ -14,15 +14,18 @@ import {
   SKS_SACHSEN_ANHALT_RS_PHYSIK_PACK_ID,
   type CurriculumPack,
 } from './pack'
+import { getPhysikErgTopic, isPhysikErgSource, PHYSIK_ERG_RELEASED_IDS } from './physikErgaenzung'
 import { buildGymSachsenPhysikPack } from './physikGymPack'
 import {
   isPhysikPackTopic,
   PHYSIK_LEHRPLAN_PACK_BUILDERS,
   PHYSIK_PACK_SHORT_POOLS,
+  isPhysikPackTopicLocked,
   PHYSIK_PACK_TOPIC_MAPPINGS,
   physikSourceGradeId,
   physikSourceTopicId,
   resolvePhysikPackGenerate,
+  resolvePhysikPackSources,
 } from './physikLehrplanPacks'
 import { buildUniqueTaskRound, taskContentIds } from './uniqueRound'
 import { DEFAULT_TASKS_PER_ROUND } from './tasksPerRound'
@@ -72,12 +75,12 @@ const rowsOf = (pack: CurriculumPack): Row[] =>
 const isSek1Grade = (gradeId: string) => !gradeId.includes('-qp-')
 
 describe('Physik-Lehrplan-Packs: Aufbau', () => {
-  it('fünf Packs, Version 1.0.0, Fach Physik, ohne eigene Extras', () => {
+  it('fünf Packs, Version 1.1.0, Fach Physik, ohne eigene Extras', () => {
     expect(PHYSIK_LEHRPLAN_PACK_BUILDERS.map((r) => r.id)).toEqual(PACK_IDS)
     for (const id of PACK_IDS) {
       const pack = built.get(id)!
       expect(pack.id).toBe(id)
-      expect(pack.version).toBe('1.0.0')
+      expect(pack.version).toBe('1.1.0')
       expect(pack.subject).toBe('Physik')
       expect(pack.extras).toEqual([])
       for (const g of pack.official) expect(g.subjectTitle).toBe('Physik')
@@ -139,10 +142,29 @@ describe('Physik-Lehrplan-Packs: Mapping-Guards', () => {
         for (const r of rows)
           for (const s of r.sources) {
             const topic = physikSourceTopicId(s)
+            if (isPhysikErgSource(s)) continue // Erg-Quellen: eigener Test unten
             if (!masterGradeOf.has(topic)) bad.push(`${r.topicId}: ${s} existiert nicht`)
             else if (masterGradeOf.get(topic) !== physikSourceGradeId(s))
               bad.push(`${r.topicId}: ${s} liegt im Master in ${masterGradeOf.get(topic)}`)
           }
+        expect(bad).toEqual([])
+      })
+
+      it('jede physik-erg-Quelle existiert im Ergaenzungspool, gueltige weights, Erg-Thema hoechstens einmal im Pack', () => {
+        const bad: string[] = []
+        const seen = new Map<string, string>()
+        for (const r of rows) {
+          const w = PHYSIK_PACK_TOPIC_MAPPINGS[r.topicId]?.weights
+          if (w) {
+            if (w.length !== r.sources.length) bad.push(`${r.topicId}: weights-Laenge ${w.length} != ${r.sources.length}`)
+            if (w.some((x) => !(x >= 0)) || w.every((x) => x === 0)) bad.push(`${r.topicId}: ungueltige weights`)
+          }
+          for (const s of r.sources.filter(isPhysikErgSource)) {
+            if (!getPhysikErgTopic(physikSourceTopicId(s))) bad.push(`${r.topicId}: ${s} existiert nicht`)
+            if (seen.has(s)) bad.push(`${s}: ${seen.get(s)} und ${r.topicId} (Erg-Thema nur einmal je Pack)`)
+            seen.set(s, r.topicId)
+          }
+        }
         expect(bad).toEqual([])
       })
 
@@ -223,7 +245,12 @@ describe('Physik-Lehrplan-Packs: Hydrierung und Runden', () => {
         }
         playable++
         if (t.outlineOnly) problems.push(`${r.topicId}: spielbar erwartet`)
-        if (t.released === false) problems.push(`${r.topicId}: nicht freigegeben`)
+        if (isPhysikPackTopicLocked(r.topicId)) {
+          // nur unfreigegebene Erg-Quellen: gesperrt (neu + released:false), im Pack-Thema ebenfalls
+          const pt = pack.official.flatMap((g) => g.areas.flatMap((a) => a.topics)).find((x) => x.id === r.topicId)!
+          if (t.released !== false || t.neu !== true) problems.push(`${r.topicId}: gesperrtes Erg-Thema nicht neu/released:false`)
+          if (pt.released !== false || pt.neu !== true) problems.push(`${r.topicId}: Pack-Thema ohne neu/released:false`)
+        } else if (t.released === false) problems.push(`${r.topicId}: nicht freigegeben`)
         const gen = resolvePhysikPackGenerate(r.topicId)
         if (!gen) {
           problems.push(`${r.topicId}: kein Generator`)
@@ -244,4 +271,19 @@ describe('Physik-Lehrplan-Packs: Hydrierung und Runden', () => {
       expect(problems).toEqual([])
     }, 240000)
   }
+})
+
+describe('Physik-Lehrplan-Packs: Ergaenzungspool freigegeben (10.12.2026)', () => {
+  it('alle Erg-Themen freigegeben; Mischthemen mischen die Erg-Quelle ein, reine Erg-Themen sind spielbar und freigegeben', () => {
+    const bad: string[] = []
+    for (const [id, m] of Object.entries(PHYSIK_PACK_TOPIC_MAPPINGS)) {
+      const ergIds = m.sources.filter(isPhysikErgSource).map((s) => s.slice(s.indexOf(':') + 1))
+      if (ergIds.length === 0) continue
+      for (const e of ergIds) if (!PHYSIK_ERG_RELEASED_IDS.has(e)) bad.push(`${id}: ${e} nicht freigegeben`)
+      const r = resolvePhysikPackSources(id)
+      if (r.locked) bad.push(`${id}: gesperrt`)
+      if (!r.sources.some((s) => s.erg)) bad.push(`${id}: Erg-Quelle nicht eingemischt`)
+    }
+    expect(bad).toEqual([])
+  })
 })

@@ -302,6 +302,7 @@ export function PracticeSession({
           onChange={setInput}
           disabled={phase !== 'answering'}
           partResults={partResults}
+          showSolution={showInteractiveFeedback}
         />
       )}
 

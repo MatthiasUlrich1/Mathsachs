@@ -46,6 +46,17 @@ import {
   type RayMode,
   type RaySpec,
 } from '../lib/rayGeometry'
+import {
+  STOPWATCH_DEFAULT_RESOLUTION,
+  swDefaultTolerance,
+  swFormatReading,
+  swTimeMentioned,
+  swWithin,
+  validateStopwatchTask,
+  type StopwatchAnimation,
+  type StopwatchMode,
+  type StopwatchResolution,
+} from '../lib/stopwatchGeometry'
 import type { Task, UserInput } from './types'
 
 export interface AngleProtractorTaskInput {
@@ -604,5 +615,134 @@ export const constructionStepsTask = (input: ConstructionStepsTaskInput): Task =
     },
     check: (answer: UserInput) =>
       answer.kind === 'constructionSteps' && allConstructionStepsPass(steps, answer.scene),
+  }
+}
+
+export interface StopwatchTaskInput {
+  question: string
+  /**
+   * read: the hands show `value`, the learner types minutes (optional) and seconds.
+   * set: the learner drags the second hand (and the minute hand) to `value`.
+   * measure: the learner times the animated process `animation` with a live watch (true time = `duration`).
+   */
+  mode: StopwatchMode
+  /** Smallest division of the second dial: 0.2 (1/5 s, default) or 0.1 (1/10 s). */
+  resolution?: StopwatchResolution
+  /** read / set: the time on the watch in seconds (0 < value < 1800); read: on a tick or half-way between two, set: on a tick. */
+  value?: number
+  /** measure: the true duration of the process in seconds (1,5 to 120). */
+  duration?: number
+  /** measure: the process next to the watch (move / fall (rolling?) / pendulum (periods) / signal). */
+  animation?: StopwatchAnimation
+  /** Accepted deviation in seconds (read / set: half a division; measure: 0,3 s for human reaction). */
+  tolerance?: number
+  solution: string
+  explanation: string
+  instruction?: string
+  dedupeKey?: string
+}
+
+const stopwatchInstructionFor = (mode: StopwatchMode, animation?: StopwatchAnimation): string => {
+  if (mode === 'read') return 'Lies die Zeit an der Stoppuhr ab (Minuten und Sekunden) und trage sie ein:'
+  if (mode === 'set') return 'Ziehe den Sekundenzeiger (und bei Bedarf den Minutenzeiger) auf die gesuchte Zeit (Pfeiltasten zum Feinjustieren):'
+  switch (animation?.kind) {
+    case 'move':
+      return 'Starte die Stoppuhr, wenn der Wagen die Startmarke erreicht, und stoppe sie an der Zielmarke:'
+    case 'fall':
+      return animation.rolling
+        ? 'Starte die Stoppuhr, wenn die Kugel losrollt, und stoppe sie am Ende der Rampe:'
+        : 'Starte die Stoppuhr, wenn die Kugel losgelassen wird, und stoppe sie, wenn sie unten ankommt:'
+    case 'pendulum':
+      return `Starte die Stoppuhr in der Startlage und stoppe sie nach ${animation.periods} vollen Schwingungen, wenn das Pendel wieder in der Startlage ist:`
+    default:
+      return 'Starte die Stoppuhr beim Lichtblitz und stoppe sie beim Knall:'
+  }
+}
+
+/**
+ * Stopwatch: read the time off an analog stopwatch (0..60 s dial, 0..30 min sub-dial),
+ * dial a time in with the hands, or time an animated process with a live watch.
+ * Physik Zeitmessung; never rebuild it as a valueTask with the time in the text.
+ *
+ * measure mode only measures. A follow-up quantity (speed, g, ...) is a separate valueTask:
+ *
+ *   stopwatchTask({
+ *     question: 'Miss, wie lange der Wagen für die 20 m braucht.',
+ *     mode: 'measure',
+ *     duration: 4,
+ *     animation: { kind: 'move', distanceLabel: 's = 20 m' },
+ *     solution: '4 s (±0,3 s)',
+ *     explanation: 'Der Wagen braucht 4 s; die Reaktionszeit beim Start und Stopp erklärt die Toleranz von ±0,3 s.',
+ *   })
+ *   valueTask({ question: 'Der Wagen legt 20 m in 4 s zurück. Berechne v in m/s.', answerKind: 'decimal', value: 5, unit: 'm/s', ... })
+ *
+ *   stopwatchTask({ mode: 'read', resolution: 0.2, value: 12.4, ... })   // reading 12,4 s
+ *   stopwatchTask({ mode: 'set', resolution: 0.1, value: 95.3, ... })    // dial in 1 min 35,3 s
+ *
+ * Measure timing: the learner presses Start and Stop; the elapsed clock time (performance.now),
+ * rounded to 0,01 s, is the answer. It counts if it is within `tolerance` (default 0,3 s) of `duration`.
+ */
+export const stopwatchTask = (input: StopwatchTaskInput): Task => {
+  const { mode } = input
+  const resolution = input.resolution ?? STOPWATCH_DEFAULT_RESOLUTION
+  const tolerance = input.tolerance ?? swDefaultTolerance(mode, resolution)
+  const measure = mode === 'measure'
+  const animation = measure ? input.animation : undefined
+  const errors = validateStopwatchTask({
+    mode,
+    resolution,
+    tolerance,
+    ...(measure ? { duration: input.duration, animation } : { value: input.value }),
+  })
+  if (errors.length) throw new Error(`stopwatchTask: ${errors.join(' ')}`)
+  const time = (measure ? input.duration : input.value) as number
+  const instruction = input.instruction ?? stopwatchInstructionFor(mode, animation)
+  // Solution and explanation must name the time and agree with the tolerance.
+  for (const [name, text] of [['solution', input.solution], ['explanation', input.explanation]] as const) {
+    if (!swTimeMentioned(text, time, meterNumberMentioned)) {
+      throw new Error(`stopwatchTask: ${name} must name the time ${swFormatReading(time)}, got "${text}"`)
+    }
+    for (const m of text.matchAll(/±\s*([\d.,]+)/g)) {
+      const stated = parseNumber(m[1]!.replace(/[.,]$/, ''))
+      if (stated !== null && Math.abs(stated - tolerance) > 1e-9) {
+        throw new Error(`stopwatchTask: ${name} states ±${m[1]} but the tolerance is ${tolerance}`)
+      }
+    }
+  }
+  if (mode !== 'set') {
+    for (const text of [input.question, instruction]) {
+      if (swTimeMentioned(text, time, (t, x) => meterNumberMentioned(t, x, 's'))) {
+        throw new Error('stopwatchTask: the question must not give away the time')
+      }
+    }
+  }
+  const within = (got: number) => swWithin(got, time, tolerance)
+  return {
+    question: input.question,
+    unit: 's',
+    answerKind: 'decimal',
+    solution: input.solution,
+    explanation: input.explanation,
+    ...(input.dedupeKey?.trim() ? { dedupeKey: input.dedupeKey.trim() } : {}),
+    sampleAnswer: { kind: 'stopwatch', seconds: time, touched: true },
+    interactive: {
+      type: 'stopwatch',
+      props: {
+        mode,
+        resolution,
+        target: time,
+        tolerance,
+        instruction,
+        ...(animation ? { animation } : {}),
+      },
+    },
+    check: (answer: UserInput) => {
+      if (answer.kind === 'stopwatch') return answer.touched && answer.seconds !== null && within(answer.seconds)
+      if (answer.kind === 'value' && !measure) {
+        const got = parseNumber(answer.value)
+        return got !== null && within(got)
+      }
+      return false
+    },
   }
 }

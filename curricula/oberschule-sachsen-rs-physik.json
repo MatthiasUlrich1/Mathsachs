@@ -4,9 +4,9 @@
   "region": "Sachsen",
   "school": "Oberschule",
   "subject": "Physik",
-  "version": "1.0.0",
-  "changelog": "Klassen 6–10 (Realschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Physik; Themen ohne passende Aufgaben bleiben leer.",
-  "contentHash": "b94e274b",
+  "version": "1.1.0",
+  "changelog": "Klassen 6–10 (Realschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Physik, ergänzt um eigene Ergänzungsthemen für Lehrplaninhalte ohne Gym-Gegenstück.",
+  "contentHash": "fbb80aec",
   "official": [
     {
       "id": "os-rs-physik-klasse-6",
@@ -40,7 +40,8 @@
                 "Physik",
                 "Astronomie",
                 "Teilgebiete"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k6-lb1-lichtquellen",
@@ -118,7 +119,8 @@
               "keywords": [
                 "Hohlspiegel",
                 "Reflektor"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k6-lb1-brechung",
@@ -246,7 +248,8 @@
               "keywords": [
                 "Durchschnitt",
                 "Geschwindigkeit"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k6-lb2-volumen",
@@ -442,7 +445,8 @@
               "keywords": [
                 "Märchen",
                 "Realitätsbezug"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k6-lbw1-groessen",
@@ -452,7 +456,8 @@
               "keywords": [
                 "Größen",
                 "Märchen"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -468,7 +473,8 @@
               "keywords": [
                 "Orientierung",
                 "Sterne"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k6-lbw2-nutzen",
@@ -478,7 +484,8 @@
               "keywords": [
                 "Kompass",
                 "Navigation"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -494,7 +501,8 @@
               "keywords": [
                 "Zeitmessung",
                 "Uhr"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k6-lbw3-fehler-historie",
@@ -504,7 +512,8 @@
               "keywords": [
                 "Messfehler",
                 "Geschichte"
-              ]
+              ],
+              "released": true
             }
           ]
         }
@@ -584,7 +593,8 @@
                 "Arbeit",
                 "Kraft",
                 "Weg"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k7-lb1-leistung",
@@ -595,7 +605,8 @@
                 "Leistung",
                 "Arbeit",
                 "Zeit"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k7-lb1-hebel",
@@ -674,7 +685,7 @@
               "id": "os-ph-rs-k7-lb2-kraftwerke",
               "title": "Arten und Prinzipien von Kraftwerken",
               "pointsPerTask": 10,
-              "tasksPerRound": 9,
+              "tasksPerRound": 10,
               "keywords": [
                 "Kraftwerk"
               ],
@@ -697,7 +708,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Energieerhaltung"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -790,7 +802,8 @@
                 "Leistung",
                 "Spannung",
                 "Stromstärke"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k7-lb3-elektrische-energie",
@@ -818,7 +831,8 @@
               "keywords": [
                 "Blitz",
                 "Donner"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k7-lbw1-schutz",
@@ -828,7 +842,8 @@
               "keywords": [
                 "Blitzableiter",
                 "Gewitter"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -844,7 +859,8 @@
               "keywords": [
                 "Getriebe",
                 "Zahnrad"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -860,7 +876,8 @@
               "keywords": [
                 "Gleichgewicht",
                 "stabil"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k7-lbw3-schwerpunkt",
@@ -870,7 +887,8 @@
               "keywords": [
                 "Schwerpunkt",
                 "Standfestigkeit"
-              ]
+              ],
+              "released": true
             }
           ]
         }
@@ -950,7 +968,8 @@
               "keywords": [
                 "Kurzschluss",
                 "Sicherung"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k8-lb1-bauelemente",
@@ -1147,7 +1166,8 @@
               "keywords": [
                 "Ottomotor",
                 "Dieselmotor"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k8-lb3-klimaphysik",
@@ -1198,7 +1218,7 @@
               "id": "os-ph-rs-k8-lbw2-messprinzipien",
               "title": "Messprinzipien und ausgewähltes Messverfahren",
               "pointsPerTask": 10,
-              "tasksPerRound": 4,
+              "tasksPerRound": 10,
               "keywords": [
                 "Messen",
                 "Messprinzip"
@@ -1229,7 +1249,8 @@
               "keywords": [
                 "Kfz",
                 "Antrieb"
-              ]
+              ],
+              "released": true
             }
           ]
         }
@@ -1266,7 +1287,8 @@
               "keywords": [
                 "Halbleiter",
                 "Eigenleitung"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k9-lb1-widerstandsaenderung",
@@ -1332,7 +1354,7 @@
               "id": "os-ph-rs-k9-lb2-radioaktivitaet",
               "title": "Natürliche Radioaktivität: Eigenschaften, Wirkungen, Nachweis, Schutz",
               "pointsPerTask": 10,
-              "tasksPerRound": 5,
+              "tasksPerRound": 10,
               "keywords": [
                 "Radioaktivität"
               ],
@@ -1355,7 +1377,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Halbwertszeit"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k9-lb2-kernphysik-anwendungen",
@@ -1365,7 +1388,8 @@
               "keywords": [
                 "Medizin",
                 "Forschung"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k9-lb2-kernkraftwerk",
@@ -1404,7 +1428,8 @@
               "keywords": [
                 "Azimut",
                 "Sternkarte"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k9-lb3-sterne-sternbilder",
@@ -1425,7 +1450,8 @@
               "keywords": [
                 "Sonne",
                 "Sonnenaktivität"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k9-lb3-erde-mond",
@@ -1502,7 +1528,8 @@
               "keywords": [
                 "Weltall",
                 "Urknall"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -1635,7 +1662,8 @@
               "keywords": [
                 "Energie",
                 "Dämpfung"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -1651,7 +1679,8 @@
               "keywords": [
                 "Science-Fiction",
                 "Realitätsbezug"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -1667,7 +1696,8 @@
               "keywords": [
                 "Elektronenstrahlröhre",
                 "Röntgenröhre"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -1683,7 +1713,8 @@
               "keywords": [
                 "Wurf",
                 "Überlagerung"
-              ]
+              ],
+              "released": true
             }
           ]
         }
@@ -1730,7 +1761,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Motor"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k10-lb1-induktionsgesetz",
@@ -1917,7 +1949,8 @@
               "keywords": [
                 "Spektrum",
                 "Spektralanalyse"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k10-lb3-regenbogen",
@@ -1926,7 +1959,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Regenbogen"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k10-lb3-farbmischung",
@@ -1987,7 +2021,8 @@
               "keywords": [
                 "Dichte",
                 "Experiment"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k10-lb4-black-box",
@@ -1996,7 +2031,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "Black Box"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k10-lb4-wirkungsgrad-experiment",
@@ -2006,7 +2042,8 @@
               "keywords": [
                 "Wirkungsgrad",
                 "Experiment"
-              ]
+              ],
+              "released": true
             },
             {
               "id": "os-ph-rs-k10-lb4-messung-auswertung",
@@ -2044,7 +2081,8 @@
               "keywords": [
                 "Relativität",
                 "Lichtgeschwindigkeit"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -2060,7 +2098,8 @@
               "keywords": [
                 "Raumfahrt",
                 "Rakete"
-              ]
+              ],
+              "released": true
             }
           ]
         },
@@ -2076,7 +2115,8 @@
               "keywords": [
                 "Wahrnehmung",
                 "Täuschung"
-              ]
+              ],
+              "released": true
             }
           ]
         }

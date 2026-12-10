@@ -1,0 +1,322 @@
+.stopwatch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0 4px;
+  width: 100%;
+}
+
+.stopwatch__instruction {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--pencil);
+  text-align: center;
+}
+
+.stopwatch__svg {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  /* Tapping or typing widget: normal scrolling stays possible. */
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.stopwatch__svg--small {
+  max-width: 260px;
+}
+
+/* Only the dragging widget captures touch gestures. */
+.stopwatch__svg--set {
+  touch-action: none;
+}
+
+.stopwatch__anim {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.stopwatch__case {
+  fill: color-mix(in srgb, var(--ink) 14%, var(--surface));
+  stroke: var(--svg-line);
+  stroke-width: 2;
+}
+
+.stopwatch__crown {
+  fill: color-mix(in srgb, var(--ink) 14%, var(--surface));
+  stroke: var(--svg-line);
+  stroke-width: 1.5;
+}
+
+.stopwatch__face,
+.stopwatch__subface {
+  fill: var(--surface);
+  stroke: var(--svg-line);
+  stroke-width: 1.2;
+}
+
+.stopwatch__tick {
+  fill: none;
+  stroke: var(--graphite);
+  stroke-width: 0.8;
+}
+
+.stopwatch__tick--second,
+.stopwatch__tick--sub {
+  stroke-width: 1.4;
+}
+
+.stopwatch__tick--five,
+.stopwatch__tick--subFive {
+  stroke-width: 2.4;
+}
+
+.stopwatch__text {
+  fill: var(--graphite);
+}
+
+.stopwatch__text--name {
+  fill: var(--pencil);
+}
+
+.stopwatch__hand {
+  stroke: var(--svg-highlight);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+}
+
+.stopwatch__minuteHand {
+  stroke: var(--ink);
+  stroke-width: 3.5;
+  stroke-linecap: round;
+}
+
+.stopwatch__hub {
+  fill: var(--svg-highlight);
+}
+
+.stopwatch__solution line {
+  stroke: var(--tick);
+  stroke-width: 2.5;
+  stroke-dasharray: 6 4;
+  opacity: 0.8;
+}
+
+.stopwatch__hit {
+  stroke: transparent;
+  stroke-linecap: round;
+  cursor: grab;
+}
+
+.stopwatch__hit--disabled {
+  cursor: default;
+}
+
+.stopwatch__handle {
+  outline: none;
+}
+
+.stopwatch__handle-hit {
+  fill: transparent;
+  cursor: grab;
+}
+
+.stopwatch__handle-dot {
+  fill: color-mix(in srgb, var(--svg-highlight) 35%, var(--surface));
+  stroke: var(--svg-highlight);
+  stroke-width: 2.5;
+}
+
+.stopwatch__handle-dot--minute {
+  fill: color-mix(in srgb, var(--ink) 20%, var(--surface));
+  stroke: var(--ink);
+}
+
+.stopwatch__handle:focus-visible .stopwatch__handle-dot {
+  stroke-width: 4;
+  stroke: var(--ink);
+}
+
+.stopwatch__handle--disabled .stopwatch__handle-hit {
+  cursor: default;
+}
+
+/* ---- process animation */
+
+.stopwatch__ground,
+.stopwatch__string,
+.stopwatch__mark,
+.stopwatch__dim {
+  stroke: var(--graphite);
+  stroke-width: 2;
+  fill: none;
+}
+
+.stopwatch__mark,
+.stopwatch__dim {
+  stroke-width: 1.5;
+}
+
+.stopwatch__ghost {
+  stroke: var(--graphite);
+  stroke-width: 1.2;
+  stroke-dasharray: 5 4;
+  fill: none;
+  opacity: 0.7;
+}
+
+.stopwatch__incline {
+  fill: color-mix(in srgb, var(--ink) 8%, var(--surface));
+  stroke: var(--svg-line);
+  stroke-width: 1.5;
+}
+
+.stopwatch__body,
+.stopwatch__speaker {
+  fill: color-mix(in srgb, var(--svg-highlight) 30%, var(--surface));
+  stroke: var(--svg-line);
+  stroke-width: 1.5;
+}
+
+.stopwatch__wheel,
+.stopwatch__pivot {
+  fill: var(--ink);
+}
+
+.stopwatch__ball {
+  fill: var(--svg-highlight);
+  stroke: var(--svg-line);
+  stroke-width: 1.5;
+}
+
+.stopwatch__spoke {
+  stroke: var(--surface);
+  stroke-width: 2;
+}
+
+.stopwatch__lampOff {
+  fill: var(--surface);
+  stroke: var(--svg-line);
+  stroke-width: 2;
+}
+
+.stopwatch__lampOn {
+  fill: var(--svg-highlight);
+  stroke: var(--svg-line);
+  stroke-width: 2;
+}
+
+.stopwatch__ray {
+  stroke: var(--svg-highlight);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.stopwatch__sound {
+  fill: none;
+  stroke: var(--svg-highlight);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.stopwatch__markLabel,
+.stopwatch__caption,
+.stopwatch__dimLabel {
+  fill: var(--pencil);
+}
+
+.stopwatch__dimLabel {
+  fill: var(--ink);
+  font-weight: 600;
+}
+
+/* ---- measure controls */
+
+.stopwatch__display {
+  font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  font-size: 2rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+  padding: 4px 16px;
+  border: 2px solid var(--svg-line);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+  color: var(--ink);
+}
+
+.stopwatch__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.stopwatch__btn {
+  min-width: 5.5rem;
+  min-height: 44px;
+  padding: 8px 16px;
+  font-size: 1rem;
+  border: 2px solid var(--svg-line);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.stopwatch__btn:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+
+.stopwatch__btn:focus-visible {
+  outline: 3px solid var(--svg-highlight);
+  outline-offset: 2px;
+}
+
+.stopwatch__btn--start {
+  border-color: var(--svg-highlight);
+}
+
+.stopwatch__result,
+.stopwatch__readout,
+.stopwatch__truth {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--pencil);
+}
+
+.stopwatch__result {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.stopwatch__answer {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  font-size: 1.1rem;
+}
+
+.stopwatch__answer label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.stopwatch__answer input {
+  width: 5.5rem;
+  text-align: right;
+  font-size: 1.1rem;
+  padding: 6px 8px;
+}

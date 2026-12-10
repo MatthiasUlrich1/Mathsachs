@@ -1,0 +1,481 @@
+/**
+ * Physik-Ergaenzungspool, Gruppe Ost10, Teil 4 (Themen 10 und 11, Niveau Oberstufe / Gym ST Jg. 10):
+ *   - ph-erg-ost10-aktivitaet-zerfallsgesetz
+ *   - ph-erg-ost10-strahlenwirkung-schutz-gym
+ *
+ * Alle Aufgaben handgeschrieben (eigene Formulierungen). dedupeKey: `ph:erg:ost10:<slug>:<fakt>`.
+ * Dosiswerte, Grenzwerte und Halbwertszeiten sind Richtwerte und in den Aufgaben zum Rechnen angegeben.
+ */
+import { mixedVariants } from './taskHelpers'
+import type { Topic } from './types'
+import { K, bar, ce, click, cloze, draw, mc, ms, pm, seg, slots, srt, val, withScenarioGroups } from './physikErgOst10Kit'
+import { cdSamplesFromFunction, cdVariant } from './physikErgWidgetKit'
+
+// ─── ph-erg-ost10-aktivitaet-zerfallsgesetz ────────────────────────────────────
+
+const a = K('aktiv')
+
+const aktiv: Topic['generate'] = mixedVariants(
+  val({
+    key: a('lambda-n'),
+    q: 'Eine Probe enthält 4,0 · 10⁸ unzerfallene Kerne. Die Zerfallskonstante beträgt λ = 1,5 · 10⁻³ s⁻¹ (gegeben). Berechne die Aktivität A = λ · N in Kilobecquerel (1 kBq = 1 000 Bq).',
+    value: 600,
+    unit: 'kBq',
+    kind: 'integer',
+    why: 'A = λ · N = 1,5 · 10⁻³ s⁻¹ · 4,0 · 10⁸ = 6,0 · 10⁵ s⁻¹ = 600 000 Bq = 600 kBq.',
+    fw: 'Die Aktivität ist die Zahl der Zerfälle pro Sekunde. 1 Bq entspricht einem Zerfall pro Sekunde. Sie ist proportional zur Zahl der vorhandenen Kerne.',
+  }),
+  val({
+    key: a('lambda-aus-t'),
+    q: 'Technetium ⁹⁹ᵐTc hat die Halbwertszeit 6,0 h = 21 600 s (gegeben). Berechne die Zerfallskonstante λ = ln 2 : T½ (ln 2 ≈ 0,6931) und gib sie in der Einheit 10⁻⁵ s⁻¹ an, gerundet auf eine Nachkommastelle.',
+    value: 3.2,
+    unit: '10⁻⁵ s⁻¹',
+    kind: 'decimal',
+    eps: 0.05,
+    why: 'λ = 0,6931 : 21 600 s ≈ 3,21 · 10⁻⁵ s⁻¹. Gerundet sind das 3,2 · 10⁻⁵ s⁻¹.',
+    fw: 'Zerfallskonstante und Halbwertszeit hängen über T½ = ln 2 : λ zusammen. Je größer λ, desto kürzer die Halbwertszeit.',
+  }),
+  val({
+    key: a('zeit-restaktivitaet'),
+    q: 'Eine Technetium-Probe für eine Untersuchung hat zu Beginn die Aktivität 800 MBq. Die Halbwertszeit beträgt 6 h (gegeben). Nach welcher Zeit ist die Aktivität auf 100 MBq gesunken?',
+    value: 18,
+    unit: 'h',
+    kind: 'integer',
+    why: '800 MBq : 100 MBq = 8 = 2³. Es sind also 3 Halbwertszeiten vergangen: 3 · 6 h = 18 h. Mit dem Logarithmus: t = T½ · ln(A₀ : A) : ln 2 = 6 h · ln 8 : ln 2 = 18 h.',
+    fw: 'Die Zeit bis zu einer Restaktivität erhält man aus t = ln(A₀ : A) : λ. Bei glatten Quotienten genügt das Zählen der Halbwertszeiten.',
+  }),
+  val({
+    key: a('radon'),
+    q: 'In einem Keller beträgt die Radon-Aktivitätskonzentration zunächst 800 Bq/m³. Radon ²²²Rn hat die Halbwertszeit 3,8 Tage (gegeben). Nach 11,4 Tagen ohne Nachlieferung (Kellerfenster zu, Quelle abgedichtet): Wie groß ist die Konzentration dann?',
+    value: 100,
+    unit: 'Bq/m³',
+    kind: 'integer',
+    why: '11,4 Tage : 3,8 Tage = 3 Halbwertszeiten. Die Konzentration sinkt auf (1/2)³ = 1/8: 800 : 8 = 100 Bq/m³.',
+    fw: 'Radon ist ein radioaktives Edelgas aus der Zerfallsreihe des Urans. Es sammelt sich in schlecht belüfteten Räumen. Regelmäßiges Lüften senkt die Konzentration schneller als der Zerfall.',
+  }),
+  val({
+    key: a('e-funktion'),
+    q: 'Eine Probe hat zu Beginn N₀ = 1 000 Kerne, die Zerfallskonstante ist λ = 0,1 h⁻¹ (gegeben). Berechne nach t = 10 h die Zahl der Kerne mit N(t) = N₀ · e^(−λt), gerundet auf eine ganze Zahl. (e⁻¹ ≈ 0,3679)',
+    value: 368,
+    unit: '',
+    kind: 'integer',
+    eps: 0,
+    why: 'λ · t = 0,1 h⁻¹ · 10 h = 1. N = 1 000 · e⁻¹ ≈ 1 000 · 0,3679 ≈ 368 Kerne.',
+    fw: 'Nach einer „mittleren Lebensdauer“ τ = 1 : λ ist der Bestand auf den Bruchteil 1/e ≈ 37 % gesunken. Die Halbwertszeit ist kürzer: T½ = τ · ln 2 ≈ 0,69 τ.',
+  }),
+  slots({
+    key: a('slots-zerfallsgesetz'),
+    q: 'Das Zerfallsgesetz lautet N(t) = N₀ · e^(−λ · t). Ordne die Größen den Beschreibungen zu.',
+    items: ['N₀', 'λ', 't', 'T½'],
+    correctSlots: [0, 1, 2],
+    slotLabels: ['Anfangsbestand', 'Zerfallskonstante', 'verstrichene Zeit'],
+    solution: 'N₀; λ; t',
+    why: 'N₀ ist die Zahl der Kerne zur Zeit t = 0. λ ist die Zerfallskonstante. t ist die seit Beginn verstrichene Zeit. Die Halbwertszeit T½ ist keine Größe im Exponenten, sondern hängt über T½ = ln 2 : λ mit λ zusammen.',
+    fw: 'Das Zerfallsgesetz gilt für Kerne und ebenso für die Aktivität: A(t) = A₀ · e^(−λt).',
+  }),
+  slots({
+    key: a('slots-hwz'),
+    q: 'Die Halbwertszeit berechnet man aus der Zerfallskonstante mit T½ = Zähler : Nenner. Ziehe die passenden Größen in die Felder.',
+    items: ['ln 2', 'λ', 'N', 't'],
+    correctSlots: [0, 1],
+    slotLabels: ['Zähler', 'Nenner'],
+    solution: 'ln 2; λ',
+    why: 'Setzt man N = N₀ : 2 in das Zerfallsgesetz ein, erhält man 1/2 = e^(−λ·T½). Logarithmieren ergibt ln 2 = λ · T½, also T½ = ln 2 : λ.',
+    fw: 'Mit ln 2 ≈ 0,693 gilt T½ ≈ 0,693 : λ. Daraus erhält man umgekehrt auch λ ≈ 0,693 : T½.',
+  }),
+  cdVariant({
+    key: a('kurve-linear'),
+    question: 'Eine Quelle hat zu Beginn die Aktivität 8 kBq und die Halbwertszeit 3 h. Zeichne die Aktivität in Abhängigkeit von der Zeit für die ersten 6 Stunden.',
+    xAxis: { min: 0, max: 8, step: 1, label: 'Zeit t in h' },
+    yAxis: { min: 0, max: 8, step: 1, label: 'Aktivität in kBq' },
+    domain: [0, 6],
+    target: { type: 'samples', points: cdSamplesFromFunction((t) => 8 * 0.5 ** (t / 3), 0, 6, 49) },
+    keyXs: [3],
+    tolerance: { abs: 0.7 },
+    features: [
+      { type: 'startsAt', y: 8, tol: 0.8 },
+      { type: 'monotonic', dir: 'decreasing', from: 0, to: 6 },
+    ],
+    solution: 'Fallende, nach unten gekrümmte Kurve durch (0 | 8), (3 | 4) und (6 | 2).',
+    explanation: 'In jeder Halbwertszeit von 3 h halbiert sich die Aktivität: 8 kBq → 4 kBq → 2 kBq. Zwischen den Punkten verläuft die Kurve glatt und flacht ab.',
+    fw: 'In linearer Darstellung ist die Aktivitätskurve eine fallende, nach unten gekrümmte Kurve. Die Aktivität nähert sich null, erreicht es aber nie.',
+  }),
+  cdVariant({
+    key: a('kurve-lambda'),
+    question: 'Eine Quelle hat zu Beginn die Aktivität 100 Bq. Ihre Aktivität folgt A(t) = 100 Bq · e^(−λ·t) mit λ = 0,2 pro Stunde. Zeichne A(t) für die ersten 15 Stunden.',
+    xAxis: { min: 0, max: 15, step: 3, label: 'Zeit t in h' },
+    yAxis: { min: 0, max: 100, step: 20, label: 'Aktivität in Bq' },
+    target: { type: 'samples', points: cdSamplesFromFunction((t) => 100 * Math.exp(-0.2 * t), 0, 15, 61) },
+    keyXs: [5, 10],
+    tolerance: { abs: 7 },
+    features: [
+      { type: 'startsAt', y: 100, tol: 7 },
+      { type: 'monotonic', dir: 'decreasing', from: 0, to: 15 },
+    ],
+    solution: 'Exponentiell fallende Kurve durch (0 | 100), (5 | etwa 37), (10 | etwa 14) und (15 | etwa 5).',
+    explanation: 'Mit e^(−0,2·5) = e^(−1) ≈ 0,37 sind es nach 5 h etwa 37 Bq, nach 10 h e^(−2) ≈ 0,14, also etwa 14 Bq, und nach 15 h e^(−3) ≈ 0,05, also etwa 5 Bq. Die Halbwertszeit ist ln 2 : λ ≈ 3,5 h.',
+    fw: 'Das Zerfallsgesetz beschreibt eine exponentielle Abnahme. Die Kurve fällt anfangs steil und nähert sich der Zeitachse, ohne sie zu erreichen.',
+  }),
+  draw({
+    key: a('kurve-halblog'),
+    q: 'In einer halblogarithmischen Darstellung trägt man senkrecht log₂(A : 1 Bq) auf. Eine Probe hat zu Beginn A₀ = 64 Bq (log₂ 64 = 6) und die Halbwertszeit 2 h. Zeichne die Verbindungsstrecke von (0 | 6) nach (6 | 3).',
+    xMax: 7,
+    yMax: 7,
+    objects: [seg('s0', 0, 6, 6, 3)],
+    instruction: 'Zeichne die Strecke von (0 | 6) nach (6 | 3):',
+    solution: 'Strecke (0|6)–(6|3)',
+    why: 'Nach jeweils 2 h halbiert sich A, also sinkt log₂ A um 1. Bei 0 h: 6, bei 2 h: 5, bei 4 h: 4, bei 6 h: 3. Die Punkte liegen auf einer Geraden. A(6 h) = 64 : 8 = 8 Bq und log₂ 8 = 3.',
+    fw: 'Trägt man den Logarithmus der Aktivität auf, wird aus der exponentiellen Abnahme eine Gerade. Die Steigung der Geraden gibt −λ (bei natürlichem Logarithmus).',
+  }),
+  click({
+    key: a('kurve-ablesen'),
+    q: 'Eine Quelle hat zu Beginn die Aktivität 32 kBq. Nach 4 h sind es noch 16 kBq (beide Punkte markiert). Tippe die Punkte für 8 h und 12 h an. Waagerecht: Zeit in Stunden, senkrecht: Aktivität in kBq.',
+    points: [
+      { x: 8, y: 8 },
+      { x: 12, y: 4 },
+    ],
+    markers: [
+      { x: 0, y: 32, label: 'Start' },
+      { x: 4, y: 16, label: '4 h' },
+    ],
+    xRange: [0, 13],
+    yRange: [0, 32],
+    cell: 14,
+    instruction: 'Tippe die beiden gesuchten Punkte an:',
+    solution: 'Punkte (8 | 8) und (12 | 4)',
+    why: 'Aus 32 kBq und 16 kBq nach 4 h folgt die Halbwertszeit T½ = 4 h. Nach 8 h ist die Aktivität 8 kBq, nach 12 h 4 kBq.',
+    fw: 'Die Halbwertszeit liest man aus dem Diagramm ab, indem man die Zeit sucht, in der sich der Wert halbiert.',
+  }),
+  mc({
+    key: a('einheit-bq'),
+    q: 'Was bedeutet die Aktivität 5 000 Bq?',
+    right: 'In der Probe zerfallen im Mittel 5 000 Kerne pro Sekunde.',
+    wrong: [
+      'Die Probe enthält insgesamt 5 000 Kerne.',
+      'Die Probe gibt 5 000 Joule Strahlungsenergie ab.',
+      'Die Probe zerfällt in 5 000 Sekunden vollständig.',
+    ],
+    why: 'Die Einheit Becquerel ist 1 Bq = 1 s⁻¹, also ein Zerfall pro Sekunde. Sie sagt nichts über die Zahl der Kerne oder die Energie, sondern nur über die Zerfallsrate.',
+    fw: 'Die Einheit ist nach Henri Becquerel benannt, dem Entdecker der Radioaktivität (1896).',
+  }),
+  mc({
+    key: a('doppelte-menge'),
+    q: 'Zwei Proben desselben Nuklids enthalten 1 · 10⁹ und 2 · 10⁹ Kerne. Wie verhalten sich ihre Aktivitäten?',
+    right: 'Die zweite Probe hat die doppelte Aktivität, weil A = λ · N und λ gleich ist.',
+    wrong: [
+      'Beide haben dieselbe Aktivität, weil das Nuklid gleich ist.',
+      'Die zweite Probe hat die halbe Aktivität.',
+      'Die zweite Probe hat die vierfache Aktivität.',
+    ],
+    why: 'Die Zerfallskonstante hängt nur vom Nuklid ab, die Aktivität also proportional von der Kernzahl. Doppelt so viele Kerne bedeuten doppelt so viele Zerfälle pro Sekunde.',
+    fw: 'Die Aktivität ist eine Größe der Probe, die Zerfallskonstante eine Eigenschaft des Nuklids.',
+  }),
+  mc({
+    key: a('lambda-gross'),
+    q: 'Nuklid A hat eine größere Zerfallskonstante λ als Nuklid B. Was folgt daraus?',
+    right: 'Nuklid A hat die kürzere Halbwertszeit.',
+    wrong: ['Nuklid A hat die längere Halbwertszeit.', 'Beide haben dieselbe Halbwertszeit.', 'Nuklid A zerfällt überhaupt nicht.'],
+    why: 'Aus T½ = ln 2 : λ folgt: Je größer λ, desto kleiner T½. Ein großes λ bedeutet, dass jeder Kern mit hoher Wahrscheinlichkeit pro Sekunde zerfällt.',
+    fw: 'λ ist die Zerfallswahrscheinlichkeit pro Zeiteinheit für einen einzelnen Kern.',
+  }),
+  ms({
+    key: a('aussagen'),
+    q: 'Welche Aussagen zu Aktivität und Zerfallsgesetz sind richtig?',
+    right: [
+      'Es gilt A = λ · N.',
+      'Nach jeder Halbwertszeit ist die Aktivität auf die Hälfte gesunken.',
+      'Die Zerfallskonstante hängt vom Nuklid ab, nicht von der Menge.',
+    ],
+    wrong: [
+      'Die Aktivität einer Probe bleibt konstant, solange sie existiert.',
+      'Die Zerfallskonstante ist von der Temperatur der Probe abhängig.',
+      'Die Einheit Becquerel misst die biologische Wirkung der Strahlung.',
+    ],
+    why: 'Die Aktivität nimmt mit den Kernen ab. Die Zerfallskonstante ist eine Kerneigenschaft, die sich durch äußere Bedingungen wie Temperatur praktisch nicht ändert. Die biologische Wirkung beschreibt die Äquivalentdosis in Sievert.',
+    fw: 'Für die Wirkung von Strahlung auf den Menschen sind nicht nur die Aktivität, sondern auch Strahlungsart, Energie und Aufenthaltsdauer maßgebend.',
+  }),
+  pm({
+    key: a('groesse-einheit'),
+    q: 'Ordne den Größen die passende Einheit zu.',
+    leftTitle: 'Größe',
+    rightTitle: 'Einheit',
+    pairs: [
+      ['Aktivität A', 'Becquerel (Bq = 1/s)'],
+      ['Zerfallskonstante λ', '1/s'],
+      ['Halbwertszeit T½', 'Sekunde, Stunde, Jahr'],
+      ['Zahl der Kerne N', 'ohne Einheit'],
+    ],
+    why: 'Die Aktivität zählt Zerfälle pro Zeit, daher Bq. λ hat die Einheit einer Rate (1/s). Eine Zeit wird in s, h oder a gemessen. Die Zahl der Kerne ist eine reine Zahl.',
+    fw: 'Beim Rechnen mit dem Zerfallsgesetz müssen λ und t in zueinander passenden Einheiten stehen, etwa λ in 1/h und t in h.',
+  }),
+  cloze({
+    key: a('luecke-aktivitaet'),
+    q: 'Ergänze die Aussage zur Aktivität.',
+    segments: [
+      'Die Aktivität gibt die Zahl der ',
+      ' pro Sekunde an. Sie ist das Produkt aus der ',
+      ' λ und der Zahl N der Kerne.',
+    ],
+    accepted: [['Zerfälle', 'Zerfälle'], ['Zerfallskonstante', 'Zerfallskonstanten']],
+    solution: 'Zerfälle; Zerfallskonstante',
+    why: 'A = λ · N. Mit λ als Zerfallswahrscheinlichkeit pro Zeiteinheit und N als Zahl der Kerne ergibt sich die Zahl der Zerfälle pro Zeit.',
+    fw: 'Die Aktivität ist die Änderungsrate des Bestandes: A = −dN/dt. Das Minuszeichen zeigt, dass N abnimmt.',
+  }),
+  ce({
+    key: a('je-desto'),
+    q: 'Ordne jeder Angabe die Folge zu.',
+    leftTitle: 'Angabe',
+    rightTitle: 'Folge',
+    pairs: [
+      ['Die Zerfallskonstante λ ist größer.', 'Die Halbwertszeit ist kürzer.'],
+      ['Die Zahl der Kerne ist doppelt so groß.', 'Die Aktivität ist doppelt so groß.'],
+      ['Es ist genau eine Halbwertszeit vergangen.', 'Die Aktivität hat sich halbiert.'],
+      ['Es sind sehr viele Halbwertszeiten vergangen.', 'Die Aktivität nähert sich null.'],
+    ],
+    why: 'Folgen aus T½ = ln 2 : λ, A = λ · N und A(t) = A₀ · e^(−λt). Nach vielen Halbwertszeiten ist der Bestand sehr klein, aber rechnerisch nie ganz null.',
+    fw: 'In der Praxis spricht man von „abgeklungen“, wenn die Aktivität unter einen bestimmten Schwellenwert gefallen ist.',
+  }),
+  srt({
+    key: a('sort-rechenweg'),
+    q: 'Wie berechnet man die Zeit t, nach der eine Probe auf die Aktivität A gesunken ist? Ordne die Rechenschritte.',
+    inOrder: [
+      'A₀, A und T½ aus der Aufgabe entnehmen',
+      'λ = ln 2 : T½ berechnen',
+      'Quotient A₀ : A bilden',
+      't = ln(A₀ : A) : λ berechnen',
+      'Ergebnis mit Einheit angeben und Plausibilität prüfen',
+    ],
+    why: 'Zuerst sammelt man die Angaben, dann berechnet man λ aus T½. Mit dem Quotienten A₀ : A ergibt sich t über den Logarithmus. Am Ende prüft man das Ergebnis, zum Beispiel, ob t zu einer ganzen Zahl von Halbwertszeiten passt.',
+    fw: 'Ein einfacher Plausibilitätstest: Bei A = A₀ : 2 muss t = T½ herauskommen.',
+  }),
+)
+
+const aktivGroups: Record<string, string> = {
+  [a('lambda-aus-t')]: a('szenario-lambda'),
+  [a('slots-hwz')]: a('szenario-lambda'),
+  [a('lambda-gross')]: a('szenario-lambda'),
+  [a('kurve-linear')]: a('szenario-kurve'),
+  [a('kurve-ablesen')]: a('szenario-kurve'),
+  [a('zeit-restaktivitaet')]: a('szenario-zeit'),
+  [a('sort-rechenweg')]: a('szenario-zeit'),
+}
+
+export const OST10_AKTIV: Topic['generate'] = withScenarioGroups(aktivGroups, aktiv)
+
+// ─── ph-erg-ost10-strahlenwirkung-schutz-gym ───────────────────────────────────
+
+const w = K('wirkung')
+
+const wirkung: Topic['generate'] = mixedVariants(
+  val({
+    key: w('energiedosis'),
+    q: 'Ein Körper der Masse 70 kg nimmt bei einer Bestrahlung die Energie 0,14 J auf. Berechne die Energiedosis D = E : m in Milligray (1 Gy = 1 J/kg, 1 mGy = 0,001 Gy).',
+    value: 2,
+    unit: 'mGy',
+    kind: 'integer',
+    why: 'D = 0,14 J : 70 kg = 0,002 J/kg = 0,002 Gy = 2 mGy.',
+    fw: 'Die Energiedosis gibt die absorbierte Strahlungsenergie je Kilogramm Gewebe an. Ihre Einheit Gray ist 1 J/kg.',
+  }),
+  val({
+    key: w('aequivalent-alpha'),
+    q: 'Gewebe nimmt eine Energiedosis von 0,5 mGy durch Alpha-Strahlung auf. Der Strahlungswichtungsfaktor für Alpha-Strahlung beträgt 20 (gegeben). Wie groß ist die Äquivalentdosis H = w_R · D in mSv?',
+    value: 10,
+    unit: 'mSv',
+    kind: 'integer',
+    why: 'H = 20 · 0,5 mGy = 10 mSv. Bei Gamma-Strahlung (w_R = 1) wäre dieselbe Energiedosis nur 0,5 mSv.',
+    fw: 'Die Äquivalentdosis berücksichtigt, dass gleiche Energiedosen bei verschiedenen Strahlungsarten unterschiedlich stark biologisch wirken. Ihre Einheit ist Sievert.',
+  }),
+  val({
+    key: w('jahresdosis'),
+    q: 'Zahlenbeispiel: Eine Person erhält in einem Jahr 2,1 mSv aus natürlicher Strahlung, 1,7 mSv aus medizinischen Untersuchungen und 0,2 mSv durch Flugreisen (Werte in dieser Aufgabe gegeben). Wie groß ist ihre gesamte Jahresdosis in mSv?',
+    value: 4,
+    unit: 'mSv',
+    kind: 'decimal',
+    why: '2,1 mSv + 1,7 mSv + 0,2 mSv = 4,0 mSv. Fast die Hälfte der Dosis in diesem Beispiel stammt aus Medizin und Flügen, also aus zivilisatorischen Quellen.',
+    fw: 'Die Strahlenbelastung besteht aus natürlichen Quellen (kosmische Strahlung, Boden, Radon, Nahrung) und zivilisatorischen Quellen (vor allem Medizin).',
+    eps: 0.01,
+  }),
+  val({
+    key: w('abstand'),
+    q: 'In 1 m Abstand von einer kleinen Gamma-Quelle beträgt die Dosisleistung 80 µSv/h. Die Dosisleistung nimmt mit dem Quadrat des Abstands ab (Punktquelle, keine Abschirmung). Wie groß ist sie in 4 m Abstand?',
+    value: 5,
+    unit: 'µSv/h',
+    kind: 'integer',
+    why: 'Bei vierfachem Abstand sinkt die Dosisleistung auf 1 : 4² = 1 : 16. 80 µSv/h : 16 = 5 µSv/h.',
+    fw: 'Abstand ist die wirksamste Schutzmaßnahme bei Punktquellen: Doppelter Abstand bedeutet nur noch ein Viertel der Dosisleistung.',
+  }),
+  val({
+    key: w('grenzwert-stunden'),
+    q: 'Für die Bevölkerung gilt als Grenzwert der zusätzlichen effektiven Dosis 1 mSv = 1 000 µSv pro Jahr. In der Nähe einer Strahlenquelle beträgt die Dosisleistung 25 µSv/h. Wie viele Stunden dürfte man sich dort höchstens aufhalten, bis dieser Wert erreicht ist?',
+    value: 40,
+    unit: 'h',
+    kind: 'integer',
+    why: 'Zeit = Dosis : Dosisleistung = 1 000 µSv : 25 µSv/h = 40 h.',
+    fw: 'Die Dosis ist Dosisleistung mal Zeit. Beruflich strahlenexponierte Personen dürfen höhere Dosen erhalten (20 mSv pro Jahr), arbeiten aber unter Überwachung.',
+  }),
+  bar({
+    key: w('balken-quellen'),
+    q: 'Zeichne ein Balkendiagramm der jährlichen Strahlenbelastung einer Beispielperson nach Quellen (Beispielwerte, gerundet, in mSv pro Jahr).',
+    categories: ['Radon', 'Boden/Kosmos', 'Medizin', 'Sonstiges'],
+    data: [1, 1, 1.5, 0.5],
+    yMax: 2,
+    step: 0.5,
+    yLabel: 'Dosis in mSv/Jahr',
+    visual: 'Radon: 1,0 · Boden/Kosmos: 1,0 · Medizin: 1,5 · Sonstiges: 0,5 (mSv pro Jahr)',
+    solution: 'Radon 1,0; Boden/Kosmos 1,0; Medizin 1,5; Sonstiges 0,5 (mSv/Jahr)',
+    why: 'Die Balken zeigen, wie sich die Belastung auf die Quellen verteilt. Radon und Boden/Kosmos gehören zu den natürlichen Quellen, die Medizin ist die wichtigste zivilisatorische Quelle. Insgesamt sind es 4,0 mSv.',
+    fw: 'In Deutschland beträgt die mittlere jährliche Strahlenbelastung einige Millisievert. Die Verteilung auf Quellen hängt von Wohnort und Lebensweise ab. Die Werte in der Aufgabe sind Beispielzahlen.',
+  }),
+  mc({
+    key: w('ionisation'),
+    q: 'Wie kann energiereiche Strahlung Zellen schädigen?',
+    right: 'Sie ionisiert Atome und Moleküle, dadurch können Bausteine der Zelle wie die DNA verändert oder zerstört werden.',
+    wrong: [
+      'Sie erwärmt den Körper so stark, dass die Zellen verbrennen.',
+      'Sie macht die Körperzellen selbst radioaktiv, so wie ein Magnet Eisen magnetisiert.',
+      'Sie löst Zellen in Wasser auf, ähnlich wie Salz.',
+    ],
+    why: 'Ionisierende Strahlung hat genug Energie, Elektronen aus Atomen herauszuschlagen. Chemische Bindungen brechen, die DNA kann beschädigt werden. Meist repariert die Zelle den Schaden, manchmal entstehen aber Fehler. Eine Erwärmung ist bei den üblichen Dosen vernachlässigbar.',
+    fw: 'Ionisierende Strahlung umfasst Alpha-, Beta- und Gamma-Strahlung sowie Röntgen- und Neutronenstrahlung. Sichtbares Licht und Radiowellen ionisieren nicht.',
+  }),
+  mc({
+    key: w('wichtung-alpha'),
+    q: 'Alpha-Strahlung hat den Wichtungsfaktor 20, Gamma-Strahlung den Wichtungsfaktor 1. Was bedeutet das?',
+    right: 'Bei gleicher Energiedosis schädigt Alpha-Strahlung im Gewebe etwa 20-mal stärker, weil sie ihre Energie auf sehr kurzer Strecke abgibt.',
+    wrong: [
+      'Alpha-Strahlung durchdringt den Körper 20-mal tiefer als Gamma-Strahlung.',
+      'Alpha-Strahlung hat 20-mal mehr Energie je Teilchen.',
+      'Alpha-Strahlung ist immer 20-mal gefährlicher, auch wenn die Quelle außerhalb des Körpers liegt.',
+    ],
+    why: 'Alpha-Teilchen haben sehr kurze Reichweite und geben ihre Energie auf winziger Strecke ab. Dort entstehen dichte Ionisationen mit schwer zu reparierenden Schäden. Von außen kommen sie meist nicht durch die Haut. Gefährlich werden sie, wenn Alpha-Strahler eingeatmet oder verschluckt werden.',
+    fw: 'Der Wichtungsfaktor w_R ist ein Rechenfaktor des Strahlenschutzes. Bei Neutronen hängt er von der Energie ab und liegt etwa zwischen 2,5 und 20.',
+  }),
+  mc({
+    key: w('rechtfertigung'),
+    q: 'Eine Ärztin erwägt eine Computertomografie. Nach welchem Grundsatz des Strahlenschutzes entscheidet sie?',
+    right: 'Die Untersuchung ist nur gerechtfertigt, wenn ihr Nutzen für den Patienten das Strahlenrisiko deutlich überwiegt, und die Dosis wird so klein wie vernünftig erreichbar gehalten.',
+    wrong: [
+      'Jede Strahlung ist gefährlich, deshalb wird nie geröntgt.',
+      'Wenn die Dosis unter dem Grenzwert für die Bevölkerung liegt, ist jede Untersuchung ohne Begründung erlaubt.',
+      'Medizinische Strahlung ist grundsätzlich unschädlich.',
+    ],
+    why: 'Im Strahlenschutz gelten Rechtfertigung (Nutzen größer als Risiko), Optimierung (ALARA) und Dosisbegrenzung. In der Medizin gibt es für Patienten keine Grenzwerte, dafür aber die Pflicht zur Rechtfertigung.',
+    fw: 'Die Abwägung von Nutzen und Risiko ist ein Beispiel für eine gesellschaftliche Bewertung physikalischer Fakten.',
+  }),
+  ms({
+    key: w('schutzprinzipien'),
+    q: 'Welche Maßnahmen verringern die Strahlenbelastung durch eine äußere Gamma-Quelle?',
+    right: [
+      'Den Abstand zur Quelle vergrößern.',
+      'Die Aufenthaltsdauer in der Nähe der Quelle verkürzen.',
+      'Eine geeignete Abschirmung, zum Beispiel aus Blei oder Beton, einsetzen.',
+    ],
+    wrong: [
+      'Die Quelle mit einem Blatt Papier abdecken.',
+      'Möglichst nah an der Quelle arbeiten, damit die Arbeit kürzer dauert.',
+      'Die Quelle auf eine höhere Temperatur bringen.',
+    ],
+    why: 'Abstand, Aufenthaltszeit und Abschirmung bestimmen die Dosis. Gamma-Strahlung durchdringt Papier ungehindert. Die Temperatur hat keinen Einfluss auf den Zerfall.',
+    fw: 'Die Faustregel heißt: Abstand halten, Zeit verkürzen, Abschirmen, Aufnahme in den Körper vermeiden. Das Ziel heißt ALARA (as low as reasonably achievable).',
+  }),
+  ms({
+    key: w('daten-bewerten'),
+    q: 'Ein Bericht vergleicht Strahlenbelastungen: Ein Interkontinentalflug (etwa 0,05 mSv) erzeugt weniger Dosis als ein Jahr natürliche Strahlung (etwa 2 mSv). Welche Schlüsse sind zulässig?',
+    right: [
+      'Die natürliche Jahresdosis ist etwa 40-mal so groß wie die Dosis eines solchen Fluges.',
+      'Ein Vergleich der Größenordnungen hilft, Risiken einzuordnen.',
+      'Eine einzelne Zahl sagt nichts über individuelle Unterschiede, etwa durch den Wohnort.',
+    ],
+    wrong: [
+      'Weil eine Dosis klein ist, ist sie in jedem Fall völlig ungefährlich.',
+      'Medizinische Strahlung zählt nicht zur Strahlenbelastung.',
+      'Die natürliche Strahlung kann man durch Lüften beliebig auf null senken.',
+    ],
+    why: '2 mSv : 0,05 mSv = 40. Vergleiche mit Alltagswerten helfen bei der Einordnung. Kleine Dosen bergen nur kleine, aber keine verschwindenden Risiken, und die tatsächliche Belastung variiert von Person zu Person.',
+    fw: 'Eine sachliche Risikobewertung nennt Zahlen mit Einheiten und Vergleichswerten und trennt Fakten von Wertungen.',
+  }),
+  pm({
+    key: w('anwendungen'),
+    q: 'Ordne die Anwendungen ihrem physikalischen Prinzip zu.',
+    leftTitle: 'Anwendung',
+    rightTitle: 'Prinzip',
+    pairs: [
+      ['PET in der Medizin', 'Beta-plus-Strahler sendet Positronen, die zu zwei Gamma-Quanten zerstrahlen.'],
+      ['Strahlentherapie', 'Hohe Dosis schädigt gezielt die Tumorzellen.'],
+      ['Dickenmessung von Papier oder Folie', 'Die Absorption der Strahlung hängt von der Dicke ab.'],
+      ['Sterilisation von Medizinprodukten', 'Gamma-Strahlung tötet Keime ab.'],
+    ],
+    why: 'Bei der PET wird ein Beta-plus-Strahler, etwa ¹⁸F, im Körper verteilt. Strahlentherapie nutzt, dass Tumorzellen empfindlicher sind. Je dicker das Material, desto weniger Strahlung kommt durch. Gamma-Strahlung zerstört das Erbgut von Keimen.',
+    fw: 'Radioaktive Strahlung wird in Medizin und Technik genutzt, wenn der Nutzen größer ist als das Risiko, und immer mit Schutzmaßnahmen.',
+  }),
+  pm({
+    key: w('groessen-einheiten'),
+    q: 'Ordne den Größen des Strahlenschutzes ihre Einheit und Bedeutung zu.',
+    leftTitle: 'Größe',
+    rightTitle: 'Einheit und Bedeutung',
+    pairs: [
+      ['Aktivität', 'Becquerel: Zerfälle pro Sekunde'],
+      ['Energiedosis', 'Gray: absorbierte Energie je Kilogramm'],
+      ['Äquivalentdosis', 'Sievert: Energiedosis mal Wichtungsfaktor'],
+      ['Dosisleistung', 'Sievert pro Stunde: Dosis je Zeit'],
+    ],
+    why: 'Aktivität beschreibt die Quelle, Energiedosis die absorbierte Energie, Äquivalentdosis die biologische Wirkung. Die Dosisleistung gibt an, wie schnell sich die Dosis aufbaut.',
+    fw: 'Gray und Sievert haben dieselbe Einheit J/kg, unterscheiden sich aber in der Bedeutung. Deshalb schreibt man sie mit eigenen Namen.',
+  }),
+  cloze({
+    key: w('luecke-einheiten'),
+    q: 'Ergänze die Einheiten der Strahlenschutzgrößen.',
+    segments: ['Die Energiedosis wird in ', ' gemessen, die Äquivalentdosis in ', '.'],
+    accepted: [['Gray', 'Gy'], ['Sievert', 'Sv']],
+    solution: 'Gray; Sievert',
+    why: 'Beide Einheiten sind gleich 1 J/kg. Die Einheit Gray bezeichnet die reine Energiedosis, Sievert die mit dem Wichtungsfaktor bewertete Dosis.',
+    fw: 'Gray ist nach dem britischen Physiker Louis Harold Gray benannt, Sievert nach dem schwedischen Physiker Rolf Sievert.',
+  }),
+  cloze({
+    key: w('luecke-alara'),
+    q: 'Ergänze das Optimierungsprinzip des Strahlenschutzes.',
+    segments: [
+      'ALARA bedeutet „as low as reasonably achievable“: Die Strahlendosis soll so ',
+      ' gehalten werden, wie es vernünftigerweise ',
+      ' ist.',
+    ],
+    accepted: [['niedrig', 'gering', 'klein'], ['erreichbar', 'möglich', 'machbar']],
+    solution: 'niedrig; erreichbar',
+    why: 'Auch unterhalb von Grenzwerten soll man die Dosis so klein halten, wie es mit vertretbarem Aufwand möglich ist.',
+    fw: 'Das Prinzip gilt für Strahlenschutz in Medizin, Technik und Forschung. Es ergänzt die Grenzwerte.',
+  }),
+  ce({
+    key: w('massnahme-wirkung'),
+    q: 'Ordne jeder Schutzmaßnahme die Wirkung zu.',
+    leftTitle: 'Maßnahme',
+    rightTitle: 'Wirkung',
+    pairs: [
+      ['Abstand zur Punktquelle verdoppeln', 'Dosisleistung sinkt auf ein Viertel.'],
+      ['Aufenthaltszeit halbieren', 'Erhaltene Dosis halbiert sich.'],
+      ['Bleiabschirmung vor Gamma-Quelle', 'Strahlung wird abgeschwächt.'],
+      ['Alpha-Strahler wird eingeatmet', 'Hohe lokale Dosis im Gewebe der Lunge.'],
+    ],
+    why: 'Die Dosisleistung einer Punktquelle fällt mit 1 : r². Die Dosis ist Dosisleistung mal Zeit. Blei schwächt Gamma-Strahlung. Eingeatmete Alpha-Strahler geben ihre Energie unmittelbar im Gewebe ab.',
+    fw: 'Beim Umgang mit offenen radioaktiven Stoffen muss man zusätzlich verhindern, dass sie in den Körper gelangen (Inkorporation).',
+  }),
+  srt({
+    key: w('sort-dosen'),
+    q: 'Ordne die Dosen nach ihrer ungefähren Größe, die kleinste zuerst.',
+    inOrder: ['Zahnröntgenaufnahme (etwa 0,01 mSv)', 'Transatlantikflug (etwa 0,05 mSv)', 'natürliche Jahresdosis (etwa 2 mSv)', 'CT des Bauchraums (etwa 10 mSv)'],
+    why: '0,01 mSv < 0,05 mSv < 2 mSv < 10 mSv. Eine Zahnröntgenaufnahme belastet am wenigsten, ein CT des Bauchraums etwa so viel wie fünf Jahre natürliche Strahlung.',
+    fw: 'Dosiswerte hängen vom Gerät, vom Körperbereich und von der Person ab. Die angegebenen Werte sind grobe Anhaltspunkte.',
+  }),
+)
+
+const wirkungGroups: Record<string, string> = {
+  [w('energiedosis')]: w('szenario-dosis'),
+  [w('luecke-einheiten')]: w('szenario-dosis'),
+  [w('aequivalent-alpha')]: w('szenario-alpha'),
+  [w('wichtung-alpha')]: w('szenario-alpha'),
+  [w('jahresdosis')]: w('szenario-jahresdosis'),
+  [w('balken-quellen')]: w('szenario-jahresdosis'),
+  [w('abstand')]: w('szenario-schutz'),
+  [w('massnahme-wirkung')]: w('szenario-schutz'),
+}
+
+export const OST10_WIRKUNG: Topic['generate'] = withScenarioGroups(wirkungGroups, wirkung)

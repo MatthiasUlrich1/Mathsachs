@@ -9,6 +9,17 @@ der [Semantischen Versionierung](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+## [0.31.0] – 2026-12-10
+
+### Hinzugefügt
+- **Physik-Ergänzungspool** (`physik-erg:<id>`, IDs `ph-erg-…`): 165 handgeschriebene Themen in 11 Gruppen (Mechanik, Energie, Elektrik, Wärme, Optik/Astronomie, Schall, Strahlung, Wahlbereiche/Methoden, Gym ST Jg. 10, Qualifikationsphase Mechanik/Wellen/Licht und Elektromagnetismus/Moderne Physik) für Lehrplaninhalte ohne Gegenstück im Gymnasium Sachsen. Je Thema ≥ 13 Aufgaben-Identitäten, Szenario-Gruppen, Runden zu 10 ohne Wiederholung. Der Pool gehört zu keinem Pack und ist nicht in Gymnasium Sachsen sichtbar. Alle Themen sind freigegeben.
+- Neues Widget **`stopwatchTask`** (Stoppuhr): ablesen, Zeiger stellen (Ziehen/Tastatur) und live messen neben einem Ablauf (Wagen, Fall, Pendel, Blitz/Donner), Toleranz für die Reaktionszeit.
+- Neues Widget **`curveDrawTask`** (Kurven zeichnen): freihand oder über Stützpunkte (monotone Spline), Prüfung über Toleranzband und/oder Merkmale (Monotonie, Extremum, Punkte, Plateau); nach falscher Antwort Sollkurve und Hinweise auf nicht erfüllte Merkmale. Lösung in der Prüfung nicht sichtbar.
+- 56 Ergänzungs-Aufgaben nutzen die neuen Widgets (z. B. Blitz/Donner, Pendel, Abkühlkurve, Zerfallskurve, Resonanzkurve, Wechselspannung).
+
+### Geändert
+- Physik-Lehrplan-Packs **1.1.0** (Oberschule Sachsen HS/RS, Gymnasium Sachsen-Anhalt, Sekundarschule Sachsen-Anhalt HS/RS): alle 171 Platzhalter mit Ergänzungsthemen gefüllt, 69 bestehende Themen um Ergänzungsthemen erweitert (größere Aufgabenpools). Alles freigegeben. Alle früher kurzen Runden haben jetzt 10 Aufgaben ohne Wiederholung.
+
 ## [0.30.0] – 2026-12-03
 
 ### Hinzugefügt

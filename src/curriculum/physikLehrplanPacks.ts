@@ -3,7 +3,8 @@
  * „Gymnasium Sachsen · Physik“ (`gym-sachsen-physik`), keine eigenen Aufgaben.
  *
  * - Quellen: `physik-klasse-N:<topicId>` bzw. `physik-jgs-11-gk:<topicId>` (Master-Klasse : Thema-ID).
- * - Mehrere Quellen: `blendGenerators`, gleiche Gewichte je Quelle.
+ * - Ergaenzungspool: `physik-erg:<id>` (siehe `physikErgaenzung.ts`); Sperr-Logik bei `resolvePhysikPackSources`.
+ * - Mehrere Quellen: `blendGenerators`, gleiche Gewichte je Quelle (optional `weights` im Mapping).
  * - Themen ohne Quelle: Platzhalter (`outlineOnly`, „noch keine Übungsaufgaben“); Lücken stehen im Folgeplan.
  * - Sek-I-Klassen nutzen keine JGS-11/12-Master (nur Gym-ST Qualifikationsphase).
  */
@@ -35,6 +36,7 @@ import {
   SKS_RS_PHYSIK_MAPPINGS,
 } from './physikLehrplanDataSks'
 import type { PhysikGradeSpec } from './physikLehrplanTypes'
+import { isPhysikErgReleased, isPhysikErgSource, resolvePhysikErgGenerate } from './physikErgaenzung'
 import { resolvePhysikGenerate } from './physikGenerators'
 import { DEFAULT_TASKS_PER_ROUND } from './tasksPerRound'
 import type { Topic } from './types'
@@ -51,25 +53,10 @@ export const PHYSIK_PACK_TOPIC_MAPPINGS: Readonly<Record<string, PackTopicMappin
 /**
  * Themen, deren Master-Pool (eindeutige Aufgaben je Runde) kleiner als 10 ist: dokumentierte Rundenlänge
  * (gemessen über 100 Seeds mit `buildUniqueTaskRound`, kleinste Länge). Behebung = mehr Aufgaben im Master
- * (Folgeplan), nicht im Pack. Test: `physikLehrplanPacks.test.ts`.
+ * (Folgeplan) oder Ergänzungsthemen. Test: `physikLehrplanPacks.test.ts`. Seit der Freigabe des Ergänzungspools
+ * (10.12.2026) erreichen alle früher kurzen Themen 10 Aufgaben je Runde; die Liste ist leer.
  */
-export const PHYSIK_PACK_SHORT_POOLS: Readonly<Record<string, number>> = {
-  'os-ph-hs-k7-lb2-kraftwerke': 9,
-  'os-ph-hs-k7-lbw2-wind-nutzung': 5,
-  'os-ph-hs-k8-lbw1-ballon-auftrieb': 5,
-  'os-ph-hs-k9-lb3-radioaktivitaet': 5,
-  'os-ph-rs-k7-lb2-kraftwerke': 9,
-  'os-ph-rs-k8-lbw2-messprinzipien': 4,
-  'os-ph-rs-k9-lb2-radioaktivitaet': 5,
-  'st-ph-qga-licht-lichtgeschwindigkeit': 6,
-  'st-ph-qga-efeld-feldstaerke': 9,
-  'st-ph-qga-quantenobjekte-planck-experiment': 5,
-  'st-ph-qea-quantenobjekte-quantentheorie': 6,
-  'sks-ph-hs-k9-eenergie-versorgung': 9,
-  'sks-ph-hs-k9-strahlung-radioaktivitaet': 5,
-  'sks-ph-rs-k9-eenergie-versorgung': 9,
-  'sks-ph-rs-k10-strahlung-radioaktivitaet': 5,
-}
+export const PHYSIK_PACK_SHORT_POOLS: Readonly<Record<string, number>> = {}
 
 /** Master-Thema-ID aus `physik-klasse-6:ph-k6-lb1-spiegel`. */
 export function physikSourceTopicId(ref: string): string {
@@ -87,19 +74,48 @@ export function isPhysikPackTopic(topicId: string): boolean {
   return Object.prototype.hasOwnProperty.call(PHYSIK_PACK_TOPIC_MAPPINGS, topicId)
 }
 
+export interface ResolvedPhysikSource {
+  ref: string
+  weight: number
+  gen: Topic['generate']
+  erg: boolean
+}
+
 /**
- * Generator eines Pack-Themas: Quellen auf den Master auflösen, mehrere gleich gewichtet mischen.
- * Ohne Quelle (Platzhalter) `undefined` → Outline.
+ * Aufgeloeste Quellen eines Pack-Themas samt Sperr-Status.
+ * - Master- und freigegebene Erg-Quellen sind aktiv.
+ * - Unfreigegebene Erg-Quellen: nur aktiv, wenn das Thema SONST keine Quelle hat (reines Erg-Thema,
+ *   `locked: true` -> neu/released:false). In Mischthemen werden sie fuer normale Nutzer nicht eingemischt.
+ * - Gewichte: `mapping.weights[i]` passend zu `sources[i]`, Standard 1.
+ */
+export function resolvePhysikPackSources(topicId: string): { sources: ResolvedPhysikSource[]; locked: boolean } {
+  const mapping = PHYSIK_PACK_TOPIC_MAPPINGS[topicId]
+  if (!mapping) return { sources: [], locked: false }
+  const all: ResolvedPhysikSource[] = []
+  normalizeMapping(mapping).sources.forEach((ref, i) => {
+    const erg = isPhysikErgSource(ref)
+    const gen = erg ? resolvePhysikErgGenerate(physikSourceTopicId(ref)) : resolvePhysikGenerate(physikSourceTopicId(ref))
+    if (gen) all.push({ ref, weight: mapping.weights?.[i] ?? 1, gen, erg })
+  })
+  const open = all.filter((s) => !s.erg || isPhysikErgReleased(physikSourceTopicId(s.ref)))
+  if (open.length > 0) return { sources: open, locked: false }
+  return { sources: all, locked: all.length > 0 }
+}
+
+/** true: Thema besteht nur aus unfreigegebenen Erg-Quellen (-> neu: true, released: false). */
+export function isPhysikPackTopicLocked(topicId: string): boolean {
+  return resolvePhysikPackSources(topicId).locked
+}
+
+/**
+ * Generator eines Pack-Themas: Quellen aufloesen (Master + Erg), gewichtet mischen (Standard gleich).
+ * Ohne Quelle (Platzhalter) `undefined` -> Outline.
  */
 export function resolvePhysikPackGenerate(topicId: string): Topic['generate'] | undefined {
-  const mapping = PHYSIK_PACK_TOPIC_MAPPINGS[topicId]
-  if (!mapping) return undefined
-  const gens = normalizeMapping(mapping)
-    .sources.map((ref) => resolvePhysikGenerate(physikSourceTopicId(ref)))
-    .filter((gen): gen is Topic['generate'] => Boolean(gen))
-  if (gens.length === 0) return undefined
-  if (gens.length === 1) return gens[0]
-  return blendGenerators(gens.map((gen) => ({ gen, weight: 1 })))
+  const { sources } = resolvePhysikPackSources(topicId)
+  if (sources.length === 0) return undefined
+  if (sources.length === 1) return sources[0]!.gen
+  return blendGenerators(sources.map(({ gen, weight }) => ({ gen, weight })))
 }
 
 interface PackMeta {
@@ -117,13 +133,15 @@ const buildTopic = (
   [id, title, keywords]: PhysikGradeSpec['areas'][number]['topics'][number],
 ): PackTopic => {
   const mapped = (PHYSIK_PACK_TOPIC_MAPPINGS[id]?.sources.length ?? 0) > 0
+  // Nur unfreigegebene Erg-Quellen: Thema bleibt gesperrt (Export traegt neu/released:false in die Pack-JSON).
+  const locked = mapped && isPhysikPackTopicLocked(id)
   return {
     id,
     title,
     pointsPerTask: 10,
     tasksPerRound: PHYSIK_PACK_SHORT_POOLS[id] ?? DEFAULT_TASKS_PER_ROUND,
     ...(keywords.length ? { keywords: [...keywords] } : {}),
-    ...(mapped ? { released: true } : {}),
+    ...(locked ? { neu: true, released: false } : mapped ? { released: true } : {}),
   }
 }
 
@@ -153,7 +171,7 @@ function buildPack(meta: PackMeta): CurriculumPack {
     region: meta.region,
     school: meta.school,
     subject: 'Physik',
-    version: '1.0.0',
+    version: '1.1.0',
     changelog: meta.changelog,
     contentHash: packContentHash(official, []),
     official,
@@ -171,7 +189,7 @@ export function buildOberschuleHsPhysikPack(): CurriculumPack {
     lehrplan: 'Lehrplan Oberschule Physik',
     grades: OS_HS_PHYSIK_GRADES,
     changelog:
-      'Klassen 6–9 (Hauptschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Physik; Themen ohne passende Aufgaben bleiben leer.',
+      'Klassen 6–9 (Hauptschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Physik, ergänzt um eigene Ergänzungsthemen für Lehrplaninhalte ohne Gym-Gegenstück.',
   })
 }
 
@@ -185,7 +203,7 @@ export function buildOberschuleRsPhysikPack(): CurriculumPack {
     lehrplan: 'Lehrplan Oberschule Physik',
     grades: OS_RS_PHYSIK_GRADES,
     changelog:
-      'Klassen 6–10 (Realschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Physik; Themen ohne passende Aufgaben bleiben leer.',
+      'Klassen 6–10 (Realschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Physik, ergänzt um eigene Ergänzungsthemen für Lehrplaninhalte ohne Gym-Gegenstück.',
   })
 }
 
@@ -199,7 +217,7 @@ export function buildGymSachsenAnhaltPhysikPack(): CurriculumPack {
     lehrplan: 'Fachlehrplan Gymnasium Physik',
     grades: GYM_ST_PHYSIK_GRADES,
     changelog:
-      'Klassen 6–9, Jahrgang 10 (Einführungsphase) und Qualifikationsphase (gA/eA). Aufgaben aus dem Pool Gymnasium Sachsen · Physik; Themen ohne passende Aufgaben bleiben leer.',
+      'Klassen 6–9, Jahrgang 10 (Einführungsphase) und Qualifikationsphase (gA/eA). Aufgaben aus dem Pool Gymnasium Sachsen · Physik, ergänzt um eigene Ergänzungsthemen für Lehrplaninhalte ohne Gym-Gegenstück.',
   })
 }
 
@@ -213,7 +231,7 @@ export function buildSekundarschuleSachsenAnhaltHsPhysikPack(): CurriculumPack {
     lehrplan: 'Fachlehrplan Sekundarschule Physik',
     grades: SKS_HS_PHYSIK_GRADES,
     changelog:
-      'Klassen 6–9 (HSA). Aufgaben aus dem Pool Gymnasium Sachsen · Physik; Themen ohne passende Aufgaben bleiben leer.',
+      'Klassen 6–9 (HSA). Aufgaben aus dem Pool Gymnasium Sachsen · Physik, ergänzt um eigene Ergänzungsthemen für Lehrplaninhalte ohne Gym-Gegenstück.',
   })
 }
 
@@ -227,7 +245,7 @@ export function buildSekundarschuleSachsenAnhaltRsPhysikPack(): CurriculumPack {
     lehrplan: 'Fachlehrplan Sekundarschule Physik',
     grades: SKS_RS_PHYSIK_GRADES,
     changelog:
-      'Klassen 6–10 (RSA). Aufgaben aus dem Pool Gymnasium Sachsen · Physik; Themen ohne passende Aufgaben bleiben leer.',
+      'Klassen 6–10 (RSA). Aufgaben aus dem Pool Gymnasium Sachsen · Physik, ergänzt um eigene Ergänzungsthemen für Lehrplaninhalte ohne Gym-Gegenstück.',
   })
 }
 

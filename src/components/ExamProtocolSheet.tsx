@@ -2,6 +2,7 @@ import type { Task, UserInput } from '../curriculum/types'
 import type { ResolvedExamTask } from '../exam/examCode'
 import { bcFormatNumber, bcTouched } from '../lib/barChartLogic'
 import { ckFormatTime, ckTouched } from '../lib/clockLogic'
+import { cdCurveSummary } from '../lib/curveDrawLogic'
 import { symCountText, symTouched } from '../lib/symmetryDrawLogic'
 import { pcTouched } from '../lib/pieChartLogic'
 import { treePathLabel, type TreeLevel } from '../lib/treeDiagramLogic'
@@ -82,6 +83,9 @@ export const formatExamAnswer = (input: UserInput, task?: Task): string => {
     const unit = task?.unit ? ' ' + task.unit : ''
     return input.touched && input.value !== null ? String(input.value).replace('.', ',') + unit : '—'
   }
+  if (input.kind === 'stopwatch') {
+    return input.touched && input.seconds !== null ? String(input.seconds).replace('.', ',') + ' s' : '—'
+  }
   if (input.kind === 'rayDiagram') {
     const fmtP = (p: { x: number; y: number }) => `(${p.x}|${p.y})`.replace(/-/g, '−')
     if (input.point) return `Bildpunkt ${fmtP(input.point)}`
@@ -130,6 +134,9 @@ export const formatExamAnswer = (input: UserInput, task?: Task): string => {
     const cats = task?.interactive?.type === 'barChart' ? (task.interactive.props.categories as string[] | undefined) : undefined
     // Untouched bars of a chart that was started count as 0.
     return bcTouched(input.values) ? input.values.map((v, i) => `${cats?.[i] ?? `Balken ${i + 1}`}: ${bcFormatNumber(v ?? 0)}`).join('; ') : '—'
+  }
+  if (input.kind === 'curveDraw') {
+    return cdCurveSummary(input.curve, input.mode, input.anchors?.length ?? 0)
   }
   if (input.kind === 'symmetryDraw') {
     return symTouched(input.cells) ? symCountText(input.cells.length) : '—'
