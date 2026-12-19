@@ -9,6 +9,11 @@ der [Semantischen Versionierung](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+## [0.32.1] – 2026-12-19
+
+### Behoben
+- Desktop-Builds: Kurvenaufgabe PCR (Biologie GK 12) liefert auf allen Node-Versionen identische Stützpunkte; v0.32.0-Installer wurden deshalb nicht gebaut.
+
 ## [0.32.0] – 2026-12-19
 
 ### Hinzugefügt

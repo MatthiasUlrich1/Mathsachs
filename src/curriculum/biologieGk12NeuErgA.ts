@@ -1439,7 +1439,7 @@ const MOLEKULAR = gen(
       question: 'Eine PCR beginnt mit einer einzelnen Matrize. Zeichne die Zahl der Kopien in Abhängigkeit von der Zahl der Zyklen (ideale Verdopplung).',
       xAxis: { min: 0, max: 6, step: 1, label: 'Zahl der Zyklen' },
       yAxis: { min: 0, max: 70, step: 10, label: 'Zahl der Kopien' },
-      target: { type: 'samples', points: Array.from({ length: 13 }, (_, i) => [i / 2, 2 ** (i / 2)] as [number, number]) },
+      target: { type: 'samples', points: Array.from({ length: 13 }, (_, i) => [i / 2, Math.round(2 ** (i / 2) * 1000) / 1000] as [number, number]) },
       tolerance: { abs: 6 },
       keyXs: [4, 5, 6],
       features: [{ type: 'passesThrough', x: 0, y: 1, tolY: 4 }],
