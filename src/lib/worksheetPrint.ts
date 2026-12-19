@@ -31,10 +31,17 @@ import { dividePrintSvg } from './divideToolLogic'
 import { numberLineMultiPrintSvg, nlmDefaultLabelEvery } from './numberLineMultiLogic'
 import { barChartPrintSvg, bcValidateAxis } from './barChartLogic'
 import { clockPrintSvg } from './clockLogic'
+import { foodWebPrintSvg, FW_ROLE_LABEL, type FwEdge, type FwNode, type FwRole } from './foodWebLogic'
 import { curveDrawPrintSvg, cdValidateAxis, cdValidateBackground, type CdAxis, type CdBackground } from './curveDrawLogic'
 import { symmetryPrintSvg, symValidate, type SymAxis, type SymConfig, type SymPoint } from './symmetryDrawLogic'
 import { pieChartPrintSvg, pcValidateAxis, PC_DEFAULT_SNAP } from './pieChartLogic'
 import { treePrintSvg, type TreeBlanks, type TreeLevel } from './treeDiagramLogic'
+import { punnettPrintSvg, type PunnettMode } from './punnettLogic'
+import { pedigreePrintHtml, type InheritanceMode, type PedigreeAsk, type PedigreePerson } from './pedigreeLogic'
+import { idkPrintHtml, type IdkCouplet, type IdkMode } from './idKeyLogic'
+import { micPrintHtml, type MicAsk, type MicChip, type MicMode } from './microscopeLogic'
+import { seqPrintHtml, type SeqAsk, type SeqMode, type SeqReference } from './sequenceLogic'
+import { micPrintSvg } from './microscopeGeometry'
 import { ratioBarPrintSvg, RATIO_MAX_SEGMENTS, RATIO_MIN_SEGMENTS } from './ratioBarLogic'
 
 export type WorksheetPrintExtras = {
@@ -539,6 +546,191 @@ export function worksheetPrintExtras(task: Task): WorksheetPrintExtras {
       return {
         visualHtml,
         paperHint: 'Schreibe die gesuchten Wahrscheinlichkeiten auf die Linien (___) und an das Ende der Pfade.',
+        answerBlank: '',
+      }
+    }
+
+    case 'punnett': {
+      // Paper: the empty square (parents, empty axis / cell boxes where the learner writes, given gametes / cells); never the solution.
+      const pmode: PunnettMode = props.mode === 'gametes' || props.mode === 'grid' ? props.mode : 'full'
+      let drawing = ''
+      try {
+        drawing = punnettPrintSvg({
+          parent1: String(props.parent1 ?? ''),
+          parent2: String(props.parent2 ?? ''),
+          xLinked: props.xLinked === true,
+          mode: pmode,
+          givenCells: props.givenCells as number[] | undefined,
+          parentLabels: props.parentLabels as [string, string] | undefined,
+        })
+      } catch {
+        drawing = ''
+      }
+      const visualHtml = [fromVisual.visualHtml, drawing].filter(Boolean).join('') || undefined
+      return {
+        visualHtml,
+        paperHint:
+          instruction ??
+          (pmode === 'gametes'
+            ? 'Schreibe die Keimzellen der Eltern in die Kästchen an den Achsen.'
+            : pmode === 'grid'
+              ? 'Schreibe den Genotyp der Nachkommen in jedes Feld des Rasters.'
+              : 'Schreibe zuerst die Keimzellen an die Achsen, dann den Genotyp der Nachkommen in jedes Feld.'),
+        answerBlank: '',
+      }
+    }
+
+    case 'idKey': {
+      // Paper: the whole key as a numbered list (plus specimen text / organism list) and a blank line for the path.
+      const imode: IdkMode = props.mode === 'result' || props.mode === 'build' ? props.mode : 'walk'
+      const couplets = Array.isArray(props.couplets) ? (props.couplets as IdkCouplet[]) : []
+      const taxa = Array.isArray(props.taxa) ? (props.taxa as Array<{ id: string; label: string; description?: string }>) : []
+      let drawing = ''
+      try {
+        drawing =
+          couplets.length > 0
+            ? idkPrintHtml(
+                { couplets, taxa },
+                {
+                  mode: imode,
+                  specimenText: typeof props.specimenText === 'string' ? props.specimenText : undefined,
+                  imageSrc: typeof props.imageSrc === 'string' ? props.imageSrc : undefined,
+                  imageAlt: typeof props.imageAlt === 'string' ? props.imageAlt : undefined,
+                  imageCredit: typeof props.imageCredit === 'string' ? props.imageCredit : undefined,
+                },
+              )
+            : ''
+      } catch {
+        drawing = ''
+      }
+      const visualHtml = [fromVisual.visualHtml, drawing].filter(Boolean).join('') || undefined
+      return {
+        visualHtml,
+        paperHint:
+          imode === 'walk'
+            ? 'Arbeite den Schlüssel von Nummer 1 an durch und schreibe deinen Weg auf (z. B. 1b → 3a …).'
+            : imode === 'result'
+              ? 'Arbeite den Schlüssel durch und schreibe die Art auf, bei der du ankommst.'
+              : 'Bestimme jedes Lebewesen und schreibe seinen Namen in die Lücke am passenden Ende des Schlüssels.',
+        answerBlank: imode === 'walk' ? 'Weg: ______ → ______ → ______ → ______   Ergebnis: __________' : imode === 'result' ? 'Ergebnis: __________' : '',
+      }
+    }
+
+    case 'microscope': {
+      // Paper: the blank numbered microscope with the name bank (parts) / the magnification table; never names next to the numbers or the sharp position.
+      const mmode: MicMode = props.mode === 'magnify' || props.mode === 'focus' ? props.mode : 'parts'
+      const mask: MicAsk = props.ask === 'compute' ? 'compute' : 'choose'
+      let drawing = ''
+      try {
+        drawing = micPrintHtml(
+          {
+            mode: mmode,
+            ask: mask,
+            partIds: (props.partIds ?? []) as string[],
+            chips: (props.chips ?? []) as MicChip[],
+            eyepieces: props.eyepieces as number[] | undefined,
+            objectives: props.objectives as number[] | undefined,
+            target: typeof props.target === 'number' ? props.target : undefined,
+            eyepiece: typeof props.eyepiece === 'number' ? props.eyepiece : undefined,
+            objective: typeof props.objective === 'number' ? props.objective : undefined,
+          },
+          micPrintSvg,
+        )
+      } catch {
+        drawing = ''
+      }
+      const visualHtml = [fromVisual.visualHtml, drawing].filter(Boolean).join('') || undefined
+      return {
+        visualHtml,
+        paperHint:
+          mmode === 'parts'
+            ? 'Schreibe zu jeder Nummer den passenden Namen aus der Liste.'
+            : mmode === 'magnify'
+              ? mask === 'compute'
+                ? 'Berechne die Gesamtvergrößerung und trage sie in die Tabelle ein.'
+                : 'Trage in die Tabelle ein, welches Okular und welches Objektiv du einstellst.'
+              : 'Stelle am Mikroskop das Präparat scharf und beschreibe die Reihenfolge deiner Handgriffe mit Grob- und Feintrieb.',
+        answerBlank: mmode === 'focus' ? 'Ablauf: ____________________________________________' : '',
+      }
+    }
+
+    case 'sequence': {
+      // Paper: the given strand in boxes, blank boxes for the answer and the code table; never the expected bases, amino acids or the type of mutation.
+      const qmode: SeqMode = props.mode === 'transcribe' || props.mode === 'translate' || props.mode === 'mutate' ? props.mode : 'complement'
+      let drawing = ''
+      try {
+        drawing = seqPrintHtml({
+          mode: qmode,
+          sequence: typeof props.sequence === 'string' ? props.sequence : '',
+          alphabet: props.alphabet === 'dna' ? 'dna' : undefined,
+          orientation: props.orientation === 'reversed' ? 'reversed' : 'aligned',
+          given: props.given === 'coding' ? 'coding' : 'template',
+          mutated: typeof props.mutated === 'string' ? props.mutated : undefined,
+          ask: Array.isArray(props.ask) ? (props.ask as SeqAsk[]) : undefined,
+          reference: props.reference as SeqReference | undefined,
+        })
+      } catch {
+        drawing = ''
+      }
+      const visualHtml = [fromVisual.visualHtml, drawing].filter(Boolean).join('') || undefined
+      return {
+        visualHtml,
+        paperHint:
+          qmode === 'complement'
+            ? props.orientation === 'reversed'
+              ? "Schreibe den Gegenstrang in sein Kästchenfeld, von 5' nach 3'."
+              : 'Schreibe zu jeder Base die gepaarte Base in das Kästchen darunter.'
+            : qmode === 'transcribe'
+              ? 'Schreibe die mRNA in die Kästchen, Base für Base (in der RNA steht U statt T).'
+              : qmode === 'translate'
+                ? 'Schreibe unter jedes Codon die Aminosäure; die Codetabelle hilft dir.'
+                : 'Vergleiche die beiden Sequenzen und trage die Antworten in die Zeilen ein.',
+        answerBlank: '',
+      }
+    }
+
+    case 'pedigree': {
+      // Paper: the empty pedigree (ring around the persons whose genotype is asked), tick boxes for the mode, blank lines for the genotypes.
+      const pask = (Array.isArray(props.ask) ? props.ask : []) as PedigreeAsk[]
+      let drawing = ''
+      try {
+        drawing = pedigreePrintHtml({
+          persons: (props.persons ?? []) as PedigreePerson[],
+          partners: props.partners as Array<[string, string]> | undefined,
+          ask: pask,
+          askPersons: props.askPersons as string[] | undefined,
+          modeOptions: props.modeOptions as InheritanceMode[] | undefined,
+          trait: typeof props.trait === 'string' ? props.trait : undefined,
+        })
+      } catch {
+        drawing = ''
+      }
+      const visualHtml = [fromVisual.visualHtml, drawing].filter(Boolean).join('') || undefined
+      return {
+        visualHtml,
+        paperHint: instruction ?? (props.reason === true ? 'Kreuze den Erbgang an und umrande im Stammbaum die Personen, an denen du ihn erkennst.' : 'Bearbeite den Stammbaum mit Bleistift.'),
+        answerBlank: '',
+      }
+    }
+
+    case 'foodWeb': {
+      // Paper: the organism cards (and the fixed arrows) to draw the arrows into; the role options are listed in the hint.
+      const nodes = Array.isArray(props.nodes) ? (props.nodes as FwNode[]) : []
+      const given = Array.isArray(props.givenEdges) ? (props.givenEdges as FwEdge[]) : []
+      const ask = props.ask === 'roles' ? 'roles' : props.ask === 'both' ? 'both' : 'edges'
+      let drawing = ''
+      try {
+        drawing = nodes.length > 0 ? foodWebPrintSvg(nodes, given) : ''
+      } catch {
+        drawing = ''
+      }
+      const visualHtml = [fromVisual.visualHtml, drawing].filter(Boolean).join('') || undefined
+      const options = (Array.isArray(props.roleOptions) ? (props.roleOptions as FwRole[]) : []).map((r) => FW_ROLE_LABEL[r]).filter(Boolean)
+      const arrowHint = 'Zeichne die Pfeile mit Bleistift: Ein Pfeil zeigt vom Gefressenen zum Fresser (Richtung des Energieflusses).'
+      const roleHint = `Schreibe die Rolle unter jedes Lebewesen${options.length ? ` (${options.join(', ')})` : ''}.`
+      return {
+        visualHtml,
+        paperHint: ask === 'edges' ? arrowHint : ask === 'roles' ? roleHint : `${arrowHint} ${roleHint}`,
         answerBlank: '',
       }
     }

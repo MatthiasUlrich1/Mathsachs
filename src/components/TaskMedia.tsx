@@ -23,6 +23,17 @@ import { NumberLineMulti } from './NumberLineMulti'
 import { BarChart } from './BarChart'
 import { PieChart } from './PieChart'
 import { CurveDraw } from './CurveDraw'
+import { FoodWeb } from './FoodWeb'
+import type { FwAsk, FwEdge, FwNode, FwRole, FwSpec } from '../lib/foodWebLogic'
+import { Punnett } from './Punnett'
+import { Pedigree } from './Pedigree'
+import { PEDIGREE_MODES, type InheritanceMode, type PedigreeAsk, type PedigreePerson } from '../lib/pedigreeLogic'
+import { IdKey } from './IdKey'
+import { Microscope } from './Microscope'
+import { SequenceEditor } from './SequenceEditor'
+import type { SeqAlphabet, SeqAsk, SeqGiven, SeqMode, SeqOrientation, SeqReference, SeqSpec } from '../lib/sequenceLogic'
+import type { MicAsk, MicChip, MicMode, MicPartId, MicSpec, MicSpecimen } from '../lib/microscopeLogic'
+import type { IdkCouplet, IdkMode, IdkSpec } from '../lib/idKeyLogic'
 import type { CdAxis, CdBackground, CdSpec, CdTolerance } from '../lib/curveDrawLogic'
 import { Clock } from './Clock'
 import { SymmetryDraw } from './SymmetryDraw'
@@ -186,6 +197,30 @@ export const initTaskInput = (task: Task): UserInput => {
     // Nothing drawn: an empty curve never depends on the solution and always fails the check.
     const modes = task.interactive.props.modes as Array<'draw' | 'points'> | undefined
     return { kind: 'curveDraw', mode: modes?.[0] ?? 'draw', curve: [] }
+  }
+  if (task.interactive?.type === 'punnett') {
+    // Every field starts empty: gametes and genotypes are not given away.
+    return { kind: 'punnett', cols: [], rows: [], cells: [] }
+  }
+  if (task.interactive?.type === 'idKey') {
+    // Nothing walked, picked or placed: the start never depends on the solution.
+    return { kind: 'idKey', path: [], taxon: null, slots: {} }
+  }
+  if (task.interactive?.type === 'microscope') {
+    // No part named, no lens engaged, nothing typed, knobs at their start 0 / 0 (never moved): independent of the solution.
+    return { kind: 'microscope', parts: {}, eyepiece: null, objective: null, total: '', coarse: null, fine: null }
+  }
+  if (task.interactive?.type === 'sequence') {
+    // No box filled, nothing marked, no type or consequence chosen: independent of the solution.
+    return { kind: 'sequence', cells: [], mark: null, type: null, effect: null }
+  }
+  if (task.interactive?.type === 'pedigree') {
+    // No mode, nothing marked, no genotype: never depends on the family or the solution.
+    return { kind: 'pedigree', mode: null, marked: [], genotypes: {} }
+  }
+  if (task.interactive?.type === 'foodWeb') {
+    // Only the cards (and fixed arrows) are shown: nothing drawn, no role, never depends on the solution.
+    return { kind: 'foodWeb', edges: [], roles: {} }
   }
   if (task.interactive?.type === 'pieChart') {
     // Untouched: the equal start shares are shown but not stored as an answer.
@@ -735,6 +770,108 @@ export function TaskInteractive({
           tolerance={interactive.props.tolerance as CdTolerance | undefined}
           evalSpec={disabled && showSolutionFeedback ? (interactive.props.evalSpec as CdSpec | undefined) : undefined}
           xTolerance={typeof interactive.props.xTolerance === 'number' ? interactive.props.xTolerance : undefined}
+        />
+      )}
+      {interactive.type === 'punnett' && (
+        <Punnett
+          parent1={String(interactive.props.parent1 ?? '')}
+          parent2={String(interactive.props.parent2 ?? '')}
+          xLinked={interactive.props.xLinked === true}
+          mode={interactive.props.mode === 'gametes' || interactive.props.mode === 'grid' ? interactive.props.mode : 'full'}
+          givenCells={interactive.props.givenCells as number[] | undefined}
+          parentLabels={interactive.props.parentLabels as [string, string] | undefined}
+          value={value.kind === 'punnett' ? value : { kind: 'punnett', cols: [], rows: [], cells: [] }}
+          onChange={onChange}
+          instruction={interactive.props.instruction}
+          disabled={disabled}
+          showSolution={disabled && showSolutionFeedback}
+        />
+      )}
+      {interactive.type === 'idKey' && (
+        <IdKey
+          mode={interactive.props.mode as IdkMode | undefined}
+          couplets={interactive.props.couplets as IdkCouplet[]}
+          taxa={interactive.props.taxa as Array<{ id: string; label: string; description?: string }>}
+          specimenText={typeof interactive.props.specimenText === 'string' ? interactive.props.specimenText : undefined}
+          imageSrc={typeof interactive.props.imageSrc === 'string' ? interactive.props.imageSrc : undefined}
+          imageAlt={typeof interactive.props.imageAlt === 'string' ? interactive.props.imageAlt : undefined}
+          imageCredit={typeof interactive.props.imageCredit === 'string' ? interactive.props.imageCredit : undefined}
+          value={value.kind === 'idKey' ? value : { kind: 'idKey', path: [], taxon: null, slots: {} }}
+          onChange={onChange}
+          instruction={interactive.props.instruction}
+          disabled={disabled}
+          evalSpec={disabled && showSolutionFeedback ? (interactive.props.evalSpec as IdkSpec | undefined) : undefined}
+        />
+      )}
+      {interactive.type === 'microscope' && (
+        <Microscope
+          mode={interactive.props.mode as MicMode | undefined}
+          partIds={interactive.props.partIds as MicPartId[] | undefined}
+          chips={interactive.props.chips as MicChip[] | undefined}
+          ask={interactive.props.ask as MicAsk | undefined}
+          eyepieces={interactive.props.eyepieces as number[] | undefined}
+          objectives={interactive.props.objectives as number[] | undefined}
+          target={typeof interactive.props.target === 'number' ? interactive.props.target : undefined}
+          eyepiece={typeof interactive.props.eyepiece === 'number' ? interactive.props.eyepiece : undefined}
+          objective={typeof interactive.props.objective === 'number' ? interactive.props.objective : undefined}
+          specimen={interactive.props.specimen as MicSpecimen | undefined}
+          blurFor={interactive.props.blurFor as ((coarse: number | null, fine: number | null) => number) | undefined}
+          value={value.kind === 'microscope' ? value : { kind: 'microscope', parts: {}, eyepiece: null, objective: null, total: '', coarse: null, fine: null }}
+          onChange={onChange}
+          instruction={interactive.props.instruction}
+          disabled={disabled}
+          evalSpec={disabled && showSolutionFeedback ? (interactive.props.evalSpec as MicSpec | undefined) : undefined}
+        />
+      )}
+      {interactive.type === 'sequence' && (
+        <SequenceEditor
+          mode={interactive.props.mode as SeqMode | undefined}
+          sequence={typeof interactive.props.sequence === 'string' ? interactive.props.sequence : ''}
+          alphabet={interactive.props.alphabet as SeqAlphabet | undefined}
+          orientation={interactive.props.orientation as SeqOrientation | undefined}
+          given={interactive.props.given as SeqGiven | undefined}
+          mutated={typeof interactive.props.mutated === 'string' ? interactive.props.mutated : undefined}
+          ask={interactive.props.ask as SeqAsk[] | undefined}
+          showProteins={interactive.props.showProteins === true}
+          reference={interactive.props.reference as SeqReference | undefined}
+          highlight={interactive.props.highlight as { orig: number[]; mut: number[] } | undefined}
+          value={value.kind === 'sequence' ? value : { kind: 'sequence', cells: [], mark: null, type: null, effect: null }}
+          onChange={onChange}
+          instruction={interactive.props.instruction}
+          disabled={disabled}
+          evalSpec={disabled && showSolutionFeedback ? (interactive.props.evalSpec as SeqSpec | undefined) : undefined}
+        />
+      )}
+      {interactive.type === 'pedigree' && (
+        <Pedigree
+          persons={(interactive.props.persons ?? []) as PedigreePerson[]}
+          partners={interactive.props.partners as Array<[string, string]> | undefined}
+          ask={(interactive.props.ask ?? []) as PedigreeAsk[]}
+          askPersons={interactive.props.askPersons as string[] | undefined}
+          reason={interactive.props.reason === true}
+          modeOptions={interactive.props.modeOptions as InheritanceMode[] | undefined}
+          maxEvidence={typeof interactive.props.maxEvidence === 'number' ? interactive.props.maxEvidence : undefined}
+          trait={typeof interactive.props.trait === 'string' ? interactive.props.trait : undefined}
+          // The mode is only handed over when it is given (not asked) or after the evaluation; otherwise it would be a spoiler.
+          givenInheritance={!((interactive.props.ask ?? []) as string[]).includes('mode') && (PEDIGREE_MODES as readonly string[]).includes(interactive.props.inheritance) ? (interactive.props.inheritance as InheritanceMode) : undefined}
+          solutionInheritance={disabled && showSolutionFeedback ? (interactive.props.inheritance as InheritanceMode | undefined) : undefined}
+          value={value.kind === 'pedigree' ? value : { kind: 'pedigree', mode: null, marked: [], genotypes: {} }}
+          onChange={onChange}
+          instruction={interactive.props.instruction}
+          disabled={disabled}
+        />
+      )}
+      {interactive.type === 'foodWeb' && (
+        <FoodWeb
+          nodes={interactive.props.nodes as FwNode[]}
+          ask={interactive.props.ask as FwAsk | undefined}
+          givenEdges={interactive.props.givenEdges as FwEdge[] | undefined}
+          roleOptions={interactive.props.roleOptions as FwRole[] | undefined}
+          value={value.kind === 'foodWeb' ? value : { kind: 'foodWeb', edges: [], roles: {} }}
+          onChange={onChange}
+          instruction={interactive.props.instruction}
+          disabled={disabled}
+          evalSpec={disabled && showSolutionFeedback ? (interactive.props.evalSpec as FwSpec | undefined) : undefined}
         />
       )}
       {interactive.type === 'pieChart' && (

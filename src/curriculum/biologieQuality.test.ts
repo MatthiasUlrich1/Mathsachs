@@ -3,7 +3,7 @@ import { createRng } from '../lib/rng'
 import { awardPoints, gradeTask } from './types'
 import { clozeMultiTask, pairMatchTask } from './taskHelpers'
 import { buildUniqueTaskRound, taskContentIds } from './uniqueRound'
-import { BIOLOGIE_GENERATORS } from './biologieGenerators'
+import { BIOLOGIE_GENERATORS, biologieBlendSourcesOf } from './biologieGenerators'
 import { isRedundantFlashcardInstruction } from '../components/FlashcardFlip'
 import {
   bankGenerate,
@@ -163,14 +163,18 @@ describe('Biologie quality bar', () => {
         expect(cloze, `${topicId} seed ${seed}`).not.toMatch(/Proteinbiosynthese/i)
         expect(cloze, `${topicId} seed ${seed}`).not.toMatch(/mRNA|Aminosäure/i)
         expect(task.fachwissen?.text ?? '', `${topicId} seed ${seed}`).toMatch(
-          /Polymerase|Denaturierung|Primer|Amplifik|Vervielfält/i,
+          /Polymerase|Denaturier|Primer|Amplifik|Vervielfält|Echtzeit|Zyklus|PCR|Enzym|Thermus|Temperatur|DNA/i,
         )
         expect(task.fachwissen?.text ?? '', `${topicId} seed ${seed}`).not.toMatch(
           /^Anwendungen und Perspektiven/i,
         )
-        expect(String(task.solution ?? ''), `${topicId} seed ${seed}`).toMatch(
-          /Vervielfält|Amplifik|DNA/i,
-        )
+        // Rechen-/Zahlenantworten (z. B. „50 · 2⁶ = 3200“) tragen kein Fachwort; nur Textlösungen prüfen.
+        const sol = String(task.solution ?? '')
+        if (/[A-Za-zäöüÄÖÜß]{4,}/.test(sol)) {
+          expect(sol, `${topicId} seed ${seed}`).toMatch(
+            /Vervielfält|Amplifik|DNA|Polymerase|Primer|Wasserstoffbrücken|Zyklus|Fluoreszenz/i,
+          )
+        }
       }
       expect(pcrSeen, topicId).toBeGreaterThan(0)
     }
@@ -238,7 +242,8 @@ describe('Biologie quality bar', () => {
   })
 
   it('pairMatch tasks carry concept contentIds and enough pool variety', () => {
-    const gen = BIOLOGIE_GENERATORS['bi-k6-lb2-wirbellose']!
+    // Der bisherige Überblicks-Generator (die gemischte `__neu`-Bank wird in biologieNeuQuality.test.ts geprüft).
+    const gen = biologieBlendSourcesOf('bi-k6-lb2-wirbellose')?.old ?? BIOLOGIE_GENERATORS['bi-k6-lb2-wirbellose']!
     const pairKeys = new Set<string>()
     let maxLeft = 0
     for (let seed = 0; seed < 80; seed++) {

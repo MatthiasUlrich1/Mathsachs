@@ -1,0 +1,3562 @@
+[
+ {
+  "id": "bi-k5-lb1-merkmale",
+  "title": "Merkmale des Lebens – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Reizbarkeit",
+   "Stoffwechsel",
+   "Fortpflanzung",
+   "Bewegung"
+  ]
+ },
+ {
+  "id": "bi-k5-lb1-kennzeichen",
+  "title": "Kennzeichen der Lebewesen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kennzeichen",
+   "Lebewesen",
+   "Stoffwechsel"
+  ]
+ },
+ {
+  "id": "bi-k5-lb1-arbeitsweisen",
+  "title": "Arbeitsweisen der Biologen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Beobachten",
+   "Untersuchen",
+   "Vergleichen"
+  ]
+ },
+ {
+  "id": "bi-k5-lb2-fische",
+  "title": "Fische – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kiemen",
+   "Flossen",
+   "Stromlinienform"
+  ]
+ },
+ {
+  "id": "bi-k5-lb2-fische-aufbau",
+  "title": "Fische – Aufbau und Bestandteile",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Körperbau",
+   "Flossen",
+   "Kiemendeckel",
+   "Seitenlinie"
+  ]
+ },
+ {
+  "id": "bi-k5-lb2-fische-merkmale",
+  "title": "Fische – Merkmale und Angepasstheit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kiemen",
+   "Schuppen",
+   "Seitenlinie"
+  ]
+ },
+ {
+  "id": "bi-k5-lb2-fische-lebensraum",
+  "title": "Fische – Lebensraum und Vielfalt",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Süßwasser",
+   "Salzwasser",
+   "Gewässer",
+   "Raubfisch",
+   "Friedfisch"
+  ]
+ },
+ {
+  "id": "bi-k5-lb2-fische-schutz",
+  "title": "Fische – Fortpflanzung und Schutz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Laich",
+   "Gewässerschutz",
+   "Befruchtung",
+   "Rogen"
+  ]
+ },
+ {
+  "id": "bi-k5-lb3-lurche",
+  "title": "Lurche – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Amphibien",
+   "Metamorphose",
+   "Hautatmung"
+  ]
+ },
+ {
+  "id": "bi-k5-lb3-lurche-merkmale",
+  "title": "Lurche – Merkmale und Haut",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Hautatmung",
+   "Feuchte Haut"
+  ]
+ },
+ {
+  "id": "bi-k5-lb3-lurche-meta",
+  "title": "Lurche – Metamorphose",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kaulquappe",
+   "Laich",
+   "Metamorphose"
+  ]
+ },
+ {
+  "id": "bi-k5-lb3-lurche-fortpflanzung",
+  "title": "Lurche – Fortpflanzung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Laich",
+   "Äußere Befruchtung",
+   "Laichgewässer",
+   "Kaulquappe"
+  ]
+ },
+ {
+  "id": "bi-k5-lb3-lurche-schutz",
+  "title": "Lurche – Lebensraum und Schutz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Amphibienschutz",
+   "Wanderung"
+  ]
+ },
+ {
+  "id": "bi-k5-lb4-kriechtiere",
+  "title": "Kriechtiere – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Reptilien",
+   "Hornschicht",
+   "Lungen"
+  ]
+ },
+ {
+  "id": "bi-k5-lb4-kriechtiere-merkmale",
+  "title": "Kriechtiere – Merkmale und Landleben",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Schuppen",
+   "Eiablage",
+   "Poikilotherm"
+  ]
+ },
+ {
+  "id": "bi-k5-lb4-kriechtiere-arten",
+  "title": "Kriechtiere – heimische Arten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Eidechse",
+   "Schlange",
+   "Schildkröte"
+  ]
+ },
+ {
+  "id": "bi-k5-lb4-kriechtiere-fortpflanzung",
+  "title": "Kriechtiere – Fortpflanzung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Innere Befruchtung",
+   "Schalenei",
+   "Dotter",
+   "Eiablage"
+  ]
+ },
+ {
+  "id": "bi-k5-lb4-kriechtiere-schutz",
+  "title": "Kriechtiere – Schutz und Artenschutz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Artenschutz",
+   "Lebensraum"
+  ]
+ },
+ {
+  "id": "bi-k5-lb5-voegel",
+  "title": "Vögel – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Federn",
+   "Luftsäcke",
+   "Schnabel"
+  ]
+ },
+ {
+  "id": "bi-k5-lb5-voegel-aufbau",
+  "title": "Angepasstheit der Vögel (Körperbau und Atmung)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Körperbau",
+   "Kropf",
+   "Muskelmagen",
+   "Luftsäcke",
+   "Stromlinienform",
+   "Brustbeinkamm"
+  ]
+ },
+ {
+  "id": "bi-k5-lb5-voegel-flug",
+  "title": "Vögel – Flug und Federkleid",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Flug",
+   "Federn",
+   "Knochen"
+  ]
+ },
+ {
+  "id": "bi-k5-lb5-voegel-fortpflanzung",
+  "title": "Vögel – Fortpflanzung und Brutpflege",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Nest",
+   "Nesthocker",
+   "Nestflüchter"
+  ]
+ },
+ {
+  "id": "bi-k5-lb5-voegel-schnabel",
+  "title": "Vögel – Schnabelformen und Nahrung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Schnabel",
+   "Nahrung",
+   "Angepasstheit"
+  ]
+ },
+ {
+  "id": "bi-k5-lb5-voegel-verhalten",
+  "title": "Vögel – Revier, Balz und Gesang",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Revier",
+   "Balz",
+   "Vogelgesang"
+  ]
+ },
+ {
+  "id": "bi-k5-lb5-voegel-schutz",
+  "title": "Vögel – Schutz und Artenschutz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Vogelschutz",
+   "Artenschutz"
+  ]
+ },
+ {
+  "id": "bi-k5-lb6-saeugetiere",
+  "title": "Säugetiere – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fell",
+   "Säugen",
+   "Gleichwarm"
+  ]
+ },
+ {
+  "id": "bi-k5-lb6-saeuger-merkmale",
+  "title": "Säugetiere – Merkmale und Gebiss",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gebiss",
+   "Fell",
+   "Säugen"
+  ]
+ },
+ {
+  "id": "bi-k5-lb6-saeuger-skelett",
+  "title": "Körpergliederung und Skelett",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Skelett",
+   "Schädel",
+   "Wirbelsäule",
+   "Gliedmaßen"
+  ]
+ },
+ {
+  "id": "bi-k5-lb6-saeuger-angepasst",
+  "title": "Säugetiere – Angepasstheit und Lebensräume",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Angepasstheit",
+   "Lebensraum"
+  ]
+ },
+ {
+  "id": "bi-k5-lb6-saeuger-lunge",
+  "title": "Säugetiere – Lunge und Gasaustausch",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Lunge",
+   "Lungenbläschen",
+   "Oberflächenvergrößerung",
+   "Gasaustausch"
+  ]
+ },
+ {
+  "id": "bi-k5-lb6-saeuger-verhalten",
+  "title": "Säugetiere – Verhalten beobachten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Verhalten",
+   "Beobachtung"
+  ]
+ },
+ {
+  "id": "bi-k5-lb6-saeuger-sinne",
+  "title": "Säugetiere – Sinne und Kommunikation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Sinne",
+   "Sender-Empfänger"
+  ]
+ },
+ {
+  "id": "bi-k5-lb6-saeuger-sozial",
+  "title": "Säugetiere – Sozialverhalten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Rudel",
+   "Rangordnung",
+   "Revier"
+  ]
+ },
+ {
+  "id": "bi-k5-lb6-saeuger-schutz",
+  "title": "Säugetiere – Schutz und Vielfalt",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Artenschutz",
+   "Vielfalt"
+  ]
+ },
+ {
+  "id": "bi-k5-lb6-saeuger-fortpflanzung",
+  "title": "Säugetiere – Fortpflanzung und Mensch",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Geschlechtsorgane",
+   "Pubertät",
+   "Menstruation",
+   "Pollution",
+   "Eltern-Kind"
+  ]
+ },
+ {
+  "id": "bi-k5-lb7-systematik",
+  "title": "Wirbeltiere vergleichen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Systematik",
+   "Vergleich",
+   "Atmung"
+  ]
+ },
+ {
+  "id": "bi-k5-lb7-zuordnung",
+  "title": "Wirbeltiere zuordnen (Merkmale → Gruppe)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zuordnung",
+   "Merkmale"
+  ]
+ },
+ {
+  "id": "bi-k5-lbw-winter",
+  "title": "Wirbeltiere im Winter",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Winterschlaf",
+   "Winterruhe",
+   "Kältestarre",
+   "Vogelzug"
+  ]
+ },
+ {
+  "id": "bi-k5-lbw-saurier",
+  "title": "Kriechtiere vergangener Zeiten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Saurier",
+   "Fossilien"
+  ]
+ },
+ {
+  "id": "bi-k5-lbw-haltung",
+  "title": "Artgerechte Tierhaltung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Aquarium",
+   "Terrarium",
+   "Tierschutz"
+  ]
+ },
+ {
+  "id": "bi-k6-lb1-samenpflanzen",
+  "title": "Samenpflanzen – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Blüte",
+   "Samen",
+   "Frucht"
+  ]
+ },
+ {
+  "id": "bi-k6-lb1-organe",
+  "title": "Spross, Blatt und Wurzel",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wurzel",
+   "Blatt",
+   "Spross"
+  ]
+ },
+ {
+  "id": "bi-k6-lb1-fotosynthese",
+  "title": "Fotosynthese beim Laubblatt",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fotosynthese",
+   "Chlorophyll",
+   "CO₂"
+  ]
+ },
+ {
+  "id": "bi-k6-lb1-bluete",
+  "title": "Blütenpflanzen – Blüte und Bestäubung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Blüte",
+   "Bestäubung",
+   "Narbe"
+  ]
+ },
+ {
+  "id": "bi-k6-lb1-familien",
+  "title": "Kreuz-, Lippen- und Schmetterlingsblüten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kreuzblütler",
+   "Lippenblüte",
+   "Schmetterlingsblüte"
+  ]
+ },
+ {
+  "id": "bi-k6-lb1-bestimmung",
+  "title": "Bestimmen, Blütendiagramm und Herbarium",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bestimmungsschlüssel",
+   "Herbarium",
+   "Blütendiagramm"
+  ]
+ },
+ {
+  "id": "bi-k6-lb1-baeume",
+  "title": "Bäume und Holzpflanzen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Baum",
+   "Holz",
+   "Jahresring"
+  ]
+ },
+ {
+  "id": "bi-k6-lb2-wirbellose",
+  "title": "Wirbellose – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gliederfüßer",
+   "Weichtiere",
+   "Wirbellos"
+  ]
+ },
+ {
+  "id": "bi-k6-lb2-insekten",
+  "title": "Insekten – Bau und Metamorphose",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Insekt",
+   "Metamorphose",
+   "Chitin"
+  ]
+ },
+ {
+  "id": "bi-k6-lb2-spinnen",
+  "title": "Spinnentiere",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Spinne",
+   "Acht Beine",
+   "Milben"
+  ]
+ },
+ {
+  "id": "bi-k6-lb2-krebstiere",
+  "title": "Krebstiere",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Flusskrebs",
+   "Wasserfloh",
+   "Kieme"
+  ]
+ },
+ {
+  "id": "bi-k6-lb2-ringelwuermer",
+  "title": "Ringelwürmer",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Regenwurm",
+   "Blutegel",
+   "Segment"
+  ]
+ },
+ {
+  "id": "bi-k6-lb2-rundwuermer",
+  "title": "Rundwürmer",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Nematoden",
+   "Askaris",
+   "Parasit"
+  ]
+ },
+ {
+  "id": "bi-k6-lb2-nesseltiere",
+  "title": "Hohltiere",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Qualle",
+   "Koralle",
+   "Nesselzelle"
+  ]
+ },
+ {
+  "id": "bi-k6-lb2-ordnungen",
+  "title": "Insektenordnungen und Mundwerkzeuge",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Käfer",
+   "Hautflügler",
+   "Mundwerkzeuge"
+  ]
+ },
+ {
+  "id": "bi-k6-lb2-honigbiene",
+  "title": "Honigbiene und Tierstaat",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Königin",
+   "Arbeiterin",
+   "Schwänzeltanz"
+  ]
+ },
+ {
+  "id": "bi-k6-lb2-parasiten",
+  "title": "Parasitische Wirbellose",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Parasit",
+   "Zecke",
+   "Spulwurm"
+  ]
+ },
+ {
+  "id": "bi-k6-lb2-insekten-atmung",
+  "title": "Insekten – Tracheenatmung und Landleben",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Tracheen",
+   "Stigmen",
+   "Trockenlufttier"
+  ]
+ },
+ {
+  "id": "bi-k6-lb3-systematik",
+  "title": "Wirbellose und Wirbeltiere vergleichen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Vergleich",
+   "Systematik"
+  ]
+ },
+ {
+  "id": "bi-k6-lb3-skelett-vergleich",
+  "title": "Außen- und Innenskelett vergleichen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Exoskelett",
+   "Endoskelett"
+  ]
+ },
+ {
+  "id": "bi-k6-lb3-atmung-vergleich",
+  "title": "Atmungsorgane vergleichen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kiemen",
+   "Tracheen",
+   "Lungen"
+  ]
+ },
+ {
+  "id": "bi-k6-lb3-fortpflanzung-formen",
+  "title": "Fortpflanzungsformen vergleichen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "ungeschlechtlich",
+   "geschlechtlich",
+   "Zwitter"
+  ]
+ },
+ {
+  "id": "bi-k6-lb4-wald",
+  "title": "Wald als Lebensgemeinschaft",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Ökosystem",
+   "Nahrungsnetz"
+  ]
+ },
+ {
+  "id": "bi-k6-lb4-nahrung",
+  "title": "Nahrungsnetz und Stockwerke im Wald",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Produzent",
+   "Konsument",
+   "Destruent"
+  ]
+ },
+ {
+  "id": "bi-k6-lb4-sporempflanzen",
+  "title": "Moose, Farne und Pilze im Wald",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Spore",
+   "Moos",
+   "Farn"
+  ]
+ },
+ {
+  "id": "bi-k6-lb4-waldschutz",
+  "title": "Wald: Bedeutung, Gefährdung, Schutz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Waldschaden",
+   "Nachhaltigkeit",
+   "Mischwald"
+  ]
+ },
+ {
+  "id": "bi-k6-lb5-zellen",
+  "title": "Zellen im Vergleich",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zelle",
+   "Zellkern",
+   "Mikroskop"
+  ]
+ },
+ {
+  "id": "bi-k6-lb5-mikroskop",
+  "title": "Mikroskop und Zellorganellen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Mikroskop",
+   "Chloroplast",
+   "Vakuole"
+  ]
+ },
+ {
+  "id": "bi-k6-lb5-zelltheorie",
+  "title": "Zelltheorie und Geschichte",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zelltheorie",
+   "Hooke",
+   "Virchow"
+  ]
+ },
+ {
+  "id": "bi-k6-lb5-organellen-energie",
+  "title": "Mitochondrien und Chloroplasten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Mitochondrium",
+   "Chloroplast",
+   "ATP"
+  ]
+ },
+ {
+  "id": "bi-k6-lbw-spinnen",
+  "title": "Spinnen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Netzbau",
+   "Beutefang",
+   "Spinnenseide"
+  ]
+ },
+ {
+  "id": "bi-k6-lbw-weichtiere",
+  "title": "Weichtiere",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Mantel",
+   "Schnecke",
+   "Muschel"
+  ]
+ },
+ {
+  "id": "bi-k6-lbw-schnecken",
+  "title": "Schnecken",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kriechfuß",
+   "Radula",
+   "Gehäuse"
+  ]
+ },
+ {
+  "id": "bi-k6-lbw-muscheln",
+  "title": "Muscheln",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Schalenklappen",
+   "Filtrierer"
+  ]
+ },
+ {
+  "id": "bi-k6-lbw-kopffuesser",
+  "title": "Kopffüßer",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Tintenfisch",
+   "Fangarme",
+   "Rückstoß"
+  ]
+ },
+ {
+  "id": "bi-k6-lbw-heilen",
+  "title": "Pflanzen helfen heilen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Heilpflanze"
+  ]
+ },
+ {
+  "id": "bi-k6-lbw-pfuetze",
+  "title": "Leben in der Pfütze",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kleinstlebewesen"
+  ]
+ },
+ {
+  "id": "bi-k7-lb1-mikroben",
+  "title": "Bakterien und Viren – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bakterien",
+   "Viren",
+   "Hygiene"
+  ]
+ },
+ {
+  "id": "bi-k7-lb1-bakterien-bau",
+  "title": "Bakterien – Bau und Bedeutung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Prokaryot",
+   "Zellwand",
+   "Zweiteilung"
+  ]
+ },
+ {
+  "id": "bi-k7-lb1-viren",
+  "title": "Viren – Bau, Vermehrung und Bedeutung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Virus",
+   "Kapsid",
+   "Wirt"
+  ]
+ },
+ {
+  "id": "bi-k7-lb1-hygiene",
+  "title": "Hygiene und Infektionsschutz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Hygiene",
+   "Infektion"
+  ]
+ },
+ {
+  "id": "bi-k7-lb2-blut",
+  "title": "Blutkreislauf – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Herz",
+   "Blut",
+   "Immunsystem"
+  ]
+ },
+ {
+  "id": "bi-k7-lb2-herz",
+  "title": "Herz und Gefäße",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Herz",
+   "Arterie",
+   "Vene"
+  ]
+ },
+ {
+  "id": "bi-k7-lb2-gefaesse",
+  "title": "Arterien, Venen und Kapillaren",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Arterie",
+   "Vene",
+   "Kapillare"
+  ]
+ },
+ {
+  "id": "bi-k7-lb2-immun",
+  "title": "Immunbiologie – Abwehr",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Antikörper",
+   "Impfung"
+  ]
+ },
+ {
+  "id": "bi-k7-lb2-puls-blutdruck",
+  "title": "Puls und Blutdruck",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Puls",
+   "Blutdruck",
+   "Messung"
+  ]
+ },
+ {
+  "id": "bi-k7-lb2-kreislauf-gesundheit",
+  "title": "Gesunderhaltung Herz-Kreislauf",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bewegung",
+   "Prävention",
+   "Risikofaktoren"
+  ]
+ },
+ {
+  "id": "bi-k7-lb3-ernaehrung",
+  "title": "Ernährung und Verdauung – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Verdauung",
+   "Nährstoffe"
+  ]
+ },
+ {
+  "id": "bi-k7-lb3-naehrstoffe",
+  "title": "Nährstoffe und ausgewogene Ernährung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kohlenhydrate",
+   "Eiweiß",
+   "Fett"
+  ]
+ },
+ {
+  "id": "bi-k7-lb3-ernaehrungsformen",
+  "title": "Ernährungsformen und Essstörungen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Ernährungsformen",
+   "Essstörungen",
+   "heterotroph"
+  ]
+ },
+ {
+  "id": "bi-k7-lb3-organe",
+  "title": "Verdauungsorgane und Resorption",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Magen",
+   "Darm",
+   "Enzyme"
+  ]
+ },
+ {
+  "id": "bi-k7-lb3-atmung",
+  "title": "Atmungssystem – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Atmung",
+   "Lunge",
+   "Atemwege"
+  ]
+ },
+ {
+  "id": "bi-k7-lb3-lunge",
+  "title": "Bau und Funktion der Lunge",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Lunge",
+   "Bronchien",
+   "Atemgase"
+  ]
+ },
+ {
+  "id": "bi-k7-lb3-gasaustausch",
+  "title": "Lungenbläschen und Gasaustausch",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Alveolen",
+   "Gasaustausch",
+   "Diffusion"
+  ]
+ },
+ {
+  "id": "bi-k7-lb3-atemmechanik",
+  "title": "Atemmechanik und Belastung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zwerchfell",
+   "Brustatmung",
+   "Bauchatmung",
+   "Atemfrequenz"
+  ]
+ },
+ {
+  "id": "bi-k7-lb3-haut-niere",
+  "title": "Haut und Niere als Ausscheidungsorgane",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Haut",
+   "Niere",
+   "Harn"
+  ]
+ },
+ {
+  "id": "bi-k7-lb3-organe-schutz",
+  "title": "Gesunderhaltung von Atmung und Ausscheidung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Rauchen",
+   "Hautkrebs",
+   "Organspende"
+  ]
+ },
+ {
+  "id": "bi-k7-lb4-skelett",
+  "title": "Knochen, Muskeln und Gelenke",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Knochen",
+   "Muskeln",
+   "Gelenke"
+  ]
+ },
+ {
+  "id": "bi-k7-lb4-muskeln",
+  "title": "Muskeln und Sehnen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Muskel",
+   "Sehne",
+   "Antagonist"
+  ]
+ },
+ {
+  "id": "bi-k7-lb4-gelenke",
+  "title": "Gelenkarten und Bewegung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Scharniergelenk",
+   "Kugelgelenk"
+  ]
+ },
+ {
+  "id": "bi-k7-lb4-haltung",
+  "title": "Haltung und Haltungsschäden",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Haltung",
+   "Wirbelsäule",
+   "Prävention"
+  ]
+ },
+ {
+  "id": "bi-k7-lbw-ernaehrung-persoenlichkeit",
+  "title": "Ernährung und Persönlichkeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Ernährung"
+  ]
+ },
+ {
+  "id": "bi-k7-lbw-fitness",
+  "title": "Fitness und Gesundheit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fitness"
+  ]
+ },
+ {
+  "id": "bi-k7-lbw-mikroben",
+  "title": "Mikroben und ihre Bedeutung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Mikroben"
+  ]
+ },
+ {
+  "id": "bi-k8-lb1-sinne",
+  "title": "Sinne und Nervensystem – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Sinne",
+   "Nerven",
+   "Hormone"
+  ]
+ },
+ {
+  "id": "bi-k8-lb1-nerv-reflex",
+  "title": "Nervenzelle und Reflex",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Axon",
+   "Synapse",
+   "Reflexbogen"
+  ]
+ },
+ {
+  "id": "bi-k8-lb1-auge-ohr",
+  "title": "Auge und Ohr",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Auge",
+   "Ohr",
+   "Reiz"
+  ]
+ },
+ {
+  "id": "bi-k8-lb1-haut",
+  "title": "Haut als Sinnesorgan",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Tastsinn",
+   "Schmerz",
+   "Thermoregulation"
+  ]
+ },
+ {
+  "id": "bi-k8-lb1-hormone",
+  "title": "Hormonsystem",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Hormon",
+   "Drüse"
+  ]
+ },
+ {
+  "id": "bi-k8-lb1-blutzucker",
+  "title": "Blutzuckerregulation und Regelkreis",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Insulin",
+   "Glucagon",
+   "Homöostase"
+  ]
+ },
+ {
+  "id": "bi-k8-lb1-auge-akkommodation",
+  "title": "Auge – Akkommodation und Adaptation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Akkommodation",
+   "Adaptation",
+   "Gesunderhaltung"
+  ]
+ },
+ {
+  "id": "bi-k8-lb1-gehirn",
+  "title": "Gehirn, Gedächtnis und Reflexe",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gehirn",
+   "Gedächtnis",
+   "Reflex"
+  ]
+ },
+ {
+  "id": "bi-k8-lb1-nerv-gesundheit",
+  "title": "Gesunderhaltung des Nervensystems",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Schlaf",
+   "Stress",
+   "Reizüberflutung"
+  ]
+ },
+ {
+  "id": "bi-k8-lb1-sucht",
+  "title": "Suchtgefahren",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Sucht",
+   "Suchtmittel",
+   "Prävention"
+  ]
+ },
+ {
+  "id": "bi-k8-lb1-vegetativ",
+  "title": "Vegetatives Nervensystem",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Sympathikus",
+   "Parasympathikus",
+   "unwillkürlich"
+  ]
+ },
+ {
+  "id": "bi-k8-lb1-hypophyse",
+  "title": "Hypophyse und Nerven-Hormon-Regulation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Hypophyse",
+   "Hypothalamus",
+   "Regelkreis"
+  ]
+ },
+ {
+  "id": "bi-k8-lb2-sexualitaet",
+  "title": "Sexualität des Menschen – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Sexualität",
+   "Verantwortung"
+  ]
+ },
+ {
+  "id": "bi-k8-lb2-geschlechtsorgane",
+  "title": "Keimdrüsen und Fortpflanzung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Hoden",
+   "Eierstock",
+   "Befruchtung"
+  ]
+ },
+ {
+  "id": "bi-k8-lb2-entwicklung",
+  "title": "Entwicklung und Verantwortung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Pubertät",
+   "Verantwortung"
+  ]
+ },
+ {
+  "id": "bi-k8-lb2-verantwortung",
+  "title": "Verhütung, Schutz und Konsens",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Verhütung",
+   "STI",
+   "Konsens"
+  ]
+ },
+ {
+  "id": "bi-k8-lb2-zyklus",
+  "title": "Menstruationszyklus und Hormone",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zyklus",
+   "Eisprung",
+   "Hormone"
+  ]
+ },
+ {
+  "id": "bi-k8-lb2-vielfalt",
+  "title": "Sexuelle Vielfalt, Konsens und Schutz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Vielfalt",
+   "Konsens",
+   "Jugendschutz"
+  ]
+ },
+ {
+  "id": "bi-k8-lb2-schwangerschaft",
+  "title": "Schwangerschaft, Geburt und Verantwortung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Schwangerschaft",
+   "Plazenta",
+   "Geburt"
+  ]
+ },
+ {
+  "id": "bi-k8-lb2-sti",
+  "title": "Sexuell übertragbare Krankheiten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "STI",
+   "HIV",
+   "Schutz"
+  ]
+ },
+ {
+  "id": "bi-k8-lbw-stress",
+  "title": "Stress und Stressbewältigung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Stress"
+  ]
+ },
+ {
+  "id": "bi-k8-lbw-sinne",
+  "title": "Erleben mit allen Sinnen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wahrnehmung"
+  ]
+ },
+ {
+  "id": "bi-k8-lbw-erste-hilfe",
+  "title": "Erste Hilfe",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Erste Hilfe"
+  ]
+ },
+ {
+  "id": "bi-k9-lb1-pflanzen",
+  "title": "Samenpflanzen – Physiologie Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fotosynthese",
+   "Transpiration"
+  ]
+ },
+ {
+  "id": "bi-k9-lb1-fotosynthese",
+  "title": "Fotosynthese und Blattbau",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fotosynthese",
+   "Chlorophyll"
+  ]
+ },
+ {
+  "id": "bi-k9-lb1-blatt",
+  "title": "Spaltöffnungen und Blattgewebe",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Spaltöffnung",
+   "Mesophyll",
+   "Cuticula"
+  ]
+ },
+ {
+  "id": "bi-k9-lb1-wasser",
+  "title": "Wassertransport und Transpiration",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Transpiration",
+   "Xylem"
+  ]
+ },
+ {
+  "id": "bi-k9-lb1-wurzel-spross",
+  "title": "Wurzel, Spross und Leitgewebe",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wurzel",
+   "Xylem",
+   "Phloem"
+  ]
+ },
+ {
+  "id": "bi-k9-lb1-organisation",
+  "title": "Organisationsstufen des Lebendigen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zelle",
+   "Gewebe",
+   "Organ"
+  ]
+ },
+ {
+  "id": "bi-k9-lb1-bestimmung",
+  "title": "Bestimmen, Herbarisieren, Pflanzenfamilien",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bestimmungsschlüssel",
+   "Herbar",
+   "Pflanzenfamilie"
+  ]
+ },
+ {
+  "id": "bi-k9-lb1-bluete",
+  "title": "Blüte, Bestäubung und Samenverbreitung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Blüte",
+   "Bestäubung",
+   "Frucht"
+  ]
+ },
+ {
+  "id": "bi-k9-lb1-organellen",
+  "title": "Chloroplasten und Mitochondrien",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Chloroplast",
+   "Mitochondrium",
+   "Doppelmembran"
+  ]
+ },
+ {
+  "id": "bi-k9-lb1-zellatmung",
+  "title": "Zellatmung als Dissimilation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zellatmung",
+   "Dissimilation",
+   "ATP"
+  ]
+ },
+ {
+  "id": "bi-k9-lb1-stoffwechsel",
+  "title": "Stoffwechsel: Assimilation und Dissimilation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Assimilation",
+   "Autotrophie",
+   "Heterotrophie"
+  ]
+ },
+ {
+  "id": "bi-k9-lb2-oekosystem",
+  "title": "Ökosystem – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Ökosystem",
+   "Stoffkreislauf"
+  ]
+ },
+ {
+  "id": "bi-k9-lb2-wald-gewaesser",
+  "title": "Wald und Gewässer als Ökosysteme",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wald",
+   "Gewässer"
+  ]
+ },
+ {
+  "id": "bi-k9-lb2-stoffkreis",
+  "title": "Stoffkreisläufe und Energiefluss",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kohlenstoffkreislauf",
+   "Energie"
+  ]
+ },
+ {
+  "id": "bi-k9-lb2-stickstoff",
+  "title": "Stickstoffkreislauf",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Stickstofffixierung",
+   "Nitrat",
+   "Knöllchenbakterien"
+  ]
+ },
+ {
+  "id": "bi-k9-lb2-nahrungskette",
+  "title": "Nahrungsketten und -netze",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Produzent",
+   "Konsument",
+   "Destruent"
+  ]
+ },
+ {
+  "id": "bi-k9-lb2-population",
+  "title": "Populationen und Tragfähigkeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Population",
+   "Tragfähigkeit",
+   "Nische"
+  ]
+ },
+ {
+  "id": "bi-k9-lb2-gewaesser",
+  "title": "See – Zonierung und Plankton",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zonierung",
+   "Plankton",
+   "Zirkulation"
+  ]
+ },
+ {
+  "id": "bi-k9-lb2-sukzession",
+  "title": "Sukzession und Verlandung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Sukzession",
+   "Verlandung",
+   "Pionier"
+  ]
+ },
+ {
+  "id": "bi-k9-lb2-faktoren",
+  "title": "Abio- und biotische Faktoren",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Toleranz",
+   "Konkurrenz",
+   "Symbiose"
+  ]
+ },
+ {
+  "id": "bi-k9-lb2-klima",
+  "title": "Treibhauseffekt und Klimawandel",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Treibhauseffekt",
+   "Klimawandel",
+   "Nachhaltigkeit"
+  ]
+ },
+ {
+  "id": "bi-k9-lb2-gewaesser-mensch",
+  "title": "Menschlicher Einfluss auf Gewässer",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Eutrophierung",
+   "Abwasser",
+   "Naturschutz"
+  ]
+ },
+ {
+  "id": "bi-k9-lbw-wiese",
+  "title": "Mikrokosmos Wiese",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wiese"
+  ]
+ },
+ {
+  "id": "bi-k9-lbw-pilze",
+  "title": "Mannigfaltigkeit der Pilze",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Pilze"
+  ]
+ },
+ {
+  "id": "bi-k9-lbw-bier",
+  "title": "Von der Gerste zum Bier",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gärung"
+  ]
+ },
+ {
+  "id": "bi-k10-lb1-genetik",
+  "title": "Genetik – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Mendel",
+   "DNA",
+   "Vererbung"
+  ]
+ },
+ {
+  "id": "bi-k10-lb1-mendel",
+  "title": "Mendel-Regeln und Kreuzungen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Mendel",
+   "Dominant",
+   "Rezessiv"
+  ]
+ },
+ {
+  "id": "bi-k10-lb1-dna",
+  "title": "DNA, Gene und Chromosomen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "DNA",
+   "Gen",
+   "Chromosom"
+  ]
+ },
+ {
+  "id": "bi-k10-lb1-mutation-meiose",
+  "title": "Mutation, Mitose und Meiose",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Mutation",
+   "Meiose",
+   "Allel"
+  ]
+ },
+ {
+  "id": "bi-k10-lb1-humangenetik",
+  "title": "Humangenetik und Ethik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Stammbaum",
+   "Erbkrankheit",
+   "Ethik"
+  ]
+ },
+ {
+  "id": "bi-k10-lb1-replikation",
+  "title": "Identische Replikation der DNA",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Replikation",
+   "Replikationsgabel",
+   "Polymerase"
+  ]
+ },
+ {
+  "id": "bi-k10-lb1-proteinsynthese",
+  "title": "Proteinsynthese: Transkription und Translation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Transkription",
+   "Translation",
+   "genetischer Code"
+  ]
+ },
+ {
+  "id": "bi-k10-lb1-dna-entdeckung",
+  "title": "DNA-Struktur: Franklin, Watson und Crick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Franklin",
+   "Watson",
+   "Crick"
+  ]
+ },
+ {
+  "id": "bi-k10-lb1-blutgruppen",
+  "title": "Vererbung der Blutgruppen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "AB0",
+   "Rhesus",
+   "Allel"
+  ]
+ },
+ {
+  "id": "bi-k10-lb1-geschlecht",
+  "title": "Vererbung des Geschlechts und Vielfalt",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "XX",
+   "XY",
+   "Vielfalt"
+  ]
+ },
+ {
+  "id": "bi-k10-lb1-erbkrankheiten",
+  "title": "Erbkrankheiten des Menschen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Trisomie 21",
+   "PKU",
+   "Hämophilie"
+  ]
+ },
+ {
+  "id": "bi-k10-lb1-zuechtung",
+  "title": "Klassische Züchtung und Gentechnik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Züchtung",
+   "Gentechnik",
+   "Auslese"
+  ]
+ },
+ {
+  "id": "bi-k10-lb2-artenvielfalt",
+  "title": "Artenvielfalt und Evolution – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Evolution",
+   "Selektion"
+  ]
+ },
+ {
+  "id": "bi-k10-lb2-selektion",
+  "title": "Selektion und Anpassung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Selektion",
+   "Mutation"
+  ]
+ },
+ {
+  "id": "bi-k10-lb2-artbildung",
+  "title": "Artbildung und Isolation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Artbildung",
+   "Isolation",
+   "Selektion"
+  ]
+ },
+ {
+  "id": "bi-k10-lb2-evolutionsbelege",
+  "title": "Belege für die Evolution",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fossil",
+   "Homologie",
+   "DNA-Vergleich"
+  ]
+ },
+ {
+  "id": "bi-k10-lb2-evolutionstheorie",
+  "title": "Historische Evolutionstheorien",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Darwin",
+   "Lamarck",
+   "Selektion"
+  ]
+ },
+ {
+  "id": "bi-k10-lb2-progression",
+  "title": "Progression und Oberflächenvergrößerung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Progression",
+   "Homologie",
+   "Angepasstheit"
+  ]
+ },
+ {
+  "id": "bi-k10-lb2-spezialisierung",
+  "title": "Spezialisierung und Angepasstheit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Spezialisierung",
+   "Vogelschnabel",
+   "Bestäubung"
+  ]
+ },
+ {
+  "id": "bi-k10-lb2-verhalten",
+  "title": "Verhalten: Prägung, Lernen, Reproduktionserfolg",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Prägung",
+   "Nachahmung",
+   "Reproduktionserfolg"
+  ]
+ },
+ {
+  "id": "bi-k10-lb3-mensch",
+  "title": "Stammesgeschichte des Menschen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Hominiden",
+   "Evolution"
+  ]
+ },
+ {
+  "id": "bi-k10-lb3-methoden",
+  "title": "Methoden: Fossilien, Homologie, DNA",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fossil",
+   "Homologie",
+   "Bipedie"
+  ]
+ },
+ {
+  "id": "bi-k10-lb3-erdzeit",
+  "title": "Organismen von der Erdfrühzeit bis zur Erdneuzeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Erdzeitalter",
+   "Fossil",
+   "Zeit"
+  ]
+ },
+ {
+  "id": "bi-k10-lb3-menschenaffen",
+  "title": "Mensch und Menschenaffen im Vergleich",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Menschenaffe",
+   "Bipedie",
+   "Werkzeug"
+  ]
+ },
+ {
+  "id": "bi-k10-lb3-homininen",
+  "title": "Homininen: Australopithecus bis Homo sapiens",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Australopithecus",
+   "Homo erectus",
+   "Neandertaler"
+  ]
+ },
+ {
+  "id": "bi-k10-lb3-kultur",
+  "title": "Biologische und kulturelle Evolution",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Feuer",
+   "Feldbau",
+   "Antirassismus"
+  ]
+ },
+ {
+  "id": "bi-k10-lbw-transgen",
+  "title": "Transgene Organismen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gentechnik"
+  ]
+ },
+ {
+  "id": "bi-k10-lbw-leben",
+  "title": "Entstehung des Lebens auf der Erde",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Ursuppe"
+  ]
+ },
+ {
+  "id": "bi-k10-lbw-lernen",
+  "title": "Lernen und Gedächtnis",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gedächtnis"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb1-zellen",
+  "title": "Zellen, Gewebe und Organe",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Differenzierung",
+   "Zelle"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb1-organellen",
+  "title": "Zellorganellen und Kompartimente",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Organell",
+   "Membran"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb1-gewebe",
+  "title": "Gewebe und Organbildung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gewebe",
+   "Differenzierung"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb1-osmose",
+  "title": "Diffusion, Osmose und Plasmolyse",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Osmose",
+   "Plasmolyse",
+   "Wasserpotenzial"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb1-transport",
+  "title": "Passiver und aktiver Membrantransport",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Carrier",
+   "ATP",
+   "Endocytose"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb1-wassertransport",
+  "title": "Wassertransport der Pflanze",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Transpiration",
+   "Xylem",
+   "Kohäsion"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb1-mikroskop-praktikum",
+  "title": "Mikroskopisches Praktikum Zelle–Gewebe–Organ",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Mikroskop",
+   "Gewebe",
+   "Präparat"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb1-genregulation",
+  "title": "Genregulation bei Eukaryoten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Promotor",
+   "Epigenetik",
+   "Transkriptionsfaktor"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb1-replikation",
+  "title": "DNA-Replikation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Semikonservativ",
+   "Okazaki",
+   "Polymerase"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb1-proteinbiosynthese",
+  "title": "Proteinbiosynthese",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Transkription",
+   "Translation",
+   "Ribosom"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb1-enzyme",
+  "title": "Enzyme – Spezifität und Hemmung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Enzym",
+   "Aktivierungsenergie",
+   "Hemmung"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb2-stoffwechsel",
+  "title": "Assimilation und Dissimilation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fotosynthese",
+   "Zellatmung"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb2-fotosynthese",
+  "title": "Fotosynthese – Licht- und Calvin-Reaktionen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Chloroplast",
+   "Calvin-Zyklus"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb2-atmung",
+  "title": "Zellatmung und Energiebilanz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "ATP",
+   "Mitochondrium"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb2-redox",
+  "title": "Redoxprozesse in der Zelle",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "redox",
+   "lb2"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb2-energiebilanz",
+  "title": "Energiebilanz Assimilation/Dissimilation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "energiebilanz",
+   "lb2"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb2-kompartimente",
+  "title": "Kompartimente des Stoffwechsels",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "kompartimente",
+   "lb2"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb3-oekologie",
+  "title": "Ökologie und Nachhaltigkeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Nachhaltigkeit",
+   "Ökologie"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb3-populationen",
+  "title": "Populationen und nachhaltige Nutzung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Population",
+   "Tragfähigkeit",
+   "Bioindikator"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb3-kreislauf",
+  "title": "Stoffkreisläufe und Energiefluss",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kohlenstoffkreislauf",
+   "Energiefluss"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb3-faktoren",
+  "title": "Abio- und biotische Faktoren und Nische",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Nische",
+   "Toleranz",
+   "Konkurrenz"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb3-schaedlinge",
+  "title": "Monokulturen, Schädlinge und Insektensterben",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Monokultur",
+   "Nützling",
+   "Resistenz"
+  ]
+ },
+ {
+  "id": "bi-gk11-lb3-naturschutz",
+  "title": "Naturschutz, Klima und Management",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Naturschutz",
+   "Treibhauseffekt",
+   "Renaturierung"
+  ]
+ },
+ {
+  "id": "bi-gk-lbw-wueste",
+  "title": "Leben in der Wüste",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wüste"
+  ]
+ },
+ {
+  "id": "bi-gk-lbw-energie",
+  "title": "Energiehaushalt von Mensch und Tier",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Energie"
+  ]
+ },
+ {
+  "id": "bi-gk-lbw-gaerung",
+  "title": "Gärung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gärung"
+  ]
+ },
+ {
+  "id": "bi-gk-lbw-fliesgewaesser",
+  "title": "Fließgewässer",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fluss"
+  ]
+ },
+ {
+  "id": "bi-gk12-lb1-genetik",
+  "title": "Genetik – Grundlagen und Perspektiven",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gentechnik",
+   "DNA"
+  ]
+ },
+ {
+  "id": "bi-gk12-lb1-dna",
+  "title": "DNA, Gene und Proteinbiosynthese",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "DNA",
+   "Transkription"
+  ]
+ },
+ {
+  "id": "bi-gk12-lb1-anwendung",
+  "title": "Anwendungen und ethische Perspektiven der Genetik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gentechnik",
+   "Ethik"
+  ]
+ },
+ {
+  "id": "bi-gk12-lb1-humangenetik",
+  "title": "Humangenetik und molekularbiologische Methoden",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Stammbaum",
+   "PCR",
+   "Sequenzierung"
+  ]
+ },
+ {
+  "id": "bi-gk12-lb1-gentherapie",
+  "title": "Gentherapie, Stammzellen und PID",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gentherapie",
+   "Stammzellen",
+   "Ethik"
+  ]
+ },
+ {
+  "id": "bi-gk12-lb1-mendel",
+  "title": "Mendel-Regeln und Erbgänge",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "mendel",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-gk12-lb1-molekular",
+  "title": "Molekularbiologie der Vererbung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "molekular",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-gk12-lb1-ethik",
+  "title": "Bioethik der Gentechnik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "ethik",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-gk12-lb2-kommunikation",
+  "title": "Kommunikation zwischen Zellen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Signal",
+   "Rezeptor"
+  ]
+ },
+ {
+  "id": "bi-gk12-lb2-signalwege",
+  "title": "Signaltransduktion und Zielzellen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Signaltransduktion",
+   "Ligand",
+   "Second Messenger"
+  ]
+ },
+ {
+  "id": "bi-gk12-lb2-stoerung",
+  "title": "Störungen der Zellkommunikation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Krankheit",
+   "Signal"
+  ]
+ },
+ {
+  "id": "bi-gk12-lb2-immun",
+  "title": "Immunbiologie – unspezifisch und spezifisch",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Antikörper",
+   "Impfung",
+   "Antigen"
+  ]
+ },
+ {
+  "id": "bi-gk12-lb2-neuro",
+  "title": "Neurophysiologie – Potenziale und Synapsen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Aktionspotenzial",
+   "Synapse",
+   "Transmitter"
+  ]
+ },
+ {
+  "id": "bi-gk12-lb3-biodiversitaet",
+  "title": "Biodiversität und ihre Entstehung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Biodiversität",
+   "Evolution"
+  ]
+ },
+ {
+  "id": "bi-gk12-lb3-artbildung",
+  "title": "Artbildung und Selektion",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Artbildung",
+   "Selektion"
+  ]
+ },
+ {
+  "id": "bi-gk12-lb3-schutz",
+  "title": "Erhalt der Biodiversität",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Naturschutz",
+   "Hotspot"
+  ]
+ },
+ {
+  "id": "bi-gk12-lb3-verhalten",
+  "title": "Verhaltensursachen und adaptiver Wert",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Proximately",
+   "Ultimat",
+   "Fitness"
+  ]
+ },
+ {
+  "id": "bi-gk12-lb3-abgrenzung",
+  "title": "Abgrenzung nicht-naturwissenschaftlicher Auffassungen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Empirie",
+   "Falsifizierbar",
+   "Theorie"
+  ]
+ },
+ {
+  "id": "bi-gk12-lb3-molekular",
+  "title": "Molekulare Homologien und Stammbäume",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Sequenz",
+   "Phylogenie",
+   "Homologie"
+  ]
+ },
+ {
+  "id": "bi-gk-lbw-allergien",
+  "title": "Allergien",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Allergie"
+  ]
+ },
+ {
+  "id": "bi-gk-lbw-krebs",
+  "title": "Krebs",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Tumor"
+  ]
+ },
+ {
+  "id": "bi-gk-lbw-nerven",
+  "title": "Nervensysteme",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Nerven"
+  ]
+ },
+ {
+  "id": "bi-gk-lbw-verhalten",
+  "title": "Verhaltensbiologisches Praktikum",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Verhalten"
+  ]
+ },
+ {
+  "id": "bi-gk-lbw-gentechnik",
+  "title": "Grüne Gentechnik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gentechnik"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-zellen",
+  "title": "Zellen, Gewebe und Organe",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Differenzierung",
+   "Zelle"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-organellen",
+  "title": "Zellorganellen und Kompartimente",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Organell",
+   "Membran"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-gewebe",
+  "title": "Gewebe und Organbildung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gewebe",
+   "Differenzierung"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-procyte",
+  "title": "Procyte und Eucyte",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Prokaryot",
+   "Eukaryot",
+   "Endosymbiose"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-gewebe-zyklus",
+  "title": "Bildungsgewebe und Zellzyklus",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Meristem",
+   "Mitose",
+   "Checkpoint"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-membran",
+  "title": "Biomembran detailliert",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fluid-Mosaik",
+   "ER",
+   "Golgi"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-transport",
+  "title": "Wasserpotenzial und Membrantransport",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Turgor",
+   "Plasmolyse",
+   "Endocytose"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-genregulation",
+  "title": "Operon und eukaryotische Genregulation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Operon",
+   "Spleißen",
+   "Epigenetik"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-enzyme",
+  "title": "Enzymatik vertieft",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Coenzym",
+   "Hemmung",
+   "Kinetik"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-kompartimente",
+  "title": "Kompartimente und Membranfluss",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "kompartimente",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-signal",
+  "title": "Zelluläre Signalaufnahme",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "signal",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-zyklus-kontrolle",
+  "title": "Kontrolle des Zellzyklus",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "zyklus kontrolle",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-apoptose",
+  "title": "Programmierter Zelltod",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "apoptose",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-stammzellen",
+  "title": "Stammzellen und Potenz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "stammzellen",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-gewebearten",
+  "title": "Gewebearten im Vergleich",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "gewebearten",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-organ",
+  "title": "Organbildung und Arbeitsteilung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "organ",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-mikroskopie",
+  "title": "Licht- und Elektronenmikroskopie",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "mikroskopie",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-wasser",
+  "title": "Wasserhaushalt der Zelle",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "wasser",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-ion",
+  "title": "Ionengradienten und Potenziale",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "ion",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-protein",
+  "title": "Proteintrafficking",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "protein",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-cytoskelett-bewegung",
+  "title": "Zytoskelett und Zellbewegung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "cytoskelett bewegung",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb1-vergleich-pro-eu",
+  "title": "Vergleich Pro- und Eucyte vertieft",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "vergleich pro eu",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb2-stoffwechsel",
+  "title": "Assimilation und Dissimilation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Redox",
+   "Stoffwechsel"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb2-fotosynthese",
+  "title": "Fotosynthese – Licht- und Calvin-Reaktionen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Chloroplast",
+   "Calvin-Zyklus"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb2-c3c4",
+  "title": "C3-, C4- und CAM-Pflanzen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "C4",
+   "Photorespiration",
+   "PEP-Carboxylase"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb2-atmung",
+  "title": "Zellatmung vertieft",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Glykolyse",
+   "Citratzyklus",
+   "Atmungskette"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb2-chemosynthese",
+  "title": "Chemosynthese",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Chemoautotroph",
+   "Nitrifikation",
+   "Redox"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb2-gaerung",
+  "title": "Gärung im Vergleich zur Atmung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Lactat",
+   "Ethanol",
+   "NAD+"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb2-heterotroph",
+  "title": "Heterotrophe Assimilation und Verdauung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Verdauung",
+   "Resorption",
+   "Enzyme"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb2-licht",
+  "title": "Lichtreaktion detailliert",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "licht",
+   "lb2"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb2-calvin",
+  "title": "Calvin-Zyklus detailliert",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "calvin",
+   "lb2"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb2-photorespiration",
+  "title": "Photorespiration",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "photorespiration",
+   "lb2"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb2-atmungskette",
+  "title": "Atmungskette und Chemiosmose",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "atmungskette",
+   "lb2"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb2-gaerung-vergleich",
+  "title": "Gärung im Vergleich zur Atmung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "gaerung vergleich",
+   "lb2"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb2-c4-cam",
+  "title": "C4 und CAM im Vergleich",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "c4 cam",
+   "lb2"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb2-energiefluss-zelle",
+  "title": "Energiefluss in der Zelle",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "energiefluss zelle",
+   "lb2"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb2-redox-bilanz",
+  "title": "Redoxbilanz von Stoffwechselwegen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "redox bilanz",
+   "lb2"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb2-enzyme-regulation",
+  "title": "Enzymregulation im Stoffwechsel",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "enzyme regulation",
+   "lb2"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb3-oekologie",
+  "title": "Ökologie und Nachhaltigkeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Nachhaltigkeit"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb3-populationen",
+  "title": "Populationen und nachhaltige Nutzung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Population",
+   "Tragfähigkeit"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb3-population-modelle",
+  "title": "Populationswachstum und Lotka-Volterra",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Logistisch",
+   "r-Stratege",
+   "K-Stratege"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb3-kreislauf",
+  "title": "C- und N-Kreislauf",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fixierung",
+   "Nitrifikation",
+   "Denitrifikation"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb3-landwirtschaft",
+  "title": "Monokultur, Fußabdruck und Schädlinge",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Monokultur",
+   "Fußabdruck",
+   "IPS"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb3-naturschutz",
+  "title": "Naturschutz, Klima und Renaturierung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Naturschutzgesetz",
+   "Renaturierung",
+   "Treibhauseffekt"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb3-population-wachstum",
+  "title": "Populationswachstum und Modelle",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "population wachstum",
+   "lb3"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb3-konkurrenz-experiment",
+  "title": "Konkurrenz und Experimente",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "konkurrenz experiment",
+   "lb3"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb3-stoffkreislaufe",
+  "title": "Stoffkreisläufe C und N",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "stoffkreislaufe",
+   "lb3"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb3-energiefluss-oeko",
+  "title": "Energiefluss im Ökosystem",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "energiefluss oeko",
+   "lb3"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb3-nachhaltige-nutzung",
+  "title": "Nachhaltige Nutzung von Ressourcen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "nachhaltige nutzung",
+   "lb3"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb3-klimawandel",
+  "title": "Klimawandel und Ökosysteme",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "klimawandel",
+   "lb3"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb3-naturschutzstrategien",
+  "title": "Naturschutzstrategien",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "naturschutzstrategien",
+   "lb3"
+  ]
+ },
+ {
+  "id": "bi-lk11-lb3-biodiversitaet-schutz",
+  "title": "Biodiversität schützen und bewerten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Biodiversität",
+   "Naturschutz"
+  ]
+ },
+ {
+  "id": "bi-lk11-lbw-wueste",
+  "title": "Leben in der Wüste",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wüste"
+  ]
+ },
+ {
+  "id": "bi-lk11-lbw-urban",
+  "title": "Urbane Ökologie",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Stadtökologie"
+  ]
+ },
+ {
+  "id": "bi-lk11-lbw-bioindikation",
+  "title": "Bioindikation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bioindikator"
+  ]
+ },
+ {
+  "id": "bi-lk11-lbw-invasiv",
+  "title": "Invasive Arten und deren Einfluss auf Ökosysteme",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Neobiota"
+  ]
+ },
+ {
+  "id": "bi-lk11-lbw-rohstoffe",
+  "title": "Nachwachsende Rohstoffe",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Biomasse"
+  ]
+ },
+ {
+  "id": "bi-lk11-lbw-energie",
+  "title": "Energiehaushalt des Menschen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Energie"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb1-genetik",
+  "title": "Genetik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Genetik",
+   "Gentechnik"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb1-dna",
+  "title": "DNA, Gene und Proteinbiosynthese",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "DNA",
+   "Translation"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb1-anwendung",
+  "title": "Anwendungen und ethische Perspektiven",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gentechnik",
+   "Ethik"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb1-vererbung",
+  "title": "Kopplung, Blutgruppen und Rekombination",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kopplung",
+   "Crossing-over",
+   "Codominanz"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb1-humangenetik",
+  "title": "Humangenetik-Techniken und Erbkrankheiten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Stammbaum",
+   "Karyogramm",
+   "PCR"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb1-krebs",
+  "title": "Krebs – Onkogene und personalisierte Medizin",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Onkogen",
+   "Suppressorgen",
+   "Metastase"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb1-gentechnik",
+  "title": "Gentechnik – Vektoren und Verfahren",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Vektor",
+   "Transformation",
+   "CRISPR"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb1-epigenetik",
+  "title": "Epigenetik und Genregulation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "epigenetik",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb1-entwicklungsgenetik",
+  "title": "Entwicklungsgenetik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "entwicklungsgenetik",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb1-populationsgenetik",
+  "title": "Populationsgenetik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "populationsgenetik",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb1-krebsgenetik",
+  "title": "Krebs als Generkrankung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "krebsgenetik",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb1-genomeditierung",
+  "title": "Genomeditierung Verfahren",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "genomeditierung",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb1-diagnostik",
+  "title": "Molekularbiologische Diagnostik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "diagnostik",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb1-ethik-lk",
+  "title": "Ethik diskursiver Fallbeispiele",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "ethik lk",
+   "lb1"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb2-kommunikation",
+  "title": "Kommunikation zwischen Zellen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Signalwege"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb2-signalwege",
+  "title": "Signaltransduktion und Zielzellen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Signaltransduktion",
+   "Ligand"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb2-stoerung",
+  "title": "Störungen der Zellkommunikation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Krankheit",
+   "Signal"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb2-immun",
+  "title": "Immunbiologie vertieft",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "HIV",
+   "Resistenz",
+   "Transplantation"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb2-neuro",
+  "title": "Neurophysiologie vertieft",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "EEG",
+   "Summation",
+   "Hypothalamus"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb2-signaltransduktion",
+  "title": "Signaltransduktion Kaskaden",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "signaltransduktion",
+   "lb2"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb2-hormonachsen",
+  "title": "Hormonachsen und Feedback",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "hormonachsen",
+   "lb2"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb2-immun-spezifisch",
+  "title": "Spezifische Immunantwort vertieft",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "immun spezifisch",
+   "lb2"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb2-immun-unspezifisch",
+  "title": "Unspezifische Abwehr vertieft",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "immun unspezifisch",
+   "lb2"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb2-synapse-integration",
+  "title": "Synaptische Integration",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "synapse integration",
+   "lb2"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb2-sinnesphysio",
+  "title": "Sinnesphysiologie",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "sinnesphysio",
+   "lb2"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb2-stoerungen",
+  "title": "Pathophysiologie der Kommunikation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "stoerungen",
+   "lb2"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb2-pharmakologie",
+  "title": "Angriffspunkte von Wirkstoffen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "pharmakologie",
+   "lb2"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb3-verhalten",
+  "title": "Verhalten von Tier und Mensch",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Ethologie"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb3-lernen",
+  "title": "Lernen und Verhaltensanpassung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Lernen",
+   "Konditionierung"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb3-sozial",
+  "title": "Sozialverhalten und Kommunikation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Sozialverhalten"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb3-ethologie-methoden",
+  "title": "Methoden der Verhaltensbiologie",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "ethologie methoden",
+   "lb3"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb4-biodiversitaet",
+  "title": "Biodiversität und ihre Entstehung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Biodiversität"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb4-artbildung",
+  "title": "Artbildung und Selektion",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Artbildung",
+   "Selektion"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb4-schutz",
+  "title": "Erhalt der Biodiversität",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Naturschutz"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb4-gendrift",
+  "title": "Gendrift, Migration und Radiation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gendrift",
+   "Genfluss",
+   "Flaschenhals"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb4-progression",
+  "title": "Progression und Spezialisierung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Homologie",
+   "Landgang",
+   "Differenzierung"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb4-abgrenzung",
+  "title": "Sozialdarwinismus und Wissenschaftsabgrenzung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Sozialdarwinismus",
+   "Ethik",
+   "Rassismus"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb4-phylogenie",
+  "title": "Molekulare Homologien und Stammbäume",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Clade",
+   "Phylogenie",
+   "Outgroup"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb4-mensch",
+  "title": "Stammesgeschichte und kulturelle Evolution",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bipedie",
+   "Hominini",
+   "Kultur"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb5-systematik",
+  "title": "Systematisierung und Vernetztheit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Vernetzung"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb5-ebenen",
+  "title": "Organisationsebenen des Lebendigen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zelle",
+   "Organismus",
+   "Ökosystem"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb5-vernetzung",
+  "title": "Stoff- und Energiefluss vernetzen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Stoffkreislauf",
+   "Energiefluss"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb5-stoffwechsel-vergleich",
+  "title": "Foto-/Chemosynthese, Atmung und Gärung vernetzen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fotosynthese",
+   "Chemosynthese",
+   "Gärung"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb5-organisationsebenen",
+  "title": "Organisationsebenen vernetzen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "organisationsebenen",
+   "lb5"
+  ]
+ },
+ {
+  "id": "bi-lk12-lb5-systembiologie",
+  "title": "Systembiologie und Modelle",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "systembiologie",
+   "lb5"
+  ]
+ },
+ {
+  "id": "bi-lk12-lbw-allergie",
+  "title": "Allergien und Autoimmunkrankheiten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Allergie"
+  ]
+ },
+ {
+  "id": "bi-lk12-lbw-stoffwechsel",
+  "title": "Evolution des Stoffwechsels",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Stoffwechsel"
+  ]
+ },
+ {
+  "id": "bi-lk12-lbw-gefaess",
+  "title": "Praktikum Gefäßpflanzen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Pflanzen"
+  ]
+ },
+ {
+  "id": "bi-lk12-lbw-verhalten",
+  "title": "Verhaltensbiologisches Praktikum",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Verhalten"
+  ]
+ },
+ {
+  "id": "bi-lk12-lbw-gentechnik",
+  "title": "Arbeitstechniken in der Genetik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Labor"
+  ]
+ }
+]

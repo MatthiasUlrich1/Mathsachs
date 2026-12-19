@@ -3,9 +3,15 @@ import type { ResolvedExamTask } from '../exam/examCode'
 import { bcFormatNumber, bcTouched } from '../lib/barChartLogic'
 import { ckFormatTime, ckTouched } from '../lib/clockLogic'
 import { cdCurveSummary } from '../lib/curveDrawLogic'
+import { fwSummary } from '../lib/foodWebLogic'
 import { symCountText, symTouched } from '../lib/symmetryDrawLogic'
 import { pcTouched } from '../lib/pieChartLogic'
 import { treePathLabel, type TreeLevel } from '../lib/treeDiagramLogic'
+import { punnettSummary } from '../lib/punnettLogic'
+import { pedigreeSummary } from '../lib/pedigreeLogic'
+import { idkSummary, type IdkCouplet } from '../lib/idKeyLogic'
+import { micSummary, type MicChip, type MicMode } from '../lib/microscopeLogic'
+import { seqSummary, type SeqMode } from '../lib/sequenceLogic'
 
 export interface ExamTaskResult {
   resolved: ResolvedExamTask
@@ -135,8 +141,37 @@ export const formatExamAnswer = (input: UserInput, task?: Task): string => {
     // Untouched bars of a chart that was started count as 0.
     return bcTouched(input.values) ? input.values.map((v, i) => `${cats?.[i] ?? `Balken ${i + 1}`}: ${bcFormatNumber(v ?? 0)}`).join('; ') : '—'
   }
+  if (input.kind === 'foodWeb') {
+    const nodes = task?.interactive?.type === 'foodWeb' ? (task.interactive.props.nodes as Array<{ id: string; label: string }> | undefined) : undefined
+    return fwSummary(input, Object.fromEntries((nodes ?? []).map((n) => [n.id, n.label])))
+  }
   if (input.kind === 'curveDraw') {
     return cdCurveSummary(input.curve, input.mode, input.anchors?.length ?? 0)
+  }
+  if (input.kind === 'punnett') {
+    return punnettSummary(input)
+  }
+  if (input.kind === 'pedigree') {
+    return pedigreeSummary(input)
+  }
+  if (input.kind === 'idKey') {
+    const props = task?.interactive?.type === 'idKey' ? task.interactive.props : undefined
+    return idkSummary(input, {
+      couplets: (props?.couplets as IdkCouplet[] | undefined) ?? [],
+      taxa: (props?.taxa as Array<{ id: string; label: string }> | undefined) ?? [],
+    })
+  }
+  if (input.kind === 'microscope') {
+    const props = task?.interactive?.type === 'microscope' ? task.interactive.props : undefined
+    return micSummary(input, {
+      mode: props?.mode as MicMode | undefined,
+      partIds: props?.partIds as string[] | undefined,
+      chips: props?.chips as MicChip[] | undefined,
+    })
+  }
+  if (input.kind === 'sequence') {
+    const props = task?.interactive?.type === 'sequence' ? task.interactive.props : undefined
+    return seqSummary(input, { mode: props?.mode as SeqMode | undefined })
   }
   if (input.kind === 'symmetryDraw') {
     return symTouched(input.cells) ? symCountText(input.cells.length) : '—'

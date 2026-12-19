@@ -17,6 +17,13 @@ import {
   buildSekundarschuleSachsenAnhaltHsPhysikPack,
   buildSekundarschuleSachsenAnhaltRsPhysikPack,
 } from '../src/curriculum/physikLehrplanPacks'
+import {
+  buildGymSachsenAnhaltBiologiePack,
+  buildOberschuleHsBiologiePack,
+  buildOberschuleRsBiologiePack,
+  buildSekundarschuleSachsenAnhaltHsBiologiePack,
+  buildSekundarschuleSachsenAnhaltRsBiologiePack,
+} from '../src/curriculum/biologieLehrplanPacks'
 import { buildGymSachsenSeed } from '../src/curriculum/seed'
 import type { CurriculumPack } from '../src/curriculum/pack'
 
@@ -48,6 +55,11 @@ const packs: Array<{ file: string; pack: CurriculumPack }> = [
   { file: 'gym-sachsen-anhalt-physik.json', pack: buildGymSachsenAnhaltPhysikPack() },
   { file: 'sekundarschule-sachsen-anhalt-hs-physik.json', pack: buildSekundarschuleSachsenAnhaltHsPhysikPack() },
   { file: 'sekundarschule-sachsen-anhalt-rs-physik.json', pack: buildSekundarschuleSachsenAnhaltRsPhysikPack() },
+  { file: 'oberschule-sachsen-hs-biologie.json', pack: buildOberschuleHsBiologiePack() },
+  { file: 'oberschule-sachsen-rs-biologie.json', pack: buildOberschuleRsBiologiePack() },
+  { file: 'gym-sachsen-anhalt-biologie.json', pack: buildGymSachsenAnhaltBiologiePack() },
+  { file: 'sekundarschule-sachsen-anhalt-hs-biologie.json', pack: buildSekundarschuleSachsenAnhaltHsBiologiePack() },
+  { file: 'sekundarschule-sachsen-anhalt-rs-biologie.json', pack: buildSekundarschuleSachsenAnhaltRsBiologiePack() },
 ]
 
 const manifest = {

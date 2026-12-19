@@ -9,6 +9,17 @@ der [Semantischen Versionierung](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+## [0.32.0] – 2026-12-19
+
+### Hinzugefügt
+- **Biologie Gymnasium Sachsen** komplett überarbeitet: alle 340 Themen (K5–LK12) freigegeben, 139 Neu-Bänke in die Hauptthemen gemischt (Pack 2.0.0).
+- Sechs neue Biologie-Interaktionen: Kreuzungsschema (Punnett), Nahrungsnetz, Stammbaum, Bestimmungsschlüssel, Mikroskop, Sequenz-Editor.
+- Neue frei lizenzierte Bilder mit Beschriftungsfeldern.
+- Biologie-Ergänzungspool (86 freigegebene Themen) in den Lehrplan-Packs Oberschule Sachsen (HS/RS), Gymnasium Sachsen-Anhalt und Sekundarschule Sachsen-Anhalt (HS/RS), Packs **1.2.0**.
+
+### Geändert
+- Bildbeschriftung: lange Begriffe brechen um, Beschriftungsfelder bleiben auf dem Handy im Bild.
+
 ## [0.31.0] – 2026-12-10
 
 ### Hinzugefügt

@@ -4,8 +4,8 @@
   "region": "Sachsen",
   "school": "Gymnasium",
   "subject": "Biologie",
-  "version": "1.12.4",
-  "changelog": "Schema Schnabel/Atemweg: Commons-Fotos bzw. Unterrichtstafel statt Eigenzeichnung. 340 Themen.",
+  "version": "2.0.0",
+  "changelog": "139 Neu-Themen in die Hauptthemen gemischt (größere Aufgabenpools); alle Biologie-Themen K5–LK12 freigegeben. 340 Themen.",
   "official": [
     {
       "id": "biologie-klasse-5",
@@ -628,7 +628,7 @@
               "title": "Samenpflanzen – Überblick",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Blüte",
@@ -641,7 +641,7 @@
               "title": "Spross, Blatt und Wurzel",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Wurzel",
@@ -654,7 +654,7 @@
               "title": "Fotosynthese beim Laubblatt",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Fotosynthese",
@@ -667,7 +667,7 @@
               "title": "Blütenpflanzen – Blüte und Bestäubung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Blüte",
@@ -680,7 +680,7 @@
               "title": "Kreuz-, Lippen- und Schmetterlingsblüten",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Kreuzblütler",
@@ -693,7 +693,7 @@
               "title": "Bestimmen, Blütendiagramm und Herbarium",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Bestimmungsschlüssel",
@@ -706,7 +706,7 @@
               "title": "Bäume und Holzpflanzen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Baum",
@@ -817,7 +817,7 @@
               "title": "Insektenordnungen und Mundwerkzeuge",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Käfer",
@@ -830,7 +830,7 @@
               "title": "Honigbiene und Tierstaat",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Königin",
@@ -843,7 +843,7 @@
               "title": "Parasitische Wirbellose",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Parasit",
@@ -856,7 +856,7 @@
               "title": "Insekten – Tracheenatmung und Landleben",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Tracheen",
@@ -876,7 +876,7 @@
               "title": "Wirbellose und Wirbeltiere vergleichen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Vergleich",
@@ -888,7 +888,7 @@
               "title": "Außen- und Innenskelett vergleichen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Exoskelett",
@@ -900,7 +900,7 @@
               "title": "Atmungsorgane vergleichen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Kiemen",
@@ -913,7 +913,7 @@
               "title": "Fortpflanzungsformen vergleichen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "ungeschlechtlich",
@@ -933,7 +933,7 @@
               "title": "Wald als Lebensgemeinschaft",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Ökosystem",
@@ -945,7 +945,7 @@
               "title": "Nahrungsnetz und Stockwerke im Wald",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Produzent",
@@ -958,7 +958,7 @@
               "title": "Moose, Farne und Pilze im Wald",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Spore",
@@ -971,7 +971,7 @@
               "title": "Wald: Bedeutung, Gefährdung, Schutz",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Waldschaden",
@@ -991,7 +991,7 @@
               "title": "Zellen im Vergleich",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Zelle",
@@ -1004,7 +1004,7 @@
               "title": "Mikroskop und Zellorganellen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Mikroskop",
@@ -1017,7 +1017,7 @@
               "title": "Zelltheorie und Geschichte",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Zelltheorie",
@@ -1030,7 +1030,7 @@
               "title": "Mitochondrien und Chloroplasten",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Mitochondrium",
@@ -1157,7 +1157,7 @@
               "title": "Bakterien und Viren – Überblick",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Bakterien",
@@ -1170,7 +1170,7 @@
               "title": "Bakterien – Bau und Bedeutung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Prokaryot",
@@ -1183,7 +1183,7 @@
               "title": "Viren – Bau, Vermehrung und Bedeutung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Virus",
@@ -1196,7 +1196,7 @@
               "title": "Hygiene und Infektionsschutz",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Hygiene",
@@ -1215,7 +1215,7 @@
               "title": "Blutkreislauf – Überblick",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Herz",
@@ -1228,7 +1228,7 @@
               "title": "Herz und Gefäße",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Herz",
@@ -1241,7 +1241,7 @@
               "title": "Arterien, Venen und Kapillaren",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Arterie",
@@ -1254,7 +1254,7 @@
               "title": "Immunbiologie – Abwehr",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Antikörper",
@@ -1266,7 +1266,7 @@
               "title": "Puls und Blutdruck",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Puls",
@@ -1279,7 +1279,7 @@
               "title": "Gesunderhaltung Herz-Kreislauf",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Bewegung",
@@ -1299,7 +1299,7 @@
               "title": "Ernährung und Verdauung – Überblick",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Verdauung",
@@ -1311,7 +1311,7 @@
               "title": "Nährstoffe und ausgewogene Ernährung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Kohlenhydrate",
@@ -1324,7 +1324,7 @@
               "title": "Ernährungsformen und Essstörungen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Ernährungsformen",
@@ -1337,7 +1337,7 @@
               "title": "Verdauungsorgane und Resorption",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Magen",
@@ -1350,7 +1350,7 @@
               "title": "Atmungssystem – Überblick",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Atmung",
@@ -1363,7 +1363,7 @@
               "title": "Bau und Funktion der Lunge",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Lunge",
@@ -1376,7 +1376,7 @@
               "title": "Lungenbläschen und Gasaustausch",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Alveolen",
@@ -1389,7 +1389,7 @@
               "title": "Atemmechanik und Belastung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Zwerchfell",
@@ -1403,7 +1403,7 @@
               "title": "Haut und Niere als Ausscheidungsorgane",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Haut",
@@ -1416,7 +1416,7 @@
               "title": "Gesunderhaltung von Atmung und Ausscheidung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Rauchen",
@@ -1436,7 +1436,7 @@
               "title": "Knochen, Muskeln und Gelenke",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Knochen",
@@ -1449,7 +1449,7 @@
               "title": "Muskeln und Sehnen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Muskel",
@@ -1462,7 +1462,7 @@
               "title": "Gelenkarten und Bewegung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Scharniergelenk",
@@ -1474,7 +1474,7 @@
               "title": "Haltung und Haltungsschäden",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Haltung",
@@ -1493,7 +1493,7 @@
               "title": "Ernährung und Persönlichkeit",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Ernährung"
@@ -1504,7 +1504,7 @@
               "title": "Fitness und Gesundheit",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Fitness"
@@ -1515,7 +1515,7 @@
               "title": "Mikroben und ihre Bedeutung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Mikroben"
@@ -1548,7 +1548,7 @@
               "title": "Sinne und Nervensystem – Überblick",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Sinne",
@@ -1561,7 +1561,7 @@
               "title": "Nervenzelle und Reflex",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Axon",
@@ -1574,7 +1574,7 @@
               "title": "Auge und Ohr",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Auge",
@@ -1587,7 +1587,7 @@
               "title": "Haut als Sinnesorgan",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Tastsinn",
@@ -1600,7 +1600,7 @@
               "title": "Hormonsystem",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Hormon",
@@ -1612,7 +1612,7 @@
               "title": "Blutzuckerregulation und Regelkreis",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Insulin",
@@ -1625,7 +1625,7 @@
               "title": "Auge – Akkommodation und Adaptation",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Akkommodation",
@@ -1638,7 +1638,7 @@
               "title": "Gehirn, Gedächtnis und Reflexe",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Gehirn",
@@ -1651,7 +1651,7 @@
               "title": "Gesunderhaltung des Nervensystems",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Schlaf",
@@ -1664,7 +1664,7 @@
               "title": "Suchtgefahren",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Sucht",
@@ -1677,7 +1677,7 @@
               "title": "Vegetatives Nervensystem",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Sympathikus",
@@ -1690,7 +1690,7 @@
               "title": "Hypophyse und Nerven-Hormon-Regulation",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Hypophyse",
@@ -1710,7 +1710,7 @@
               "title": "Sexualität des Menschen – Überblick",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Sexualität",
@@ -1722,7 +1722,7 @@
               "title": "Keimdrüsen und Fortpflanzung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Hoden",
@@ -1735,7 +1735,7 @@
               "title": "Entwicklung und Verantwortung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Pubertät",
@@ -1747,7 +1747,7 @@
               "title": "Verhütung, Schutz und Konsens",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Verhütung",
@@ -1760,7 +1760,7 @@
               "title": "Menstruationszyklus und Hormone",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Zyklus",
@@ -1773,7 +1773,7 @@
               "title": "Sexuelle Vielfalt, Konsens und Schutz",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Vielfalt",
@@ -1786,7 +1786,7 @@
               "title": "Schwangerschaft, Geburt und Verantwortung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Schwangerschaft",
@@ -1799,7 +1799,7 @@
               "title": "Sexuell übertragbare Krankheiten",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "STI",
@@ -1818,7 +1818,7 @@
               "title": "Stress und Stressbewältigung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Stress"
@@ -1829,7 +1829,7 @@
               "title": "Erleben mit allen Sinnen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Wahrnehmung"
@@ -1840,7 +1840,7 @@
               "title": "Erste Hilfe",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Erste Hilfe"
@@ -1872,7 +1872,7 @@
               "title": "Samenpflanzen – Physiologie Überblick",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Fotosynthese",
@@ -1884,7 +1884,7 @@
               "title": "Fotosynthese und Blattbau",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Fotosynthese",
@@ -1896,7 +1896,7 @@
               "title": "Spaltöffnungen und Blattgewebe",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Spaltöffnung",
@@ -1909,7 +1909,7 @@
               "title": "Wassertransport und Transpiration",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Transpiration",
@@ -1921,7 +1921,7 @@
               "title": "Wurzel, Spross und Leitgewebe",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Wurzel",
@@ -1934,7 +1934,7 @@
               "title": "Organisationsstufen des Lebendigen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Zelle",
@@ -1947,7 +1947,7 @@
               "title": "Bestimmen, Herbarisieren, Pflanzenfamilien",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Bestimmungsschlüssel",
@@ -1960,7 +1960,7 @@
               "title": "Blüte, Bestäubung und Samenverbreitung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Blüte",
@@ -1973,7 +1973,7 @@
               "title": "Chloroplasten und Mitochondrien",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Chloroplast",
@@ -1986,7 +1986,7 @@
               "title": "Zellatmung als Dissimilation",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Zellatmung",
@@ -1999,7 +1999,7 @@
               "title": "Stoffwechsel: Assimilation und Dissimilation",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Assimilation",
@@ -2019,7 +2019,7 @@
               "title": "Ökosystem – Überblick",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Ökosystem",
@@ -2031,7 +2031,7 @@
               "title": "Wald und Gewässer als Ökosysteme",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Wald",
@@ -2043,7 +2043,7 @@
               "title": "Stoffkreisläufe und Energiefluss",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Kohlenstoffkreislauf",
@@ -2055,7 +2055,7 @@
               "title": "Stickstoffkreislauf",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Stickstofffixierung",
@@ -2068,7 +2068,7 @@
               "title": "Nahrungsketten und -netze",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Produzent",
@@ -2081,7 +2081,7 @@
               "title": "Populationen und Tragfähigkeit",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Population",
@@ -2094,7 +2094,7 @@
               "title": "See – Zonierung und Plankton",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Zonierung",
@@ -2107,7 +2107,7 @@
               "title": "Sukzession und Verlandung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Sukzession",
@@ -2120,7 +2120,7 @@
               "title": "Abio- und biotische Faktoren",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Toleranz",
@@ -2133,7 +2133,7 @@
               "title": "Treibhauseffekt und Klimawandel",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Treibhauseffekt",
@@ -2146,7 +2146,7 @@
               "title": "Menschlicher Einfluss auf Gewässer",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Eutrophierung",
@@ -2165,7 +2165,7 @@
               "title": "Mikrokosmos Wiese",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Wiese"
@@ -2176,7 +2176,7 @@
               "title": "Mannigfaltigkeit der Pilze",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Pilze"
@@ -2187,7 +2187,7 @@
               "title": "Von der Gerste zum Bier",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Gärung"
@@ -2220,7 +2220,7 @@
               "title": "Genetik – Überblick",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Mendel",
@@ -2233,7 +2233,7 @@
               "title": "Mendel-Regeln und Kreuzungen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Mendel",
@@ -2246,7 +2246,7 @@
               "title": "DNA, Gene und Chromosomen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "DNA",
@@ -2259,7 +2259,7 @@
               "title": "Mutation, Mitose und Meiose",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Mutation",
@@ -2272,7 +2272,7 @@
               "title": "Humangenetik und Ethik",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Stammbaum",
@@ -2285,7 +2285,7 @@
               "title": "Identische Replikation der DNA",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Replikation",
@@ -2298,7 +2298,7 @@
               "title": "Proteinsynthese: Transkription und Translation",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Transkription",
@@ -2311,7 +2311,7 @@
               "title": "DNA-Struktur: Franklin, Watson und Crick",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Franklin",
@@ -2324,7 +2324,7 @@
               "title": "Vererbung der Blutgruppen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "AB0",
@@ -2337,7 +2337,7 @@
               "title": "Vererbung des Geschlechts und Vielfalt",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "XX",
@@ -2350,7 +2350,7 @@
               "title": "Erbkrankheiten des Menschen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Trisomie 21",
@@ -2363,7 +2363,7 @@
               "title": "Klassische Züchtung und Gentechnik",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Züchtung",
@@ -2383,7 +2383,7 @@
               "title": "Artenvielfalt und Evolution – Überblick",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Evolution",
@@ -2395,7 +2395,7 @@
               "title": "Selektion und Anpassung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Selektion",
@@ -2407,7 +2407,7 @@
               "title": "Artbildung und Isolation",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Artbildung",
@@ -2420,7 +2420,7 @@
               "title": "Belege für die Evolution",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Fossil",
@@ -2433,7 +2433,7 @@
               "title": "Historische Evolutionstheorien",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Darwin",
@@ -2446,7 +2446,7 @@
               "title": "Progression und Oberflächenvergrößerung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Progression",
@@ -2459,7 +2459,7 @@
               "title": "Spezialisierung und Angepasstheit",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Spezialisierung",
@@ -2472,7 +2472,7 @@
               "title": "Verhalten: Prägung, Lernen, Reproduktionserfolg",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Prägung",
@@ -2492,7 +2492,7 @@
               "title": "Stammesgeschichte des Menschen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Hominiden",
@@ -2504,7 +2504,7 @@
               "title": "Methoden: Fossilien, Homologie, DNA",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Fossil",
@@ -2517,7 +2517,7 @@
               "title": "Organismen von der Erdfrühzeit bis zur Erdneuzeit",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Erdzeitalter",
@@ -2530,7 +2530,7 @@
               "title": "Mensch und Menschenaffen im Vergleich",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Menschenaffe",
@@ -2543,7 +2543,7 @@
               "title": "Homininen: Australopithecus bis Homo sapiens",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Australopithecus",
@@ -2556,7 +2556,7 @@
               "title": "Biologische und kulturelle Evolution",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Feuer",
@@ -2575,7 +2575,7 @@
               "title": "Transgene Organismen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Gentechnik"
@@ -2586,7 +2586,7 @@
               "title": "Entstehung des Lebens auf der Erde",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Ursuppe"
@@ -2597,7 +2597,7 @@
               "title": "Lernen und Gedächtnis",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Gedächtnis"
@@ -2629,7 +2629,7 @@
               "title": "Zellen, Gewebe und Organe",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Differenzierung",
@@ -2641,7 +2641,7 @@
               "title": "Zellorganellen und Kompartimente",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Organell",
@@ -2653,7 +2653,7 @@
               "title": "Gewebe und Organbildung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Gewebe",
@@ -2665,7 +2665,7 @@
               "title": "Diffusion, Osmose und Plasmolyse",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Osmose",
@@ -2678,7 +2678,7 @@
               "title": "Passiver und aktiver Membrantransport",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Carrier",
@@ -2691,7 +2691,7 @@
               "title": "Wassertransport der Pflanze",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Transpiration",
@@ -2704,7 +2704,7 @@
               "title": "Mikroskopisches Praktikum Zelle–Gewebe–Organ",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Mikroskop",
@@ -2717,7 +2717,7 @@
               "title": "Genregulation bei Eukaryoten",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Promotor",
@@ -2730,7 +2730,7 @@
               "title": "DNA-Replikation",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Semikonservativ",
@@ -2743,7 +2743,7 @@
               "title": "Proteinbiosynthese",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Transkription",
@@ -2756,7 +2756,7 @@
               "title": "Enzyme – Spezifität und Hemmung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Enzym",
@@ -2776,7 +2776,7 @@
               "title": "Assimilation und Dissimilation",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Fotosynthese",
@@ -2788,7 +2788,7 @@
               "title": "Fotosynthese – Licht- und Calvin-Reaktionen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Chloroplast",
@@ -2800,7 +2800,7 @@
               "title": "Zellatmung und Energiebilanz",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "ATP",
@@ -2812,7 +2812,7 @@
               "title": "Redoxprozesse in der Zelle",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "redox",
@@ -2824,7 +2824,7 @@
               "title": "Energiebilanz Assimilation/Dissimilation",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "energiebilanz",
@@ -2836,7 +2836,7 @@
               "title": "Kompartimente des Stoffwechsels",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "kompartimente",
@@ -2855,7 +2855,7 @@
               "title": "Ökologie und Nachhaltigkeit",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Nachhaltigkeit",
@@ -2867,7 +2867,7 @@
               "title": "Populationen und nachhaltige Nutzung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Population",
@@ -2880,7 +2880,7 @@
               "title": "Stoffkreisläufe und Energiefluss",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Kohlenstoffkreislauf",
@@ -2892,7 +2892,7 @@
               "title": "Abio- und biotische Faktoren und Nische",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Nische",
@@ -2905,7 +2905,7 @@
               "title": "Monokulturen, Schädlinge und Insektensterben",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Monokultur",
@@ -2918,7 +2918,7 @@
               "title": "Naturschutz, Klima und Management",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Naturschutz",
@@ -2937,7 +2937,7 @@
               "title": "Leben in der Wüste",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Wüste"
@@ -2948,7 +2948,7 @@
               "title": "Energiehaushalt von Mensch und Tier",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Energie"
@@ -2959,7 +2959,7 @@
               "title": "Gärung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Gärung"
@@ -2970,7 +2970,7 @@
               "title": "Fließgewässer",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Fluss"
@@ -3002,7 +3002,7 @@
               "title": "Genetik – Grundlagen und Perspektiven",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Gentechnik",
@@ -3014,7 +3014,7 @@
               "title": "DNA, Gene und Proteinbiosynthese",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "DNA",
@@ -3026,7 +3026,7 @@
               "title": "Anwendungen und ethische Perspektiven der Genetik",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Gentechnik",
@@ -3038,7 +3038,7 @@
               "title": "Humangenetik und molekularbiologische Methoden",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Stammbaum",
@@ -3051,7 +3051,7 @@
               "title": "Gentherapie, Stammzellen und PID",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Gentherapie",
@@ -3064,7 +3064,7 @@
               "title": "Mendel-Regeln und Erbgänge",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "mendel",
@@ -3076,7 +3076,7 @@
               "title": "Molekularbiologie der Vererbung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "molekular",
@@ -3088,7 +3088,7 @@
               "title": "Bioethik der Gentechnik",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "ethik",
@@ -3107,7 +3107,7 @@
               "title": "Kommunikation zwischen Zellen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Signal",
@@ -3119,7 +3119,7 @@
               "title": "Signaltransduktion und Zielzellen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Signaltransduktion",
@@ -3132,7 +3132,7 @@
               "title": "Störungen der Zellkommunikation",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Krankheit",
@@ -3144,7 +3144,7 @@
               "title": "Immunbiologie – unspezifisch und spezifisch",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Antikörper",
@@ -3157,7 +3157,7 @@
               "title": "Neurophysiologie – Potenziale und Synapsen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Aktionspotenzial",
@@ -3177,7 +3177,7 @@
               "title": "Biodiversität und ihre Entstehung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Biodiversität",
@@ -3189,7 +3189,7 @@
               "title": "Artbildung und Selektion",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Artbildung",
@@ -3201,7 +3201,7 @@
               "title": "Erhalt der Biodiversität",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Naturschutz",
@@ -3213,7 +3213,7 @@
               "title": "Verhaltensursachen und adaptiver Wert",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Proximately",
@@ -3226,7 +3226,7 @@
               "title": "Abgrenzung nicht-naturwissenschaftlicher Auffassungen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Empirie",
@@ -3239,7 +3239,7 @@
               "title": "Molekulare Homologien und Stammbäume",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Sequenz",
@@ -3258,7 +3258,7 @@
               "title": "Allergien",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Allergie"
@@ -3269,7 +3269,7 @@
               "title": "Krebs",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Tumor"
@@ -3280,7 +3280,7 @@
               "title": "Nervensysteme",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Nerven"
@@ -3291,7 +3291,7 @@
               "title": "Verhaltensbiologisches Praktikum",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Verhalten"
@@ -3302,7 +3302,7 @@
               "title": "Grüne Gentechnik",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Gentechnik"
@@ -3334,7 +3334,7 @@
               "title": "Zellen, Gewebe und Organe",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Differenzierung",
@@ -3346,7 +3346,7 @@
               "title": "Zellorganellen und Kompartimente",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Organell",
@@ -3358,7 +3358,7 @@
               "title": "Gewebe und Organbildung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Gewebe",
@@ -3370,7 +3370,7 @@
               "title": "Procyte und Eucyte",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Prokaryot",
@@ -3383,7 +3383,7 @@
               "title": "Bildungsgewebe und Zellzyklus",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Meristem",
@@ -3396,7 +3396,7 @@
               "title": "Biomembran detailliert",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Fluid-Mosaik",
@@ -3409,7 +3409,7 @@
               "title": "Wasserpotenzial und Membrantransport",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Turgor",
@@ -3422,7 +3422,7 @@
               "title": "Operon und eukaryotische Genregulation",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Operon",
@@ -3435,7 +3435,7 @@
               "title": "Enzymatik vertieft",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Coenzym",
@@ -3448,7 +3448,7 @@
               "title": "Kompartimente und Membranfluss",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "kompartimente",
@@ -3460,7 +3460,7 @@
               "title": "Zelluläre Signalaufnahme",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "signal",
@@ -3472,7 +3472,7 @@
               "title": "Kontrolle des Zellzyklus",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "zyklus kontrolle",
@@ -3484,7 +3484,7 @@
               "title": "Programmierter Zelltod",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "apoptose",
@@ -3496,7 +3496,7 @@
               "title": "Stammzellen und Potenz",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "stammzellen",
@@ -3508,7 +3508,7 @@
               "title": "Gewebearten im Vergleich",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "gewebearten",
@@ -3520,7 +3520,7 @@
               "title": "Organbildung und Arbeitsteilung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "organ",
@@ -3532,7 +3532,7 @@
               "title": "Licht- und Elektronenmikroskopie",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "mikroskopie",
@@ -3544,7 +3544,7 @@
               "title": "Wasserhaushalt der Zelle",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "wasser",
@@ -3556,7 +3556,7 @@
               "title": "Ionengradienten und Potenziale",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "ion",
@@ -3568,7 +3568,7 @@
               "title": "Proteintrafficking",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "protein",
@@ -3580,7 +3580,7 @@
               "title": "Zytoskelett und Zellbewegung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "cytoskelett bewegung",
@@ -3592,7 +3592,7 @@
               "title": "Vergleich Pro- und Eucyte vertieft",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "vergleich pro eu",
@@ -3611,7 +3611,7 @@
               "title": "Assimilation und Dissimilation",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Redox",
@@ -3623,7 +3623,7 @@
               "title": "Fotosynthese – Licht- und Calvin-Reaktionen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Chloroplast",
@@ -3635,7 +3635,7 @@
               "title": "C3-, C4- und CAM-Pflanzen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "C4",
@@ -3648,7 +3648,7 @@
               "title": "Zellatmung vertieft",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Glykolyse",
@@ -3661,7 +3661,7 @@
               "title": "Chemosynthese",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Chemoautotroph",
@@ -3674,7 +3674,7 @@
               "title": "Gärung im Vergleich zur Atmung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Lactat",
@@ -3687,7 +3687,7 @@
               "title": "Heterotrophe Assimilation und Verdauung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Verdauung",
@@ -3700,7 +3700,7 @@
               "title": "Lichtreaktion detailliert",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "licht",
@@ -3712,7 +3712,7 @@
               "title": "Calvin-Zyklus detailliert",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "calvin",
@@ -3724,7 +3724,7 @@
               "title": "Photorespiration",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "photorespiration",
@@ -3736,7 +3736,7 @@
               "title": "Atmungskette und Chemiosmose",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "atmungskette",
@@ -3748,7 +3748,7 @@
               "title": "Gärung im Vergleich zur Atmung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "gaerung vergleich",
@@ -3760,7 +3760,7 @@
               "title": "C4 und CAM im Vergleich",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "c4 cam",
@@ -3772,7 +3772,7 @@
               "title": "Energiefluss in der Zelle",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "energiefluss zelle",
@@ -3784,7 +3784,7 @@
               "title": "Redoxbilanz von Stoffwechselwegen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "redox bilanz",
@@ -3796,7 +3796,7 @@
               "title": "Enzymregulation im Stoffwechsel",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "enzyme regulation",
@@ -3815,7 +3815,7 @@
               "title": "Ökologie und Nachhaltigkeit",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Nachhaltigkeit"
@@ -3826,7 +3826,7 @@
               "title": "Populationen und nachhaltige Nutzung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Population",
@@ -3838,7 +3838,7 @@
               "title": "Populationswachstum und Lotka-Volterra",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Logistisch",
@@ -3851,7 +3851,7 @@
               "title": "C- und N-Kreislauf",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Fixierung",
@@ -3864,7 +3864,7 @@
               "title": "Monokultur, Fußabdruck und Schädlinge",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Monokultur",
@@ -3877,7 +3877,7 @@
               "title": "Naturschutz, Klima und Renaturierung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Naturschutzgesetz",
@@ -3890,7 +3890,7 @@
               "title": "Populationswachstum und Modelle",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "population wachstum",
@@ -3902,7 +3902,7 @@
               "title": "Konkurrenz und Experimente",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "konkurrenz experiment",
@@ -3914,7 +3914,7 @@
               "title": "Stoffkreisläufe C und N",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "stoffkreislaufe",
@@ -3926,7 +3926,7 @@
               "title": "Energiefluss im Ökosystem",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "energiefluss oeko",
@@ -3938,7 +3938,7 @@
               "title": "Nachhaltige Nutzung von Ressourcen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "nachhaltige nutzung",
@@ -3950,7 +3950,7 @@
               "title": "Klimawandel und Ökosysteme",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "klimawandel",
@@ -3962,7 +3962,7 @@
               "title": "Naturschutzstrategien",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "naturschutzstrategien",
@@ -3974,7 +3974,7 @@
               "title": "Biodiversität schützen und bewerten",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Biodiversität",
@@ -3992,7 +3992,7 @@
               "title": "Leben in der Wüste",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Wüste"
@@ -4003,7 +4003,7 @@
               "title": "Urbane Ökologie",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Stadtökologie"
@@ -4014,7 +4014,7 @@
               "title": "Bioindikation",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Bioindikator"
@@ -4025,7 +4025,7 @@
               "title": "Invasive Arten und deren Einfluss auf Ökosysteme",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Neobiota"
@@ -4036,7 +4036,7 @@
               "title": "Nachwachsende Rohstoffe",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Biomasse"
@@ -4047,7 +4047,7 @@
               "title": "Energiehaushalt des Menschen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Energie"
@@ -4079,7 +4079,7 @@
               "title": "Genetik",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Genetik",
@@ -4091,7 +4091,7 @@
               "title": "DNA, Gene und Proteinbiosynthese",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "DNA",
@@ -4103,7 +4103,7 @@
               "title": "Anwendungen und ethische Perspektiven",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Gentechnik",
@@ -4115,7 +4115,7 @@
               "title": "Kopplung, Blutgruppen und Rekombination",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Kopplung",
@@ -4128,7 +4128,7 @@
               "title": "Humangenetik-Techniken und Erbkrankheiten",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Stammbaum",
@@ -4141,7 +4141,7 @@
               "title": "Krebs – Onkogene und personalisierte Medizin",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Onkogen",
@@ -4154,7 +4154,7 @@
               "title": "Gentechnik – Vektoren und Verfahren",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Vektor",
@@ -4167,7 +4167,7 @@
               "title": "Epigenetik und Genregulation",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "epigenetik",
@@ -4179,7 +4179,7 @@
               "title": "Entwicklungsgenetik",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "entwicklungsgenetik",
@@ -4191,7 +4191,7 @@
               "title": "Populationsgenetik",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "populationsgenetik",
@@ -4203,7 +4203,7 @@
               "title": "Krebs als Generkrankung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "krebsgenetik",
@@ -4215,7 +4215,7 @@
               "title": "Genomeditierung Verfahren",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "genomeditierung",
@@ -4227,7 +4227,7 @@
               "title": "Molekularbiologische Diagnostik",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "diagnostik",
@@ -4239,7 +4239,7 @@
               "title": "Ethik diskursiver Fallbeispiele",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "ethik lk",
@@ -4258,7 +4258,7 @@
               "title": "Kommunikation zwischen Zellen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Signalwege"
@@ -4269,7 +4269,7 @@
               "title": "Signaltransduktion und Zielzellen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Signaltransduktion",
@@ -4281,7 +4281,7 @@
               "title": "Störungen der Zellkommunikation",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Krankheit",
@@ -4293,7 +4293,7 @@
               "title": "Immunbiologie vertieft",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "HIV",
@@ -4306,7 +4306,7 @@
               "title": "Neurophysiologie vertieft",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "EEG",
@@ -4319,7 +4319,7 @@
               "title": "Signaltransduktion Kaskaden",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "signaltransduktion",
@@ -4331,7 +4331,7 @@
               "title": "Hormonachsen und Feedback",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "hormonachsen",
@@ -4343,7 +4343,7 @@
               "title": "Spezifische Immunantwort vertieft",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "immun spezifisch",
@@ -4355,7 +4355,7 @@
               "title": "Unspezifische Abwehr vertieft",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "immun unspezifisch",
@@ -4367,7 +4367,7 @@
               "title": "Synaptische Integration",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "synapse integration",
@@ -4379,7 +4379,7 @@
               "title": "Sinnesphysiologie",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "sinnesphysio",
@@ -4391,7 +4391,7 @@
               "title": "Pathophysiologie der Kommunikation",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "stoerungen",
@@ -4403,7 +4403,7 @@
               "title": "Angriffspunkte von Wirkstoffen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "pharmakologie",
@@ -4422,7 +4422,7 @@
               "title": "Verhalten von Tier und Mensch",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Ethologie"
@@ -4433,7 +4433,7 @@
               "title": "Lernen und Verhaltensanpassung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Lernen",
@@ -4445,7 +4445,7 @@
               "title": "Sozialverhalten und Kommunikation",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Sozialverhalten"
@@ -4456,7 +4456,7 @@
               "title": "Methoden der Verhaltensbiologie",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "ethologie methoden",
@@ -4475,7 +4475,7 @@
               "title": "Biodiversität und ihre Entstehung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Biodiversität"
@@ -4486,7 +4486,7 @@
               "title": "Artbildung und Selektion",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Artbildung",
@@ -4498,7 +4498,7 @@
               "title": "Erhalt der Biodiversität",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Naturschutz"
@@ -4509,7 +4509,7 @@
               "title": "Gendrift, Migration und Radiation",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Gendrift",
@@ -4522,7 +4522,7 @@
               "title": "Progression und Spezialisierung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Homologie",
@@ -4535,7 +4535,7 @@
               "title": "Sozialdarwinismus und Wissenschaftsabgrenzung",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Sozialdarwinismus",
@@ -4548,7 +4548,7 @@
               "title": "Molekulare Homologien und Stammbäume",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Clade",
@@ -4561,7 +4561,7 @@
               "title": "Stammesgeschichte und kulturelle Evolution",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Bipedie",
@@ -4581,7 +4581,7 @@
               "title": "Systematisierung und Vernetztheit",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Vernetzung"
@@ -4592,7 +4592,7 @@
               "title": "Organisationsebenen des Lebendigen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Zelle",
@@ -4605,7 +4605,7 @@
               "title": "Stoff- und Energiefluss vernetzen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Stoffkreislauf",
@@ -4617,7 +4617,7 @@
               "title": "Foto-/Chemosynthese, Atmung und Gärung vernetzen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Fotosynthese",
@@ -4630,7 +4630,7 @@
               "title": "Organisationsebenen vernetzen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "organisationsebenen",
@@ -4642,7 +4642,7 @@
               "title": "Systembiologie und Modelle",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "systembiologie",
@@ -4660,7 +4660,7 @@
               "title": "Allergien und Autoimmunkrankheiten",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Allergie"
@@ -4671,7 +4671,7 @@
               "title": "Evolution des Stoffwechsels",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Stoffwechsel"
@@ -4682,7 +4682,7 @@
               "title": "Praktikum Gefäßpflanzen",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Pflanzen"
@@ -4693,7 +4693,7 @@
               "title": "Verhaltensbiologisches Praktikum",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Verhalten"
@@ -4704,7 +4704,7 @@
               "title": "Arbeitstechniken in der Genetik",
               "pointsPerTask": 10,
               "hint": "Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
+              "released": true,
               "tasksPerRound": 10,
               "keywords": [
                 "Labor"
@@ -4716,5 +4716,5 @@
     }
   ],
   "extras": [],
-  "contentHash": "6e7ccf4d"
+  "contentHash": "4f0a9d01"
 }

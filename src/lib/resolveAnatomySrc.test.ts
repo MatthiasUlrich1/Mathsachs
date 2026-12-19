@@ -27,6 +27,18 @@ const SCHEMA_FILES = [
   'male-reproductive-frontal.png',
   'bug-parts.svg',
   'polis-athen-uebersicht.jpg',
+  'laubblatt-querschnitt-nummeriert.png',
+  'bluete-schema-nummeriert.svg',
+  'ameise-arbeiterin-nummeriert.svg',
+  'spinne-innen-nummeriert.svg',
+  'zelle-pflanze-nummern.svg',
+  'zelle-tier-nummern.svg',
+  'mikroskop-blank.svg',
+  'heart-numlabels.svg',
+  'bacterium-numbers.svg',
+  'virus-numbers.svg',
+  'digestive-system-unlabeled.svg',
+  'urinary-system-unlabeled.jpg',
 ]
 
 describe('resolveAnatomySrc', () => {

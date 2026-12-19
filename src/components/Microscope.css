@@ -1,0 +1,291 @@
+.mic {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 12px 0 4px;
+  width: 100%;
+  max-width: 720px;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+}
+
+.mic__instruction {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--pencil);
+}
+
+.mic__target,
+.mic__caption {
+  margin: 0;
+  color: var(--graphite);
+}
+
+.mic__svg {
+  display: block;
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+  margin: 0 auto;
+  touch-action: manipulation;
+}
+
+.mic__svg--head {
+  max-width: 400px;
+}
+
+.mic__svg--view {
+  max-width: 280px;
+}
+
+.mic__label {
+  fill: var(--graphite);
+}
+
+.mic__leader {
+  stroke: var(--pencil);
+  stroke-width: 1;
+}
+
+.mic__dot {
+  fill: var(--ink);
+}
+
+.mic__hit {
+  fill: transparent;
+  stroke: none;
+}
+
+.mic__disc {
+  fill: var(--surface);
+  stroke: var(--ink);
+  stroke-width: 1.6;
+}
+
+.mic__num-text {
+  fill: var(--ink);
+  font-weight: 700;
+  pointer-events: none;
+  user-select: none;
+}
+
+.mic__marker {
+  cursor: pointer;
+}
+
+.mic__marker.is-locked {
+  cursor: default;
+}
+
+.mic__marker.is-selected .mic__disc {
+  fill: var(--marker);
+  stroke-width: 3;
+}
+
+.mic__marker.is-right .mic__disc {
+  stroke: var(--tick);
+  stroke-width: 3;
+}
+
+.mic__marker.is-wrong .mic__disc {
+  stroke: var(--correction);
+  stroke-width: 3;
+}
+
+.mic__rows {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 6px;
+}
+
+.mic__rows li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.mic__row,
+.mic__chip,
+.mic__tool {
+  font: inherit;
+  font-size: 0.95rem;
+  min-height: 44px;
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--graphite);
+  cursor: pointer;
+  touch-action: manipulation;
+  box-sizing: border-box;
+}
+
+.mic__row {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex: 1 1 160px;
+  min-width: 0;
+  text-align: left;
+}
+
+.mic__num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.8rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.mic__assigned {
+  min-width: 0;
+}
+
+.mic__row:focus-visible,
+.mic__chip:focus-visible,
+.mic__tool:focus-visible,
+.mic__input:focus-visible,
+.mic__range:focus-visible {
+  border-color: var(--ink);
+  outline: 2px solid var(--ink);
+  outline-offset: 1px;
+}
+
+.mic__row:disabled,
+.mic__chip:disabled,
+.mic__tool:disabled {
+  cursor: default;
+}
+
+.mic__tool:disabled {
+  opacity: 0.45;
+}
+
+.mic__row.is-selected,
+.mic__chip.is-selected {
+  border-color: var(--ink);
+  border-width: 2px;
+  background: color-mix(in srgb, var(--marker) 45%, var(--surface));
+}
+
+.mic__chip.is-placed {
+  opacity: 0.75;
+}
+
+.mic__row.is-right,
+.mic__result.is-right {
+  border-color: var(--tick);
+}
+
+.mic__row.is-wrong,
+.mic__result.is-wrong {
+  border-color: var(--correction);
+  border-width: 2px;
+}
+
+.mic__note {
+  color: var(--correction);
+  font-size: 0.85rem;
+}
+
+.mic__chips,
+.mic__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.mic__step {
+  min-width: 44px;
+  padding: 0.4rem 0.6rem;
+  font-weight: 700;
+}
+
+.mic__knobs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.mic__knob {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mic__knob-label {
+  color: var(--graphite);
+}
+
+.mic__knob-row {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.mic__range {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 44px;
+  margin: 0;
+  accent-color: var(--ink);
+  touch-action: pan-y;
+}
+
+.mic__range:disabled {
+  cursor: default;
+}
+
+.mic__field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mic__field-label {
+  color: var(--graphite);
+}
+
+.mic__input {
+  font: inherit;
+  min-height: 44px;
+  max-width: 14rem;
+  padding: 0.4rem 0.6rem;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  box-sizing: border-box;
+}
+
+.mic__result {
+  margin: 0;
+  padding: 0.5rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+}
+
+.mic__status {
+  margin: 0;
+  min-height: 1.2em;
+  font-size: 0.9rem;
+  color: var(--pencil);
+}
+
+.mic__hints {
+  margin: 0;
+  padding-left: 1.2rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 420px) {
+  .mic__rows {
+    grid-template-columns: 1fr;
+  }
+}

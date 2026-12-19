@@ -1,0 +1,2218 @@
+{
+  "id": "oberschule-sachsen-rs-biologie",
+  "title": "Oberschule Sachsen · Biologie · Realschulbildungsgang",
+  "region": "Sachsen",
+  "school": "Oberschule",
+  "subject": "Biologie",
+  "version": "1.2.0",
+  "changelog": "Klassen 5–10 (Realschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Biologie; Lehrplaninhalte ohne Gym-Gegenstück sind mit eigenen Ergänzungsthemen belegt. 1.2.0: Ergänzungspool freigegeben.",
+  "contentHash": "8627d9c3",
+  "official": [
+    {
+      "id": "os-rs-biologie-klasse-5",
+      "title": "Klasse 5 · Realschulbildungsgang",
+      "subjectTitle": "Biologie",
+      "gradeTitle": "Klasse 5",
+      "description": "Biologie Realschulbildungsgang (Lehrplan Oberschule Biologie): Merkmale des Lebens; Fische – Wirbeltiere in ihrem Lebensraum; Lurche und Kriechtiere – Wirbeltiere in ihren Lebensräumen; Vögel – Wirbeltiere in ihren Lebensräumen; Säugetiere – Wirbeltiere in ihren Lebensräumen; Wahlbereich 1: Vom Probieren zum Experimentieren; Wahlbereich 2: Heim- und Nutztiere; Wahlbereich 3: Verhaltensweisen.",
+      "searchHints": [
+        "Biologie",
+        "Klasse 5",
+        "Merkmale des Lebens",
+        "Fische – Wirbeltiere in ihrem Lebensraum",
+        "Lurche und Kriechtiere – Wirbeltiere in ihren Lebensräumen",
+        "Vögel – Wirbeltiere in ihren Lebensräumen",
+        "Säugetiere – Wirbeltiere in ihren Lebensräumen",
+        "Wahlbereich 1: Vom Probieren zum Experimentieren",
+        "Wahlbereich 2: Heim- und Nutztiere",
+        "Wahlbereich 3: Verhaltensweisen"
+      ],
+      "areas": [
+        {
+          "id": "lb1",
+          "title": "Merkmale des Lebens",
+          "ustd": 2,
+          "topics": [
+            {
+              "id": "os-bio-rs-k5-lb1-einblick-biologie",
+              "title": "Einblick in den Gegenstand der Biologie (Nutzen für Gesundheit und Umweltschutz)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Biologie",
+                "Gesundheit",
+                "Umweltschutz"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb1-lebensmerkmale",
+              "title": "Lebensmerkmale: Ernährung und Atmung, Reizbarkeit und Bewegung, Fortpflanzung, Entwicklung und Wachstum",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lebensmerkmale",
+                "Stoffwechsel",
+                "Reizbarkeit"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb2",
+          "title": "Fische – Wirbeltiere in ihrem Lebensraum",
+          "ustd": 11,
+          "topics": [
+            {
+              "id": "os-bio-rs-k5-lb2-vielfalt",
+              "title": "Artenreichtum der Fische",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fische",
+                "Artenvielfalt"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb2-koerperbau",
+              "title": "Körpergliederung, Körperbedeckung und Fortbewegung (Lupe, Zeichnen)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Körperbau",
+                "Flossen",
+                "Schuppen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb2-kiemen",
+              "title": "Kiemen – Atmung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kiemen",
+                "Atmung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb2-ernaehrung",
+              "title": "Fried- und Raubfische – Ernährung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Friedfisch",
+                "Raubfisch"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb2-fortpflanzung",
+              "title": "Fortpflanzung und Entwicklung: geschlechtliche Fortpflanzung, äußere Befruchtung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Laich",
+                "Befruchtung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb2-verhalten",
+              "title": "Verhalten: Paarungs-, Schwarm-, Wander- und Fortpflanzungsverhalten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schwarm",
+                "Paarung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb2-gewaesserschutz",
+              "title": "Maßnahmen zum Gewässerschutz beurteilen: Nahrungsketten, Reinhaltung der Gewässer, Artenschutz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gewässerschutz",
+                "Nahrungskette"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb2-ef-vielfalt-bau",
+              "title": "Erschließungsfeld (EF) Vielfalt sowie Bau und Funktion am Beispiel der Fische",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Erschließungsfeld",
+                "Vielfalt",
+                "Bau und Funktion"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb3",
+          "title": "Lurche und Kriechtiere – Wirbeltiere in ihren Lebensräumen",
+          "ustd": 11,
+          "topics": [
+            {
+              "id": "os-bio-rs-k5-lb3-erscheinungsbild",
+              "title": "Erscheinungsbild und Körpergliederung – Lebensraum (Lurche, Kriechtiere)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lurche",
+                "Kriechtiere"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb3-bestimmen-lurche",
+              "title": "Bestimmen von Lurchen (erstes Vertrautmachen mit dichotomen Bestimmungsschlüsseln)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bestimmen",
+                "Bestimmungsschlüssel"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb3-kriechtiere-arten",
+              "title": "Heimische Kriechtiere bestimmen (Differenzierung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Eidechse",
+                "Schlange"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb3-koerperbedeckung",
+              "title": "Körperbedeckung, Körpertemperatur und Atmung – Lebensraum (wechselwarm, Feucht-/Trockenlufttier)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Haut",
+                "Schuppen",
+                "wechselwarm"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb3-befruchtung",
+              "title": "Befruchtungsarten – Lebensraum (äußere und innere Befruchtung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Befruchtung",
+                "Laich",
+                "Ei"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb3-gestaltwandel",
+              "title": "Gestaltwandel der Lurche",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Metamorphose",
+                "Kaulquappe"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb3-verhalten",
+              "title": "Verhalten (Krötenwanderung, Beutefangverhalten)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Krötenwanderung",
+                "Beutefang"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb3-lebensraumschutz",
+              "title": "Schutz der Lebensräume von Lurchen und Kriechtieren (Übertragen aus dem Gewässerschutz)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lebensraum",
+                "Artenschutz"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb3-ef-angepasstheit",
+              "title": "Erschließungsfeld (EF) Angepasstheit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Erschließungsfeld",
+                "Angepasstheit"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb4",
+          "title": "Vögel – Wirbeltiere in ihren Lebensräumen",
+          "ustd": 10,
+          "topics": [
+            {
+              "id": "os-bio-rs-k5-lb4-erscheinungsbild",
+              "title": "Körperform, Körperbedeckung; Erkennen einiger heimischer Vogelarten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Vögel",
+                "Federn"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb4-flug",
+              "title": "Anpassungserscheinungen: Körperbau – Fliegen (Federn, Skelett)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Flug",
+                "Federn",
+                "Skelett"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb4-atmung-koerpertemperatur",
+              "title": "Körpertemperatur (gleichwarm) und Atmung der Vögel",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "gleichwarm",
+                "Atmung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb4-schnabel",
+              "title": "Schnabelform – Nahrung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schnabel",
+                "Nahrung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb4-fortpflanzung",
+              "title": "Fortpflanzung und Entwicklung (innere Befruchtung, Bau des Hühnereis)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ei",
+                "Brutpflege"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb4-verhalten",
+              "title": "Typische Verhaltensweisen: Revier-, Balz-, Nestbau- und Brutpflegeverhalten, Prägung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Revier",
+                "Balz",
+                "Prägung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb4-schutz",
+              "title": "Bedeutung und Schutz der Vögel",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Vogelschutz",
+                "Artenschutz"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb4-ef-fortpflanzung",
+              "title": "Erschließungsfeld (EF) Fortpflanzung (geschlechtliche und ungeschlechtliche Erzeugung von Nachkommen)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Erschließungsfeld",
+                "Fortpflanzung"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb5",
+          "title": "Säugetiere – Wirbeltiere in ihren Lebensräumen",
+          "ustd": 16,
+          "topics": [
+            {
+              "id": "os-bio-rs-k5-lb5-lebensraum-uebertragen",
+              "title": "Zusammenhang Lebewesen – Lebensraum bei Säugetieren übertragen (Artenkenntnis)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Säugetiere",
+                "Lebensraum",
+                "Angepasstheit"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb5-koerperbedeckung",
+              "title": "Körperbedeckung und Körpertemperatur – Lebensraum (Fellproben mit der Lupe)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fell",
+                "gleichwarm"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb5-skelett",
+              "title": "Skelett – Lebensraum (Gliedmaßenskelett)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Skelett",
+                "Gliedmaßen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb5-gebiss",
+              "title": "Gebiss – Nahrung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gebiss",
+                "Nahrung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb5-lunge",
+              "title": "Lungen – Landleben",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lunge",
+                "Atmung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb5-fortpflanzung",
+              "title": "Fortpflanzung der Säugetiere (innere Befruchtung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fortpflanzung",
+                "Säugen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb5-verhalten",
+              "title": "Verhaltensweisen der Säugetiere: Revier-, Rangordnungs-, Aggressionsverhalten; vorurteilsfreies Beobachten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Revier",
+                "Rangordnung",
+                "Rudel"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb5-schutz",
+              "title": "Erhalt von Lebensräumen und Schutz bedrohter Säugetierarten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Artenschutz",
+                "Zoo"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb5-systematisierung",
+              "title": "Vergleich der Wirbeltiergruppen (gleichwarme und wechselwarme Tiere)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wirbeltiere",
+                "Vergleich"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb5-evolutionsgedanke",
+              "title": "Einblick in den Evolutionsgedanken: Wirbeltiere, Mensch (Fossilien, Übergangsformen)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Evolution",
+                "Fossilien"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k5-lb5-haltung",
+              "title": "Artgerechte Haltung von Tieren; menschliche Verhaltensweisen (Kindchenschema)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Haltung",
+                "Verhalten"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw1",
+          "title": "Wahlbereich 1: Vom Probieren zum Experimentieren",
+          "topics": [
+            {
+              "id": "os-bio-rs-k5-lbw1-untersuchen",
+              "title": "Möglichkeiten zur Untersuchung biologischer Phänomene: Aufgabenstellung, Vermutungen, praktisches Arbeiten, Vergleich mit den Vermutungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Beobachten",
+                "Untersuchen",
+                "Experiment"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw2",
+          "title": "Wahlbereich 2: Heim- und Nutztiere",
+          "topics": [
+            {
+              "id": "os-bio-rs-k5-lbw2-haltung-nutzung",
+              "title": "Heim- und Nutztiere: Beobachten, Haltung und Nutzung durch den Menschen, Tierschutzgesetz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Heimtiere",
+                "Nutztiere",
+                "Tierschutz"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw3",
+          "title": "Wahlbereich 3: Verhaltensweisen",
+          "topics": [
+            {
+              "id": "os-bio-rs-k5-lbw3-angeboren-erworben",
+              "title": "Angeborene und erworbene Verhaltensweisen: Prägung, Nachahmung, Lernverhalten (Beispiel Mensch)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Prägung",
+                "Nachahmung",
+                "Lernverhalten"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "os-rs-biologie-klasse-6",
+      "title": "Klasse 6 · Realschulbildungsgang",
+      "subjectTitle": "Biologie",
+      "gradeTitle": "Klasse 6",
+      "description": "Biologie Realschulbildungsgang (Lehrplan Oberschule Biologie): Samenpflanzen; Pflanzenfamilien; Sporenpflanzen und Pilze; Mikroskopie, Zellen und einzellige Lebewesen; Wirbellose Tiere in ihren Lebensräumen; Wahlbereich 1: Bedeutung der Nutzpflanzen; Wahlbereich 2: Mikroorganismen; Wahlbereich 3: Beobachten und Untersuchen wirbelloser Tiere.",
+      "searchHints": [
+        "Biologie",
+        "Klasse 6",
+        "Samenpflanzen",
+        "Pflanzenfamilien",
+        "Sporenpflanzen und Pilze",
+        "Mikroskopie, Zellen und einzellige Lebewesen",
+        "Wirbellose Tiere in ihren Lebensräumen",
+        "Wahlbereich 1: Bedeutung der Nutzpflanzen",
+        "Wahlbereich 2: Mikroorganismen",
+        "Wahlbereich 3: Beobachten und Untersuchen wirbelloser Tiere"
+      ],
+      "areas": [
+        {
+          "id": "lb1",
+          "title": "Samenpflanzen",
+          "ustd": 9,
+          "topics": [
+            {
+              "id": "os-bio-rs-k6-lb1-artenreichtum",
+              "title": "Artenreichtum und Schönheit der Pflanzenwelt",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Samenpflanzen",
+                "Artenkenntnis"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb1-wurzel-spross",
+              "title": "Wurzel (Wasseraufnahme, Verankerung) und Sprossachse (Wassertransport, Stabilität)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wurzel",
+                "Sprossachse"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb1-laubblatt-fotosynthese",
+              "title": "Laubblatt – Wasserabgabe, Fotosynthese (Wortgleichung, Bedingungen)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Laubblatt",
+                "Fotosynthese"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb1-bluete-bestaeubung",
+              "title": "Blüte – Fortpflanzung und Entwicklung, Bestäubungsformen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Blüte",
+                "Bestäubung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb1-samen-frucht",
+              "title": "Samen- und Fruchtbildung; experimenteller Nachweis von Stärke und Fett",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Samen",
+                "Frucht",
+                "Stärke"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb1-nutzung-bedeutung",
+              "title": "Nutzung und Bedeutung verschiedener Vertreter der Samenpflanzen beurteilen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nutzpflanzen",
+                "Kulturpflanzen"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb2",
+          "title": "Pflanzenfamilien",
+          "ustd": 8,
+          "topics": [
+            {
+              "id": "os-bio-rs-k6-lb2-vertreter-merkmale",
+              "title": "Zwei Pflanzenfamilien: Vertreter und typische Merkmale",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Pflanzenfamilie",
+                "Blütenmerkmale"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb2-bluete-zerlegen",
+              "title": "Zerlegen einer Blüte, Betrachten mit der Lupe, zeichnerisches Darstellen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Blüte",
+                "Lupe",
+                "Zeichnen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb2-bestimmungsschluessel",
+              "title": "Arbeit mit dichotomen Bestimmungsschlüsseln, Herbarisieren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bestimmungsschlüssel",
+                "Herbarium"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb2-kultur-wildpflanzen",
+              "title": "Bedeutung der Pflanzenfamilien als Kultur- und Wildpflanzen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kulturpflanzen",
+                "Wildpflanzen"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb3",
+          "title": "Sporenpflanzen und Pilze",
+          "ustd": 6,
+          "topics": [
+            {
+              "id": "os-bio-rs-k6-lb3-moose-farne",
+              "title": "Moose und Farne: äußerer Bau, Fortpflanzung durch Sporen, Bedeutung der Moose",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Moose",
+                "Farne",
+                "Sporen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb3-pilze",
+              "title": "Pilze: äußerer Bau der Hutpilze, Fortpflanzung durch Sporen, Bedeutung der Pilze",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hutpilze",
+                "Sporen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb3-vergleich-samen-sporen",
+              "title": "Samen- und Sporenpflanzen im Vergleich (Bau – Fortpflanzung – Bedeutung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Vergleich",
+                "Sporenpflanzen"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb4",
+          "title": "Mikroskopie, Zellen und einzellige Lebewesen",
+          "ustd": 15,
+          "topics": [
+            {
+              "id": "os-bio-rs-k6-lb4-mikroskop",
+              "title": "Aufbau des Lichtmikroskops und mikroskopische Arbeitstechniken",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mikroskop",
+                "Okular",
+                "Objektiv"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb4-praeparieren-zeichnen",
+              "title": "Präparieren und Mikroskopieren von Dauer- und Frischpräparaten, mikroskopische Zeichnungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Präparat",
+                "Zeichnung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb4-zelle",
+              "title": "Zelle als Lebenseinheit: Zellbestandteile pflanzlicher und tierischer Zellen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zelle",
+                "Zellkern",
+                "Zellwand"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb4-ernaehrung-zellteilung",
+              "title": "Autotrophe und heterotrophe Ernährung, Zellteilung und Wachstum",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "autotroph",
+                "heterotroph",
+                "Zellteilung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb4-einzeller",
+              "title": "Je ein Vertreter tierischer und pflanzlicher Einzeller (z. B. Pantoffeltierchen, Chlorella)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Einzeller",
+                "Pantoffeltierchen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb4-bakterien",
+              "title": "Organismengruppe Bakterien: Lebensraum, Formen und Größen, Bau der Bakterienzelle",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bakterien",
+                "Bakterienzelle"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb4-bedeutung-einzeller",
+              "title": "Bedeutung einzelliger Lebewesen: Nahrungsmittelherstellung, Nahrungsbeziehungen, Krankheitserreger",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hefe",
+                "Milchsäurebakterien",
+                "Krankheitserreger"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb5",
+          "title": "Wirbellose Tiere in ihren Lebensräumen",
+          "ustd": 12,
+          "topics": [
+            {
+              "id": "os-bio-rs-k6-lb5-artenreichtum",
+              "title": "Einblick in den Artenreichtum wirbelloser Tiere",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wirbellose",
+                "Artenvielfalt"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb5-regenwurm",
+              "title": "Regenwurm als Vertreter der Ringelwürmer: Körperbau, Fortbewegung, Ernährung, Fortpflanzung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Regenwurm",
+                "Ringelwürmer"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb5-insekten-bau",
+              "title": "Insekten: Körpergliederung, unvollständige und vollständige Verwandlung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Insekten",
+                "Verwandlung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb5-insekten-vielfalt",
+              "title": "Vielfalt und Bedeutung der Insekten (Differenzierung: Beinformen, Mundwerkzeuge)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Käfer",
+                "Mundwerkzeuge"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb5-bienenstaat",
+              "title": "Bienenstaat",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Honigbiene",
+                "Bienenstaat"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb5-insektenschutz",
+              "title": "Zum Schutz und zur Bekämpfung von Insekten positionieren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Insektenschutz",
+                "Schadinsekten"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lb5-parasiten",
+              "title": "Körperbau und parasitäre Lebensweise: Außen- und Innenparasiten, Gesundheitsgefährdung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Parasit",
+                "Bandwurm",
+                "Zecke"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw1",
+          "title": "Wahlbereich 1: Bedeutung der Nutzpflanzen",
+          "topics": [
+            {
+              "id": "os-bio-rs-k6-lbw1-betrachten-untersuchen",
+              "title": "Betrachten und Untersuchen von Nutzpflanzen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nutzpflanzen",
+                "Untersuchen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lbw1-nutzung",
+              "title": "Nutzung der Pflanzen durch den Menschen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nutzung",
+                "Heilpflanzen"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw2",
+          "title": "Wahlbereich 2: Mikroorganismen",
+          "topics": [
+            {
+              "id": "os-bio-rs-k6-lbw2-heuaufguss",
+              "title": "Mannigfaltigkeit einzelliger Organismen: Heuaufguss, Mikroskopieren von Wasserproben und Waldböden, Zeichnen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Heuaufguss",
+                "Einzeller"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw3",
+          "title": "Wahlbereich 3: Beobachten und Untersuchen wirbelloser Tiere",
+          "topics": [
+            {
+              "id": "os-bio-rs-k6-lbw3-formenvielfalt",
+              "title": "Formenvielfalt und Schönheit weiterer Gruppen wirbelloser Tiere (Weichtiere, Spinnentiere, Krebstiere)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Weichtiere",
+                "Spinnentiere",
+                "Krebstiere"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k6-lbw3-verhaltensweisen",
+              "title": "Typische Verhaltensweisen wirbelloser Tiere",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verhalten",
+                "Beutefang"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "os-rs-biologie-klasse-7",
+      "title": "Klasse 7 · Realschulbildungsgang",
+      "subjectTitle": "Biologie",
+      "gradeTitle": "Klasse 7",
+      "description": "Biologie Realschulbildungsgang (Lehrplan Oberschule Biologie): Bau und Funktion des menschlichen Körpers; Wahlbereich 1: Gesunderhaltung des Atmungssystems; Wahlbereich 2: Gesunderhaltung von Herz und Kreislaufsystem; Wahlbereich 3: Stärkung des Immunsystems.",
+      "searchHints": [
+        "Biologie",
+        "Klasse 7",
+        "Bau und Funktion des menschlichen Körpers",
+        "Wahlbereich 1: Gesunderhaltung des Atmungssystems",
+        "Wahlbereich 2: Gesunderhaltung von Herz und Kreislaufsystem",
+        "Wahlbereich 3: Stärkung des Immunsystems"
+      ],
+      "areas": [
+        {
+          "id": "lb1",
+          "title": "Bau und Funktion des menschlichen Körpers",
+          "ustd": 25,
+          "topics": [
+            {
+              "id": "os-bio-rs-k7-lb1-komplexitaetsebenen",
+              "title": "Gewebe, Organ, Organsystem, Organismus (Mensch als vielzelliges Lebewesen)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gewebe",
+                "Organ",
+                "Organsystem"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-geschlechtsorgane",
+              "title": "Bau und Funktion der Geschlechtsorgane; Bedeutung von Sexualität und Fortpflanzung; Gesunderhaltung und Hygiene",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Geschlechtsorgane",
+                "Fortpflanzung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-menstruationszyklus",
+              "title": "Menstruationszyklus",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zyklus",
+                "Eisprung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-schwangerschaft-geburt",
+              "title": "Schwangerschaft und Geburt",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schwangerschaft",
+                "Geburt"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-verhuetung",
+              "title": "Möglichkeiten der Empfängnisverhütung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verhütung",
+                "Empfängnis"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-sti",
+              "title": "Sexuell übertragbare Krankheiten: Hepatitis, AIDS",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hepatitis",
+                "AIDS",
+                "STI"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-vielfalt-praevention",
+              "title": "Sexuelle und geschlechtliche Vielfalt; Prävention sexuellen Missbrauchs (Bemerkungen)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Vielfalt",
+                "Prävention"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-individualentwicklung",
+              "title": "Phasen der Individualentwicklung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Pubertät",
+                "Entwicklung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-verhalten-lernen",
+              "title": "Verhalten als Ergebnis von Angeborenem und Erworbenem, Nachahmung, Lernverhalten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lernen",
+                "Nachahmung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-naehrstoffe",
+              "title": "Nährstoffgruppen und weitere Bestandteile der Nahrung, bewusste Ernährung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nährstoffe",
+                "Ernährung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-essstoerungen",
+              "title": "Ernährungsweisen und Essstörungen (Fett- und Magersucht, Bulimie; Bemerkung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Essstörungen",
+                "Ernährungsformen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-verdauung",
+              "title": "Bau und Funktion der Verdauungsorgane, Verdauungsvorgänge und Resorption",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verdauung",
+                "Resorption"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-enzyme",
+              "title": "Begriffsverständnis Enzyme; SE Löslichkeit Stärke – Traubenzucker",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Enzyme",
+                "Stärke"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-atmungsorgane",
+              "title": "Bau und Funktion der Atmungsorgane",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Atmung",
+                "Lunge"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-gasaustausch",
+              "title": "Gasaustausch in den Lungenbläschen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lungenbläschen",
+                "Gasaustausch"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-atmungsnachweis",
+              "title": "SE: Nachweis der Abgabe von Kohlenstoffdioxid und Wasser",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kohlenstoffdioxid",
+                "Nachweis"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-rauchen",
+              "title": "Schädlichkeit des Rauchens",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Rauchen",
+                "Zigarettenrauch"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-herz-gefaesse",
+              "title": "Bau und Funktionen von Herz und Blutgefäßen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Herz",
+                "Arterie",
+                "Vene"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-kreislauf-gesundheit",
+              "title": "Gefährdung und Gesunderhaltung des Kreislaufsystems",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Risikofaktoren",
+                "Prävention"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-blut",
+              "title": "Zusammensetzung und Funktionen des Blutes",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Blut",
+                "Blutzellen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-blutgruppen",
+              "title": "Blutgruppen, Blutübertragungen, Blutspende (Rhesusfaktor nur Differenzierung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Blutgruppen",
+                "Blutspende"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-infektion",
+              "title": "Infektion: Verlauf von Infektionskrankheiten, Vermeidung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Infektion",
+                "Hygiene"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lb1-immunisierung",
+              "title": "Immunität und Immunisierung: Schutz- und Heilimpfung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Impfung",
+                "Immunität"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw1",
+          "title": "Wahlbereich 1: Gesunderhaltung des Atmungssystems",
+          "topics": [
+            {
+              "id": "os-bio-rs-k7-lbw1-lebensweise-atmung",
+              "title": "Zusammenhang zwischen Lebensweise und Leistungsfähigkeit (Atemübungen, Atemfrequenz)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Atemfrequenz",
+                "Atemübungen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k7-lbw1-luftschadstoffe",
+              "title": "Schutzmaßnahmen vor Luftschadstoffen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Luftschadstoffe",
+                "Luftverschmutzung"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw2",
+          "title": "Wahlbereich 2: Gesunderhaltung von Herz und Kreislaufsystem",
+          "topics": [
+            {
+              "id": "os-bio-rs-k7-lbw2-herz-kreislauf-vorbeugung",
+              "title": "Vermeidung von Herz-Kreislauf-Erkrankungen: Risikofaktoren, Messen des Pulses, Vorbeugemaßnahmen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Puls",
+                "Risikofaktoren"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw3",
+          "title": "Wahlbereich 3: Stärkung des Immunsystems",
+          "topics": [
+            {
+              "id": "os-bio-rs-k7-lbw3-immunsystem-staerken",
+              "title": "Vorbeugung vor Infektionskrankheiten: Lebensweise und Gesundheit, Stärkung der Körperabwehr",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Immunsystem",
+                "Hygiene",
+                "Impfkalender"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "os-rs-biologie-klasse-8",
+      "title": "Klasse 8 · Realschulbildungsgang",
+      "subjectTitle": "Biologie",
+      "gradeTitle": "Klasse 8",
+      "description": "Biologie Realschulbildungsgang (Lehrplan Oberschule Biologie): Bau und Funktionen des menschlichen Körpers; Wahlbereich 1: Gesunderhaltung der Haut; Wahlbereich 2: Gesunderhaltung von Skelett und Muskulatur; Wahlbereich 3: Bewältigen von Stress.",
+      "searchHints": [
+        "Biologie",
+        "Klasse 8",
+        "Bau und Funktionen des menschlichen Körpers",
+        "Wahlbereich 1: Gesunderhaltung der Haut",
+        "Wahlbereich 2: Gesunderhaltung von Skelett und Muskulatur",
+        "Wahlbereich 3: Bewältigen von Stress"
+      ],
+      "areas": [
+        {
+          "id": "lb1",
+          "title": "Bau und Funktionen des menschlichen Körpers",
+          "ustd": 25,
+          "topics": [
+            {
+              "id": "os-bio-rs-k8-lb1-knochen",
+              "title": "Stütz- und Bewegungssystem: Skelett, Knochen (Arten, Bau, Zusammensetzung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Skelett",
+                "Knochen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k8-lb1-gelenke",
+              "title": "Gelenke (Arten, allgemeiner Bau, Funktionsmodell)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gelenke",
+                "Gelenkarten"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k8-lb1-muskulatur",
+              "title": "Muskulatur (Mikroskopieren von Muskelzellen)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Muskeln",
+                "Sehnen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k8-lb1-zellatmung",
+              "title": "Zellatmung als energieliefernder Vorgang (Wortgleichung, Bedingungen, Zellbestandteil)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zellatmung",
+                "Energie"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k8-lb1-haltung-belastung",
+              "title": "Auswirkungen von Verhaltensweisen auf das Stütz- und Bewegungssystem: körperliche Betätigung, Über- und Fehlbelastung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Haltung",
+                "Belastung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k8-lb1-erste-hilfe",
+              "title": "Maßnahmen der Ersten Hilfe (Verstauchung, Prellung, Bruch, Zerrung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Erste Hilfe",
+                "Bruch"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k8-lb1-haut",
+              "title": "Haut als vielseitiges Organ: Bau und Funktion der äußeren Haut (SE Wasserabgabe)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Haut",
+                "Thermoregulation"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k8-lb1-ausscheidung",
+              "title": "Bedeutung der Ausscheidung: Ausscheidungsorgane, ausgeschiedene Stoffe, Gesunderhaltung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Niere",
+                "Harn",
+                "Ausscheidung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k8-lb1-sinne-reize",
+              "title": "Sinneszellen, Sinnesorgane, Sinne und Reize",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sinne",
+                "Reiz"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k8-lb1-auge",
+              "title": "Auge: Bau und Funktionsweise (Ohr nur Differenzierung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Auge",
+                "Linse",
+                "Netzhaut"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k8-lb1-auge-anpassung",
+              "title": "Anpassungen des Auges (SE), Sehfehler",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Akkommodation",
+                "Adaptation",
+                "Sehfehler"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k8-lb1-zentralnervensystem",
+              "title": "Zentralnervensystem: Überblick Gehirn und Rückenmark",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gehirn",
+                "Rückenmark"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k8-lb1-nervenzellen-reflex",
+              "title": "Bau und Funktion von Nervenzellen; Reflexbogen und Reflexe",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nervenzelle",
+                "Reflexbogen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k8-lb1-hormonsystem",
+              "title": "Hormonsystem: Überblick Hormondrüsen, Regulationswirkung eines Hormons",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hormone",
+                "Hormondrüsen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k8-lb1-blutzucker",
+              "title": "Blutzuckerhormone, Ernährungsweise, Diabetes (Regelkreis nur Differenzierung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Insulin",
+                "Diabetes"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k8-lb1-vegetatives-nervensystem",
+              "title": "Vegetatives Nervensystem (Differenzierung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "vegetativ",
+                "Sympathikus"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k8-lb1-sucht",
+              "title": "Nervensystem – Drogenmissbrauch, Suchtverhalten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sucht",
+                "Drogen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k8-lb1-stress",
+              "title": "Auswirkungen von Stress, Stressbewältigung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stress",
+                "Schlaf"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k8-lb1-ef-information",
+              "title": "Erschließungsfeld (EF) Information: Signale senden und auf Signale reagieren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Erschließungsfeld",
+                "Information",
+                "Signal"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw1",
+          "title": "Wahlbereich 1: Gesunderhaltung der Haut",
+          "topics": [
+            {
+              "id": "os-bio-rs-k8-lbw1-hautpflege",
+              "title": "Möglichkeiten der Hautpflege: Lebensweise und Hautbeschaffenheit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hautpflege",
+                "Haut"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw2",
+          "title": "Wahlbereich 2: Gesunderhaltung von Skelett und Muskulatur",
+          "topics": [
+            {
+              "id": "os-bio-rs-k8-lbw2-fitness",
+              "title": "Steigerung der körperlichen Leistungsfähigkeit: Ernährung, Bewegung, Fitness; Übungen zur Muskulaturstärkung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fitness",
+                "Bewegung"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw3",
+          "title": "Wahlbereich 3: Bewältigen von Stress",
+          "topics": [
+            {
+              "id": "os-bio-rs-k8-lbw3-stressabbau",
+              "title": "Techniken zum Stressabbau vorstellen und üben",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stress",
+                "Entspannung"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "os-rs-biologie-klasse-9",
+      "title": "Klasse 9 · Realschulbildungsgang",
+      "subjectTitle": "Biologie",
+      "gradeTitle": "Klasse 9",
+      "description": "Biologie Realschulbildungsgang (Lehrplan Oberschule Biologie): Grundlagen der Ökologie; Grundlagen der Genetik; Wahlbereich 1: Lernen am Computer; Wahlbereich 2: Biologie in den Medien; Wahlbereich 3: Pflanzen und Tiere eines Ökosystems.",
+      "searchHints": [
+        "Biologie",
+        "Klasse 9",
+        "Grundlagen der Ökologie",
+        "Grundlagen der Genetik",
+        "Wahlbereich 1: Lernen am Computer",
+        "Wahlbereich 2: Biologie in den Medien",
+        "Wahlbereich 3: Pflanzen und Tiere eines Ökosystems"
+      ],
+      "areas": [
+        {
+          "id": "lb1",
+          "title": "Grundlagen der Ökologie",
+          "ustd": 13,
+          "topics": [
+            {
+              "id": "os-bio-rs-k9-lb1-lebensraeume",
+              "title": "Einblick in die Vielfalt der Lebensräume",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lebensraum",
+                "Ökosystem"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k9-lb1-oekosystem-wald",
+              "title": "Ökosystem Wald: Schichten und Lebewesen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wald",
+                "Stockwerke"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k9-lb1-umweltfaktoren",
+              "title": "Wechselwirkung abiotischer und biotischer Umweltfaktoren: Licht, jahreszeitliche Veränderungen, Toleranzbereich, Konkurrenz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Umweltfaktoren",
+                "Toleranz",
+                "Konkurrenz"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k9-lb1-begriffe",
+              "title": "Begriffsverständnis Art, Population, Ökosystem",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Art",
+                "Population"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k9-lb1-nahrungsnetze",
+              "title": "Nahrungsnetze, Nahrungspyramiden; Produzent, Konsument, Reduzent",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nahrungsnetz",
+                "Produzent",
+                "Konsument"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k9-lb1-stoffkreislauf-energiefluss",
+              "title": "Stoffkreislauf und Energiefluss",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stoffkreislauf",
+                "Energiefluss"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k9-lb1-messen-umweltfaktoren",
+              "title": "Experimentelles Ermitteln zweier abiotischer Umweltfaktoren und Protokollieren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Messen",
+                "Protokoll"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k9-lb1-eingriffe-wald",
+              "title": "Zu Eingriffen des Menschen und deren Auswirkungen auf das Ökosystem Wald positionieren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Waldschutz",
+                "Nachhaltigkeit"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k9-lb1-ef-wechselwirkungen",
+              "title": "Erschließungsfeld (EF) Wechselwirkungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Erschließungsfeld",
+                "Wechselwirkung"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb2",
+          "title": "Grundlagen der Genetik",
+          "ustd": 12,
+          "topics": [
+            {
+              "id": "os-bio-rs-k9-lb2-chromosomen-dna",
+              "title": "Zelluläre Grundlagen der Vererbung: Bau und Funktion von Chromosomen und DNA",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Chromosom",
+                "DNA",
+                "Chromosomensatz"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k9-lb2-zellteilung",
+              "title": "Zellteilungsvorgänge Mitose und Meiose (Bedeutung, Chromosomensatz)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mitose",
+                "Meiose"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k9-lb2-mutation-modifikation",
+              "title": "Mutagene – Mutationen; Umweltfaktoren – Modifikationen; Vielfalt als Folge",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mutation",
+                "Modifikation"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k9-lb2-zuechtung",
+              "title": "Anwendung genetischer Kenntnisse: Züchtung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Züchtung",
+                "Auslese"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k9-lb2-genetische-krankheiten",
+              "title": "Humangenetik: Erscheinungsbilder von zwei genetisch bedingten Krankheiten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Erbkrankheit",
+                "Trisomie",
+                "Bluterkrankheit"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k9-lb2-humangenetik-vergleich",
+              "title": "Vergleich genetisch bedingter Krankheiten mit Infektionskrankheiten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Humangenetik",
+                "Infektionskrankheit"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw1",
+          "title": "Wahlbereich 1: Lernen am Computer",
+          "topics": [
+            {
+              "id": "os-bio-rs-k9-lbw1-software-genetik",
+              "title": "Anwenden von Software bei der Bearbeitung genetischer Themen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Software",
+                "Genetik",
+                "Simulation"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw2",
+          "title": "Wahlbereich 2: Biologie in den Medien",
+          "topics": [
+            {
+              "id": "os-bio-rs-k9-lbw2-medien",
+              "title": "Darstellungen biologischer Themen in den Medien beurteilen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Medien",
+                "Bewerten"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw3",
+          "title": "Wahlbereich 3: Pflanzen und Tiere eines Ökosystems",
+          "topics": [
+            {
+              "id": "os-bio-rs-k9-lbw3-oekosystem-pflanzen-tiere",
+              "title": "Aufbau eines weiteren Ökosystems: charakteristische Pflanzen und Tiere",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ökosystem",
+                "Wiese"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k9-lbw3-einfache-nahrungsnetze",
+              "title": "Einfache Nahrungsnetze im Ökosystem (Zeigerarten, Messen von Umweltfaktoren)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nahrungsnetz",
+                "Zeigerarten"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "os-rs-biologie-klasse-10",
+      "title": "Klasse 10 · Realschulbildungsgang",
+      "subjectTitle": "Biologie",
+      "gradeTitle": "Klasse 10",
+      "description": "Biologie Realschulbildungsgang (Lehrplan Oberschule Biologie): Grundlagen der Genetik; Grundlagen der Evolution; Biologische Probleme der Globalisierung; Wahlbereich 1: Nachbilden von Fossilien; Wahlbereich 2: Lernen am Computer I; Wahlbereich 3: Lernen am Computer II.",
+      "searchHints": [
+        "Biologie",
+        "Klasse 10",
+        "Grundlagen der Genetik",
+        "Grundlagen der Evolution",
+        "Biologische Probleme der Globalisierung",
+        "Wahlbereich 1: Nachbilden von Fossilien",
+        "Wahlbereich 2: Lernen am Computer I",
+        "Wahlbereich 3: Lernen am Computer II"
+      ],
+      "areas": [
+        {
+          "id": "lb1",
+          "title": "Grundlagen der Genetik",
+          "ustd": 12,
+          "topics": [
+            {
+              "id": "os-bio-rs-k10-lb1-mendel",
+              "title": "Leben und Wirken Mendels; 1. und 2. Mendelsche Regel (dominant-rezessiv, intermediär), Bedeutung der 3. Regel",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mendel",
+                "dominant",
+                "rezessiv"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k10-lb1-geschlecht",
+              "title": "Vererbung des Geschlechts",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Geschlecht",
+                "Chromosomen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k10-lb1-blutgruppen",
+              "title": "Vererbung der Blutgruppen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Blutgruppen",
+                "AB0"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k10-lb1-gentechnik",
+              "title": "Zu einem gentechnischen Verfahren positionieren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gentechnik",
+                "Neukombination"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k10-lb1-ef-genetik",
+              "title": "Geeignete Erschließungsfelder (EF) auf Kenntnisse der Genetik anwenden",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Erschließungsfeld",
+                "Genetik"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb2",
+          "title": "Grundlagen der Evolution",
+          "ustd": 15,
+          "topics": [
+            {
+              "id": "os-bio-rs-k10-lb2-darwin-lamarck",
+              "title": "Leistungen Charles Darwins; Vergleich mit den Vorstellungen eines anderen Wissenschaftlers (Lamarck)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Darwin",
+                "Lamarck"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k10-lb2-belege",
+              "title": "Belege zur Evolution: Fossilien, eine Übergangsform",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fossilien",
+                "Übergangsform"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k10-lb2-evolutionsfaktoren",
+              "title": "Zusammenwirken der Evolutionsfaktoren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Selektion",
+                "Mutation"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k10-lb2-spezialisierung-homologie",
+              "title": "Vergleichendes Betrachten von Wirbeltieren: Spezialisierung – homologe Organe",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Spezialisierung",
+                "Homologie"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k10-lb2-rudimentaere-organe",
+              "title": "Rückbildung – rudimentäre Organe",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Rückbildung",
+                "rudimentär"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k10-lb2-hoeherentwicklung",
+              "title": "Höherentwicklung (Progression)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Höherentwicklung",
+                "Progression"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k10-lb2-wasser-land",
+              "title": "Übergang Wasser – Land",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wasser",
+                "Land",
+                "Übergangsform"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k10-lb2-mensch-menschenaffe",
+              "title": "Vergleich Mensch und Menschenaffe",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mensch",
+                "Menschenaffe"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k10-lb2-entwicklungsetappen",
+              "title": "Überblick über Entwicklungsetappen des Menschen (genetische Gemeinsamkeiten, Angepasstheit an das Klima)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hominiden",
+                "Homo sapiens"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k10-lb2-kulturelle-evolution",
+              "title": "Kulturelle Evolution: Sprache, Kulturen (Antirassismus als Gebot des Humanismus)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kultur",
+                "Sprache",
+                "Antirassismus"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb3",
+          "title": "Biologische Probleme der Globalisierung",
+          "ustd": 13,
+          "topics": [
+            {
+              "id": "os-bio-rs-k10-lb3-klimawandel",
+              "title": "Folgen menschlicher Eingriffe in Ökosysteme: Folgen des Klimawandels (Kohlenstoffkreislauf)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Klimawandel",
+                "Kohlenstoffkreislauf"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k10-lb3-eingriffe-oekosysteme",
+              "title": "Weitere Eingriffe des Menschen in Ökosysteme beurteilen (Umweltschutz, Verhalten)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Umweltschutz",
+                "Eingriffe"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k10-lb3-krankheiten-ausbreitung",
+              "title": "Menschliches Verhalten und Ausbreitung von Krankheiten (Massentourismus, Seuchen, WHO)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Seuchen",
+                "Tourismus",
+                "WHO"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k10-lb3-berufsbilder",
+              "title": "Einblick in Berufsbilder mit dem Grundlagenschwerpunkt Biologie",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Berufe",
+                "Biologie"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k10-lb3-bestimmen-samenpflanzen",
+              "title": "Arbeitstechnik: Bestimmen von Samenpflanzen (dichotome Bestimmungsschlüssel)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bestimmen",
+                "Samenpflanzen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k10-lb3-mikroskopieren-praeparate",
+              "title": "Arbeitstechnik: Anfertigen von Frischpräparaten, Mikroskopieren und Zeichnen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Frischpräparat",
+                "Mikroskop"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-bio-rs-k10-lb3-experimentieren-diagramme",
+              "title": "Experimentieren und Protokollieren (digitale Messwerterfassung), Arbeit mit Diagrammen und Wertetabellen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Experiment",
+                "Diagramm"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw1",
+          "title": "Wahlbereich 1: Nachbilden von Fossilien",
+          "topics": [
+            {
+              "id": "os-bio-rs-k10-lbw1-fossilien-modelle",
+              "title": "Fossilienmodelle herstellen (Abdruck, Versteinerung, Einschluss)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fossilien",
+                "Modell"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw2",
+          "title": "Wahlbereich 2: Lernen am Computer I",
+          "topics": [
+            {
+              "id": "os-bio-rs-k10-lbw2-software-genetik",
+              "title": "Anwenden von Software bei der Bearbeitung genetischer Themen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Software",
+                "Genetik"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw3",
+          "title": "Wahlbereich 3: Lernen am Computer II",
+          "topics": [
+            {
+              "id": "os-bio-rs-k10-lbw3-software-evolution",
+              "title": "Anwenden von Software bei der Bearbeitung evolutionsbiologischer Themen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Software",
+                "Evolution"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": []
+}

@@ -1,0 +1,215 @@
+.food-web {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0 4px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.food-web__instruction {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--pencil);
+  text-align: center;
+  max-width: 640px;
+}
+
+.food-web__toolbar,
+.food-web__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  justify-content: center;
+}
+
+.food-web__tool,
+.food-web__chip {
+  font: inherit;
+  font-size: 0.9rem;
+  min-height: 40px;
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--graphite);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.food-web__tool.is-active,
+.food-web__chip.is-active {
+  border-color: var(--ink);
+  background: color-mix(in srgb, var(--ink) 20%, transparent);
+}
+
+.food-web__tool:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+/* On a phone the picture keeps a readable size (about 83 %) and scrolls sideways instead of shrinking the texts. */
+.food-web__scroll {
+  width: 100%;
+  max-width: 720px;
+  overflow-x: auto;
+  border-radius: var(--radius-control);
+}
+
+.food-web__svg {
+  display: block;
+  width: 100%;
+  min-width: 600px;
+  max-width: 720px;
+  height: auto;
+  background: var(--surface);
+  border-radius: var(--radius-control);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+/* Cards are also drag sources: they must not start a page scroll. */
+.food-web__node {
+  cursor: pointer;
+  touch-action: none;
+  outline: none;
+}
+
+.food-web__card {
+  fill: var(--surface);
+  stroke: var(--svg-line);
+  stroke-width: 1.5;
+}
+
+.food-web__node.is-selected .food-web__card,
+.food-web__node:focus-visible .food-web__card {
+  fill: color-mix(in srgb, var(--marker) 45%, var(--surface));
+  stroke: var(--ink);
+  stroke-width: 3;
+}
+
+.food-web__node.is-wrong .food-web__card {
+  stroke: var(--correction);
+  stroke-width: 2.5;
+}
+
+.food-web__label {
+  fill: var(--graphite);
+  font-weight: 600;
+  pointer-events: none;
+}
+
+.food-web__role {
+  fill: var(--ink);
+  pointer-events: none;
+}
+
+.food-web__role.is-empty {
+  fill: var(--pencil);
+  font-style: italic;
+}
+
+.food-web__note {
+  fill: var(--correction);
+  pointer-events: none;
+}
+
+.food-web__edge {
+  outline: none;
+  cursor: pointer;
+}
+
+.food-web__edge--given,
+.food-web__edge--missing {
+  cursor: default;
+}
+
+.food-web__line {
+  stroke: var(--ink);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  pointer-events: none;
+}
+
+.food-web__head {
+  fill: var(--ink);
+  pointer-events: none;
+}
+
+.food-web__edge--given .food-web__line {
+  stroke: var(--svg-line);
+}
+
+.food-web__edge--given .food-web__head {
+  fill: var(--svg-line);
+}
+
+.food-web__edge--missing .food-web__line {
+  stroke: var(--tick);
+  stroke-dasharray: 7 5;
+}
+
+.food-web__edge--missing .food-web__head {
+  fill: var(--tick);
+}
+
+.food-web__edge.is-wrong .food-web__line {
+  stroke: var(--correction);
+}
+
+.food-web__edge.is-wrong .food-web__head {
+  fill: var(--correction);
+}
+
+.food-web__edge:focus-visible .food-web__line {
+  stroke-width: 4.5;
+}
+
+/* Invisible, wide hit line of an arrow (>= 22 units). */
+.food-web__hit {
+  stroke: transparent;
+  stroke-linecap: round;
+  fill: none;
+  pointer-events: stroke;
+  touch-action: manipulation;
+}
+
+.food-web__cross {
+  fill: none;
+  stroke: var(--correction);
+  stroke-width: 3;
+  stroke-linecap: round;
+  pointer-events: none;
+}
+
+.food-web__rubber {
+  stroke: var(--ink);
+  stroke-width: 2.5;
+  stroke-dasharray: 5 4;
+  opacity: 0.7;
+}
+
+.food-web__svg[aria-disabled="true"] .food-web__node {
+  cursor: default;
+  touch-action: auto;
+}
+
+.food-web__status,
+.food-web__legend {
+  margin: 0;
+  min-height: 1.2em;
+  font-size: 0.9rem;
+  color: var(--pencil);
+  text-align: center;
+  max-width: 640px;
+}
+
+.food-web__hints {
+  margin: 0;
+  padding-left: 1.2rem;
+  max-width: 640px;
+  font-size: 0.9rem;
+  color: var(--graphite);
+}

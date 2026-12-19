@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T15:08:05.368Z",
+  "updatedAt": "2026-12-19T10:02:13.122Z",
   "packs": [
     {
       "id": "gym-sachsen",
@@ -40,10 +40,10 @@
       "region": "Sachsen",
       "school": "Gymnasium",
       "subject": "Biologie",
-      "version": "1.12.4",
+      "version": "2.0.0",
       "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/gym-sachsen-biologie.json",
-      "size": 162008,
-      "changelog": "Schema Schnabel/Atemweg: Commons-Fotos bzw. Unterrichtstafel statt Eigenzeichnung. 340 Themen."
+      "size": 161752,
+      "changelog": "139 Neu-Themen in die Hauptthemen gemischt (größere Aufgabenpools); alle Biologie-Themen K5–LK12 freigegeben. 340 Themen."
     },
     {
       "id": "gym-sachsen-anhalt",
@@ -154,6 +154,61 @@
       "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/sekundarschule-sachsen-anhalt-rs-physik.json",
       "size": 58208,
       "changelog": "Klassen 6–10 (RSA). Aufgaben aus dem Pool Gymnasium Sachsen · Physik, ergänzt um eigene Ergänzungsthemen für Lehrplaninhalte ohne Gym-Gegenstück."
+    },
+    {
+      "id": "oberschule-sachsen-hs-biologie",
+      "title": "Oberschule Sachsen · Biologie · Hauptschulbildungsgang",
+      "region": "Sachsen",
+      "school": "Oberschule",
+      "subject": "Biologie",
+      "version": "1.2.0",
+      "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/oberschule-sachsen-hs-biologie.json",
+      "size": 63906,
+      "changelog": "Klassen 5–9 (Hauptschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Biologie; Lehrplaninhalte ohne Gym-Gegenstück sind mit eigenen Ergänzungsthemen belegt. 1.2.0: Ergänzungspool freigegeben."
+    },
+    {
+      "id": "oberschule-sachsen-rs-biologie",
+      "title": "Oberschule Sachsen · Biologie · Realschulbildungsgang",
+      "region": "Sachsen",
+      "school": "Oberschule",
+      "subject": "Biologie",
+      "version": "1.2.0",
+      "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/oberschule-sachsen-rs-biologie.json",
+      "size": 75305,
+      "changelog": "Klassen 5–10 (Realschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Biologie; Lehrplaninhalte ohne Gym-Gegenstück sind mit eigenen Ergänzungsthemen belegt. 1.2.0: Ergänzungspool freigegeben."
+    },
+    {
+      "id": "gym-sachsen-anhalt-biologie",
+      "title": "Gymnasium Sachsen-Anhalt · Biologie",
+      "region": "Sachsen-Anhalt",
+      "school": "Gymnasium",
+      "subject": "Biologie",
+      "version": "1.2.0",
+      "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/gym-sachsen-anhalt-biologie.json",
+      "size": 105400,
+      "changelog": "Klassen 5/6, 7/8, 9, Jahrgang 10 (Einführungsphase) und Qualifikationsphase (gA/eA). Aufgaben aus dem Pool Gymnasium Sachsen · Biologie; Lehrplaninhalte ohne Gym-Gegenstück sind mit eigenen Ergänzungsthemen belegt. 1.2.0: Ergänzungspool freigegeben."
+    },
+    {
+      "id": "sekundarschule-sachsen-anhalt-hs-biologie",
+      "title": "Sekundarschule Sachsen-Anhalt · Biologie · Hauptschulabschluss",
+      "region": "Sachsen-Anhalt",
+      "school": "Sekundarschule",
+      "subject": "Biologie",
+      "version": "1.2.0",
+      "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/sekundarschule-sachsen-anhalt-hs-biologie.json",
+      "size": 34338,
+      "changelog": "Klassen 5–9 (HSA). Aufgaben aus dem Pool Gymnasium Sachsen · Biologie; Lehrplaninhalte ohne Gym-Gegenstück sind mit eigenen Ergänzungsthemen belegt. 1.2.0: Ergänzungspool freigegeben."
+    },
+    {
+      "id": "sekundarschule-sachsen-anhalt-rs-biologie",
+      "title": "Sekundarschule Sachsen-Anhalt · Biologie · Realschulabschluss",
+      "region": "Sachsen-Anhalt",
+      "school": "Sekundarschule",
+      "subject": "Biologie",
+      "version": "1.2.0",
+      "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/sekundarschule-sachsen-anhalt-rs-biologie.json",
+      "size": 41337,
+      "changelog": "Klassen 5–10 (RSA). Aufgaben aus dem Pool Gymnasium Sachsen · Biologie; Lehrplaninhalte ohne Gym-Gegenstück sind mit eigenen Ergänzungsthemen belegt. 1.2.0: Ergänzungspool freigegeben."
     }
   ]
 }

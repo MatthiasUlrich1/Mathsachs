@@ -1,0 +1,301 @@
+.pedigree {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0 4px;
+  width: 100%;
+}
+
+.pedigree__instruction,
+.pedigree__legend,
+.pedigree__given,
+.pedigree__marks,
+.pedigree__hint {
+  margin: 0;
+  text-align: center;
+}
+
+.pedigree__instruction {
+  font-size: 0.95rem;
+  color: var(--pencil);
+}
+
+.pedigree__legend {
+  font-size: 0.85rem;
+  color: var(--pencil);
+}
+
+.pedigree__scroll {
+  width: 100%;
+  overflow-x: auto;
+  /* Tapping only: page scroll keeps working, wide trees scroll sideways. */
+  touch-action: manipulation;
+}
+
+.pedigree__svg {
+  display: block;
+  margin: 0 auto;
+}
+
+.pedigree__line {
+  fill: none;
+  stroke: var(--svg-line, var(--ink));
+  stroke-width: 1.6;
+}
+
+.pedigree__sym {
+  fill: var(--surface);
+  stroke: var(--ink);
+  stroke-width: 1.8;
+}
+
+.pedigree__fill {
+  fill: var(--ink);
+  stroke: none;
+}
+
+.pedigree__label,
+.pedigree__gen {
+  fill: var(--graphite);
+}
+
+.pedigree__gen {
+  font-weight: 700;
+}
+
+.pedigree__badge {
+  fill: var(--ink);
+  font-weight: 700;
+}
+
+.pedigree__hit {
+  fill: transparent;
+}
+
+.pedigree__person--selectable {
+  cursor: pointer;
+  outline: none;
+}
+
+.pedigree__focus {
+  fill: none;
+  stroke: var(--focus);
+  stroke-width: 3;
+  opacity: 0;
+}
+
+.pedigree__person--selectable:focus-visible .pedigree__focus {
+  opacity: 1;
+}
+
+.pedigree__ring {
+  fill: none;
+  stroke: var(--pencil);
+  stroke-width: 2;
+}
+
+.pedigree__ring--ask {
+  stroke-dasharray: 4 3;
+}
+
+.pedigree__ring--active {
+  stroke: var(--ink);
+  stroke-width: 3;
+  stroke-dasharray: none;
+}
+
+.pedigree__ring--marked {
+  stroke: var(--marker);
+  stroke-width: 3;
+  stroke-dasharray: none;
+}
+
+.pedigree__ring--evidence {
+  stroke: var(--tick);
+  stroke-width: 3;
+  stroke-dasharray: 2 3;
+}
+
+.pedigree__ring--ok {
+  stroke: var(--tick);
+  stroke-width: 3;
+  stroke-dasharray: none;
+}
+
+.pedigree__ring--bad {
+  stroke: var(--correction);
+  stroke-width: 3;
+  stroke-dasharray: none;
+}
+
+.pedigree__modes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.pedigree__modes legend {
+  width: 100%;
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.pedigree__mode {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1.5px solid var(--pencil);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+  color: var(--graphite);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.pedigree__mode input {
+  width: 20px;
+  height: 20px;
+  margin: 0;
+}
+
+.pedigree__mode:focus-within {
+  outline: 3px solid var(--focus);
+  outline-offset: 1px;
+}
+
+.pedigree__mode--on {
+  border-color: var(--ink);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--ink) 35%, transparent);
+}
+
+.pedigree__mode--ok {
+  border-color: var(--tick);
+  background: color-mix(in srgb, var(--tick) 12%, var(--surface));
+}
+
+.pedigree__mode--bad {
+  border-color: var(--correction);
+  background: color-mix(in srgb, var(--correction) 12%, var(--surface));
+}
+
+.pedigree__tools,
+.pedigree__chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  touch-action: manipulation;
+}
+
+.pedigree__chips .pedigree__hint {
+  width: 100%;
+  font-size: 0.9rem;
+  color: var(--pencil);
+}
+
+.pedigree__genotypes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.pedigree__answers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pedigree__btn,
+.pedigree__chip {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1.5px solid var(--pencil);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+  color: var(--graphite);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.pedigree__chip {
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.pedigree__chip--tool {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.pedigree__btn[aria-pressed='true'],
+.pedigree__chip[aria-pressed='true'] {
+  border-color: var(--ink);
+  background: color-mix(in srgb, var(--ink) 12%, var(--surface));
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--ink) 35%, transparent);
+}
+
+.pedigree__btn:focus-visible,
+.pedigree__chip:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 1px;
+}
+
+.pedigree__btn:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+.pedigree__btn--ok {
+  border-color: var(--tick);
+  background: color-mix(in srgb, var(--tick) 12%, var(--surface));
+}
+
+.pedigree__btn--bad {
+  border-color: var(--correction);
+  background: color-mix(in srgb, var(--correction) 12%, var(--surface));
+}
+
+.pedigree__mark {
+  font-weight: 800;
+}
+
+.pedigree__mark--ok {
+  color: var(--tick);
+}
+
+.pedigree__mark--bad {
+  color: var(--correction);
+}
+
+.pedigree__solution {
+  width: 100%;
+  max-width: 460px;
+}
+
+.pedigree__solution-title {
+  margin: 0 0 4px;
+  font-weight: 700;
+}
+
+.pedigree__solution-line {
+  margin: 0 0 4px;
+}

@@ -177,3 +177,113 @@ Assets bundled for offline practice (educational app + desktop installers). Pref
 - **License:** CC0 1.0
 - **Source:** https://commons.wikimedia.org/wiki/File:Bug_parts.svg
 - **Note:** English labels already present — not used for drop-field tasks (would spoil answers).
+
+## K6 LB5 — Pflanzenzelle, Tierzelle (Nummern-Varianten)
+
+- **Files:** `zelle-pflanze-nummern.svg`, `zelle-tier-nummern.svg` (unverändert von Commons geladen)
+- **Titles:** „Simple diagram of plant cell (numbers).svg“, „Simple diagram of animal cell (numbers).svg“
+- **Author:** domdomegg
+- **License:** CC BY 4.0
+- **Source:** https://commons.wikimedia.org/wiki/File:Simple_diagram_of_plant_cell_(numbers).svg · https://commons.wikimedia.org/wiki/File:Simple_diagram_of_animal_cell_(numbers).svg
+- **License deed:** https://creativecommons.org/licenses/by/4.0/
+- **Note:** Datei unverändert, Drop-Felder nur UI-Overlay über den vorhandenen Nummern (Pflanze: 1 Zellplasma, 2 Zellkern, 3 Zellmembran, 4 Mitochondrium, 5 Zellwand, 6 Vakuole, 7 Chloroplast; Tier: 1 Zellplasma, 2 Zellkern, 3 Zellmembran, 4 Mitochondrium).
+
+## K6 LB5 — Lichtmikroskop (ohne Beschriftung)
+
+- **File:** `mikroskop-blank.svg` (unverändert von Commons geladen)
+- **Title:** Microscope-blank.svg
+- **Author:** Tomia
+- **License:** CC BY 2.5 (Seite nennt zusätzlich GFDL)
+- **Source:** https://commons.wikimedia.org/wiki/File:Microscope-blank.svg
+- **License deed:** https://creativecommons.org/licenses/by/2.5/
+- **Note:** Datei unverändert, Drop-Felder und Linien nur UI-Overlay.
+
+## Mensch — Herz (nummeriert, K7 LB2)
+
+- **File:** `heart-numlabels.svg`
+- **Title:** Heart numlabels
+- **Author:** Wapcaplet
+- **License:** CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- **Source:** Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Heart_numlabels.svg
+- **Note:** Datei unverändert; Drop-Felder nur UI-Overlay über den Nummern 1–13 (1 rechter Vorhof, 2 linker Vorhof, 3 obere Hohlvene, 4 Aorta, 5 Lungenarterie, 6 Lungenvene, 7 linke Segelklappe, 8 Aortenklappe, 9 linke Kammer, 10 rechte Kammer, 11 untere Hohlvene, 12 rechte Segelklappe, 13 Pulmonalklappe). ShareAlike.
+
+## Bakterium und Virus (nummeriert, K7 LB1)
+
+- **Files:** `bacterium-numbers.svg`, `virus-numbers.svg`
+- **Titles:** Simple diagram of bacterium (numbers) / Simple diagram of virus (numbers)
+- **Author:** domdomegg
+- **License:** CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+- **Source:** https://commons.wikimedia.org/wiki/File:Simple_diagram_of_bacterium_(numbers).svg · https://commons.wikimedia.org/wiki/File:Simple_diagram_of_virus_(numbers).svg
+- **Note:** Dateien unverändert; Drop-Felder nur UI-Overlay. Bakterium: 1 Zellplasma, 3 Zellmembran, 5 Zellwand, 8 Kapsel, 9 Erbsubstanz, 10 Plasmid, 11 Geißel. Virus: 12 Erbsubstanz, 13 Hülle, 14 Kapsid.
+
+## Biologie K6 — Commons-Tafeln (nummeriert, unverändert; SHA-1 wie auf Commons)
+
+- **`laubblatt-querschnitt-nummeriert.png`** — „Leaf anatomy universal“, Änderungen von Agnieszka Kwiecień (User:Nova) nach Leaf anatomy.jpg. **Public Domain (PD-self).** https://commons.wikimedia.org/wiki/File:Leaf_anatomy_universal.png — Legende 1–10 laut Dateiseite.
+- **`bluete-schema-nummeriert.svg`** — „Mature flower numbered“, Mariana Ruiz Villarreal (LadyofHats). **Public Domain.** https://commons.wikimedia.org/wiki/File:Mature_flower_numbered.svg — Teile über gezeichnete Linien (Abgleich mit der beschrifteten Schwesterdatei „Mature flower diagram“).
+- **`ameise-arbeiterin-nummeriert.svg`** — „Scheme ant worker anatomy-numbered“, Mariana Ruiz (LadyofHats). **Public Domain.** https://commons.wikimedia.org/wiki/File:Scheme_ant_worker_anatomy-numbered.svg — Legende laut Dateiseite.
+- **`spinne-innen-nummeriert.svg`** — „Spider internal anatomy-numb“, John Henry Comstock; Bearbeitungen Ryan Wilson (Pbroks13), B kimmel. **CC BY 3.0** — https://creativecommons.org/licenses/by/3.0/ · https://commons.wikimedia.org/wiki/File:Spider_internal_anatomy-numb.svg — Zuordnung mit der deutschen Version „Spider internal anatomy-de“ abgeglichen.
+- Drop-Felder und Linien sind nur UI-Overlay; Slot-Daten: `src/curriculum/anatomyAssetsK6.ts`.
+
+## Mensch — Verdauungssystem (K7)
+
+- **File:** `digestive-system-unlabeled.svg`
+- **Title:** Digestive system without labels
+- **Author:** Mariana Ruiz (LadyofHats), Jmarchn
+- **License:** Public Domain
+- **Source:** Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Digestive_system_without_labels.svg
+- **Note:** Datei unverändert (unbeschriftet); Drop-Felder + Leader nur UI-Overlay.
+
+## Mensch — Harnsystem (K7)
+
+- **File:** `urinary-system-unlabeled.jpg`
+- **Title:** Urinary System Large Unlabeled
+- **Author:** Andrewmeyerson
+- **License:** CC BY-SA 3.0
+- **Source:** Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Urinary_System_Large_Unlabeled.jpg
+- **License deed:** https://creativecommons.org/licenses/by-sa/3.0/
+- **Note:** Datei unverändert (unbeschriftet); Drop-Felder + Leader nur UI-Overlay.
+
+## Ohr — Mittel- und Innenohr mit Nerven, nummeriert (K8)
+
+- **File:** `ohr-innen-nummeriert.svg` (unverändert)
+- **Title:** Ear internal anatomy numbered
+- **Author:** Patrick J. Lynch, Nummern: Uwe Gille
+- **License:** CC BY-SA 2.5 — https://creativecommons.org/licenses/by-sa/2.5/
+- **Source:** https://commons.wikimedia.org/wiki/File:Ear_internal_anatomy_numbered.svg
+- **Note:** Drop-Felder liegen als UI-Overlay über den vorhandenen Nummern; keine Bearbeitung der Datei.
+
+## Ohr — Längsschnitt ohne Beschriftung (K8)
+
+- **File:** `ohr-blank.svg` (unverändert)
+- **Title:** Anatomy of the Human Ear blank
+- **Author:** Chittka L, Brockmann A; Bearbeitung M•Komorniczak
+- **License:** CC BY 2.5 — https://creativecommons.org/licenses/by/2.5/
+- **Source:** https://commons.wikimedia.org/wiki/File:Anatomy_of_the_Human_Ear_blank.svg
+- **Note:** Drop-Felder und Leitlinien sind UI-Overlay.
+
+## Nervenzelle ohne Beschriftung (K8)
+
+- **File:** `neuron-ohne-beschriftung.svg` (unverändert)
+- **Title:** Derived Neuron schema with no labels
+- **Author:** Dhp1080, SVG-Bearbeitung Actam
+- **License:** CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+- **Source:** https://commons.wikimedia.org/wiki/File:Derived_Neuron_schema_with_no_labels.svg
+- **Note:** Drop-Felder und Leitlinien sind UI-Overlay; die Datei ist unverändert.
+
+## Mitose — Phasen nummeriert (K10)
+
+- **File:** `mitose-phasen-nummeriert.svg` (unverändert)
+- **Title:** Mitosis Stages - Numerical version
+- **Author:** Ali Zifan
+- **License:** CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+- **Source:** https://commons.wikimedia.org/wiki/File:Mitosis_Stages_-_Numerical_version.svg
+- **Note:** Phasen 1 bis 6 (Interphase, Prophase, Prometaphase, Metaphase, Anaphase, Telophase und Zytokinese) sind im Bild nur nummeriert; Drop-Felder liegen als UI-Overlay über den Nummern, keine Bearbeitung der Datei.
+
+## DNA-Replikation ohne Beschriftung (K10)
+
+- **File:** `dna-replikation-blank.svg` (unverändert)
+- **Title:** DNA replication blank
+- **Author:** LadyofHats (Mariana Ruiz Villarreal); Bearbeitung Vojtech.dostal
+- **License:** Public Domain — https://commons.wikimedia.org/wiki/File:DNA_replication_blank.svg
+- **Source:** https://commons.wikimedia.org/wiki/File:DNA_replication_blank.svg
+- **Note:** Die Pfeile zeigen auf unbeschriftete Strukturen; Drop-Felder liegen als UI-Overlay am Pfeilanfang (Zuordnung der Pfeile geprüft an der beschrifteten Schwesterdatei DNA_replication_en.svg). Die Beschriftung der Stränge (Leit-/Folgestrang) ist im Bild enthalten und wird nicht abgefragt.

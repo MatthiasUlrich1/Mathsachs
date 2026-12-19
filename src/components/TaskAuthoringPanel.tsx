@@ -166,6 +166,43 @@ function defaultPropsFor(type: AuthoringElementType): Record<string, unknown> {
         keyXs: '',
         coverage: '',
       }
+    case 'pedigree':
+      return {
+        persons: 'I-1 | m | nein\nI-2 | w | nein\nII-1 | w | ja | I-1 | I-2\nII-2 | m | nein | I-1 | I-2',
+        partners: '',
+        inheritance: 'ar',
+        askKind: 'mode',
+        askPersons: '',
+        reason: false,
+        trait: '',
+      }
+    case 'punnett':
+      return { parent1: 'Aa', parent2: 'Aa', xLinked: false, mode: 'full', givenCells: '', label1: '', label2: '' }
+    case 'idKey':
+      return {
+        mode: 'walk',
+        specimen: 'Spitzahorn',
+        taxa:
+          'Spitzahorn | Blattaufbau = einfach; Blattrand = gelappt; Lappenform = spitz | Ein handtellergroßes, ungeteiltes Blatt, tief eingeschnitten, die Lappen laufen in feine Spitzen aus.\nEsche\nStieleiche\nWinterlinde\nHainbuche',
+        couplets:
+          '1a | Blattaufbau = einfach | Blattspreite ungeteilt | 2\n1b | Blattaufbau = gefiedert | Blatt aus mehreren Teilblättchen | Esche\n2a | Blattrand = gelappt | Rand tief eingeschnitten | 3\n2b | Blattrand = ungelappt | Rand nicht gelappt | 4\n3a | Lappenform = rund | Lappen abgerundet | Stieleiche\n3b | Lappenform = spitz | Lappen zugespitzt | Spitzahorn\n4a | Blattgrund = herzförmig | Blattgrund herzförmig | Winterlinde\n4b | Blattgrund = keilförmig | Blattgrund keilförmig | Hainbuche',
+        imageSrc: '',
+        imageAlt: '',
+        imageCredit: '',
+      }
+    case 'microscope':
+      return { mode: 'parts', parts: '', extraNames: '', ask: 'choose', eyepieces: '10', objectives: '4, 10, 40', target: 400, eyepiece: 10, objective: 40, specimen: 'zwiebel', focusAt: 52 }
+    case 'sequence':
+      return { mode: 'complement', sequence: 'ATGGCTGAATTC', orientation: 'aligned', given: 'template', alphabet: 'rna', mutKind: 'substitution', mutPosition: 8, mutBases: 'C', mutCount: 1, ask: '', showProteins: 'no', reference: 'both' }
+    case 'foodWeb':
+      return {
+        variant: 'chain',
+        nodes: 'Gras\nHeuschrecke\nFrosch\nStorch',
+        edges: '',
+        optionalEdges: '',
+        givenEdges: '',
+        roles: '',
+      }
     case 'pieChart':
       return { snapPercent: 5, items: 'Fußball = 40\nSchwimmen = 30\nTanzen = 30' }
     case 'numberLineMulti':
@@ -1335,6 +1372,261 @@ function ElementPropsForm({
           {field('tolerance', 'Toleranz in y-Einheiten (leer = 6 % der y-Achse)')}
           {field('keyXs', 'Zusätzliche Prüf-x-Werte, durch Leerzeichen getrennt (z. B. Beginn eines Plateaus; optional)')}
           {field('coverage', 'Abdeckung des x-Bereichs in Prozent (leer = 90)')}
+        </>
+      )
+    case 'pedigree':
+      return (
+        <>
+          {field('persons', 'Personen, eine pro Zeile als „Id | m/w | Merkmal ja/nein | Vater | Mutter | Zusatz“. Id = Generation und Nummer von links, z. B. „II-3“ (Nummern je Generation ohne Lücke, Partner und Geschwister nebeneinander). Vater/Mutter leer = Gründer. Zusatz (optional): heterozygot (gesund = halb gefüllt) oder homozygot (nur im Text sagen).', true)}
+          {field('partners', 'Paare ohne Kinder, eines pro Zeile als „II-3 + II-4“ (optional)', true)}
+          <div className="field">
+            <label className="field__label" htmlFor="prop-pedigreeInheritance">
+              Richtiger Erbgang (muss zum Stammbaum passen)
+            </label>
+            <select id="prop-pedigreeInheritance" value={propStr(draft, 'inheritance', 'ar')} onChange={(e) => setDraft(setProp(draft, 'inheritance', e.target.value))}>
+              <option value="ad">autosomal-dominant</option>
+              <option value="ar">autosomal-rezessiv</option>
+              <option value="xr">X-chromosomal-rezessiv</option>
+              <option value="xd">X-chromosomal-dominant</option>
+            </select>
+          </div>
+          <div className="field">
+            <label className="field__label" htmlFor="prop-pedigreeAsk">
+              Was beantworten die Lernenden?
+            </label>
+            <select id="prop-pedigreeAsk" value={propStr(draft, 'askKind', 'mode')} onChange={(e) => setDraft(setProp(draft, 'askKind', e.target.value))}>
+              <option value="mode">Erbgang bestimmen (muss eindeutig sein)</option>
+              <option value="genotypes">Genotypen wählen (Erbgang ist in der Aufgabe gegeben)</option>
+              <option value="both">Erbgang und Genotypen</option>
+            </select>
+          </div>
+          {field('askPersons', 'Personen, deren Genotyp gefragt ist, z. B. „II-2, III-1“ (bei Genotypen)')}
+          <div className="field">
+            <label className="field__label" htmlFor="prop-pedigreeReason">
+              Begründung
+            </label>
+            <select id="prop-pedigreeReason" value={draft.element.props.reason === true ? 'x' : 'no'} onChange={(e) => setDraft(setProp(draft, 'reason', e.target.value === 'x'))}>
+              <option value="no">Keine Begründung verlangen</option>
+              <option value="x">Entscheidende Personen markieren lassen (bei Erbgang)</option>
+            </select>
+          </div>
+          {field('trait', 'Name des Merkmals für die Legende, z. B. „Albinismus“ (optional, höchstens 24 Zeichen)')}
+        </>
+      )
+    case 'punnett':
+      return (
+        <>
+          {field('parent1', 'Genotyp von Elter 1 (Spalten, oben): Monohybrid „Aa“, Dihybrid „AaBb“ (zwei verschiedene Buchstaben), X-chromosomal „XAXa“ bzw. „XaY“. Groß-/Kleinschreibung zählt.')}
+          {field('parent2', 'Genotyp von Elter 2 (Zeilen, links): gleiche Merkmale wie Elter 1')}
+          <div className="field">
+            <label className="field__label" htmlFor="prop-xLinked">
+              Erbgang
+            </label>
+            <select
+              id="prop-xLinked"
+              value={draft.element.props.xLinked === true ? 'x' : 'auto'}
+              onChange={(e) => setDraft(setProp(draft, 'xLinked', e.target.value === 'x'))}
+            >
+              <option value="auto">Autosomal (Aa, AaBb)</option>
+              <option value="x">X-chromosomal (eine Frau XAXa, ein Mann XaY)</option>
+            </select>
+          </div>
+          <div className="field">
+            <label className="field__label" htmlFor="prop-punnettMode">
+              Was tragen die Lernenden ein?
+            </label>
+            <select
+              id="prop-punnettMode"
+              value={propStr(draft, 'mode', 'full')}
+              onChange={(e) => setDraft(setProp(draft, 'mode', e.target.value))}
+            >
+              <option value="full">Keimzellen und Raster</option>
+              <option value="gametes">Nur die Keimzellen an den Achsen</option>
+              <option value="grid">Nur das Raster (Keimzellen sind gegeben)</option>
+            </select>
+          </div>
+          {field('givenCells', 'Vorgegebene Felder als Nummern ab 0, Zeile für Zeile, durch Komma getrennt (optional, nicht bewertet)')}
+          {field('label1', 'Name von Elter 1 (höchstens 12 Zeichen, optional, z. B. Mutter)')}
+          {field('label2', 'Name von Elter 2 (höchstens 12 Zeichen, optional, z. B. Vater)')}
+        </>
+      )
+    case 'idKey':
+      return (
+        <>
+          <div className="field">
+            <label className="field__label" htmlFor="prop-mode">
+              Art der Aufgabe
+            </label>
+            <select id="prop-mode" value={propStr(draft, 'mode', 'walk')} onChange={(e) => setDraft(setProp(draft, 'mode', e.target.value))}>
+              <option value="walk">Schlüssel Schritt für Schritt durchlaufen (empfohlen)</option>
+              <option value="result">Nur die Art wählen (Notlösung)</option>
+              <option value="build">Lebewesen in die Enden des Schlüssels einordnen</option>
+            </select>
+          </div>
+          {field('taxa', 'Arten, eine pro Zeile als „Name | Merkmal = Wert; Merkmal = Wert | Beschreibung“ (Merkmale und Beschreibung für das Fundstück bzw. beim Einordnen für alle; die Beschreibung des Fundstücks nennt den Namen nicht)', true)}
+          {field('couplets', 'Schlüssel, eine Aussage pro Zeile als „1a | Merkmal = Wert | Text | Ziel“ (Ziel: Nummer oder Name der Art; 1a und 1b gehören zusammen und haben dasselbe Merkmal)', true)}
+          {field('specimen', 'Fundstück: Name der Art (leer beim Einordnen)')}
+          {field('imageSrc', 'Bild des Fundstücks, nur aus /anatomy/ (z. B. /anatomy/oncorhynchus-mykiss-raver.jpg; optional)')}
+          {field('imageAlt', 'Bildbeschreibung (bei Bild nötig)')}
+          {field('imageCredit', 'Quellenangabe (bei Bild nötig)')}
+        </>
+      )
+    case 'microscope': {
+      const mmode = propStr(draft, 'mode', 'parts')
+      return (
+        <>
+          <div className="field">
+            <label className="field__label" htmlFor="prop-micMode">
+              Art der Aufgabe
+            </label>
+            <select id="prop-micMode" value={mmode} onChange={(e) => setDraft(setProp(draft, 'mode', e.target.value))}>
+              <option value="parts">Teile des Mikroskops benennen</option>
+              <option value="magnify">Gesamtvergrößerung einstellen oder berechnen</option>
+              <option value="focus">Bild scharf stellen (Grob- und Feintrieb)</option>
+            </select>
+          </div>
+          {mmode === 'parts' && (
+            <>
+              {field('parts', 'Bauteile, durch Komma getrennt (leer = alle zehn; mindestens drei; Okular, Tubus, Objektivrevolver, Objektiv, Objekttisch, Blende, Lichtquelle, Stativ, Feintrieb, Grobtrieb)')}
+              {field('extraNames', 'Zusätzliche falsche Namen als Ablenker, durch Komma getrennt (höchstens 3, optional, z. B. Kondensor)')}
+            </>
+          )}
+          {mmode === 'magnify' && (
+            <>
+              <div className="field">
+                <label className="field__label" htmlFor="prop-micAsk">
+                  Frage
+                </label>
+                <select id="prop-micAsk" value={propStr(draft, 'ask', 'choose')} onChange={(e) => setDraft(setProp(draft, 'ask', e.target.value))}>
+                  <option value="choose">Okular und Objektiv so einstellen, dass die gesuchte Vergrößerung erreicht wird</option>
+                  <option value="compute">Gesamtvergrößerung aus Okular und Objektiv berechnen</option>
+                </select>
+              </div>
+              {field('eyepieces', 'Okulare, durch Komma getrennt (1 bis 3, z. B. 10)')}
+              {field('objectives', 'Objektive am Revolver, durch Komma getrennt (2 bis 4, z. B. 4, 10, 40)')}
+              {propStr(draft, 'ask', 'choose') === 'compute' ? (
+                <>
+                  {field('eyepiece', 'Gezeigtes Okular (muss in der Okularliste stehen)')}
+                  {field('objective', 'Gezeigtes Objektiv (muss in der Objektivliste stehen)')}
+                </>
+              ) : (
+                field('target', 'Gesuchte Gesamtvergrößerung (muss mit den Okularen und Objektiven einstellbar sein)')
+              )}
+            </>
+          )}
+          {mmode === 'focus' && (
+            <>
+              <div className="field">
+                <label className="field__label" htmlFor="prop-micSpecimen">
+                  Präparat
+                </label>
+                <select id="prop-micSpecimen" value={propStr(draft, 'specimen', 'zwiebel')} onChange={(e) => setDraft(setProp(draft, 'specimen', e.target.value))}>
+                  <option value="zwiebel">Zwiebelhaut</option>
+                  <option value="elodea">Wasserpest (Elodea)</option>
+                  <option value="wangenzellen">Mundschleimhaut</option>
+                </select>
+              </div>
+              {field('objective', 'Objektiv (z. B. 40; leer = 10)')}
+              {field('eyepiece', 'Okular (nur Anzeige, leer = 10)')}
+              {field('focusAt', 'Scharfe Stellung des Tisches, ganze Zahl 10 bis 100 (Grobtrieb + Feintrieb; bei 40-fach nicht nahe einem Vielfachen von 5, z. B. 52)')}
+            </>
+          )}
+        </>
+      )
+    }
+    case 'sequence': {
+      const smode = propStr(draft, 'mode', 'complement')
+      const sel = (id: string, label: string, key: string, def: string, options: Array<[string, string]>) => (
+        <div className="field">
+          <label className="field__label" htmlFor={id}>
+            {label}
+          </label>
+          <select id={id} value={propStr(draft, key, def)} onChange={(e) => setDraft(setProp(draft, key, e.target.value))}>
+            {options.map(([v, t]) => (
+              <option key={v} value={v}>
+                {t}
+              </option>
+            ))}
+          </select>
+        </div>
+      )
+      return (
+        <>
+          {sel('prop-seqMode', 'Art der Aufgabe', 'mode', 'complement', [
+            ['complement', 'Gegenstrang ergänzen (Basenpaarung)'],
+            ['transcribe', 'Transkription (mRNA bilden)'],
+            ['translate', 'Translation (Aminosäuren zu den Codons)'],
+            ['mutate', 'Mutation erkennen (Position, Art, Folge)'],
+          ])}
+          {field('sequence', smode === 'complement' ? 'DNA-Strang 5′→3′, 3 bis 36 Basen aus A, T, G, C (Leerzeichen erlaubt)' : smode === 'transcribe' ? 'DNA-Strang, 3 bis 36 Basen aus A, T, G, C (codogener Strang oder codierender Strang, siehe unten)' : smode === 'translate' ? 'mRNA 5′→3′ aus A, U, G, C, Länge durch 3 teilbar, 2 bis 15 Codons (Stoppcodon nur am Ende)' : 'Ausgangssequenz, 6 bis 36 Basen, durch 3 teilbar, Leseraster ab der ersten Base (Basen siehe Alphabet)')}
+          {smode === 'complement' &&
+            sel('prop-seqOrientation', 'Schreibweise des Gegenstrangs', 'orientation', 'aligned', [
+              ['aligned', 'Base unter Base (Gegenstrang läuft 3′→5′)'],
+              ['reversed', 'In eigener Leserichtung 5′→3′ (Reverse-Komplement)'],
+            ])}
+          {smode === 'transcribe' &&
+            sel('prop-seqGiven', 'Gegebener Strang', 'given', 'template', [
+              ['template', 'Codogener Strang (Matrize, 3′→5′)'],
+              ['coding', 'Codierender Strang (5′→3′)'],
+            ])}
+          {smode === 'translate' &&
+            sel('prop-seqRef', 'Hilfe zum genetischen Code', 'reference', 'both', [
+              ['both', 'Codesonne und Codetabelle'],
+              ['sun', 'Nur Codesonne'],
+              ['table', 'Nur Codetabelle'],
+              ['none', 'Keine Hilfe'],
+            ])}
+          {smode === 'mutate' && (
+            <>
+              {sel('prop-seqAlphabet', 'Alphabet der Sequenz', 'alphabet', 'rna', [
+                ['rna', 'mRNA (A, U, G, C)'],
+                ['dna', 'Codierender DNA-Strang (A, T, G, C)'],
+              ])}
+              {sel('prop-seqKind', 'Mutation', 'mutKind', 'substitution', [
+                ['substitution', 'Substitution (eine Base wird ausgetauscht)'],
+                ['insertion', 'Insertion (Basen werden eingefügt)'],
+                ['deletion', 'Deletion (Basen fehlen)'],
+              ])}
+              {field('mutPosition', 'Position, gezählt ab 1 (Substitution: die veränderte Base; Insertion: eingefügt vor dieser Base; Deletion: erste gelöschte Base)')}
+              {propStr(draft, 'mutKind', 'substitution') !== 'deletion' && field('mutBases', 'Neue Base (Substitution) bzw. eingefügte Basen (Insertion, 1 bis 6)')}
+              {propStr(draft, 'mutKind', 'substitution') === 'deletion' && field('mutCount', 'Anzahl gelöschter Basen (1 bis 6)')}
+              {field('ask', 'Gefragt als „Position, Art, Folge“ (leer = alle drei; ohne Position ist die Änderung von Anfang an markiert)')}
+              {sel('prop-seqProteins', 'Proteine unter den Sequenzen', 'showProteins', 'no', [
+                ['no', 'Erst nach der Prüfung zeigen'],
+                ['yes', 'Von Anfang an zeigen'],
+              ])}
+              {sel('prop-seqRef2', 'Hilfe zum genetischen Code', 'reference', 'both', [
+                ['both', 'Codesonne und Codetabelle'],
+                ['sun', 'Nur Codesonne'],
+                ['table', 'Nur Codetabelle'],
+                ['none', 'Keine Hilfe'],
+              ])}
+            </>
+          )}
+        </>
+      )
+    }
+    case 'foodWeb':
+      return (
+        <>
+          <div className="field">
+            <label className="field__label" htmlFor="prop-variant">
+              Art
+            </label>
+            <select
+              id="prop-variant"
+              value={propStr(draft, 'variant', 'chain')}
+              onChange={(e) => setDraft(setProp(draft, 'variant', e.target.value))}
+            >
+              <option value="chain">Nahrungskette (2–5 Lebewesen in der Reihenfolge des Energieflusses)</option>
+              <option value="web">Nahrungsnetz (jedes Lebewesen mit Zeile)</option>
+            </select>
+          </div>
+          {field('nodes', 'Lebewesen, eines pro Zeile als „Name | Zeile | Spalte“ (Name höchstens 16 Zeichen; Zeile 0 = unterste, Spalte 0–4, auch 1,5; bei einer Kette nur die Namen, der Gefressene zuerst; bei einem Netz Zeile für alle)', true)}
+          {field('edges', 'Pfeile als „Gefressener > Fresser“, einer pro Zeile (leer bei einer Kette = aufeinanderfolgende Lebewesen; leer bei „nur Rollen“)', true)}
+          {field('optionalEdges', 'Zusätzlich erlaubte Pfeile, nicht verlangt (optional)', true)}
+          {field('givenEdges', 'Vorgegebene Pfeile, schon eingezeichnet (müssen auch bei den Pfeilen stehen; optional)', true)}
+          {field('roles', 'Rollen als „Name = Produzent“, „Konsument 1“, „Konsument 2“, „Konsument 3“, „Destruent“ – für alle Lebewesen oder leer (optional)', true)}
         </>
       )
     case 'pieChart':

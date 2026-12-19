@@ -8,11 +8,12 @@ import {
   resolveOsGenerate,
   topicFromPack,
 } from './oberschuleGenerators'
-import { resolveBiologieGenerate } from './biologieGenerators'
+import { isPlayableBiologieTopic, resolveBiologieGenerate } from './biologieGenerators'
 import { resolveGeschichteGenerate } from './geschichteGenerators'
 import { isPhysikNeuFilled, isPhysikNeuManaged, resolvePhysikGenerate } from './physikGenerators'
 import type { CurriculumPack, PackExtra, PackGrade, PackTask, PackTopic } from './pack'
 import { isPhysikPackTopic, resolvePhysikPackGenerate } from './physikLehrplanPacks'
+import { isBiologiePackTopic, resolveBiologiePackGenerate } from './biologieLehrplanPacks'
 import { isNeuTopic, isPlaceholderNeuTopic } from './placeholderNeuIds'
 import { fractionTask, textTask, valueTask } from './taskHelpers'
 import type { Grade, Task, Topic, TopicArea } from './types'
@@ -133,6 +134,7 @@ export function applyPackTopicMeta(grade: Grade, packGrade: PackGrade): Grade {
         if (!meta) return topic
         const isPlaceholder = isPlaceholderNeuTopic(meta.id)
         const isNeu = meta.neu === true || isNeuTopic(meta.id)
+        // eslint-disable-next-line @typescript-eslint/no-unused-vars
         const { outlineOnly: _dropOutline, neu: _dropNeu, ...base } = topic
         return {
           ...base,
@@ -180,6 +182,10 @@ export async function hydratePackGrades(pack: CurriculumPack): Promise<Grade[]> 
             if (isPhysikPackTopic(topic.id)) {
               return topicFromPack(topic, resolvePhysikPackGenerate(topic.id), { subject })
             }
+            // Biologie-Lehrplan-Packs: wie Physik (Zuordnung auf den Master, ohne Quelle Platzhalter).
+            if (isBiologiePackTopic(topic.id)) {
+              return topicFromPack(topic, resolveBiologiePackGenerate(topic.id), { subject })
+            }
             const generate =
               resolvePhysikGenerate(topic.id) ??
               resolveGeschichteGenerate(topic.id, topic.title) ??
@@ -187,7 +193,12 @@ export async function hydratePackGrades(pack: CurriculumPack): Promise<Grade[]> 
               resolveOsGenerate(topic.id, generators!)
             return topicFromPack(topic, generate, {
               subject,
-              ...(isPhysikNeuManaged(topic.id) ? { neuFilled: isPhysikNeuFilled(topic.id) } : {}),
+              ...(isPhysikNeuManaged(topic.id)
+                ? { neuFilled: isPhysikNeuFilled(topic.id) }
+                : topic.id.startsWith('bi-')
+                  ? // Biologie: nur Themen mit echter Aufgabenbank sind spielbar, sonst outlineOnly (kein Stub).
+                    { neuFilled: isPlayableBiologieTopic(topic.id) }
+                  : {}),
             })
           }),
         })),

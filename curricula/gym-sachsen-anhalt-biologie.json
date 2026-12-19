@@ -1,0 +1,2999 @@
+{
+  "id": "gym-sachsen-anhalt-biologie",
+  "title": "Gymnasium Sachsen-Anhalt · Biologie",
+  "region": "Sachsen-Anhalt",
+  "school": "Gymnasium",
+  "subject": "Biologie",
+  "version": "1.2.0",
+  "changelog": "Klassen 5/6, 7/8, 9, Jahrgang 10 (Einführungsphase) und Qualifikationsphase (gA/eA). Aufgaben aus dem Pool Gymnasium Sachsen · Biologie; Lehrplaninhalte ohne Gym-Gegenstück sind mit eigenen Ergänzungsthemen belegt. 1.2.0: Ergänzungspool freigegeben.",
+  "contentHash": "dd2be72b",
+  "official": [
+    {
+      "id": "st-biologie-klasse-5-6",
+      "title": "Klasse 5/6 (Schuljahrgänge 5/6, Doppeljahrgang) · Gymnasium",
+      "subjectTitle": "Biologie",
+      "gradeTitle": "Klasse 5/6 (Schuljahrgänge 5/6, Doppeljahrgang)",
+      "description": "Biologie Gymnasium (Fachlehrplan Gymnasium Biologie): Biologie als Lehre von den lebenden Systemen erläutern; Angepasstheit der Wirbeltiere an Lebensweise und Lebensraum erläutern; Die Entwicklung des Menschen in der Pubertät beschreiben; Samenpflanzen und ihre Entwicklung beschreiben.",
+      "searchHints": [
+        "Biologie",
+        "Klasse 5/6 (Schuljahrgänge 5/6, Doppeljahrgang)",
+        "Biologie als Lehre von den lebenden Systemen erläutern",
+        "Angepasstheit der Wirbeltiere an Lebensweise und Lebensraum erläutern",
+        "Die Entwicklung des Menschen in der Pubertät beschreiben",
+        "Samenpflanzen und ihre Entwicklung beschreiben"
+      ],
+      "areas": [
+        {
+          "id": "gym-st-bio-k56-lebewesen",
+          "title": "Biologie als Lehre von den lebenden Systemen erläutern",
+          "topics": [
+            {
+              "id": "gym-st-bio-k56-lebewesen-merkmale",
+              "title": "Biologie als Wissenschaft, allgemeine Merkmale von Lebewesen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Merkmale des Lebens",
+                "Stoffwechsel",
+                "Reizbarkeit",
+                "Wachstum",
+                "Fortpflanzung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-lebewesen-lupe",
+              "title": "Beobachten, Vergleichen und Ordnen mit der Lupe",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lupe",
+                "Beobachten",
+                "Baumerkmale",
+                "Ordnen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-lebewesen-nutztiere",
+              "title": "Bedeutung von Nutztieren für den Menschen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nutztier",
+                "Haustier",
+                "Nutzung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-lebewesen-haltung",
+              "title": "Art- und verhaltensgerechte Haltung von Tieren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Haltung",
+                "Haustier",
+                "Nutztier",
+                "Tierschutz"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-bio-k56-wirbeltiere",
+          "title": "Angepasstheit der Wirbeltiere an Lebensweise und Lebensraum erläutern",
+          "topics": [
+            {
+              "id": "gym-st-bio-k56-wirbeltiere-saeugetiere",
+              "title": "Säugetiere: Angepasstheit an Fortbewegung und Ernährung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Säugetiere",
+                "Gebiss",
+                "Skelett",
+                "Fortbewegung",
+                "Ernährung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-wirbeltiere-voegel",
+              "title": "Vögel: Angepasstheit an das Fliegen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Vögel",
+                "Federn",
+                "Flug",
+                "Schnabel",
+                "Luftsäcke"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-wirbeltiere-fische",
+              "title": "Fische: Angepasstheit an das Leben im Wasser",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fische",
+                "Kiemen",
+                "Flossen",
+                "Stromlinienform",
+                "Wasserleben"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-wirbeltiere-lurche-kriechtiere",
+              "title": "Lurche und Kriechtiere: Angepasstheit an ihren Lebensraum",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lurche",
+                "Kriechtiere",
+                "Hautatmung",
+                "Schuppen",
+                "Lebensraum"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-wirbeltiere-klassenmerkmale",
+              "title": "Typische Merkmale der Wirbeltierklassen, Zuordnung zu Klassen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wirbeltierklassen",
+                "Körperbedeckung",
+                "Körpertemperatur",
+                "Atmung",
+                "Zuordnung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-wirbeltiere-fortpflanzung",
+              "title": "Fortpflanzung und Entwicklung von zwei Wirbeltierklassen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fortpflanzung",
+                "Entwicklung",
+                "Metamorphose",
+                "Brutpflege"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-wirbeltiere-stammesgeschichte",
+              "title": "Stammesgeschichtliche Entwicklung und Verwandtschaft von Wirbeltieren (ein Beispiel)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stammesgeschichte",
+                "Verwandtschaft",
+                "Saurier",
+                "Fossilien"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-wirbeltiere-nahrungsketten",
+              "title": "Nahrungsketten schematisch darstellen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nahrungskette",
+                "Produzent",
+                "Konsument",
+                "Diagramm"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-wirbeltiere-diagramme",
+              "title": "Informationen aus Diagrammen entnehmen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Diagramm",
+                "Daten",
+                "Auswerten"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-wirbeltiere-modellexperimente",
+              "title": "Modellexperimente: Wärmeisolation, Auftrieb, Wasserwiderstand",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Modellexperiment",
+                "Wärmeisolation",
+                "Auftrieb",
+                "Wasserwiderstand"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-wirbeltiere-sezieren",
+              "title": "Sezieren eines Naturobjektes (real und simuliert)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sezieren",
+                "Hühnerei",
+                "Dokumentation",
+                "Ethik"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-wirbeltiere-naturschutz",
+              "title": "Eingriffe des Menschen in Lebensräume, Natur- und Artenschutz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Naturschutz",
+                "Artenschutz",
+                "Lebensraum",
+                "Gewässerschutz"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-bio-k56-pubertaet",
+          "title": "Die Entwicklung des Menschen in der Pubertät beschreiben",
+          "topics": [
+            {
+              "id": "gym-st-bio-k56-pubertaet-geschlechtsorgane",
+              "title": "Geschlechtsorgane und Hygiene",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Geschlechtsorgane",
+                "Hygiene",
+                "Pubertät"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-pubertaet-menstruation",
+              "title": "Menstruation und Menstruationszyklus",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Menstruation",
+                "Zyklus",
+                "Eireifung",
+                "Kalender"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-pubertaet-entwicklung",
+              "title": "Pubertät: biologische Veränderungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Pubertät",
+                "Veränderungen",
+                "Entwicklung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-pubertaet-selbstbestimmung",
+              "title": "Sexuelle Selbstbestimmung, Prävention vor sexuellem Missbrauch",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Selbstbestimmung",
+                "Missbrauch",
+                "Prävention",
+                "Rollenbilder"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-bio-k56-samenpflanzen",
+          "title": "Samenpflanzen und ihre Entwicklung beschreiben",
+          "topics": [
+            {
+              "id": "gym-st-bio-k56-samenpflanzen-organe",
+              "title": "Bau und Funktion der Pflanzenorgane",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wurzel",
+                "Spross",
+                "Blatt",
+                "Organe"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-samenpflanzen-lebensweise",
+              "title": "Lebensweise: Stoffaufnahme, Stoffumwandlung, Stoffabgabe",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stoffwechsel",
+                "Fotosynthese",
+                "Wachstumsbedingungen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-samenpflanzen-bluete",
+              "title": "Blütenbau, Bestäubung und geschlechtliche Fortpflanzung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Blüte",
+                "Bestäubung",
+                "Befruchtung",
+                "Samen",
+                "Frucht"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-samenpflanzen-ungeschlechtlich",
+              "title": "Ungeschlechtliche Fortpflanzung von Samenpflanzen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ungeschlechtliche Fortpflanzung",
+                "Ableger",
+                "Brutzwiebel",
+                "Vergleich"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-samenpflanzen-kulturpflanzen",
+              "title": "Kulturpflanzen, Speicherstoffe und nachwachsende Rohstoffe",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kulturpflanzen",
+                "Speicherstoffe",
+                "Stärke",
+                "Fett",
+                "Rohstoffe"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-samenpflanzen-experimente",
+              "title": "Experimente: Keimung, Wachstum, Nachweis von Stärke und Fett, Sezieren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Keimung",
+                "Wachstum",
+                "Stärkenachweis",
+                "Fettfleckprobe",
+                "Protokoll"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k56-samenpflanzen-bestimmen",
+              "title": "Pflanzen identifizieren und einordnen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bestimmen",
+                "Merkmale",
+                "Pflanzenfamilien",
+                "Herbarium"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-biologie-klasse-7-8",
+      "title": "Klasse 7/8 (Schuljahrgänge 7/8, Doppeljahrgang) · Gymnasium",
+      "subjectTitle": "Biologie",
+      "gradeTitle": "Klasse 7/8 (Schuljahrgänge 7/8, Doppeljahrgang)",
+      "description": "Biologie Gymnasium (Fachlehrplan Gymnasium Biologie): Zelluläre Strukturen von Organismen und zelluläre Prozesse beobachten und darstellen; Mikroorganismen und ihre Bedeutung für den Menschen darstellen; Angepasstheit von wirbellosen Tieren an Lebensweise und Lebensraum erläutern; System und Systemebenen am Beispiel des Menschen unter Einbeziehung seiner Umwelt erklären; System und Systemebenen am Beispiel von Samenpflanzen unter Einbeziehung der Umwelt erklären.",
+      "searchHints": [
+        "Biologie",
+        "Klasse 7/8 (Schuljahrgänge 7/8, Doppeljahrgang)",
+        "Zelluläre Strukturen von Organismen und zelluläre Prozesse beobachten und darstellen",
+        "Mikroorganismen und ihre Bedeutung für den Menschen darstellen",
+        "Angepasstheit von wirbellosen Tieren an Lebensweise und Lebensraum erläutern",
+        "System und Systemebenen am Beispiel des Menschen unter Einbeziehung seiner Umwelt erklären",
+        "System und Systemebenen am Beispiel von Samenpflanzen unter Einbeziehung der Umwelt erklären"
+      ],
+      "areas": [
+        {
+          "id": "gym-st-bio-k78-zellen",
+          "title": "Zelluläre Strukturen von Organismen und zelluläre Prozesse beobachten und darstellen",
+          "topics": [
+            {
+              "id": "gym-st-bio-k78-zellen-mikroskopieren",
+              "title": "Grundlagen des Mikroskopierens",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lichtmikroskop",
+                "Frischpräparat",
+                "Kernfärbung",
+                "Zeichnung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-zellen-aufbau",
+              "title": "Aufbau und Funktion von Pflanzen- und Tierzellen mit Zellorganellen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Pflanzenzelle",
+                "Tierzelle",
+                "Zellorganellen",
+                "Zellkern"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-zellen-ernaehrungsweisen",
+              "title": "Ernährungsweisen von Zellen: autotroph und heterotroph",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "autotroph",
+                "heterotroph",
+                "Ernährungsweise"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-zellen-zellteilung",
+              "title": "Bedeutung der Zellteilungsprozesse für Wachstum und Fortpflanzung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zellteilung",
+                "Wachstum",
+                "Fortpflanzung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-zellen-differenzierung",
+              "title": "Zelldifferenzierung bei Vielzellern, vom Einzeller zum Vielzeller",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zelldifferenzierung",
+                "Vielzeller",
+                "Einzeller",
+                "Evolution"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-zellen-einzeller",
+              "title": "Einzeller eines Heuaufgusses: Bau und Bewegung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Einzeller",
+                "Heuaufguss",
+                "Mikroskopie",
+                "Pfütze"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-bio-k78-mikroorganismen",
+          "title": "Mikroorganismen und ihre Bedeutung für den Menschen darstellen",
+          "topics": [
+            {
+              "id": "gym-st-bio-k78-mikroorganismen-bakterien",
+              "title": "Bakterienzelle: Bau, Vermehrung, Ernährungsweisen, Angepasstheit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bakterien",
+                "Zellwand",
+                "Zweiteilung",
+                "Prokaryot"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mikroorganismen-hefe",
+              "title": "Hefezelle: Bau und Vermehrung (Sprossung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hefe",
+                "Sprossung",
+                "Hefepilz",
+                "Baumerkmale"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mikroorganismen-natur",
+              "title": "Bakterien in der Natur: Zersetzung und Humusbildung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zersetzung",
+                "Humus",
+                "Destruenten",
+                "Abbau"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mikroorganismen-bedeutung",
+              "title": "Bedeutung von Bakterien und Hefepilzen für den Menschen (Biotechnologie, Krankheitserreger, Abfall)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Biotechnologie",
+                "Nahrungsmittel",
+                "Krankheitserreger",
+                "Abfallbehandlung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mikroorganismen-gaerung",
+              "title": "Alkoholische Gärung: Wortgleichung, Bedingungen, Nutzung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gärung",
+                "Wortgleichung",
+                "Hefe",
+                "anaerob",
+                "Temperatur"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mikroorganismen-konservierung",
+              "title": "Verfahren zur Konservierung von Lebensmitteln",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Konservierung",
+                "Lebensmittel",
+                "Haltbarkeit"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mikroorganismen-infektionsschutz",
+              "title": "Schutz vor und Bekämpfung von bakteriellen Infektionen (Hygiene)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hygiene",
+                "Infektion",
+                "Schutzmaßnahmen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mikroorganismen-antibiotika",
+              "title": "Antibiotika und Resistenzbildung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Antibiotika",
+                "Resistenz",
+                "Tierproduktion"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mikroorganismen-wachstum",
+              "title": "Wachstum von Bakterien- und Hefekulturen grafisch darstellen und auswerten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wachstumskurve",
+                "Bakterienkultur",
+                "Diagramm"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-bio-k78-wirbellose",
+          "title": "Angepasstheit von wirbellosen Tieren an Lebensweise und Lebensraum erläutern",
+          "topics": [
+            {
+              "id": "gym-st-bio-k78-wirbellose-gruppen",
+              "title": "Biodiversität und Gruppen wirbelloser Tiere",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wirbellose",
+                "Gliederfüßer",
+                "Systematik",
+                "Merkmale"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-wirbellose-ringelwuermer",
+              "title": "Ringelwürmer",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ringelwürmer",
+                "Regenwurm",
+                "Blutegel",
+                "Segmente"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-wirbellose-insekten",
+              "title": "Insekten: Angepasstheit an Lebensweise (Fortbewegung, Ernährung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Insekten",
+                "Mundwerkzeuge",
+                "Tracheen",
+                "Fortbewegung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-wirbellose-metamorphose",
+              "title": "Vollständige und unvollständige Metamorphose",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Metamorphose",
+                "Larve",
+                "Puppe",
+                "Entwicklung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-wirbellose-spinnen",
+              "title": "Spinnen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Spinnen",
+                "Netzbau",
+                "Beutefang",
+                "Spinnentiere"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-wirbellose-krebstiere",
+              "title": "Krebstiere",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Krebstiere",
+                "Flusskrebs",
+                "Kiemen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-wirbellose-weichtiere",
+              "title": "Weichtiere",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Weichtiere",
+                "Schnecken",
+                "Muscheln",
+                "Kopffüßer"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-wirbellose-honigbiene",
+              "title": "Honigbiene und andere Insekten: Bedeutung für den Menschen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Honigbiene",
+                "Bestäubung",
+                "Tierstaat"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-wirbellose-vergleich",
+              "title": "Wirbellose untereinander und mit Wirbeltieren vergleichen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Vergleich",
+                "Skelett",
+                "Atmung",
+                "Fortpflanzung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-wirbellose-population",
+              "title": "Population, Massenvermehrung, Schädlingsbekämpfung, Nahrungsbeziehungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Population",
+                "Massenvermehrung",
+                "Schädlinge",
+                "Nahrungsbeziehungen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-wirbellose-biodiversitaet",
+              "title": "Biodiversität wirbelloser Tiere, Neozoen, Naturschutz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Biodiversität",
+                "Neozoen",
+                "Naturschutz"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-bio-k78-mensch",
+          "title": "System und Systemebenen am Beispiel des Menschen unter Einbeziehung seiner Umwelt erklären",
+          "topics": [
+            {
+              "id": "gym-st-bio-k78-mensch-systemebenen",
+              "title": "Zelle, Gewebe, Organe und Organsysteme als Systemebenen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Systemebenen",
+                "Gewebe",
+                "Organ",
+                "Organsystem"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mensch-verdauung",
+              "title": "Verdauungssystem, Verdauung und Enzyme",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verdauung",
+                "Enzyme",
+                "Magen",
+                "Darm",
+                "Resorption"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mensch-nahrung",
+              "title": "Zusammensetzung der Nahrung, ausgewogene Ernährung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nährstoffe",
+                "Ernährung",
+                "Kohlenhydrate",
+                "Eiweiß",
+                "Fett"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mensch-atmung",
+              "title": "Atmungssystem und Gasaustausch",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Atmung",
+                "Lunge",
+                "Alveolen",
+                "Gasaustausch",
+                "Atemmechanik"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mensch-kreislauf",
+              "title": "Herz-Kreislauf-System und Blut",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Herz",
+                "Blutkreislauf",
+                "Gefäße",
+                "Blut"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mensch-ausscheidung",
+              "title": "Stofftransport und Stoffausscheidung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ausscheidung",
+                "Niere",
+                "Haut",
+                "Harn"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mensch-zellatmung",
+              "title": "Zellatmung: Wort- und Bruttogleichung, Energiebereitstellung für Muskeltätigkeit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zellatmung",
+                "Bruttogleichung",
+                "Energie",
+                "Muskel",
+                "Mitochondrium"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mensch-experimente",
+              "title": "Experimente zu Atemfrequenz, Blutdruck und Puls",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Atemfrequenz",
+                "Blutdruck",
+                "Puls",
+                "Experiment"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mensch-naehrstoffnachweis",
+              "title": "Nährstoffnachweise: Stärke, Glucose, Protein in Lebensmitteln",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nährstoffnachweis",
+                "Stärke",
+                "Glucose",
+                "Protein",
+                "Experiment"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mensch-abwehr",
+              "title": "Infektionskrankheit, Abwehrsystem, Immunisierung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Infektion",
+                "Abwehr",
+                "Immunisierung",
+                "Impfung",
+                "Antikörper"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mensch-sti",
+              "title": "Sexuell übertragbare Infektionskrankheiten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "STI",
+                "HIV",
+                "Schutz"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mensch-schwangerschaft",
+              "title": "Fortpflanzung, Schwangerschaft, Geburt und Individualentwicklung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schwangerschaft",
+                "Geburt",
+                "Befruchtung",
+                "Individualentwicklung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mensch-verhuetung",
+              "title": "Schwangerschaftsverhütung und verantwortungsvolles sexuelles Verhalten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verhütung",
+                "Verantwortung",
+                "Konsens",
+                "sexuelle Orientierung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mensch-hormone",
+              "title": "Hormone als Botenstoffe, hormonelle Steuerung des Menstruationszyklus",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hormone",
+                "Botenstoff",
+                "Zyklus",
+                "Hormonsystem"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-mensch-lebensfuehrung",
+              "title": "Lebensführung, Gesunderhaltung und Leistungsfähigkeit (Ernährung, Rauchen)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gesundheit",
+                "Rauchen",
+                "Lebensführung",
+                "Leistungsfähigkeit"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-bio-k78-pflanzen",
+          "title": "System und Systemebenen am Beispiel von Samenpflanzen unter Einbeziehung der Umwelt erklären",
+          "topics": [
+            {
+              "id": "gym-st-bio-k78-pflanzen-organe",
+              "title": "Gewebe und Organe der Samenpflanzen: Wurzel, Sprossachse, Laubblatt",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wurzel",
+                "Sprossachse",
+                "Laubblatt",
+                "Gewebe"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-pflanzen-stoffwechsel",
+              "title": "Assimilation und Dissimilation",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Assimilation",
+                "Dissimilation",
+                "Stoffwechsel"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-pflanzen-fotosynthese",
+              "title": "Fotosynthese: Wort- und Bruttogleichung, Beeinflussung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fotosynthese",
+                "Bruttogleichung",
+                "Chlorophyll",
+                "Umweltfaktoren"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-pflanzen-wasser",
+              "title": "Wasserhaushalt: Wasseraufnahme und -transport",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wasserhaushalt",
+                "Transpiration",
+                "Wasseraufnahme",
+                "Xylem"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-pflanzen-osmose",
+              "title": "Physikalische Grundlagen: Diffusion und Osmose",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Diffusion",
+                "Osmose",
+                "Modell"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-pflanzen-duengung",
+              "title": "Düngung (Nitrate, Phosphate), Mineralsalze",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Düngung",
+                "Nitrat",
+                "Phosphat",
+                "Mineralsalze"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k78-pflanzen-bedeutung",
+              "title": "Bedeutung von Pflanzen für Natur und Mensch, landwirtschaftliche Produktion",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bedeutung der Pflanzen",
+                "Landwirtschaft",
+                "Ernteerträge"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-biologie-klasse-9",
+      "title": "Klasse 9 (Schuljahrgang 9) · Gymnasium",
+      "subjectTitle": "Biologie",
+      "gradeTitle": "Klasse 9 (Schuljahrgang 9)",
+      "description": "Biologie Gymnasium (Fachlehrplan Gymnasium Biologie): Wechselwirkungen zwischen Mensch und Umwelt darstellen; Wechselwirkungen zwischen Organismen untereinander und mit ihrer Umwelt im Ökosystem Wald erläutern.",
+      "searchHints": [
+        "Biologie",
+        "Klasse 9 (Schuljahrgang 9)",
+        "Wechselwirkungen zwischen Mensch und Umwelt darstellen",
+        "Wechselwirkungen zwischen Organismen untereinander und mit ihrer Umwelt im Ökosystem Wald erläutern"
+      ],
+      "areas": [
+        {
+          "id": "gym-st-bio-k9-mensch-umwelt",
+          "title": "Wechselwirkungen zwischen Mensch und Umwelt darstellen",
+          "topics": [
+            {
+              "id": "gym-st-bio-k9-mensch-umwelt-reiz",
+              "title": "Reizbarkeit und Reizreaktion, unbedingter und bedingter Reflex",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reiz",
+                "Reaktion",
+                "Reflex",
+                "Reflexbogen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k9-mensch-umwelt-nervensysteme",
+              "title": "Nervensysteme im Vergleich (netzförmig, Strickleiter, Zentralnervensystem)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nervensystem",
+                "Nervennetz",
+                "Strickleiternervensystem",
+                "ZNS"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k9-mensch-umwelt-gehirn",
+              "title": "Gehirn und Beeinflussung durch Alkohol und weitere psychoaktive Substanz, Sucht",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gehirn",
+                "Alkohol",
+                "Sucht",
+                "Drogen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k9-mensch-umwelt-sinnesorgane",
+              "title": "Auge und ein weiteres Sinnesorgan: Reizaufnahme und Informationsverarbeitung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Auge",
+                "Ohr",
+                "Akkommodation",
+                "Sinnesorgan"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k9-mensch-umwelt-regelkreis",
+              "title": "Steuerung und Regelung: einfacher Regelkreis, Blutzucker, Diabetes",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Regelkreis",
+                "Blutzucker",
+                "Insulin",
+                "Diabetes"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k9-mensch-umwelt-nerven-hormone",
+              "title": "Zusammenwirken von Nerven- und Hormonsystem",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nervensystem",
+                "Hormonsystem",
+                "Hypophyse",
+                "vegetativ"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k9-mensch-umwelt-stress",
+              "title": "Stress und Maßnahmen zur Stressvermeidung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stress",
+                "Stressvermeidung",
+                "Gesundheit"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k9-mensch-umwelt-sofortmassnahmen",
+              "title": "Lebensrettende Sofortmaßnahmen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Erste Hilfe",
+                "Sofortmaßnahmen",
+                "Störungen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k9-mensch-umwelt-verhalten",
+              "title": "Verhaltensexperimente und Angepasstheit von Verhalten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verhalten",
+                "Verhaltensexperiment",
+                "Angepasstheit",
+                "Lernen"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-bio-k9-wald",
+          "title": "Wechselwirkungen zwischen Organismen untereinander und mit ihrer Umwelt im Ökosystem Wald erläutern",
+          "topics": [
+            {
+              "id": "gym-st-bio-k9-wald-systemebenen",
+              "title": "Systemebenen: Biosphäre, Ökosystem, Organismus, Zelle",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Systemebenen",
+                "Biosphäre",
+                "Ökosystem",
+                "Wechsel der Ebenen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k9-wald-umweltfaktoren",
+              "title": "Biotische und abiotische Faktoren, Toleranzbereich",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "abiotisch",
+                "biotisch",
+                "Toleranzbereich",
+                "Licht",
+                "Temperatur"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k9-wald-beziehungen",
+              "title": "Intra- und interspezifische Beziehungen: Population, Konkurrenz, Symbiose, Parasitismus, Räuber-Beute",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Population",
+                "Konkurrenz",
+                "Symbiose",
+                "Parasitismus",
+                "Räuber-Beute"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k9-wald-oekosystem",
+              "title": "Ökosystem Wald: Biotop und Biozönose, räumliche und zeitliche Struktur",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wald",
+                "Biotop",
+                "Biozönose",
+                "Stockwerke"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k9-wald-stoffkreislauf",
+              "title": "Stoffkreislauf, Energiefluss, Nahrungsbeziehungen im Wald",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kohlenstoffkreislauf",
+                "Energiefluss",
+                "Nahrungsnetz",
+                "Nahrungspyramide",
+                "Destruent"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k9-wald-bedeutung",
+              "title": "Bedeutung des Waldes: Wasserspeicher, Klima, nachwachsende Rohstoffe",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wald",
+                "Wasserspeicher",
+                "Klima",
+                "Rohstoffe",
+                "Waldschutz"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k9-wald-umweltschutz",
+              "title": "Aspekte des Umwelt- und Naturschutzes: Biodiversität, Neobiota, Nachhaltigkeit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Umweltschutz",
+                "Biodiversität",
+                "Neobiota",
+                "Nachhaltigkeit",
+                "Klima"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k9-wald-experimente",
+              "title": "Experimente zum Einfluss von Licht, Wasser und einem Nährsalz auf das Pflanzenwachstum",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Pflanzenwachstum",
+                "Licht",
+                "Wasser",
+                "Nährsalz",
+                "Experiment"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-biologie-klasse-10",
+      "title": "Klasse 10 (Schuljahrgang 10, Einführungsphase) · Gymnasium",
+      "subjectTitle": "Biologie",
+      "gradeTitle": "Klasse 10 (Schuljahrgang 10, Einführungsphase)",
+      "description": "Biologie Gymnasium (Fachlehrplan Gymnasium Biologie): Vererbungsvorgänge als Merkmal des Lebens darstellen und deren Gesetzmäßigkeiten anwenden; Biologische Phänomene auf der Grundlage der Evolution interpretieren.",
+      "searchHints": [
+        "Biologie",
+        "Klasse 10 (Schuljahrgang 10, Einführungsphase)",
+        "Vererbungsvorgänge als Merkmal des Lebens darstellen und deren Gesetzmäßigkeiten anwenden",
+        "Biologische Phänomene auf der Grundlage der Evolution interpretieren"
+      ],
+      "areas": [
+        {
+          "id": "gym-st-bio-k10-vererbung",
+          "title": "Vererbungsvorgänge als Merkmal des Lebens darstellen und deren Gesetzmäßigkeiten anwenden",
+          "topics": [
+            {
+              "id": "gym-st-bio-k10-vererbung-dna",
+              "title": "Struktur und Funktion der DNA",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "DNA",
+                "Doppelhelix",
+                "Nukleotide",
+                "Basenpaarung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k10-vererbung-replikation",
+              "title": "Replikation (Reißverschlussmodell)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Replikation",
+                "Reißverschlussmodell",
+                "Polymerase"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k10-vererbung-zellteilung",
+              "title": "Chromosomen, Mitose und Meiose",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Chromosomen",
+                "Mitose",
+                "Meiose",
+                "Karyogramm"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k10-vererbung-proteinbiosynthese",
+              "title": "Verlauf der Proteinbiosynthese (Transkription, Translation)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Proteinbiosynthese",
+                "Transkription",
+                "Translation",
+                "Gen",
+                "Merkmal"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k10-vererbung-mendel",
+              "title": "Mendel’sche Regeln und Kreuzungsschemata",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mendel",
+                "Kreuzungsschema",
+                "dominant",
+                "rezessiv"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k10-vererbung-geschlecht-blutgruppen",
+              "title": "Vererbung des Geschlechts und der Blutgruppen beim Menschen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Geschlechtsvererbung",
+                "Blutgruppen",
+                "AB0",
+                "Rhesus"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k10-vererbung-mutation",
+              "title": "Mutation: Mutagene und Mutationstypen (Genom- und Punktmutation)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mutation",
+                "Mutagene",
+                "Genommutation",
+                "Punktmutation"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k10-vererbung-modifikation",
+              "title": "Modifikation und interchromosomale Rekombination",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Modifikation",
+                "Rekombination",
+                "Variabilität",
+                "Messwerte"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k10-vererbung-krebs",
+              "title": "Krebs als Folge von Zellteilungsstörungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Krebs",
+                "Zellteilung",
+                "Prädisposition"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k10-vererbung-erbkrankheiten",
+              "title": "Erbkrankheiten und humangenetische Beratung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Erbkrankheit",
+                "Humangenetik",
+                "Beratung",
+                "Stammbaum"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k10-vererbung-gentechnik",
+              "title": "Erzeugung gentechnisch veränderter Organismen, Chancen und Risiken",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gentechnik",
+                "GVO",
+                "transgen",
+                "Risiken"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-bio-k10-evolution",
+          "title": "Biologische Phänomene auf der Grundlage der Evolution interpretieren",
+          "topics": [
+            {
+              "id": "gym-st-bio-k10-evolution-artbegriff",
+              "title": "Biologischer Artbegriff, Ordnungssysteme, Fünf-Reiche-System",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Artbegriff",
+                "Ordnungssystem",
+                "5-Reiche-System"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k10-evolution-ultimat",
+              "title": "Ultimate und proximate Betrachtungsebene",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "ultimat",
+                "proximat",
+                "Ebenen",
+                "Erklärung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k10-evolution-darwin",
+              "title": "Evolutionstheorie von Darwin, Variations-Selektionsmechanismus",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Darwin",
+                "Selektion",
+                "Variation",
+                "Lamarck"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k10-evolution-belege",
+              "title": "Belege der Evolution: Fossilien, Mosaikformen, homologe Organe",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fossilien",
+                "Mosaikform",
+                "Homologie",
+                "Belege"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k10-evolution-spezialisierung",
+              "title": "Spezialisierung als Evolutionstendenz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Spezialisierung",
+                "Angepasstheit",
+                "Evolutionstendenz"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k10-evolution-auslese",
+              "title": "Auslesezüchtung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Auslesezüchtung",
+                "Züchtung",
+                "Selektion"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k10-evolution-mensch",
+              "title": "Stammesgeschichtliche Verwandtschaft des Menschen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Menschenaffe",
+                "Hominini",
+                "Stammbaum",
+                "Verwandtschaft"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k10-evolution-rassismus",
+              "title": "Missbrauch des Darwinismus, Rassismus und andere Weltbetrachtungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Rassismus",
+                "Darwinismus",
+                "Kreationismus"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-k10-evolution-modellexperiment",
+              "title": "Modellexperiment zur Selektion",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Selektion",
+                "Modellexperiment",
+                "Fossilien nachbilden"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-biologie-qp-ga",
+      "title": "Qualifikationsphase 11/12 – grundlegendes Anforderungsniveau (gA) · Gymnasium",
+      "subjectTitle": "Biologie",
+      "gradeTitle": "Qualifikationsphase 11/12 – grundlegendes Anforderungsniveau (gA)",
+      "description": "Biologie Gymnasium (Fachlehrplan Gymnasium Biologie): Vom Reiz zur Reaktion – Prozesse der Informationsverarbeitung auf zellulärer und physiologischer Grundlage erklären; Von der DNA zum Merkmal – Konstanz und Variabilität der genetischen Information interpretieren; Vom Umweltfaktor zum Ökosystem – Variabilität und Angepasstheit von Organismen begründen; Von der Entstehung des Lebens zur Biodiversität – Geschichte und Verwandtschaft von Organismen erläutern.",
+      "searchHints": [
+        "Biologie",
+        "Qualifikationsphase 11/12 – grundlegendes Anforderungsniveau (gA)",
+        "Vom Reiz zur Reaktion – Prozesse der Informationsverarbeitung auf zellulärer und physiologischer Grundlage erklären",
+        "Von der DNA zum Merkmal – Konstanz und Variabilität der genetischen Information interpretieren",
+        "Vom Umweltfaktor zum Ökosystem – Variabilität und Angepasstheit von Organismen begründen",
+        "Von der Entstehung des Lebens zur Biodiversität – Geschichte und Verwandtschaft von Organismen erläutern"
+      ],
+      "areas": [
+        {
+          "id": "gym-st-bio-qga-reiz",
+          "title": "Vom Reiz zur Reaktion – Prozesse der Informationsverarbeitung auf zellulärer und physiologischer Grundlage erklären",
+          "topics": [
+            {
+              "id": "gym-st-bio-qga-reiz-zelle",
+              "title": "Aufbau der tierischen Zelle (elektronenmikroskopisches Bild), Zellorganellen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "tierische Zelle",
+                "Zellorganellen",
+                "Elektronenmikroskop",
+                "Neuron"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-reiz-membran",
+              "title": "Biomembran: Flüssig-Mosaik-Modell, Kompartimentierung, Transportvorgänge",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Biomembran",
+                "Flüssig-Mosaik-Modell",
+                "Transport",
+                "Kompartimentierung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-reiz-enzyme",
+              "title": "Enzyme: Wirkungsweise und Beeinflussung der Enzymaktivität",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Enzym",
+                "Temperatur",
+                "pH-Wert",
+                "Inhibitor",
+                "Coenzym"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-reiz-methode",
+              "title": "Experimentelle Methode: Hypothese, Protokollschema, Kontrollansatz, Variablenkontrolle",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hypothese",
+                "Kontrollansatz",
+                "Variablenkontrolle",
+                "Protokoll"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-reiz-zellatmung",
+              "title": "Zellatmung: stoffliche und energetische Bilanz, Redoxreaktionen, ATP/ADP-System",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zellatmung",
+                "Glykolyse",
+                "Atmungskette",
+                "ATP",
+                "Redox"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-reiz-neuron",
+              "title": "Neuronen, Ionentheorie der Erregung, Erregungsleitung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Neuron",
+                "Ruhepotenzial",
+                "Aktionspotenzial",
+                "saltatorisch"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-reiz-synapse",
+              "title": "Erregende chemische Synapse, neuromuskuläre Synapse",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Synapse",
+                "Transmitter",
+                "neuromuskulär",
+                "Erregungsübertragung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-reiz-reizreaktion",
+              "title": "Reiz-Reaktionsbeziehungen, Kommunikation zwischen Rezeptoren, Neuronen und Effektoren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reiz-Reaktions-Schema",
+                "Rezeptor",
+                "Effektor",
+                "Kommunikation"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-bio-qga-dna",
+          "title": "Von der DNA zum Merkmal – Konstanz und Variabilität der genetischen Information interpretieren",
+          "topics": [
+            {
+              "id": "gym-st-bio-qga-dna-zellzyklus",
+              "title": "Zellzyklus, Rekombination, Karyogramm",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zellzyklus",
+                "Rekombination",
+                "Karyogramm",
+                "Meiose"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-dna-replikation",
+              "title": "Struktur der Nukleinsäuren, identische Replikation der DNA",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "DNA",
+                "RNA",
+                "Replikation",
+                "Okazaki-Fragmente"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-dna-proteinbiosynthese",
+              "title": "Genetischer Code und Proteinbiosynthese",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "genetischer Code",
+                "Transkription",
+                "Translation",
+                "Ribosom"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-dna-gen-merkmal",
+              "title": "Zusammenhang zwischen Gen, Genprodukt und Merkmal (Polygenie, Polyphänie)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gen",
+                "Genprodukt",
+                "Merkmal",
+                "Polygenie"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-dna-mutation",
+              "title": "Mutation, Mutagene, Genmutation",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mutation",
+                "Mutagene",
+                "Genmutation"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-dna-mendel",
+              "title": "Anwendung Mendel’scher Regeln, Codominanz, Familienstammbäume",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mendel",
+                "Codominanz",
+                "Stammbaum",
+                "Erbgang"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-dna-genregulation",
+              "title": "Regulation der Genaktivität bei Eukaryoten (DNA-Methylierung, Transkriptionsfaktoren)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Genregulation",
+                "Epigenetik",
+                "Methylierung",
+                "Transkriptionsfaktor"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-dna-stammzellen",
+              "title": "Zelldifferenzierung: Zygote, embryonale Stammzelle, differenzierte Zelle",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stammzelle",
+                "Zelldifferenzierung",
+                "Zygote"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-dna-gentest",
+              "title": "Gentest und Gentherapie",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gentest",
+                "Gentherapie",
+                "PID",
+                "Ethik"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-dna-gentechnik",
+              "title": "Gentechnik: Anwendung und Bewertung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gentechnik",
+                "GVO",
+                "Bewertung",
+                "Ethik"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-dna-proteinnachweis",
+              "title": "Nachweis von Proteinen (Schülerexperiment)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Proteinnachweis",
+                "Biuret",
+                "Experiment"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-bio-qga-oeko",
+          "title": "Vom Umweltfaktor zum Ökosystem – Variabilität und Angepasstheit von Organismen begründen",
+          "topics": [
+            {
+              "id": "gym-st-bio-qga-oeko-pflanzenzelle",
+              "title": "Aufbau der pflanzlichen Zelle (elektronenmikroskopisches Bild)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Pflanzenzelle",
+                "Chloroplast",
+                "Vakuole",
+                "Zellwand"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-oeko-osmose",
+              "title": "Diffusion, Osmose, Plasmolyse – Pflanzenzelle als osmotisches System",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Osmose",
+                "Diffusion",
+                "Plasmolyse",
+                "Wasserpotenzial"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-oeko-wasserhaushalt",
+              "title": "Wasserhaushalt: Transpiration, Transpirationssog",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Transpiration",
+                "Transpirationssog",
+                "Kohäsion",
+                "Xylem"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-oeko-laubblatt",
+              "title": "Laubblatt: Angepasstheit an Wasser- und Lichtfaktor (Xerophyt, Hygrophyt, Sonnen-/Schattenblatt)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Laubblatt",
+                "Xerophyt",
+                "Hygrophyt",
+                "Sonnenblatt",
+                "Schattenblatt"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-oeko-fotosynthese",
+              "title": "Fotosynthese: Chloroplast, Calvin-Zyklus, Gesamtbilanz, Abhängigkeit von abiotischen Faktoren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fotosynthese",
+                "Calvin-Zyklus",
+                "Chloroplast",
+                "Fotosyntheserate"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-oeko-experimente",
+              "title": "Nachweis von Glucose und Stärke, Chromatografie von Blattfarbstoffen, Absorptionsspektrum",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Chromatografie",
+                "Blattfarbstoffe",
+                "Glucose",
+                "Stärke",
+                "Absorptionsspektrum"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-oeko-stoffwechsel",
+              "title": "Verknüpfung von Assimilation und Dissimilation, Übersicht Stoff- und Energiewechsel",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Assimilation",
+                "Dissimilation",
+                "Energiebilanz",
+                "Kompartimente"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-oeko-oekosystem",
+              "title": "Biotop und Biozönose, allgemeine Merkmale von Ökosystemen, Kohlenstoffkreislauf",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ökosystem",
+                "Biotop",
+                "Biozönose",
+                "Sukzession",
+                "Energiefluss"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-oeko-trophie",
+              "title": "Trophiestufen: Nahrungskette, Nahrungsnetz, Nahrungspyramide",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Trophiestufe",
+                "Nahrungskette",
+                "Nahrungsnetz",
+                "Nahrungspyramide"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-oeko-toleranz",
+              "title": "Toleranzbereich, ökologische Potenz, ökologische Nische",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Toleranzbereich",
+                "ökologische Potenz",
+                "ökologische Nische",
+                "Umweltfaktoren"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-oeko-beziehungen",
+              "title": "Beziehungen zwischen Organismen, Konkurrenzminderung und -ausschluss",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Symbiose",
+                "Parasitismus",
+                "Konkurrenz",
+                "Räuber-Beute"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-oeko-treibhauseffekt",
+              "title": "Anthropogen bedingter Treibhauseffekt",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Treibhauseffekt",
+                "Klimawandel",
+                "Naturschutz"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-oeko-landwirtschaft",
+              "title": "Land- und Forstwirtschaft nachhaltig bewerten (Düngemittel, Monokultur, Schädlingsbekämpfung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Monokultur",
+                "Düngemittel",
+                "Schädlingsbekämpfung",
+                "Nachhaltigkeit"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-oeko-gewaesser-biodiversitaet",
+              "title": "Gewässernutzung, Biodiversität und Neobiota",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gewässer",
+                "Biodiversität",
+                "Neobiota",
+                "Renaturierung"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-bio-qga-biodiversitaet",
+          "title": "Von der Entstehung des Lebens zur Biodiversität – Geschichte und Verwandtschaft von Organismen erläutern",
+          "topics": [
+            {
+              "id": "gym-st-bio-qga-biodiversitaet-systemebenen",
+              "title": "Biodiversität in verschiedenen Systemebenen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Biodiversität",
+                "genetische Variabilität",
+                "Artenvielfalt",
+                "Ökosystemvielfalt"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-biodiversitaet-synthetische",
+              "title": "Synthetische Evolutionstheorie: Genpool, Selektionsformen, Gendrift, Isolation, Artbildung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Genpool",
+                "Allelfrequenz",
+                "Selektion",
+                "Gendrift",
+                "Artbildung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-biodiversitaet-selektion",
+              "title": "Natürliche und sexuelle Selektion",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "natürliche Selektion",
+                "sexuelle Selektion",
+                "Fitness"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-biodiversitaet-stammbaeume",
+              "title": "Phylogenetische Stammbäume, ursprüngliche und abgeleitete Merkmale, molekulare Uhr",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stammbaum",
+                "Phylogenie",
+                "molekulare Uhr",
+                "abgeleitetes Merkmal"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-biodiversitaet-homologie",
+              "title": "Homologie, Analogie, Konvergenz und Evolutionstendenzen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Homologie",
+                "Analogie",
+                "Konvergenz",
+                "Coevolution",
+                "adaptive Radiation"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-biodiversitaet-fitness",
+              "title": "Fitnesskonzept: Altruismus, Kosten-Nutzen, evolutionsstabile Strategie",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fitness",
+                "Altruismus",
+                "evolutionsstabile Strategie",
+                "ultimat"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qga-biodiversitaet-abgrenzung",
+              "title": "Evolution und nicht-naturwissenschaftliche Auffassungen (Kreationismus)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kreationismus",
+                "Abgrenzung",
+                "Falsifizierbarkeit"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-biologie-qp-ea",
+      "title": "Qualifikationsphase 11/12 – erhöhtes Anforderungsniveau (eA) · Gymnasium",
+      "subjectTitle": "Biologie",
+      "gradeTitle": "Qualifikationsphase 11/12 – erhöhtes Anforderungsniveau (eA)",
+      "description": "Biologie Gymnasium (Fachlehrplan Gymnasium Biologie): Von der Zelle zum Organismus I – Struktur- und Funktionszusammenhänge in verschiedenen Systemebenen des Menschen ableiten; Vom Reiz zur Reaktion – Prozesse der Informationsverarbeitung erklären; Von der DNA zum Merkmal – Konstanz und Variabilität der genetischen Information interpretieren; Von der Zelle zum Organismus II – Struktur- und Funktionszusammenhänge in verschiedenen Systemebenen der Pflanze ableiten; Vom Umweltfaktor zum Ökosystem – Variabilität und Angepasstheit von Organismen begründen; Von der Entstehung des Lebens zur Biodiversität – Geschichte und Verwandtschaft von Organismen erläutern.",
+      "searchHints": [
+        "Biologie",
+        "Qualifikationsphase 11/12 – erhöhtes Anforderungsniveau (eA)",
+        "Von der Zelle zum Organismus I – Struktur- und Funktionszusammenhänge in verschiedenen Systemebenen des Menschen ableiten",
+        "Vom Reiz zur Reaktion – Prozesse der Informationsverarbeitung erklären",
+        "Von der DNA zum Merkmal – Konstanz und Variabilität der genetischen Information interpretieren",
+        "Von der Zelle zum Organismus II – Struktur- und Funktionszusammenhänge in verschiedenen Systemebenen der Pflanze ableiten",
+        "Vom Umweltfaktor zum Ökosystem – Variabilität und Angepasstheit von Organismen begründen",
+        "Von der Entstehung des Lebens zur Biodiversität – Geschichte und Verwandtschaft von Organismen erläutern"
+      ],
+      "areas": [
+        {
+          "id": "gym-st-bio-qea-zelle1",
+          "title": "Von der Zelle zum Organismus I – Struktur- und Funktionszusammenhänge in verschiedenen Systemebenen des Menschen ableiten",
+          "topics": [
+            {
+              "id": "gym-st-bio-qea-zelle1-systemebenen",
+              "title": "Systemebenen am Beispiel des Verdauungssystems",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Systemebenen",
+                "Verdauungssystem",
+                "Gewebe",
+                "Organ"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-zelle1-tierzelle",
+              "title": "Aufbau der tierischen Zelle (elektronenmikroskopisches Bild)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "tierische Zelle",
+                "Organellen",
+                "Elektronenmikroskop"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-zelle1-membran",
+              "title": "Biomembran: Flüssig-Mosaik-Modell, Kompartimentierung, Membranfluss, Transport",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Biomembran",
+                "Membranfluss",
+                "Transport",
+                "Kompartimentierung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-zelle1-enzyme",
+              "title": "Enzyme: Wirkungsweise, Beeinflussung, Coenzyme",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Enzym",
+                "Coenzym",
+                "Inhibitor",
+                "Enzymkinetik"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-zelle1-verdauung",
+              "title": "Verdauung, Resorption und heterotrophe Assimilation von Kohlenhydraten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verdauung",
+                "Resorption",
+                "Kohlenhydrate",
+                "Assimilation"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-zelle1-homoeostase",
+              "title": "Homöostase: Blutzuckerregulation, kybernetisches Regelkreisschema",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Homöostase",
+                "Blutzucker",
+                "Regelkreis",
+                "Diabetes"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-zelle1-zellatmung",
+              "title": "Zellatmung: stoffliche und energetische Bilanz, Atmungskette, ATP/ADP-System",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zellatmung",
+                "Glykolyse",
+                "Atmungskette",
+                "ATP",
+                "Redox"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-zelle1-gaerung",
+              "title": "Anaerobe Energiebereitstellung durch Milchsäuregärung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Milchsäuregärung",
+                "anaerob",
+                "NAD+",
+                "Lactat"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-zelle1-muskel",
+              "title": "Gleitfilament-Modell der Muskeltätigkeit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gleitfilament",
+                "Muskel",
+                "ATP",
+                "Aktin",
+                "Myosin"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-zelle1-tracer",
+              "title": "Tracer-Methode, experimentelle Methode, Nachweis von Stärke, Glucose, Protein",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Tracer-Methode",
+                "Hypothese",
+                "Kontrollansatz",
+                "Nährstoffnachweis"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-bio-qea-reiz",
+          "title": "Vom Reiz zur Reaktion – Prozesse der Informationsverarbeitung erklären",
+          "topics": [
+            {
+              "id": "gym-st-bio-qea-reiz-neuron",
+              "title": "Neuronen, Ionentheorie der Erregung, Erregungsleitung, Potenzialmessungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Neuron",
+                "Ruhepotenzial",
+                "Aktionspotenzial",
+                "Erregungsleitung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-reiz-synapse",
+              "title": "Chemische Synapse: erregend/hemmend, Summation, Stoffeinwirkung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Synapse",
+                "Summation",
+                "Transmitter",
+                "Stoffeinwirkung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-reiz-sinneszellen",
+              "title": "Primäre und sekundäre Sinneszelle, Fotorezeptoren, Rezeptorpotenzial",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sinneszelle",
+                "Fotorezeptor",
+                "Rezeptorpotenzial",
+                "Sehvorgang"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-reiz-hormone",
+              "title": "Hormonwirkung (Steroid- und Peptidhormone), Verschränkung hormoneller und neuronaler Steuerung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hormone",
+                "Steroidhormon",
+                "Peptidhormon",
+                "Signaltransduktion"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-reiz-stress",
+              "title": "Stress: Adrenalin als Stresshormon, Eustress, Disstress, Sucht",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stress",
+                "Adrenalin",
+                "Eustress",
+                "Disstress",
+                "Sucht"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-reiz-verhalten",
+              "title": "Proximate Ebene des Verhaltens: Reflexbogen, Konditionierung, Schlüsselreiz-AAM-Konzept, Attrappenversuch",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reflexbogen",
+                "Konditionierung",
+                "Schlüsselreiz",
+                "AAM",
+                "Attrappenversuch"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-reiz-plastizitaet",
+              "title": "Zelluläre Prozesse des Lernens: neuronale Plastizität, Langzeitpotenzierung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Plastizität",
+                "Langzeitpotenzierung",
+                "Lernen",
+                "Gedächtnis"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-bio-qea-dna",
+          "title": "Von der DNA zum Merkmal – Konstanz und Variabilität der genetischen Information interpretieren",
+          "topics": [
+            {
+              "id": "gym-st-bio-qea-dna-zellzyklus",
+              "title": "Zellzyklus, Rekombination, Karyogramm, Telomere",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zellzyklus",
+                "Karyogramm",
+                "Telomere",
+                "Rekombination"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-dna-nukleinsaeuren",
+              "title": "Struktur der Nukleinsäuren, identische Replikation",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "DNA",
+                "RNA",
+                "Replikation",
+                "Watson-Crick"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-dna-realisierung",
+              "title": "Realisierung der Erbinformation: genetischer Code, Proteinbiosynthese, Gen–Merkmal",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "genetischer Code",
+                "Proteinbiosynthese",
+                "Polygenie",
+                "Polyphänie"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-dna-mutation",
+              "title": "Mutation, Mutagene, Mutationstypen (Genom-, Chromosomen-, Genmutation), Modifikation",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mutation",
+                "Genommutation",
+                "Chromosomenmutation",
+                "Genmutation",
+                "Modifikation"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-dna-krebs",
+              "title": "Krebs: Krebszellen, Onkogene, Anti-Onkogene",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Krebs",
+                "Onkogen",
+                "Anti-Onkogen",
+                "Zellzyklus"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-dna-mendel",
+              "title": "Anwendung Mendel’scher Regeln, Familienstammbäume",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mendel",
+                "Codominanz",
+                "Stammbaum",
+                "Kopplung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-dna-epigenetik",
+              "title": "Regulation der Genaktivität: DNA-Methylierung, Histon-Acetylierung, RNA-Interferenz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Epigenetik",
+                "Methylierung",
+                "Acetylierung",
+                "RNA-Interferenz"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-dna-stammzellen",
+              "title": "Zelldifferenzierung: embryonale und adulte Stammzellen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stammzelle",
+                "Zelldifferenzierung",
+                "adult"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-dna-viren",
+              "title": "Bau und Vermehrung von Bakterien und Viren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bakterien",
+                "Viren",
+                "Vermehrung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-dna-gentechnik",
+              "title": "Werkzeuge und Verfahren der Gentechnik, CRISPR/Cas9, GVO",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Restriktionsenzym",
+                "Vektor",
+                "Ligase",
+                "CRISPR/Cas9",
+                "GVO"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-dna-anwendung",
+              "title": "PCR, Gelelektrophorese, genetischer Fingerabdruck, Gentherapie",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "PCR",
+                "Gelelektrophorese",
+                "genetischer Fingerabdruck",
+                "Gentherapie"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-dna-bewertung",
+              "title": "Humangenetische Beratung, personalisierte Medizin und Gentechnologie bewerten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Humangenetik",
+                "personalisierte Medizin",
+                "Ethik",
+                "Bewertung"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-bio-qea-zelle2",
+          "title": "Von der Zelle zum Organismus II – Struktur- und Funktionszusammenhänge in verschiedenen Systemebenen der Pflanze ableiten",
+          "topics": [
+            {
+              "id": "gym-st-bio-qea-zelle2-osmose",
+              "title": "Zelle als osmotisches System: Diffusion, Osmose, Plasmolyse, S = O – W",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Osmose",
+                "Plasmolyse",
+                "Deplasmolyse",
+                "Wasserpotenzial",
+                "osmotisches Zustandsdiagramm"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-zelle2-wasserhaushalt",
+              "title": "Adhäsion, Kohäsion, Transpiration, Transpirationssog",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Transpiration",
+                "Kohäsion",
+                "Adhäsion",
+                "Xylem"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-zelle2-laubblatt",
+              "title": "Laubblatt: Angepasstheit an Wasser- und Lichtfaktor",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Laubblatt",
+                "Xerophyt",
+                "Hygrophyt",
+                "Sonnenblatt",
+                "Schattenblatt"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-zelle2-fotosynthese",
+              "title": "Fotosynthese: lichtabhängige Reaktionen, Calvin-Zyklus, Bilanz, Abhängigkeit von abiotischen Faktoren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fotosynthese",
+                "Lichtreaktion",
+                "Calvin-Zyklus",
+                "Lichtsammelkomplex"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-zelle2-c4",
+              "title": "C3- und C4-Pflanzen im Vergleich",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "C3-Pflanzen",
+                "C4-Pflanzen",
+                "CO2-Fixierung",
+                "PEP-Carboxylase"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-zelle2-verknuepfung",
+              "title": "Verknüpfung von Assimilations- und Dissimilationsprozessen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Assimilation",
+                "Dissimilation",
+                "Verknüpfung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-zelle2-welternaehrung",
+              "title": "Fotosynthese, Welternährung, nachwachsende Rohstoffe, CO2-Bilanzen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Welternährung",
+                "nachwachsende Rohstoffe",
+                "CO2-Bilanz",
+                "Nachhaltigkeit"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-zelle2-chromatografie",
+              "title": "Chromatografie von Blattfarbstoffen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Chromatografie",
+                "Blattfarbstoffe",
+                "Pigmente",
+                "Experiment"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-bio-qea-oeko",
+          "title": "Vom Umweltfaktor zum Ökosystem – Variabilität und Angepasstheit von Organismen begründen",
+          "topics": [
+            {
+              "id": "gym-st-bio-qea-oeko-oekosystem",
+              "title": "Allgemeine Merkmale von Ökosystemen, Biotop und Biozönose",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ökosystem",
+                "Stoffkreislauf",
+                "Energiefluss",
+                "Sukzession"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-oeko-kreislaeufe",
+              "title": "Kohlenstoff- und Stickstoffkreislauf, Bedeutung des Stickstoffs",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kohlenstoffkreislauf",
+                "Stickstoffkreislauf",
+                "Aminosäuren"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-oeko-trophiestufen",
+              "title": "Trophiestufen: Nahrungskette, Nahrungsnetz, Nahrungspyramide",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Trophiestufe",
+                "Nahrungskette",
+                "Nahrungsnetz",
+                "Nahrungspyramide"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-oeko-toleranz",
+              "title": "Toleranzbereich, ökologische Potenz und Nische, poikilotherme und homoiotherme Tiere",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Toleranzbereich",
+                "ökologische Nische",
+                "poikilotherm",
+                "homoiotherm"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-oeko-beziehungen",
+              "title": "Beziehungen zwischen Organismen, Konkurrenzminderung und -ausschluss",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Symbiose",
+                "Parasitismus",
+                "Konkurrenz",
+                "Räuber-Beute"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-oeko-populationen",
+              "title": "Populationsentwicklung: exponentielles und logistisches Wachstum, K- und r-Strategen, Lotka-Volterra",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Populationswachstum",
+                "logistisch",
+                "r-Strategen",
+                "Lotka-Volterra"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-oeko-treibhauseffekt",
+              "title": "Anthropogen bedingter Treibhauseffekt und seine Folgen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Treibhauseffekt",
+                "Klimawandel",
+                "Folgen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-oeko-gewaesserschutz",
+              "title": "Gewässerschutz: Eutrophierung und hormonartig wirkende Substanzen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Eutrophierung",
+                "Gewässerschutz",
+                "hormonartige Substanzen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-oeko-stoffwechsel",
+              "title": "Stoffwechselprozesse systematisieren (einschließlich alkoholischer Gärung)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stoffwechsel",
+                "Gärung",
+                "Fotosynthese",
+                "Chemosynthese"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-oeko-biodiversitaet",
+              "title": "Biodiversität, Neobiota und Naturschutz bewerten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Biodiversität",
+                "Neobiota",
+                "Naturschutz",
+                "Ökosystemmanagement"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-oeko-nachhaltigkeit",
+              "title": "Nachhaltiger Umgang mit Ressourcen, ökologischer Fußabdruck, Land- und Forstwirtschaft",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nachhaltigkeit",
+                "ökologischer Fußabdruck",
+                "Ressourcen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-oeko-exkursion",
+              "title": "Exkursion: Ökosystem mit physikalischen, chemischen und biologischen Methoden analysieren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Exkursion",
+                "Ökosystemanalyse",
+                "Variablenkontrolle",
+                "Fehlerquellen"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-bio-qea-biodiversitaet",
+          "title": "Von der Entstehung des Lebens zur Biodiversität – Geschichte und Verwandtschaft von Organismen erläutern",
+          "topics": [
+            {
+              "id": "gym-st-bio-qea-biodiversitaet-systemebenen",
+              "title": "Biodiversität in verschiedenen Systemebenen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Biodiversität",
+                "Artenvielfalt",
+                "genetische Variabilität"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-biodiversitaet-synthetische",
+              "title": "Synthetische Evolutionstheorie: Genpool, Allelfrequenz, Selektionsformen, Gendrift, Artbildung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Genpool",
+                "Allelfrequenz",
+                "Gendrift",
+                "Artbildung",
+                "Isolation"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-biodiversitaet-stammbaeume",
+              "title": "Phylogenetische Stammbäume, ursprüngliche und abgeleitete Merkmale, molekulare Uhr",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stammbaum",
+                "Phylogenie",
+                "molekulare Uhr"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-biodiversitaet-homologie",
+              "title": "Homologie, Analogie, Konvergenz, Evolutionstendenzen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Homologie",
+                "Analogie",
+                "Konvergenz",
+                "Coevolution",
+                "adaptive Radiation"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-biodiversitaet-selektion",
+              "title": "Natürliche und sexuelle Selektion",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "natürliche Selektion",
+                "sexuelle Selektion"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-biodiversitaet-fitness",
+              "title": "Fitnesskonzept: Altruismus, Kosten-Nutzen, evolutionsstabile Strategie",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fitness",
+                "Altruismus",
+                "evolutionsstabile Strategie"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-biodiversitaet-klimaregeln",
+              "title": "Klimaregeln (Allen’sche und Bergmann’sche Regel)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Allensche Regel",
+                "Bergmannsche Regel",
+                "Klimaregeln"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-biodiversitaet-mensch",
+              "title": "Evolution des Menschen und kulturelle Evolution",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Evolution des Menschen",
+                "Fossilgeschichte",
+                "kulturelle Evolution",
+                "Werkzeuggebrauch"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-biodiversitaet-primaten",
+              "title": "Sozialverhalten bei Primaten: exogene und endogene Ursachen, Fortpflanzungsverhalten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sozialverhalten",
+                "Primaten",
+                "Fortpflanzungsverhalten"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-biodiversitaet-abgrenzung",
+              "title": "Rassismus, Kreationismus und Abgrenzung nicht-naturwissenschaftlicher Auffassungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Rassismus",
+                "Kreationismus",
+                "Abgrenzung",
+                "Sozialdarwinismus"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-bio-qea-biodiversitaet-resistenz",
+              "title": "Entstehung von Antibiotikaresistenzen unter evolutionären Aspekten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Antibiotikaresistenz",
+                "Selektion",
+                "Evolution"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": []
+}

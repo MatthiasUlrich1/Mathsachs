@@ -95,6 +95,10 @@ function isContentStem(stem: string): boolean {
   if (/klick.?paare/i.test(stem) && /ordne/i.test(stem)) return false
   if (/lebensmerkmale ihren erkl/i.test(stem)) return false
   if (/bau und funktionsbegriff/i.test(stem)) return false
+  // Generische Lückentext-Schablone der Neu-Banken (Merge 17.12.2026): Inhalt steckt nur in Lücke/contentIds.
+  if (/^ergaenze (den|das|die|fehlende[nrs]?) [a-z ]{3,22}$/.test(stem)) return false
+  // Generische Zuordnungs-Schablone (Inhalt steckt in den Paaren/contentIds).
+  if (/^welche besonderheit passt zu welchem saeugetier$/.test(stem)) return false
   // Flashcard/gap template + term only — real isolation is via contentIds.
   if (/^fachbegriff\b/i.test(stem) && /bedeutet/.test(stem)) return false
   return true

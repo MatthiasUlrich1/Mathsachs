@@ -1,6 +1,12 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { anatomySrcCandidates } from '../lib/resolveAnatomySrc'
+import {
+  computeEdgeShift,
+  computeMaxWidths,
+  computeNudges,
+  type LayoutBox,
+} from '../lib/imageLabelLayout'
 import type { BlockDragFrom } from './blockSlotPointer'
 import { useBlockSlotPointer } from './useBlockSlotPointer'
 import './ImageLabelSlots.css'
@@ -56,11 +62,104 @@ export const ImageLabelSlots: React.FC<ImageLabelSlotsProps> = ({
   const [srcIndex, setSrcIndex] = useState(0)
   const [imgFailed, setImgFailed] = useState(false)
   const resolvedSrc = srcCandidates[srcIndex] ?? ''
+  /**
+   * Natural aspect ratio of the loaded image. The stage uses exactly this
+   * ratio, so the % coordinates of fields and leaders refer to the rendered
+   * image content box at every width (no letterboxing).
+   */
+  const [ratio, setRatio] = useState<number | null>(null)
+  const imgRef = useRef<HTMLImageElement | null>(null)
+
+  const readRatio = useCallback((img: HTMLImageElement | null) => {
+    if (img && img.naturalWidth > 0 && img.naturalHeight > 0) {
+      setRatio(img.naturalWidth / img.naturalHeight)
+    }
+  }, [])
 
   useEffect(() => {
     setSrcIndex(0)
     setImgFailed(false)
+    setRatio(null)
   }, [imageSrc, srcCandidates])
+
+  const stageRef = useRef<HTMLDivElement | null>(null)
+
+  /**
+   * Lay out the fields inside the image box (see lib/imageLabelLayout):
+   * 1. filled fields that would touch a same-row neighbour get a max width
+   *    (one-line ellipsis, full term stays in title),
+   * 2. every field is shifted back inside the stage at the edges (--ils-dx),
+   * 3. what still overlaps is nudged vertically by a few px (--ils-dy).
+   * Empty fields are only obstacles: their size and position never change.
+   * Only max-width/transform of absolutely positioned fields change, so the
+   * stage size (ResizeObserver) is unaffected and there is no feedback loop.
+   */
+  const layoutSlots = useCallback(() => {
+    const stage = stageRef.current
+    if (!stage) return
+    const sw = stage.clientWidth
+    const sh = stage.clientHeight
+    if (!sw || !sh) return
+    const els = Array.from(
+      stage.querySelectorAll<HTMLElement>('[data-ils-slot]'),
+    )
+    els.forEach((el) => {
+      el.removeAttribute('data-ils-tight')
+      el.style.removeProperty('--ils-mw')
+    })
+    const natural: LayoutBox[] = els.map((el) => ({
+      cx: ((parseFloat(el.style.left) || 0) / 100) * sw,
+      cy: ((parseFloat(el.style.top) || 0) / 100) * sh,
+      w: Math.ceil(el.getBoundingClientRect().width),
+      h: Math.ceil(el.getBoundingClientRect().height),
+      fixed: !el.classList.contains('filled'),
+      // Shrink by at most ~28 %: the rest is solved by a vertical nudge, so
+      // long terms stay readable (two lines, hyphenated) instead of "Ta…".
+      minW: Math.round(el.getBoundingClientRect().width * 0.72),
+    }))
+    const maxW = computeMaxWidths(natural, sw)
+    els.forEach((el, i) => {
+      const m = maxW[i]!
+      if (Number.isFinite(m)) {
+        el.style.setProperty('--ils-mw', `${m}px`)
+        el.setAttribute('data-ils-tight', '')
+      }
+    })
+    const final: LayoutBox[] = natural.map((b, i) => ({
+      ...b,
+      w: Math.ceil(els[i]!.getBoundingClientRect().width),
+      h: Math.ceil(els[i]!.getBoundingClientRect().height),
+    }))
+    const { dy } = computeNudges(final, sw, sh)
+    els.forEach((el, i) => {
+      const b = final[i]!
+      // Round towards the stage interior so sub-pixel rounding never leaves
+      // the field (or its clear button) 1px outside.
+      const shift = computeEdgeShift(b.cx, b.w, sw)
+      el.style.setProperty(
+        '--ils-dx',
+        `${shift < 0 ? Math.floor(shift) : Math.ceil(shift)}px`,
+      )
+      el.style.setProperty('--ils-dy', `${dy[i]!}px`)
+    })
+  }, [])
+
+  useLayoutEffect(() => {
+    layoutSlots()
+  })
+
+  useEffect(() => {
+    const stage = stageRef.current
+    if (!stage || typeof ResizeObserver === 'undefined') return
+    const ro = new ResizeObserver(() => layoutSlots())
+    ro.observe(stage)
+    return () => ro.disconnect()
+  }, [layoutSlots])
+
+  useEffect(() => {
+    // Cached images may already be complete before onLoad is attached.
+    if (imgRef.current?.complete) readRatio(imgRef.current)
+  }, [resolvedSrc, readRatio])
 
   const onImgError = useCallback(() => {
     setSrcIndex((i) => {
@@ -160,7 +259,12 @@ export const ImageLabelSlots: React.FC<ImageLabelSlotsProps> = ({
       )}
 
       <figure className="image-label-slots__figure">
-        <div className="image-label-slots__stage">
+        <div
+          ref={stageRef}
+          className="image-label-slots__stage"
+          style={ratio ? { aspectRatio: String(ratio) } : undefined}
+          data-ils-ratio={ratio ? ratio.toFixed(4) : undefined}
+        >
           {imgFailed ? (
             <div className="image-label-slots__missing" role="alert">
               Schema-Bild konnte nicht geladen werden. Bitte App aktualisieren
@@ -168,13 +272,17 @@ export const ImageLabelSlots: React.FC<ImageLabelSlotsProps> = ({
             </div>
           ) : (
             <img
+              ref={imgRef}
               className="image-label-slots__img"
               src={resolvedSrc}
               alt={imageAlt || 'Schema zum Beschriften'}
               draggable={false}
               decoding="async"
               onError={onImgError}
-              onLoad={() => setImgFailed(false)}
+              onLoad={(e) => {
+                setImgFailed(false)
+                readRatio(e.currentTarget)
+              }}
             />
           )}
 
@@ -201,16 +309,20 @@ export const ImageLabelSlots: React.FC<ImageLabelSlotsProps> = ({
                     y2={s.targetY}
                     className="image-label-slots__leader-line"
                   />
-                  <circle
-                    cx={s.targetX}
-                    cy={s.targetY}
-                    r={1.35}
-                    className="image-label-slots__leader-dot"
-                  />
                 </g>
               ))}
             </svg>
           )}
+
+          {drawLeaders &&
+            slots.map((s) => (
+              <span
+                key={`dot-${s.id}`}
+                className="image-label-slots__leader-dot"
+                style={{ left: `${s.targetX}%`, top: `${s.targetY}%` }}
+                aria-hidden
+              />
+            ))}
 
           {slots.map((s, slotIdx) => {
             const itemIdx = value[slotIdx] ?? null
@@ -254,7 +366,9 @@ export const ImageLabelSlots: React.FC<ImageLabelSlotsProps> = ({
                     <span className="image-label-slots__handle" aria-hidden>
                       ≡
                     </span>
-                    <span>{label}</span>
+                    <span className="image-label-slots__label" title={label}>
+                      {label}
+                    </span>
                     {!disabled && (
                       <button
                         type="button"

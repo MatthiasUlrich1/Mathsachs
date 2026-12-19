@@ -100,6 +100,10 @@ function isContentStem(stem: string): boolean {
   if (/klick.?paare/i.test(stem) && /ordne/i.test(stem)) return false
   if (/lebensmerkmale ihren erkl/i.test(stem)) return false
   if (/bau und funktionsbegriff/i.test(stem)) return false
+  // Generische Lückentext-Schablone der Neu-Banken (Merge 17.12.2026): Inhalt steckt nur in Lücke/contentIds.
+  if (/^ergaenze (den|das|die|fehlende[nrs]?) [a-z ]{3,22}$/.test(stem)) return false
+  // Generische Zuordnungs-Schablone (Inhalt steckt in den Paaren/contentIds).
+  if (/^welche besonderheit passt zu welchem saeugetier$/.test(stem)) return false
   return true
 }
 
@@ -172,7 +176,7 @@ describe('Bug A — within-topic uniqueness (entire Bio Lehrplan)', () => {
   it('does not pad rounds when the unique pool is small', () => {
     // Synthetic tiny bank: one fact → round length 1, never 10 duplicates
     // (real topics like bi-gk-lbw-energie are densified and no longer tiny)
-    const tiny = (_rng: ReturnType<typeof createRng>) => ({
+    const tiny = () => ({
       question: 'Tiny pool probe',
       solution: 'eine Antwort',
       explanation: 'probe',

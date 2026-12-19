@@ -3,7 +3,7 @@
  * Lehrplan structure is authoritative; denser PackTopics under each LB draw on
  * Schlaukopf Bio-Gym quiz themes (original German wording — no verbatim copy).
  * Surveyed: https://www.schlaukopf.de/gymnasium/klasse{5–10}/biologie/ + Oberstufe.
- * released:false → Entwickler.
+ * Seit 17.12.2026 (Nutzer-Freigabe) sind alle Themen freigegeben (`released` Standard true).
  */
 import type { PackArea, PackGrade, PackTopic } from './pack'
 import { DEFAULT_TASKS_PER_ROUND } from './tasksPerRound'
@@ -18,7 +18,7 @@ const topic = (
   title,
   pointsPerTask: 10,
   hint: 'Tippe oder wähle die Antwort. Erklärung erscheint nach dem Prüfen.',
-  released: opts?.released ?? false,
+  released: opts?.released ?? true,
   tasksPerRound: opts?.tasksPerRound ?? DEFAULT_TASKS_PER_ROUND,
   ...(keywords?.length ? { keywords } : {})})
 
@@ -1423,12 +1423,8 @@ export const BIOLOGIE_K5_RELEASED_IDS = [
   'bi-k5-lbw-haltung',
 ] as const
 
-/** Alle aktuell freigegebenen Bio-Themen (K5 + K6 Wirbellose + K6 Wahl). */
-export const BIOLOGIE_RELEASED_IDS = [
-  ...BIOLOGIE_K5_RELEASED_IDS,
-  ...BIOLOGIE_K6_WIRBELLOSE_RELEASED_IDS,
-  ...BIOLOGIE_K6_WAHL_RELEASED_IDS,
-] as const
+/** Alle freigegebenen Bio-Themen: seit 17.12.2026 (Nutzer-Freigabe) die komplette Gliederung K5–LK12. */
+export const BIOLOGIE_RELEASED_IDS: readonly string[] = allBiologieTopicIds()
 
 /** Playable K5 Wirbeltiere + Wahl topic ids (legacy + expanded). */
 export const BIOLOGIE_K5_WIRBELTIERE_TOPIC_IDS = [

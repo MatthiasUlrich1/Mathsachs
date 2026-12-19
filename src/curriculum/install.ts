@@ -24,6 +24,7 @@ import {
 import { buildGymSachsenAnhaltPack } from './gymSachsenAnhaltPack'
 import { buildOberschuleHsPack, buildOberschuleRsPack } from './oberschulePacks'
 import { PHYSIK_LEHRPLAN_PACK_BUILDERS } from './physikLehrplanPacks'
+import { BIOLOGIE_LEHRPLAN_PACK_BUILDERS } from './biologieLehrplanPacks'
 import { buildGymSachsenBiologiePack } from './biologieGymPack'
 import { buildGymSachsenGeschichtePack } from './geschichteGymPack'
 import { buildGymSachsenPhysikPack } from './physikGymPack'
@@ -194,6 +195,8 @@ export async function bundledPackById(id: string): Promise<CurriculumPack | null
   if (id === OS_RS_PACK_ID) return buildOberschuleRsPack()
   const physik = PHYSIK_LEHRPLAN_PACK_BUILDERS.find((row) => row.id === id)
   if (physik) return physik.build()
+  const biologie = BIOLOGIE_LEHRPLAN_PACK_BUILDERS.find((row) => row.id === id)
+  if (biologie) return biologie.build()
   return null
 }
 

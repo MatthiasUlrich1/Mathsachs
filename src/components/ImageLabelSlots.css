@@ -21,18 +21,22 @@
 .image-label-slots__stage {
   position: relative;
   width: 100%;
-  min-height: 12rem;
+  /* Until the image reports its ratio; afterwards the inline aspect-ratio
+     makes the stage exactly the image box (overlay % = image %). */
+  aspect-ratio: 4 / 3;
   border-radius: var(--radius-control);
   overflow: visible;
   background: var(--surface);
-  border: 1px solid var(--line);
+  /* No border: it would make the padding box (overlay) differ from the ratio box. */
+  box-shadow: 0 0 0 1px var(--line);
 }
 
 .image-label-slots__img {
+  position: absolute;
+  inset: 0;
   display: block;
   width: 100%;
-  height: auto;
-  min-height: 12rem;
+  height: 100%;
   object-fit: contain;
   background: var(--surface);
   user-select: none;
@@ -77,19 +81,31 @@
   vector-effect: non-scaling-stroke;
 }
 
+/* Round in px (an SVG circle in a stretched viewBox would become an ellipse). */
 .image-label-slots__leader-dot {
-  fill: var(--graphite);
-  stroke: var(--surface);
-  stroke-width: 0.55;
+  position: absolute;
+  z-index: 1;
+  width: 0.7rem;
+  height: 0.7rem;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: var(--graphite);
+  border: 2px solid var(--surface);
+  box-sizing: border-box;
+  pointer-events: none;
 }
 
 .image-label-slots__slot {
   position: absolute;
   z-index: 2;
-  transform: translate(-50%, -50%);
-  min-width: 5.2rem;
+  transform: translate(
+    calc(-50% + var(--ils-dx, 0px)),
+    calc(-50% + var(--ils-dy, 0px))
+  );
+  /* --ils-mw: max width computed from the distance to neighbouring fields. */
+  min-width: min(5.2rem, var(--ils-mw, 5.2rem));
   min-height: 2.75rem;
-  max-width: 9rem;
+  max-width: min(12.5rem, var(--ils-mw, 12.5rem));
   padding: 0.2rem;
   border: 2px dashed var(--pencil);
   border-radius: var(--radius-control);
@@ -105,6 +121,10 @@
 }
 
 .image-label-slots__slot.filled {
+  /* Own width (not limited to the room right of `left`): long words wrap in
+     the label instead of pushing the clear button out of the stage. */
+  width: max-content;
+  box-sizing: border-box;
   border-style: solid;
   border-color: var(--pencil);
   padding: 0;
@@ -259,13 +279,28 @@
 
 .image-label-slots__chip.in-slot {
   width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
   justify-content: space-between;
   border: none;
   background: transparent;
   padding: 0.4rem 0.45rem;
 }
 
+.image-label-slots__chip.in-slot .image-label-slots__label {
+  flex: 1 1 auto;
+  min-width: 0;
+  text-align: center;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+
+.image-label-slots__chip.in-slot .image-label-slots__clear {
+  flex: 0 0 auto;
+}
+
 .image-label-slots__handle {
+  flex: 0 0 auto;
   color: var(--pencil);
   font-size: 0.85rem;
 }
@@ -286,14 +321,46 @@
 
 @media (max-width: 640px) {
   .image-label-slots__slot {
-    min-width: 4.2rem;
-    min-height: 2rem;
-    max-width: 7rem;
+    min-width: min(4.2rem, var(--ils-mw, 4.2rem));
+    /* Compact: neighbours on closely numbered images must not overlap on phones. */
+    min-height: 1.5rem;
+    max-width: min(8.5rem, var(--ils-mw, 8.5rem));
     font-size: 0.8rem;
+  }
+
+  .image-label-slots__chip.in-slot {
+    padding: 0.15rem 0.35rem;
+    line-height: 1.15;
   }
 
   .image-label-slots__chip {
     padding: 0.4rem 0.55rem;
     font-size: 0.82rem;
   }
+}
+
+/*
+ * Tight filled field (set by the widget when a same-row neighbour is too
+ * close): handle hidden, slightly smaller text, long words wrap (hyphenated or
+ * broken) instead of being cut off; the field only grows in height and the
+ * layout nudges neighbours apart. Font stays >= 11px, the clear button keeps
+ * its size. The full term is also in the title attribute.
+ */
+.image-label-slots__slot[data-ils-tight] .image-label-slots__chip.in-slot {
+  min-width: 0;
+  gap: 0.15rem;
+  padding-inline: 0.3rem 0.2rem;
+  font-size: 0.75rem;
+}
+
+.image-label-slots__slot[data-ils-tight] .image-label-slots__handle {
+  display: none;
+}
+
+.image-label-slots__slot[data-ils-tight] .image-label-slots__label {
+  flex: 1 1 auto;
+  min-width: 0;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+  line-height: 1.15;
 }

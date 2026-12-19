@@ -5,8 +5,9 @@ import {
 } from './pack'
 import { buildBiologieGymOfficialGrades } from './biologieGymTopics'
 
-/** Gymnasium Sachsen · Biologie — K5 Freigabeliste + K6 LB2 Wirbellose; Rest released:false. */
+/** Gymnasium Sachsen · Biologie — alle Themen K5–LK12 freigegeben (Nutzer, 17.12.2026); `__neu`-Banken in den Hauptthemen gemischt. */
 export function buildGymSachsenBiologiePack(): CurriculumPack {
+  // Keine `__neu`-Themen mehr: die Banken stecken in den Generatoren der Parents (biologieGenerators.ts).
   const official = buildBiologieGymOfficialGrades()
   const topics = official.reduce(
     (sum, grade) => sum + grade.areas.reduce((n, area) => n + area.topics.length, 0),
@@ -18,8 +19,8 @@ export function buildGymSachsenBiologiePack(): CurriculumPack {
     region: 'Sachsen',
     school: 'Gymnasium',
     subject: 'Biologie',
-    version: '1.12.4',
-    changelog: `Schema Schnabel/Atemweg: Commons-Fotos bzw. Unterrichtstafel statt Eigenzeichnung. ${topics} Themen.`,
+    version: '2.0.0',
+    changelog: `139 Neu-Themen in die Hauptthemen gemischt (größere Aufgabenpools); alle Biologie-Themen K5–LK12 freigegeben. ${topics} Themen.`,
     official,
     extras: [],
   }

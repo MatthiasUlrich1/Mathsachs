@@ -81,6 +81,18 @@ export type UserInput =
   | { kind: 'barChart'; values: Array<number | null> }
   /** Curve drawing: the drawn graph as polyline in data coordinates (empty = untouched); `anchors` are the support points of the Stützpunkte mode. */
   | { kind: 'curveDraw'; mode: 'draw' | 'points'; curve: Array<[number, number]>; anchors?: Array<[number, number]> }
+  /** Food web: drawn arrows [eaten, eater] and assigned roles per node id; both empty = untouched. */
+  | { kind: 'foodWeb'; edges: Array<[string, string]>; roles: Record<string, string> }
+  /** Punnett square: typed gametes of the two axes (parent 1 = columns, parent 2 = rows) and the offspring genotypes row-major; '' = empty. */
+  | { kind: 'punnett'; cols: string[]; rows: string[]; cells: string[] }
+  /** Pedigree analysis: chosen mode of inheritance (null = none), marked person ids, selected genotypes per person id (no entry = none). */
+  | { kind: 'pedigree'; mode: string | null; marked: string[]; genotypes: Record<string, string[]> }
+  /** Dichotomous key: recorded walk path (a / b), picked taxon id and placed organisms per end slot; all empty = untouched. */
+  | { kind: 'idKey'; path: Array<'a' | 'b'>; taxon: string | null; slots: Record<string, string> }
+  /** Microscope: chip id placed per part id, chosen eyepiece / objective, typed total magnification, knob positions (null = untouched); all empty = untouched. */
+  | { kind: 'microscope'; parts: Record<string, string>; eyepiece: number | null; objective: number | null; total: string; coarse: number | null; fine: number | null }
+  /** Sequence editor: typed base / chosen amino acid per box ('' = empty), tapped base of a mutation ("o3" original / "m3" mutated), chosen type and consequence; all empty = untouched. */
+  | { kind: 'sequence'; cells: string[]; mark: string | null; type: string | null; effect: string | null }
   /** Pie chart: the share (percent) of every sector, `null` while no boundary was moved. */
   | { kind: 'pieChart'; percents: number[] | null }
   /** Clock: hour 0..11 (0 = 12 o'clock) and minute 0..59 of the hands; `touched` is false until a hand was moved (the start shows 12:00). */
@@ -138,8 +150,14 @@ export const emptyInput = (
   if (kind === 'numberLineMulti') return { kind: 'numberLineMulti', positions: {} }
   if (kind === 'treeDiagram') return { kind: 'treeDiagram', branches: {}, leaves: {} }
   if (kind === 'barChart') return { kind: 'barChart', values: [] }
+  if (kind === 'punnett') return { kind: 'punnett', cols: [], rows: [], cells: [] }
+  if (kind === 'pedigree') return { kind: 'pedigree', mode: null, marked: [], genotypes: {} }
+  if (kind === 'idKey') return { kind: 'idKey', path: [], taxon: null, slots: {} }
+  if (kind === 'microscope') return { kind: 'microscope', parts: {}, eyepiece: null, objective: null, total: '', coarse: null, fine: null }
+  if (kind === 'sequence') return { kind: 'sequence', cells: [], mark: null, type: null, effect: null }
   if (kind === 'pieChart') return { kind: 'pieChart', percents: null }
   if (kind === 'curveDraw') return { kind: 'curveDraw', mode: 'draw', curve: [] }
+  if (kind === 'foodWeb') return { kind: 'foodWeb', edges: [], roles: {} }
   if (kind === 'clock') return { kind: 'clock', h: 0, m: 0, touched: false }
   if (kind === 'symmetryDraw') return { kind: 'symmetryDraw', cells: [] }
   if (kind === 'equationSteps') return { kind: 'equationSteps', ops: [] }
@@ -181,6 +199,12 @@ export interface InteractiveConfig {
     | 'barChart'
     | 'pieChart'
     | 'curveDraw'
+    | 'foodWeb'
+    | 'punnett'
+    | 'pedigree'
+    | 'idKey'
+    | 'microscope'
+    | 'sequence'
     | 'clock'
     | 'symmetryDraw'
     | 'equationSteps'

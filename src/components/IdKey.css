@@ -1,0 +1,262 @@
+.id-key {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 12px 0 4px;
+  width: 100%;
+  max-width: 720px;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+}
+
+.id-key__instruction {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--pencil);
+}
+
+.id-key__specimen {
+  margin: 0;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+}
+
+.id-key__img {
+  display: block;
+  max-width: 100%;
+  max-height: 240px;
+  height: auto;
+  margin: 0 auto 6px;
+}
+
+.id-key__credit {
+  font-size: 0.75rem;
+  color: var(--pencil);
+  text-align: center;
+  margin-bottom: 6px;
+}
+
+.id-key__desc {
+  margin: 0;
+  color: var(--graphite);
+}
+
+.id-key__ab {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.id-key__goto {
+  color: var(--pencil);
+  font-style: italic;
+}
+
+.id-key__trail,
+.id-key__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.id-key__step {
+  padding: 0.35rem 0.6rem;
+  border-left: 4px solid var(--line);
+  background: var(--surface);
+  border-radius: var(--radius-control);
+  font-size: 0.92rem;
+}
+
+.id-key__step.is-ok {
+  border-left-color: var(--tick);
+}
+
+.id-key__step.is-wrong {
+  border-left-color: var(--correction);
+}
+
+.id-key__step.is-void {
+  border-left-color: var(--line);
+  opacity: 0.7;
+}
+
+.id-key__mark {
+  font-weight: 700;
+}
+
+.id-key__step.is-wrong .id-key__mark {
+  color: var(--correction);
+}
+
+.id-key__current {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 0.6rem;
+  border: 2px solid var(--ink);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+}
+
+.id-key__heading {
+  margin: 0;
+  font-weight: 700;
+  color: var(--graphite);
+}
+
+.id-key__choice,
+.id-key__tool,
+.id-key__chip,
+.id-key__organism,
+.id-key__slot {
+  font: inherit;
+  font-size: 0.95rem;
+  min-height: 44px;
+  padding: 0.5rem 0.8rem;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--graphite);
+  cursor: pointer;
+  touch-action: manipulation;
+  box-sizing: border-box;
+}
+
+.id-key__choice {
+  width: 100%;
+  text-align: left;
+}
+
+.id-key__choice:hover,
+.id-key__choice:focus-visible,
+.id-key__organism:focus-visible,
+.id-key__slot:focus-visible,
+.id-key__chip:focus-visible {
+  border-color: var(--ink);
+  outline: 2px solid var(--ink);
+  outline-offset: 1px;
+}
+
+.id-key__tool:disabled,
+.id-key__chip:disabled,
+.id-key__organism:disabled,
+.id-key__slot:disabled {
+  cursor: default;
+}
+
+.id-key__tool:disabled {
+  opacity: 0.45;
+}
+
+.id-key__toolbar,
+.id-key__chips,
+.id-key__organisms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.id-key__organism {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  flex: 1 1 220px;
+  min-width: 0;
+}
+
+.id-key__orgdesc {
+  font-size: 0.85rem;
+  color: var(--pencil);
+}
+
+.id-key__chip.is-active,
+.id-key__organism.is-selected {
+  border-color: var(--ink);
+  background: color-mix(in srgb, var(--marker) 45%, var(--surface));
+}
+
+.id-key__organism.is-placed {
+  opacity: 0.75;
+}
+
+.id-key__chip.is-right,
+.id-key__slot.is-right {
+  border-color: var(--tick);
+}
+
+.id-key__chip.is-wrong,
+.id-key__slot.is-wrong {
+  border-color: var(--correction);
+  border-width: 2px;
+}
+
+.id-key__couplet {
+  display: flex;
+  gap: 0.6rem;
+  align-items: flex-start;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+}
+
+.id-key__num {
+  min-width: 1.6rem;
+  color: var(--ink);
+}
+
+.id-key__leads {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  flex: 1;
+}
+
+.id-key__slot {
+  min-width: 44px;
+  padding: 0.3rem 0.6rem;
+}
+
+.id-key__slot.is-target {
+  border-style: dashed;
+  border-color: var(--ink);
+}
+
+.id-key__slot.is-filled {
+  background: color-mix(in srgb, var(--marker) 30%, var(--surface));
+}
+
+.id-key__note {
+  color: var(--correction);
+  font-size: 0.85rem;
+  margin-left: 0.4rem;
+}
+
+.id-key__result {
+  margin: 0;
+  padding: 0.5rem 0.8rem;
+  border: 1px solid var(--ink);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+}
+
+.id-key__status,
+.id-key__legend {
+  margin: 0;
+  min-height: 1.2em;
+  font-size: 0.9rem;
+  color: var(--pencil);
+}
+
+.id-key__hints {
+  margin: 0;
+  padding-left: 1.2rem;
+  font-size: 0.9rem;
+  color: var(--graphite);
+}

@@ -1,0 +1,1253 @@
+{
+  "id": "sekundarschule-sachsen-anhalt-rs-biologie",
+  "title": "Sekundarschule Sachsen-Anhalt · Biologie · Realschulabschluss",
+  "region": "Sachsen-Anhalt",
+  "school": "Sekundarschule",
+  "subject": "Biologie",
+  "version": "1.2.0",
+  "changelog": "Klassen 5–10 (RSA). Aufgaben aus dem Pool Gymnasium Sachsen · Biologie; Lehrplaninhalte ohne Gym-Gegenstück sind mit eigenen Ergänzungsthemen belegt. 1.2.0: Ergänzungspool freigegeben.",
+  "contentHash": "ba4a3e3f",
+  "official": [
+    {
+      "id": "sks-rs-biologie-klasse-5",
+      "title": "Klasse 5 · Realschulabschluss",
+      "subjectTitle": "Biologie",
+      "gradeTitle": "Klasse 5",
+      "description": "Biologie Realschulabschluss (Fachlehrplan Sekundarschule Biologie): Lebewesen und ihre Entwicklung beschreiben (Teil 1: Kennzeichen und Wirbeltiere).",
+      "searchHints": [
+        "Biologie",
+        "Klasse 5",
+        "Lebewesen und ihre Entwicklung beschreiben (Teil 1: Kennzeichen und Wirbeltiere)"
+      ],
+      "areas": [
+        {
+          "id": "sks-bio-k5-lebewesen",
+          "title": "Lebewesen und ihre Entwicklung beschreiben (Teil 1: Kennzeichen und Wirbeltiere)",
+          "topics": [
+            {
+              "id": "sks-bio-rs-k5-lebewesen-kennzeichen",
+              "title": "Kennzeichen von Lebewesen, belebte und unbelebte Natur",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kennzeichen",
+                "Stoffwechsel",
+                "Reizbarkeit",
+                "Wachstum"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k5-lebewesen-arbeitsweisen",
+              "title": "Beobachten, Bestimmen und einfache Experimente",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Beobachten",
+                "Bestimmen",
+                "Experiment"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k5-lebewesen-fische",
+              "title": "Fische: Bau, Angepasstheit und Lebensraum",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fische",
+                "Flossen",
+                "Kiemen"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k5-lebewesen-fische-fortpflanzung",
+              "title": "Fische: Fortpflanzung und Entwicklung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Laich",
+                "Fortpflanzung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k5-lebewesen-lurche",
+              "title": "Lurche: Bau, Haut und Lebensraum",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lurche",
+                "Amphibien",
+                "Haut"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k5-lebewesen-lurche-entwicklung",
+              "title": "Lurche: Fortpflanzung und Metamorphose",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Metamorphose",
+                "Kaulquappe"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k5-lebewesen-kriechtiere",
+              "title": "Kriechtiere: Bau, Landleben und heimische Arten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kriechtiere",
+                "Reptilien",
+                "Eidechse"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k5-lebewesen-kriechtiere-fortpflanzung",
+              "title": "Kriechtiere: Fortpflanzung und Entwicklung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ei",
+                "Fortpflanzung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k5-lebewesen-voegel",
+              "title": "Vögel: Körperbau, Flug und Angepasstheit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Vögel",
+                "Feder",
+                "Flug",
+                "Schnabel"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k5-lebewesen-voegel-fortpflanzung",
+              "title": "Vögel: Fortpflanzung, Brutpflege und Verhalten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Brutpflege",
+                "Balz",
+                "Revier"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k5-lebewesen-saeugetiere",
+              "title": "Säugetiere: Merkmale, Gebiss, Skelett und Atmung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Säugetiere",
+                "Gebiss",
+                "Skelett",
+                "Lunge"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k5-lebewesen-saeugetiere-angepasst",
+              "title": "Säugetiere: Angepasstheit, Sinne und Verhalten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Angepasstheit",
+                "Sinne",
+                "Sozialverhalten"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k5-lebewesen-saeugetiere-fortpflanzung",
+              "title": "Säugetiere: Fortpflanzung und Entwicklung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fortpflanzung",
+                "Entwicklung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k5-lebewesen-wirbeltiere-vergleich",
+              "title": "Wirbeltiere vergleichen und Abstammung erschließen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Vergleich",
+                "Abstammung",
+                "Wirbeltiere"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k5-lebewesen-tierhaltung",
+              "title": "Artgerechte Tierhaltung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Tierhaltung",
+                "artgerecht"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sks-rs-biologie-klasse-6",
+      "title": "Klasse 6 · Realschulabschluss",
+      "subjectTitle": "Biologie",
+      "gradeTitle": "Klasse 6",
+      "description": "Biologie Realschulabschluss (Fachlehrplan Sekundarschule Biologie): Lebewesen und ihre Entwicklung beschreiben (Teil 2: Samenpflanzen und Wirbellose); Lebensräume von Lebewesen und ihre Veränderung erkunden.",
+      "searchHints": [
+        "Biologie",
+        "Klasse 6",
+        "Lebewesen und ihre Entwicklung beschreiben (Teil 2: Samenpflanzen und Wirbellose)",
+        "Lebensräume von Lebewesen und ihre Veränderung erkunden"
+      ],
+      "areas": [
+        {
+          "id": "sks-bio-k6-lebewesen",
+          "title": "Lebewesen und ihre Entwicklung beschreiben (Teil 2: Samenpflanzen und Wirbellose)",
+          "topics": [
+            {
+              "id": "sks-bio-rs-k6-lebewesen-pflanzen-bau",
+              "title": "Samenpflanzen: Organe und Bau",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wurzel",
+                "Spross",
+                "Blatt"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k6-lebewesen-pflanzen-fotosynthese",
+              "title": "Stoffwechsel der Pflanze: Fotosynthese am Laubblatt",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fotosynthese",
+                "Stoffwechsel"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k6-lebewesen-pflanzen-bluete",
+              "title": "Blüte, Bestäubung und Fortpflanzung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Blüte",
+                "Bestäubung",
+                "Samen"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k6-lebewesen-pflanzen-bestimmen",
+              "title": "Pflanzen bestimmen und Pflanzenfamilien",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bestimmen",
+                "Blütendiagramm",
+                "Familie"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k6-lebewesen-wirbellose",
+              "title": "Wirbellose Tiere: Überblick und Bau",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wirbellose",
+                "Würmer",
+                "Hohltiere"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k6-lebewesen-insekten",
+              "title": "Insekten: Bau, Atmung und Entwicklung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Insekten",
+                "Metamorphose",
+                "Tracheen"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k6-lebewesen-spinnen-krebse",
+              "title": "Spinnentiere und Krebstiere",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Spinnen",
+                "Krebse"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k6-lebewesen-honigbiene",
+              "title": "Honigbiene und Tierstaat",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Honigbiene",
+                "Tierstaat"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k6-lebewesen-parasiten",
+              "title": "Parasitische Lebensweise",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Parasit",
+                "Ernährung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k6-lebewesen-tiere-vergleich",
+              "title": "Wirbellose und Wirbeltiere vergleichen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Vergleich",
+                "Atmung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k6-lebewesen-fortpflanzungsformen",
+              "title": "Fortpflanzungsformen vergleichen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fortpflanzung",
+                "geschlechtlich",
+                "ungeschlechtlich"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "sks-bio-k6-lebensraeume",
+          "title": "Lebensräume von Lebewesen und ihre Veränderung erkunden",
+          "topics": [
+            {
+              "id": "sks-bio-rs-k6-lebensraeume-wald",
+              "title": "Lebensraum Wald beobachten und beschreiben",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wald",
+                "Stockwerke",
+                "Bäume"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k6-lebensraeume-gewaesser",
+              "title": "Lebensraum See, Fluss und Pfütze",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "See",
+                "Fluss",
+                "Pfütze",
+                "Gewässer"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k6-lebensraeume-feld-park",
+              "title": "Lebensräume Feld und Park",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Feld",
+                "Park",
+                "Exkursion"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k6-lebensraeume-angepasstheit",
+              "title": "Angepasstheit von Lebewesen an den Lebensraum",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Angepasstheit",
+                "Winter",
+                "Lebensraum"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k6-lebensraeume-nahrungsbeziehungen",
+              "title": "Nahrungsbeziehungen im Lebensraum",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nahrungskette",
+                "Nahrungsnetz"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k6-lebensraeume-stoffkreislaeufe",
+              "title": "Stoffkreisläufe in ausgewählten Lebensräumen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stoffkreislauf"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k6-lebensraeume-menschlicher-einfluss",
+              "title": "Veränderung von Lebensgrundlagen durch den Menschen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Boden",
+                "Wasser",
+                "Luft",
+                "Schutz"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sks-rs-biologie-klasse-7",
+      "title": "Klasse 7 · Realschulabschluss",
+      "subjectTitle": "Biologie",
+      "gradeTitle": "Klasse 7",
+      "description": "Biologie Realschulabschluss (Fachlehrplan Sekundarschule Biologie): Phänomene der Mikrobiologie beobachten und darstellen; System und Systemebenen am Beispiel des Menschen (Teil 1: Organsysteme, Stoff- und Energiewechsel).",
+      "searchHints": [
+        "Biologie",
+        "Klasse 7",
+        "Phänomene der Mikrobiologie beobachten und darstellen",
+        "System und Systemebenen am Beispiel des Menschen (Teil 1: Organsysteme, Stoff- und Energiewechsel)"
+      ],
+      "areas": [
+        {
+          "id": "sks-bio-k7-mikrobiologie",
+          "title": "Phänomene der Mikrobiologie beobachten und darstellen",
+          "topics": [
+            {
+              "id": "sks-bio-rs-k7-mikrobiologie-zelle",
+              "title": "Pflanzen- und Tierzelle, Zellorganellen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zelle",
+                "Zellorganellen",
+                "Pflanzenzelle",
+                "Tierzelle"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k7-mikrobiologie-mikroskop",
+              "title": "Lichtmikroskop handhaben",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mikroskop",
+                "Präparat"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k7-mikrobiologie-gewebe",
+              "title": "Gewebe mikroskopieren und zeichnen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gewebe",
+                "Mikroskopieren"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k7-mikrobiologie-einzeller",
+              "title": "Einzeller und ihre Lebensfunktionen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Einzeller",
+                "Lebensfunktion"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k7-mikrobiologie-zellteilung",
+              "title": "Zellteilung für Wachstum, Fortpflanzung und Vermehrung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zellteilung",
+                "Mitose"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k7-mikrobiologie-bakterien-bau",
+              "title": "Bakterien: Bau und Besonderheiten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bakterien",
+                "Bakterienzelle"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k7-mikrobiologie-bakterien-bedeutung",
+              "title": "Bedeutung der Bakterien in der Natur und für den Menschen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bakterien",
+                "Nutzen",
+                "Mikroben"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k7-mikrobiologie-infektion-hygiene",
+              "title": "Infektionskrankheiten und Hygiene",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Infektion",
+                "Hygiene",
+                "Viren"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "sks-bio-k7-mensch",
+          "title": "System und Systemebenen am Beispiel des Menschen (Teil 1: Organsysteme, Stoff- und Energiewechsel)",
+          "topics": [
+            {
+              "id": "sks-bio-rs-k7-mensch-systemebenen",
+              "title": "Zellen, Gewebe, Organe und Organsysteme als System",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Systemebene",
+                "Organ",
+                "Organsystem"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k7-mensch-ernaehrung",
+              "title": "Nährstoffe und ausgewogene Ernährung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nährstoffe",
+                "Nährstoffnachweis",
+                "Ernährung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k7-mensch-verdauung",
+              "title": "Verdauungsorgane und Resorption",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verdauung",
+                "Resorption"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k7-mensch-ernaehrung-gesundheit",
+              "title": "Ernährungsformen, Essstörungen und Gesundheit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ernährungsformen",
+                "Essstörung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k7-mensch-atmung",
+              "title": "Atmung: Lunge, Gasaustausch und Atemmechanik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Atmung",
+                "Lunge",
+                "Gasaustausch",
+                "Atemfrequenz"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k7-mensch-ausscheidung",
+              "title": "Haut und Niere als Ausscheidungsorgane",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Niere",
+                "Haut",
+                "Ausscheidung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k7-mensch-atmung-gesundheit",
+              "title": "Gesunderhaltung von Atmung und Ausscheidung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gesundheit",
+                "Rauchen"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k7-mensch-blutkreislauf",
+              "title": "Blutkreislauf: Herz und Gefäße",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Blut",
+                "Herz",
+                "Arterien",
+                "Venen"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k7-mensch-puls-blutdruck",
+              "title": "Puls und Blutdruck messen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Puls",
+                "Blutdruck"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k7-mensch-kreislauf-gesundheit",
+              "title": "Gesunderhaltung von Herz und Kreislauf",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Herz-Kreislauf",
+                "Gesundheit"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k7-mensch-immunbiologie",
+              "title": "Immunbiologie: Abwehr, Immunisierung und Immunität",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Immunsystem",
+                "Impfung",
+                "Immunität"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k7-mensch-skelett-muskulatur",
+              "title": "Skelett und Muskulatur als Einheit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Knochen",
+                "Muskeln",
+                "Gelenke"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k7-mensch-haltung-fitness",
+              "title": "Haltung, Fitness und Gesundheit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Haltung",
+                "Fitness"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sks-rs-biologie-klasse-8",
+      "title": "Klasse 8 · Realschulabschluss",
+      "subjectTitle": "Biologie",
+      "gradeTitle": "Klasse 8",
+      "description": "Biologie Realschulabschluss (Fachlehrplan Sekundarschule Biologie): System und Systemebenen am Beispiel des Menschen (Teil 2: Sexualität und Individualentwicklung).",
+      "searchHints": [
+        "Biologie",
+        "Klasse 8",
+        "System und Systemebenen am Beispiel des Menschen (Teil 2: Sexualität und Individualentwicklung)"
+      ],
+      "areas": [
+        {
+          "id": "sks-bio-k8-mensch",
+          "title": "System und Systemebenen am Beispiel des Menschen (Teil 2: Sexualität und Individualentwicklung)",
+          "topics": [
+            {
+              "id": "sks-bio-rs-k8-mensch-sexualitaet",
+              "title": "Sexualität und Keimdrüsen des Menschen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sexualität",
+                "Geschlechtsorgane"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k8-mensch-zyklus",
+              "title": "Menstruationszyklus und Hormone",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zyklus",
+                "Hormone"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k8-mensch-schwangerschaft",
+              "title": "Schwangerschaft, Geburt und Entwicklung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schwangerschaft",
+                "Geburt",
+                "Entwicklung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k8-mensch-verhuetung",
+              "title": "Verhütung, Schutz und Verantwortung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verhütung",
+                "Schutz",
+                "Verantwortung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k8-mensch-sti",
+              "title": "Sexuell übertragbare Krankheiten und Aids",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "STI",
+                "Aids",
+                "HIV"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k8-mensch-vielfalt",
+              "title": "Sexuelle Vielfalt und Alltagsvorstellungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Vielfalt",
+                "Homosexualität"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sks-rs-biologie-klasse-9",
+      "title": "Klasse 9 · Realschulabschluss",
+      "subjectTitle": "Biologie",
+      "gradeTitle": "Klasse 9",
+      "description": "Biologie Realschulabschluss (Fachlehrplan Sekundarschule Biologie): Grundlagen des Verhaltens anwenden; Wechselwirkungen zwischen Organismen und Umwelt erläutern.",
+      "searchHints": [
+        "Biologie",
+        "Klasse 9",
+        "Grundlagen des Verhaltens anwenden",
+        "Wechselwirkungen zwischen Organismen und Umwelt erläutern"
+      ],
+      "areas": [
+        {
+          "id": "sks-bio-k9-verhalten",
+          "title": "Grundlagen des Verhaltens anwenden",
+          "topics": [
+            {
+              "id": "sks-bio-rs-k9-verhalten-reizbarkeit",
+              "title": "Reizbarkeit und Sinne",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reiz",
+                "Reaktion",
+                "Sinne"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k9-verhalten-reflexe",
+              "title": "Nervenzelle, Reflex und Reflexbogen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reflex",
+                "Nervenzelle"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k9-verhalten-nervensysteme",
+              "title": "Nervensysteme und Gehirn",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nervensystem",
+                "Gehirn",
+                "vegetativ"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k9-verhalten-sinnesorgane",
+              "title": "Sinnesorgane: Auge, Ohr, Akkommodation",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Auge",
+                "Ohr",
+                "Akkommodation",
+                "Sinnesorgan"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k9-verhalten-nerven-gesundheit",
+              "title": "Gesunderhaltung von Sinnesorganen und Nervensystem",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gesundheit",
+                "Lärm"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k9-verhalten-drogen",
+              "title": "Drogen, Sucht und Folgen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Drogen",
+                "Sucht",
+                "Nikotin",
+                "Alkohol"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k9-verhalten-verhaltensanpassung",
+              "title": "Verhaltensanpassungen und Anpassungswert",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verhalten",
+                "Prägung",
+                "Anpassung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k9-verhalten-lernen",
+              "title": "Lernen, Lerntypen und Verhaltensexperimente",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lernen",
+                "Lerntyp",
+                "Gedächtnis"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "sks-bio-k9-oekosystem",
+          "title": "Wechselwirkungen zwischen Organismen und Umwelt erläutern",
+          "topics": [
+            {
+              "id": "sks-bio-rs-k9-oekosystem-oekosystem",
+              "title": "Ökosystem und Biosphäre als System",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ökosystem",
+                "Biotop",
+                "Biozönose",
+                "Biosphäre"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k9-oekosystem-umweltfaktoren",
+              "title": "Abiotische und biotische Umweltfaktoren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "abiotisch",
+                "biotisch",
+                "Umweltfaktor"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k9-oekosystem-angepasstheit",
+              "title": "Angepasstheit an Umweltfaktoren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Angepasstheit",
+                "Wiese"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k9-oekosystem-nahrungsbeziehungen",
+              "title": "Nahrungsbeziehungen in Ökosystemen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nahrungskette",
+                "Nahrungsnetz",
+                "Produzent",
+                "Konsument"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k9-oekosystem-stoffkreislaeufe",
+              "title": "Stoffkreisläufe und Energiefluss",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stoffkreislauf",
+                "Energiefluss",
+                "Stickstoff"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k9-oekosystem-experimente-pflanzen",
+              "title": "Experimente zum Pflanzenwachstum (Licht, Wasser, Nährsalze)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Experiment",
+                "Pflanzenwachstum",
+                "Licht",
+                "Wasser"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k9-oekosystem-arten-bestimmen",
+              "title": "Arten im Ökosystem bestimmen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bestimmen",
+                "Artenkenntnis"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k9-oekosystem-eingriffe",
+              "title": "Eingriffe des Menschen in Ökosysteme",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Eingriff",
+                "Gewässer",
+                "Klima",
+                "Treibhauseffekt"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k9-oekosystem-nachhaltigkeit",
+              "title": "Nachhaltige Entwicklung, drei Säulen, AGENDA 21",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nachhaltigkeit",
+                "AGENDA 21",
+                "regenerative Energien"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sks-rs-biologie-klasse-10",
+      "title": "Klasse 10 · Realschulabschluss",
+      "subjectTitle": "Biologie",
+      "gradeTitle": "Klasse 10",
+      "description": "Biologie Realschulabschluss (Fachlehrplan Sekundarschule Biologie): Vererbungsvorgänge als Merkmal des Lebens darstellen und deren Gesetzmäßigkeiten anwenden; Grundlagen der Evolution interpretieren.",
+      "searchHints": [
+        "Biologie",
+        "Klasse 10",
+        "Vererbungsvorgänge als Merkmal des Lebens darstellen und deren Gesetzmäßigkeiten anwenden",
+        "Grundlagen der Evolution interpretieren"
+      ],
+      "areas": [
+        {
+          "id": "sks-bio-k10-genetik",
+          "title": "Vererbungsvorgänge als Merkmal des Lebens darstellen und deren Gesetzmäßigkeiten anwenden",
+          "topics": [
+            {
+              "id": "sks-bio-rs-k10-genetik-variabilitaet",
+              "title": "Variabilität als Ausdruck genetischer Vielfalt",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Variabilität",
+                "Vielfalt"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k10-genetik-zellteilung",
+              "title": "Fortpflanzungsformen und Zellteilungsvorgänge",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mitose",
+                "Meiose",
+                "Zellteilung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k10-genetik-mendel",
+              "title": "1. und 2. mendelsche Regel",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mendel",
+                "Kreuzung",
+                "Uniformitätsregel"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k10-genetik-dna-struktur",
+              "title": "Struktur der DNA",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "DNA",
+                "Gen",
+                "Chromosom"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k10-genetik-dna-funktion",
+              "title": "Funktion der DNA, Replikation",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Replikation",
+                "DNA-Funktion"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k10-genetik-mutation",
+              "title": "Mutation und Erbkrankheiten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mutation",
+                "Erbkrankheit"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k10-genetik-modifikation",
+              "title": "Modifikation als Anpassung innerhalb genetischer Grenzen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Modifikation",
+                "Umwelteinfluss"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k10-genetik-humangenetik",
+              "title": "Humangenetik und Blutgruppen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Humangenetik",
+                "Blutgruppen"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k10-genetik-gentechnik",
+              "title": "Klassische Züchtung und Gentechnik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Züchtung",
+                "Gentechnik",
+                "transgen"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "sks-bio-k10-evolution",
+          "title": "Grundlagen der Evolution interpretieren",
+          "topics": [
+            {
+              "id": "sks-bio-rs-k10-evolution-komplexitaet",
+              "title": "Entwicklung von einfachen zu komplexen Organismen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Erdzeitalter",
+                "Fossil",
+                "Progression"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k10-evolution-theorien",
+              "title": "Evolutionstheorien und Entstehung des Lebens",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Darwin",
+                "Lamarck",
+                "Theorie"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k10-evolution-faktoren",
+              "title": "Evolutionsfaktoren: Variabilität, Selektion, Artbildung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Selektion",
+                "Mutation",
+                "Artbildung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k10-evolution-belege",
+              "title": "Evolutionsbelege",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Belege",
+                "Homologie",
+                "Fossilien"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k10-evolution-angepasstheit-evolution",
+              "title": "Angepasstheit als Ergebnis der Evolution",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Angepasstheit",
+                "Spezialisierung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k10-evolution-stammesgeschichte-mensch",
+              "title": "Stammesgeschichte des Menschen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mensch",
+                "Menschenaffen",
+                "Hominiden"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-bio-rs-k10-evolution-gleichwertigkeit",
+              "title": "Biologische und kulturelle Evolution, Gleichwertigkeit der Menschen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kultur",
+                "Gleichwertigkeit"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": []
+}

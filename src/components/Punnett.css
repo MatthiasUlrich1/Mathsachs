@@ -1,0 +1,187 @@
+.punnett {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0 4px;
+  width: 100%;
+}
+
+.punnett__instruction {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--pencil);
+  text-align: center;
+}
+
+.punnett__parents {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1rem;
+}
+
+.punnett__square {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 100%;
+  max-width: 420px;
+  /* Typing and tapping only: page scroll keeps working. */
+  touch-action: manipulation;
+}
+
+.punnett__row {
+  display: grid;
+  grid-template-columns: 56px repeat(var(--punnett-n, 2), minmax(0, 1fr));
+  gap: 4px;
+}
+
+.punnett__axis {
+  display: grid;
+  grid-template-columns: 5.5rem repeat(var(--punnett-n, 2), minmax(0, 1fr));
+  gap: 4px;
+  align-items: center;
+}
+
+.punnett__axis-name {
+  font-size: 0.95rem;
+  color: var(--pencil);
+}
+
+.punnett__slot {
+  position: relative;
+  display: block;
+  min-width: 0;
+}
+
+.punnett__input,
+.punnett__given {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  padding: 2px;
+  text-align: center;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: var(--radius-control);
+}
+
+.punnett__input {
+  border: 1px solid var(--pencil);
+  background: var(--surface);
+  color: var(--graphite);
+}
+
+.punnett__input--active {
+  border-color: var(--ink);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--ink) 35%, transparent);
+}
+
+.punnett__input:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 1px;
+}
+
+.punnett__input:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+.punnett__input--ok {
+  border-color: var(--tick);
+  background: color-mix(in srgb, var(--tick) 12%, var(--surface));
+}
+
+.punnett__input--bad {
+  border-color: var(--correction);
+  background: color-mix(in srgb, var(--correction) 12%, var(--surface));
+}
+
+.punnett__mark {
+  position: absolute;
+  top: 0;
+  right: 3px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  line-height: 1.2;
+  pointer-events: none;
+}
+
+.punnett__mark--ok {
+  color: var(--tick);
+}
+
+.punnett__mark--bad {
+  color: var(--correction);
+}
+
+.punnett__given {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--grid);
+  color: var(--graphite);
+  white-space: nowrap;
+}
+
+.punnett__given--solution {
+  background: color-mix(in srgb, var(--tick) 10%, var(--surface));
+}
+
+.punnett__palette {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  touch-action: manipulation;
+}
+
+.punnett__chip {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 1.5px solid var(--pencil);
+  border-radius: var(--radius-control);
+  background: var(--surface);
+  color: var(--graphite);
+  font: inherit;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.punnett__chip:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 1px;
+}
+
+.punnett__chip--tool {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.punnett__solution {
+  width: 100%;
+  max-width: 420px;
+}
+
+.punnett__solution-title {
+  margin: 0 0 4px;
+  font-weight: 700;
+}
+
+.punnett__solution-line {
+  margin: 0 0 8px;
+}
+
+.punnett__solution-item {
+  margin-right: 0.6em;
+  font-weight: 600;
+}

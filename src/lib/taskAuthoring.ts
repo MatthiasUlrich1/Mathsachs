@@ -27,6 +27,12 @@ import {
   barChartTask,
   pieChartTask,
   curveDrawTask,
+  foodWebTask,
+  idKeyTask,
+  microscopeTask,
+  sequenceTask,
+  punnettTask,
+  pedigreeTask,
   clockTask,
   symmetryDrawTask,
   paramSliderTask,
@@ -37,6 +43,12 @@ import {
 import type { ClockTaskInput, SymmetryDrawTaskInput } from '../curriculum/taskHelpers'
 import { symParseCells } from './symmetryDrawLogic'
 import { cdParseFeatureLine, cdParsePointLines, type CdFeature } from './curveDrawLogic'
+import { fwParseEdgeLines, fwParseNodeLines, fwParseRoleLines } from './foodWebLogic'
+import { PEDIGREE_MODES, pedigreeParsePartnerLines, pedigreeParsePersonLines, type InheritanceMode, type PedigreeAsk } from './pedigreeLogic'
+import { idkParseCoupletLines, idkParseTaxonLines } from './idKeyLogic'
+import { micParseNameList, micParseNumberList, micParsePartNames, type MicBuildInput, type MicSpecimen } from './microscopeLogic'
+import { MIC_PART_IDS } from './microscopeGeometry'
+import { seqNormalizeSequence, seqParseAsk, type SeqAlphabet, type SeqBuildInput, type SeqMutation } from './sequenceLogic'
 import { parseNumber } from './num'
 import type { MeterInstrument, MeterMode } from './meterGeometry'
 import type { StopwatchAnimation, StopwatchMode, StopwatchResolution } from './stopwatchGeometry'
@@ -122,6 +134,12 @@ export type AuthoringElementType =
   | 'barChart'
   | 'pieChart'
   | 'curveDraw'
+  | 'foodWeb'
+  | 'punnett'
+  | 'pedigree'
+  | 'idKey'
+  | 'microscope'
+  | 'sequence'
   | 'clock'
   | 'symmetryDraw'
   | 'pairMatch'
@@ -165,6 +183,12 @@ export const AUTHORING_ELEMENT_OPTIONS: Array<{
   { id: 'barChart', label: 'Säulendiagramm zeichnen (Balkenhöhen ziehen)' },
   { id: 'pieChart', label: 'Kreisdiagramm zeichnen (Sektorgrenzen ziehen)' },
   { id: 'curveDraw', label: 'Kurve zeichnen (freihand oder über Stützpunkte)' },
+  { id: 'foodWeb', label: 'Nahrungsnetz (Pfeile zeichnen, Rollen zuordnen)' },
+  { id: 'punnett', label: 'Kreuzungsschema / Punnett-Quadrat (Gameten und Genotypen eintragen)' },
+  { id: 'pedigree', label: 'Stammbaum-Analyse (Erbgang bestimmen, Genotypen wählen)' },
+  { id: 'idKey', label: 'Bestimmungsschlüssel (Weg durch den Schlüssel, Art wählen, Lebewesen einordnen)' },
+  { id: 'microscope', label: 'Mikroskop (Teile benennen, Vergrößerung einstellen oder berechnen, scharf stellen)' },
+  { id: 'sequence', label: 'Sequenz-Editor (Gegenstrang, Transkription, Translation, Mutation)' },
   { id: 'clock', label: 'Uhr (Zeiger verschieben)' },
   { id: 'symmetryDraw', label: 'Symmetrische Figur ergänzen (Felder färben)' },
 ]
@@ -619,6 +643,66 @@ export function validateDraft(draft: DraftAuthoringTask): string[] {
       }
       break
     }
+    case 'punnett': {
+      try {
+        punnettTask({ question: 'q', solution: 's', explanation: 'e', ...punnettInputFromProps(p) })
+      } catch (e) {
+        errors.push(
+          `Kreuzungsschema: Eltern-Genotypen mit gleichen Merkmalen (Monohybrid „Aa“, Dihybrid „AaBb“ mit zwei verschiedenen Buchstaben; X-chromosomal „XAXa“ und „XaY“), vorgegebene Felder als Nummern ab 0 (Zeile für Zeile), Namen höchstens 12 Zeichen. (${e instanceof Error ? e.message : String(e)})`,
+        )
+      }
+      break
+    }
+    case 'idKey': {
+      try {
+        idKeyTask({ question: 'q', solution: 's', explanation: 'e', ...idKeyInputFromProps(p) })
+      } catch (e) {
+        errors.push(
+          `Bestimmungsschlüssel: Arten je Zeile als „Name | Merkmal = Wert; Merkmal = Wert | Beschreibung“ (Merkmale und Beschreibung für das Fundstück bzw. beim Einordnen für alle), Schlüssel je Aussage eine Zeile „1a | Merkmal = Wert | Text | Ziel“ (Ziel: Nummer oder Name der Art; 1a und 1b mit demselben Merkmal), Fundstück = Name der Art. (${e instanceof Error ? e.message : String(e)})`,
+        )
+      }
+      break
+    }
+    case 'microscope': {
+      try {
+        microscopeTask({ question: 'q', solution: 's', explanation: 'e', ...microscopeInputFromProps(p) })
+      } catch (e) {
+        errors.push(
+          `Mikroskop: Bauteile als Namen mit Komma (leer = alle zehn, mindestens drei; erlaubt Okular, Tubus, Objektivrevolver, Objektiv, Objekttisch, Blende, Lichtquelle, Stativ, Feintrieb, Grobtrieb), beim Einstellen ganze Zahlen für Okulare und Objektive (2 bis 4 Objektive) und die gesuchte Gesamtvergrößerung, beim Scharfstellen die scharfe Stellung (10 bis 100; bei starker Vergrößerung nur mit dem Feintrieb zu treffen). (${e instanceof Error ? e.message : String(e)})`,
+        )
+      }
+      break
+    }
+    case 'sequence': {
+      try {
+        sequenceTask({ question: 'q', solution: 's', explanation: 'e', ...sequenceInputFromProps(p) })
+      } catch (e) {
+        errors.push(
+          `Sequenz-Editor: DNA nur mit A, T, G, C (kein U), RNA nur mit A, U, G, C; Gegenstrang und Transkription 3 bis 36 Basen, Translation Länge durch 3 teilbar (Stoppcodon nur am Ende), Mutation 6 bis 36 Basen durch 3 teilbar, Position ab 1, genau ein Ereignis. (${e instanceof Error ? e.message : String(e)})`,
+        )
+      }
+      break
+    }
+    case 'pedigree': {
+      try {
+        pedigreeTask({ question: 'q', solution: 's', explanation: 'e', ...pedigreeInputFromProps(p) })
+      } catch (e) {
+        errors.push(
+          `Stammbaum: Personen je Zeile als „Id | m/w | Merkmal ja/nein | Vater | Mutter | Zusatz“ (Id wie „II-3“, Nummern je Generation von links ohne Lücke, Partner und Geschwister nebeneinander, Zusatz heterozygot/homozygot optional), der Erbgang muss zum Stammbaum passen und bei „Erbgang bestimmen“ eindeutig sein. (${e instanceof Error ? e.message : String(e)})`,
+        )
+      }
+      break
+    }
+    case 'foodWeb': {
+      try {
+        foodWebTask({ question: 'q', solution: 's', explanation: 'e', ...foodWebInputFromProps(p) })
+      } catch (e) {
+        errors.push(
+          `Nahrungsnetz: Lebewesen je Zeile als „Name | Zeile | Spalte“ (Name höchstens 16 Zeichen, Zeile ab 0 = unten, Spalte 0–4; bei einer Kette reichen die Namen), Pfeile je Zeile als „Gefressener > Fresser“, Rollen je Zeile als „Name = Produzent“ (dann für alle Lebewesen). (${e instanceof Error ? e.message : String(e)})`,
+        )
+      }
+      break
+    }
     case 'pieChart': {
       try {
         pieChartTask({ question: 'q', solution: 's', explanation: 'e', ...pieChartInputFromProps(p) })
@@ -981,8 +1065,20 @@ export function draftToTask(draft: DraftAuthoringTask): Task {
       return withVisual(barChartTask({ question, solution, explanation, ...barChartInputFromProps(p) }))
     case 'pieChart':
       return withVisual(pieChartTask({ question, solution, explanation, ...pieChartInputFromProps(p) }))
+    case 'idKey':
+      return withVisual(idKeyTask({ question, solution, explanation, ...idKeyInputFromProps(p) }))
+    case 'microscope':
+      return withVisual(microscopeTask({ question, solution, explanation, ...microscopeInputFromProps(p) }))
+    case 'sequence':
+      return withVisual(sequenceTask({ question, solution, explanation, ...sequenceInputFromProps(p) }))
+    case 'foodWeb':
+      return withVisual(foodWebTask({ question, solution, explanation, ...foodWebInputFromProps(p) }))
     case 'curveDraw':
       return withVisual(curveDrawTask({ question, solution, explanation, ...curveDrawInputFromProps(p) }))
+    case 'pedigree':
+      return withVisual(pedigreeTask({ question, solution, explanation, ...pedigreeInputFromProps(p) }))
+    case 'punnett':
+      return withVisual(punnettTask({ question, solution, explanation, ...punnettInputFromProps(p) }))
     case 'clock':
       return withVisual(clockTask({ question, solution, explanation, ...clockInputFromProps(p) }))
     case 'symmetryDraw':
@@ -1344,6 +1440,75 @@ ${b.time ? `  time: ${JSON.stringify(b.time)},\n` : ''}${b.angle !== undefined ?
 })`
       break
     }
+    case 'idKey': {
+      const k = idKeyInputFromProps(p)
+      call = `idKeyTask({
+  question: ${q},
+${k.mode !== 'walk' ? `  mode: ${JSON.stringify(k.mode)},\n` : ''}  couplets: ${JSON.stringify(k.couplets)},
+  taxa: ${JSON.stringify(k.taxa)},
+${k.specimen ? `  specimen: ${JSON.stringify(k.specimen)},\n` : ''}${k.imageSrc ? `  imageSrc: ${JSON.stringify(k.imageSrc)},\n  imageAlt: ${JSON.stringify(k.imageAlt)},\n  imageCredit: ${JSON.stringify(k.imageCredit)},\n` : ''}  solution: ${sol},
+  explanation: ${expl},
+})`
+      break
+    }
+    case 'microscope': {
+      const m = microscopeInputFromProps(p)
+      const lines: string[] = []
+      if (m.mode !== 'parts') lines.push(`  mode: ${JSON.stringify(m.mode)},`)
+      if (m.mode === 'parts') {
+        if (m.parts && m.parts.length !== MIC_PART_IDS.length) lines.push(`  parts: ${JSON.stringify(m.parts)},`)
+        if (m.extraNames?.length) lines.push(`  extraNames: ${JSON.stringify(m.extraNames)},`)
+      } else if (m.mode === 'magnify') {
+        if (m.ask === 'compute') lines.push(`  ask: 'compute',`)
+        if (m.eyepieces && JSON.stringify(m.eyepieces) !== '[10]') lines.push(`  eyepieces: ${JSON.stringify(m.eyepieces)},`)
+        if (m.objectives && JSON.stringify(m.objectives) !== '[4,10,40]') lines.push(`  objectives: ${JSON.stringify(m.objectives)},`)
+        if (m.ask === 'compute') lines.push(`  eyepiece: ${m.eyepiece},`, `  objective: ${m.objective},`)
+        else lines.push(`  target: ${m.target},`)
+      } else {
+        if (m.specimen && m.specimen !== 'zwiebel') lines.push(`  specimen: ${JSON.stringify(m.specimen)},`)
+        if (m.objective !== undefined && m.objective !== 10) lines.push(`  objective: ${m.objective},`)
+        if (m.eyepiece !== undefined && m.eyepiece !== 10) lines.push(`  eyepiece: ${m.eyepiece},`)
+        lines.push(`  focusAt: ${m.focusAt},`)
+      }
+      call = `microscopeTask({
+  question: ${q},
+${lines.length ? lines.join('\n') + '\n' : ''}  solution: ${sol},
+  explanation: ${expl},
+})`
+      break
+    }
+    case 'sequence': {
+      const s = sequenceInputFromProps(p)
+      const lines: string[] = []
+      if (s.mode !== 'complement') lines.push(`  mode: ${JSON.stringify(s.mode)},`)
+      lines.push(`  sequence: ${JSON.stringify(s.sequence)},`)
+      if (s.mode === 'complement' && s.orientation === 'reversed') lines.push(`  orientation: 'reversed',`)
+      if (s.mode === 'transcribe' && s.given === 'coding') lines.push(`  given: 'coding',`)
+      if (s.mode === 'mutate') {
+        if (s.alphabet === 'dna') lines.push(`  alphabet: 'dna',`)
+        lines.push(`  mutation: ${JSON.stringify(s.mutation)},`)
+        if (s.ask && s.ask.length !== 3) lines.push(`  ask: ${JSON.stringify(s.ask)},`)
+        if (s.showProteins) lines.push(`  showProteins: true,`)
+      }
+      if ((s.mode === 'translate' || s.mode === 'mutate') && s.reference && s.reference !== 'both') lines.push(`  reference: ${JSON.stringify(s.reference)},`)
+      call = `sequenceTask({
+  question: ${q},
+${lines.join('\n')}
+  solution: ${sol},
+  explanation: ${expl},
+})`
+      break
+    }
+    case 'foodWeb': {
+      const f = foodWebInputFromProps(p)
+      call = `foodWebTask({
+  question: ${q},
+${f.variant === 'chain' ? `  variant: 'chain',\n` : ''}  nodes: ${JSON.stringify(f.nodes)},
+${f.edges ? `  edges: ${JSON.stringify(f.edges)},\n` : ''}${f.optionalEdges.length ? `  optionalEdges: ${JSON.stringify(f.optionalEdges)},\n` : ''}${f.givenEdges.length ? `  givenEdges: ${JSON.stringify(f.givenEdges)},\n` : ''}${Object.keys(f.roles).length ? `  roles: ${JSON.stringify(f.roles)},\n` : ''}  solution: ${sol},
+  explanation: ${expl},
+})`
+      break
+    }
     case 'pieChart': {
       const b = pieChartInputFromProps(p)
       call = `pieChartTask({
@@ -1363,6 +1528,29 @@ ${b.snapPercent !== 5 ? `  snapPercent: ${b.snapPercent},\n` : ''}${b.tolerance 
   xAxis: ${axis(c.xAxis)},
   yAxis: ${axis(c.yAxis)},
 ${c.target ? `  target: ${JSON.stringify(c.target)},\n` : `  sample: ${JSON.stringify(c.sample)},\n`}${c.features.length ? `  features: ${JSON.stringify(c.features)},\n` : ''}${c.tolerance ? `  tolerance: ${JSON.stringify(c.tolerance)},\n` : ''}${c.keyXs.length ? `  keyXs: ${JSON.stringify(c.keyXs)},\n` : ''}${c.coverage !== undefined ? `  coverage: ${c.coverage},\n` : ''}  solution: ${sol},
+  explanation: ${expl},
+})`
+      break
+    }
+    case 'pedigree': {
+      const g = pedigreeInputFromProps(p)
+      call = `pedigreeTask({
+  question: ${q},
+  persons: ${JSON.stringify(g.persons)},
+${g.partners.length ? `  partners: ${JSON.stringify(g.partners)},\n` : ''}  inheritance: ${JSON.stringify(g.inheritance)},
+  ask: ${JSON.stringify(g.ask)},
+${g.askPersons.length ? `  askPersons: ${JSON.stringify(g.askPersons)},\n` : ''}${g.reason ? '  reason: true,\n' : ''}${g.trait ? `  trait: ${JSON.stringify(g.trait)},\n` : ''}  solution: ${sol},
+  explanation: ${expl},
+})`
+      break
+    }
+    case 'punnett': {
+      const k = punnettInputFromProps(p)
+      call = `punnettTask({
+  question: ${q},
+  parent1: ${JSON.stringify(k.parent1)},
+  parent2: ${JSON.stringify(k.parent2)},
+${k.xLinked ? '  xLinked: true,\n' : ''}${k.mode !== 'full' ? `  mode: ${JSON.stringify(k.mode)},\n` : ''}${k.givenCells.length ? `  givenCells: ${JSON.stringify(k.givenCells)},\n` : ''}${k.parentLabels ? `  parentLabels: ${JSON.stringify(k.parentLabels)},\n` : ''}  solution: ${sol},
   explanation: ${expl},
 })`
       break
@@ -1653,6 +1841,48 @@ const symmetryInputFromProps = (p: Record<string, unknown>): Pick<SymmetryDrawTa
   }
 }
 
+/**
+ * Builds the pedigreeTask input of an authoring draft (validated beforehand). Persons are lines "Id | m/w | ja/nein | Vater | Mutter | Zusatz",
+ * partners lines "II-3 + II-4", `askPersons` ids separated by comma / space, `askKind` is mode | genotypes | both.
+ */
+const pedigreeInputFromProps = (p: Record<string, unknown>) => {
+  const kind = p.askKind === 'genotypes' || p.askKind === 'both' ? p.askKind : 'mode'
+  const ask: PedigreeAsk[] = kind === 'both' ? ['mode', 'genotypes'] : [kind]
+  const inheritance = (PEDIGREE_MODES as readonly string[]).includes(String(p.inheritance)) ? (p.inheritance as InheritanceMode) : 'ar'
+  const trait = String(p.trait ?? '').trim()
+  return {
+    persons: pedigreeParsePersonLines(String(p.persons ?? '')),
+    partners: pedigreeParsePartnerLines(String(p.partners ?? '')),
+    inheritance,
+    ask,
+    askPersons: ask.includes('genotypes') ? String(p.askPersons ?? '').split(/[\s,;]+/).filter(Boolean) : [],
+    reason: ask.includes('mode') && p.reason === true,
+    ...(trait ? { trait } : {}),
+  }
+}
+
+/**
+ * Builds the punnettTask input of an authoring draft (validated beforehand). `givenCells` are cell numbers from 0 (row by row),
+ * separated by comma / space; `label1` / `label2` are optional parent names (both or none).
+ */
+const punnettInputFromProps = (p: Record<string, unknown>) => {
+  const mode: 'gametes' | 'grid' | 'full' = p.mode === 'gametes' || p.mode === 'grid' ? p.mode : 'full'
+  const given = String(p.givenCells ?? '')
+    .split(/[\s,;]+/)
+    .filter(Boolean)
+    .map(Number)
+  const l1 = String(p.label1 ?? '').trim()
+  const l2 = String(p.label2 ?? '').trim()
+  return {
+    parent1: String(p.parent1 ?? '').trim(),
+    parent2: String(p.parent2 ?? '').trim(),
+    xLinked: p.xLinked === true,
+    mode,
+    givenCells: given,
+    ...(l1 || l2 ? { parentLabels: [l1 || 'Elter 1', l2 || 'Elter 2'] as [string, string] } : {}),
+  }
+}
+
 /** Builds the ratioBarTask input of an authoring draft (validated beforehand). */
 const ratioInputFromProps = (p: Record<string, unknown>) => ({
   mode: (p.mode === 'split' ? 'split' : 'colour') as 'colour' | 'split',
@@ -1766,6 +1996,90 @@ const curveDrawInputFromProps = (p: Record<string, unknown>) => {
     ...(abs !== undefined ? { tolerance: { abs } } : {}),
     keyXs: onlyFeatures ? [] : keyXs,
     ...(coveragePercent !== undefined ? { coverage: coveragePercent / 100 } : {}),
+  }
+}
+
+/**
+ * Builds the idKeyTask input of an authoring draft (validated beforehand). Taxa: lines "Name | Merkmal = Wert; ... | Beschreibung" (ids t1, t2, ...);
+ * key: one lead per line "1a | Merkmal = Wert | Text | Ziel" (Ziel = Nummer oder Name der Art); the specimen is given by the name of its taxon.
+ */
+const idKeyInputFromProps = (p: Record<string, unknown>) => {
+  const taxa = idkParseTaxonLines(String(p.taxa ?? ''))
+  const couplets = idkParseCoupletLines(String(p.couplets ?? ''), taxa)
+  const mode = p.mode === 'result' || p.mode === 'build' ? p.mode : ('walk' as const)
+  const specName = String(p.specimen ?? '').trim()
+  const specimen = specName === '' ? undefined : taxa.find((t) => t.label.toLowerCase() === specName.toLowerCase())?.id
+  if (specName !== '' && !specimen) throw new Error(`Fundstück „${specName}“ ist keine Art der Liste`)
+  const src = String(p.imageSrc ?? '').trim()
+  return {
+    mode: mode as 'walk' | 'result' | 'build',
+    couplets,
+    taxa,
+    ...(specimen ? { specimen } : {}),
+    ...(src ? { imageSrc: src, imageAlt: String(p.imageAlt ?? '').trim(), imageCredit: String(p.imageCredit ?? '').trim() } : {}),
+  }
+}
+
+/**
+ * Builds the microscopeTask input of an authoring draft (validated beforehand). Parts: names separated by commas (empty = all ten); lists of
+ * numbers for eyepieces and objectives; the requested total (choose) or the shown pair (compute); the sharp position (focus).
+ */
+const microscopeInputFromProps = (p: Record<string, unknown>): MicBuildInput & { mode: 'parts' | 'magnify' | 'focus' } => {
+  const mode = p.mode === 'magnify' || p.mode === 'focus' ? p.mode : ('parts' as const)
+  const num = (v: unknown): number | undefined => {
+    const t = String(v ?? '').trim()
+    return t === '' ? undefined : Number(t.replace(',', '.'))
+  }
+  if (mode === 'parts') {
+    const extra = micParseNameList(String(p.extraNames ?? ''))
+    return { mode: 'parts' as const, parts: micParsePartNames(String(p.parts ?? '')), ...(extra.length ? { extraNames: extra } : {}) }
+  }
+  if (mode === 'magnify') {
+    const ask = p.ask === 'compute' ? ('compute' as const) : ('choose' as const)
+    const eyepieces = micParseNumberList(String(p.eyepieces ?? '10'))
+    const objectives = micParseNumberList(String(p.objectives ?? '4, 10, 40'))
+    return { mode: 'magnify' as const, ask, eyepieces, objectives, ...(ask === 'compute' ? { eyepiece: num(p.eyepiece), objective: num(p.objective) } : { target: num(p.target) }) }
+  }
+  const spec: MicSpecimen = p.specimen === 'elodea' || p.specimen === 'wangenzellen' ? p.specimen : 'zwiebel'
+  return { mode: 'focus' as const, specimen: spec, objective: num(p.objective) ?? 10, eyepiece: num(p.eyepiece) ?? 10, focusAt: num(p.focusAt) }
+}
+
+/**
+ * Builds the sequenceTask input of an authoring draft (validated beforehand). The mutation position is typed from 1 (the n-th base);
+ * the asked items as "Position, Art, Folge" (empty = all three).
+ */
+const sequenceInputFromProps = (p: Record<string, unknown>): SeqBuildInput & { mode: NonNullable<SeqBuildInput['mode']> } => {
+  const mode = p.mode === 'transcribe' || p.mode === 'translate' || p.mode === 'mutate' ? p.mode : ('complement' as const)
+  const rawSequence = String(p.sequence ?? '')
+  const reference = p.reference === 'sun' || p.reference === 'table' || p.reference === 'none' ? p.reference : ('both' as const)
+  const sequence = seqNormalizeSequence(rawSequence, mode === 'translate' ? 'rna' : mode === 'mutate' && p.alphabet !== 'dna' ? 'rna' : 'dna') ?? rawSequence
+  if (mode === 'complement') return { mode, sequence, ...(p.orientation === 'reversed' ? { orientation: 'reversed' as const } : {}) }
+  if (mode === 'transcribe') return { mode, sequence, ...(p.given === 'coding' ? { given: 'coding' as const } : {}) }
+  if (mode === 'translate') return { mode, sequence, reference }
+  const alphabet: SeqAlphabet = p.alphabet === 'dna' ? 'dna' : 'rna'
+  const num = (v: unknown): number => Number(String(v ?? '').trim().replace(',', '.'))
+  const position = num(p.mutPosition) - 1
+  const kind: SeqMutation['kind'] = p.mutKind === 'insertion' || p.mutKind === 'deletion' ? p.mutKind : 'substitution'
+  const bases = seqNormalizeSequence(String(p.mutBases ?? ''), alphabet) ?? ''
+  const mutation: SeqMutation =
+    kind === 'substitution' ? { kind, position, to: bases } : kind === 'insertion' ? { kind, position, bases } : { kind, position, count: num(p.mutCount) }
+  return { mode, sequence, alphabet, mutation, ask: seqParseAsk(String(p.ask ?? '')), showProteins: p.showProteins === true || p.showProteins === 'yes', reference }
+}
+
+/**
+ * Builds the foodWebTask input of an authoring draft (validated beforehand). Organisms are lines "Name | Zeile | Spalte" with the ids n1, n2, ...;
+ * arrows are lines "Gefressener > Fresser", roles lines "Name = Produzent". Without arrows a chain takes the order of the organisms.
+ */
+const foodWebInputFromProps = (p: Record<string, unknown>) => {
+  const nodes = fwParseNodeLines(String(p.nodes ?? ''))
+  const edges = fwParseEdgeLines(String(p.edges ?? ''), nodes)
+  return {
+    variant: (p.variant === 'chain' ? 'chain' : 'web') as 'chain' | 'web',
+    nodes,
+    ...(edges.length ? { edges } : {}),
+    optionalEdges: fwParseEdgeLines(String(p.optionalEdges ?? ''), nodes),
+    givenEdges: fwParseEdgeLines(String(p.givenEdges ?? ''), nodes),
+    roles: fwParseRoleLines(String(p.roles ?? ''), nodes),
   }
 }
 

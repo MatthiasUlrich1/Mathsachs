@@ -1,10 +1,16 @@
 import type { Task, UserInput } from '../curriculum/types'
 import { bcTouched } from '../lib/barChartLogic'
 import { cdTouched } from '../lib/curveDrawLogic'
+import { fwTouched } from '../lib/foodWebLogic'
 import { ckTouched } from '../lib/clockLogic'
 import { symTouched } from '../lib/symmetryDrawLogic'
 import { pcTouched } from '../lib/pieChartLogic'
 import { treeAnyInput } from '../lib/treeDiagramLogic'
+import { punnettTouched } from '../lib/punnettLogic'
+import { pedigreeTouched } from '../lib/pedigreeLogic'
+import { idkTouched } from '../lib/idKeyLogic'
+import { micTouched } from '../lib/microscopeLogic'
+import { seqTouched } from '../lib/sequenceLogic'
 
 /** True when the learner has entered something beyond the blank widget state. */
 export function examAnswerAttempted(_task: Task, input: UserInput): boolean {
@@ -94,9 +100,27 @@ export function examAnswerAttempted(_task: Task, input: UserInput): boolean {
     case 'barChart':
       // Untouched = no bar moved (bars at their start height are not an answer).
       return bcTouched(input.values)
+    case 'foodWeb':
+      // Untouched = no arrow drawn and no role assigned (the cards and fixed arrows are not an answer).
+      return fwTouched(input)
     case 'curveDraw':
       // Untouched = nothing drawn (an empty curve is not an answer).
       return cdTouched(input.curve)
+    case 'punnett':
+      // Untouched = every gamete and genotype field empty.
+      return punnettTouched(input)
+    case 'pedigree':
+      // Untouched = no mode chosen, nothing marked, no genotype selected.
+      return pedigreeTouched(input)
+    case 'idKey':
+      // Untouched = nothing walked, picked or placed.
+      return idkTouched(input)
+    case 'microscope':
+      // Untouched = no name placed, no lens chosen, nothing typed, knobs never moved.
+      return micTouched(input)
+    case 'sequence':
+      // Untouched = no box filled, no base marked, no type or consequence chosen.
+      return seqTouched(input)
     case 'numberLine':
     case 'paramSlider':
       // Defaults look "filled" — only score when the caller locks the task (leave/submit).
