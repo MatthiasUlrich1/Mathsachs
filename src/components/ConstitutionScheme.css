@@ -1,0 +1,364 @@
+.cs {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0 4px;
+  width: 100%;
+  box-sizing: border-box;
+  color: var(--graphite);
+}
+
+.cs__instruction,
+.cs__hints {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--pencil);
+  text-align: center;
+  max-width: 640px;
+}
+
+.cs__hints {
+  list-style: none;
+  padding: 0;
+  color: var(--graphite);
+}
+
+.cs__legend {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  justify-content: center;
+  font-size: 0.8rem;
+}
+
+.cs__legend li {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.cs__sample {
+  width: 34px;
+  height: 10px;
+  flex: none;
+}
+
+.cs__sample line {
+  stroke: var(--graphite);
+  stroke-width: 1.6px;
+}
+
+.cs__sample polygon {
+  fill: var(--graphite);
+}
+
+.cs__figures {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  width: 100%;
+  max-width: 540px;
+}
+
+/* Two schemes: below each other on phones, side by side when there is room. */
+.cs__figures--two {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  max-width: 960px;
+  align-items: start;
+}
+
+.cs__figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+  min-width: 0;
+}
+
+.cs__head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 8px;
+  justify-content: center;
+  align-items: baseline;
+  font-size: 0.85rem;
+}
+
+.cs__note {
+  padding: 0 6px;
+  border: 1px solid var(--pencil);
+  border-radius: var(--radius-chip);
+  font-size: 0.75rem;
+}
+
+.cs__svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.cs__box rect {
+  fill: color-mix(in srgb, var(--ink) 8%, var(--surface));
+  stroke: var(--graphite);
+  stroke-width: 1.2px;
+}
+
+.cs__box text {
+  fill: var(--graphite);
+  pointer-events: none;
+}
+
+.cs__box.is-open {
+  cursor: pointer;
+  outline: none;
+}
+
+.cs__box.is-blank rect {
+  fill: var(--surface);
+  stroke-dasharray: 5 3;
+}
+
+.cs__box.is-filled rect {
+  stroke-dasharray: none;
+}
+
+.cs__box .cs__empty {
+  fill: var(--pencil);
+  font-weight: 700;
+}
+
+.cs__box.is-selected rect,
+.cs__box.is-marked rect {
+  fill: color-mix(in srgb, var(--marker) 45%, var(--surface));
+  stroke-width: 3px;
+}
+
+.cs__box.is-open:focus-visible rect {
+  stroke: var(--ink);
+  stroke-width: 3.5px;
+}
+
+.cs__box.is-right rect {
+  stroke: var(--tick);
+  stroke-width: 3px;
+  stroke-dasharray: none;
+}
+
+.cs__box.is-wrong rect {
+  stroke: var(--correction);
+  stroke-width: 3px;
+  stroke-dasharray: 6 3;
+}
+
+.cs__box.is-missed rect {
+  stroke: var(--tick);
+  stroke-width: 3px;
+  stroke-dasharray: 2 3;
+}
+
+.cs__code {
+  font-weight: 700;
+}
+
+.cs__arrow polyline {
+  fill: none;
+  stroke: var(--graphite);
+  stroke-width: 1.5px;
+  stroke-linejoin: round;
+}
+
+.cs__arrow polygon {
+  fill: var(--graphite);
+}
+
+.cs__arrow--own polyline,
+.cs__arrow.is-marked polyline {
+  stroke: var(--ink);
+  stroke-width: 2.6px;
+}
+
+.cs__arrow--own polygon,
+.cs__arrow.is-marked polygon {
+  fill: var(--ink);
+}
+
+.cs__arrow--missing polyline,
+.cs__arrow.is-missed polyline,
+.cs__arrow.is-right polyline {
+  stroke: var(--tick);
+  stroke-width: 2.6px;
+}
+
+.cs__arrow--missing polygon,
+.cs__arrow.is-missed polygon,
+.cs__arrow.is-right polygon {
+  fill: var(--tick);
+}
+
+.cs__arrow.is-wrong polyline {
+  stroke: var(--correction);
+  stroke-width: 2.6px;
+}
+
+.cs__arrow.is-wrong polygon {
+  fill: var(--correction);
+}
+
+.cs__label {
+  pointer-events: none;
+}
+
+.cs__label rect {
+  fill: var(--surface);
+  stroke: none;
+}
+
+.cs__label text {
+  fill: var(--graphite);
+  font-weight: 600;
+}
+
+.cs__label .cs__verdict {
+  font-weight: 700;
+  stroke: var(--surface);
+  stroke-width: 3px;
+  paint-order: stroke;
+}
+
+.cs__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.cs__chip,
+.cs__item,
+.cs__tool {
+  font: inherit;
+  font-size: 0.9rem;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.35rem 0.6rem;
+  color: var(--graphite);
+  background: var(--surface);
+  border: 2px solid var(--line);
+  border-radius: var(--radius-control);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.cs__chip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cs__chip.is-active {
+  border-color: var(--ink);
+  background: color-mix(in srgb, var(--marker) 30%, var(--surface));
+  font-weight: 700;
+}
+
+.cs__chip.is-used {
+  border-style: dashed;
+}
+
+.cs__used {
+  font-size: 0.75rem;
+  color: var(--pencil);
+}
+
+.cs__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 720px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
+  gap: 6px;
+}
+
+.cs__list--arrows {
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+
+.cs__item {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  /* room for the status line, so the rows do not move when a mark appears */
+  min-height: 56px;
+  text-align: left;
+}
+
+.cs__item.is-marked {
+  border-color: var(--ink);
+  background: color-mix(in srgb, var(--marker) 25%, var(--surface));
+}
+
+.cs__item.is-right {
+  border-color: var(--tick);
+}
+
+.cs__item.is-wrong {
+  border-color: var(--correction);
+}
+
+.cs__item.is-missed {
+  border-color: var(--tick);
+  border-style: dashed;
+}
+
+.cs__item:disabled,
+.cs__chip:disabled {
+  cursor: default;
+  color: var(--graphite);
+  opacity: 1;
+}
+
+.cs__tool:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+
+.cs__nr {
+  flex: none;
+  min-width: 1.5em;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.cs__body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
+
+.cs__status {
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.cs__status-line {
+  margin: 0;
+  min-height: 1.2em;
+  font-size: 0.85rem;
+  color: var(--pencil);
+}

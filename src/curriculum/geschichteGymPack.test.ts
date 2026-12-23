@@ -12,6 +12,7 @@ import { listVisibleGradeModules } from './registry'
 import { buildGymSachsenGeschichtePack } from './geschichteGymPack'
 import { allGeschichteTopicIds } from './geschichteGymTopics'
 import { isPlayableGeschichteTopic, resolveGeschichteGenerate } from './geschichteGenerators'
+import { isGeschichteNeuCopy } from './geschichteNeuTopics'
 import { FILLED_NEU_TOPIC_IDS, isPlaceholderNeuTopic } from './placeholderNeuIds'
 
 describe('Gymnasium Sachsen Geschichte pack', () => {
@@ -19,7 +20,7 @@ describe('Gymnasium Sachsen Geschichte pack', () => {
     const pack = buildGymSachsenGeschichtePack()
     expect(pack.id).toBe(GYM_SACHSEN_GESCHICHTE_PACK_ID)
     expect(pack.subject).toBe('Geschichte')
-    expect(pack.version).toBe('1.11.0')
+    expect(pack.version).toBe('1.14.0')
     expect(pack.official.map((g) => g.id)).toEqual([
       'geschichte-klasse-5',
       'geschichte-klasse-6',
@@ -37,11 +38,13 @@ describe('Gymnasium Sachsen Geschichte pack', () => {
     const k6Topics = k6.areas.flatMap((a) => a.topics)
     expect(
       k6Topics
-        .filter((t) => !isPlaceholderNeuTopic(t.id))
+        .filter((t) => !isPlaceholderNeuTopic(t.id) && !isGeschichteNeuCopy(t.id))
         .every((t) => t.released === true),
     ).toBe(true)
     expect(
-      k6Topics.filter((t) => isPlaceholderNeuTopic(t.id)).every((t) => t.released === false),
+      k6Topics
+        .filter((t) => isPlaceholderNeuTopic(t.id) || isGeschichteNeuCopy(t.id))
+        .every((t) => t.released === false),
     ).toBe(true)
     const lb4 = k6.areas.find((a) => a.id === 'lb4')!
     expect(lb4.title).toMatch(/Durch die Zeiten/)
@@ -65,7 +68,7 @@ describe('Gymnasium Sachsen Geschichte pack', () => {
     const k5 = grades.find((g) => g.id === 'geschichte-klasse-5')!
     const topics = k5.areas.flatMap((a) => a.topics)
     const filled = topics.filter((t) => !t.neu)
-    const filledNeu = topics.filter((t) => t.neu && !t.outlineOnly)
+    const filledNeu = topics.filter((t) => t.neu && !t.outlineOnly && !isGeschichteNeuCopy(t.id))
     expect(topics.every((t) => t.released === false)).toBe(true)
     expect(filled.every((t) => !t.outlineOnly)).toBe(true)
     // Gefüllte Neu-Themen: spielbar für Entwickler, Badge bleibt, Freigabe ausstehend

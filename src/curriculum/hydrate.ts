@@ -10,6 +10,7 @@ import {
 } from './oberschuleGenerators'
 import { isPlayableBiologieTopic, resolveBiologieGenerate } from './biologieGenerators'
 import { resolveGeschichteGenerate } from './geschichteGenerators'
+import { isGeschichteNeuManaged } from './geschichteNeuTopics'
 import { isPhysikNeuFilled, isPhysikNeuManaged, resolvePhysikGenerate } from './physikGenerators'
 import type { CurriculumPack, PackExtra, PackGrade, PackTask, PackTopic } from './pack'
 import { isPhysikPackTopic, resolvePhysikPackGenerate } from './physikLehrplanPacks'
@@ -195,6 +196,8 @@ export async function hydratePackGrades(pack: CurriculumPack): Promise<Grade[]> 
               subject,
               ...(isPhysikNeuManaged(topic.id)
                 ? { neuFilled: isPhysikNeuFilled(topic.id) }
+                : isGeschichteNeuManaged(topic.id)
+                  ? { neuFilled: true }
                 : topic.id.startsWith('bi-')
                   ? // Biologie: nur Themen mit echter Aufgabenbank sind spielbar, sonst outlineOnly (kein Stub).
                     { neuFilled: isPlayableBiologieTopic(topic.id) }

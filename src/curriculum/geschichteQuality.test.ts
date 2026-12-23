@@ -15,6 +15,14 @@ import { bioTextContainsAcceptedTerm, isLehrplanMetaWissen } from './biologieBan
 import { gapQualityIssues } from './gapQuality'
 import { GESCHICHTE_DENSE_K6_LB23_GENERATORS } from './geschichteDenseK6Lb23'
 import { isPlaceholderNeuTopic } from './placeholderNeuIds'
+import { buildGeschichteGymOfficialGrades } from './geschichteGymTopics'
+import {
+  duplicatedSentences,
+  GESCHICHTE_FILLER,
+  GESCHICHTE_FOREIGN,
+  geschichteSentences,
+} from './geschichteNeuQualityCheck'
+import { GESCHICHTE_NEU_GENERATORS } from './geschichteNeuTopics'
 
 const HARD_META =
   /Prüfung:|Antwort prüfen|Teilpunkte|Groß-\/Kleinschreibung|Karte umdrehen|Tippe „ok“|Übungsaufgaben folgen/i
@@ -58,6 +66,33 @@ describe('Geschichte generators quality', () => {
         }
       }
     }
+  })
+
+  it('kein Biologie-Satz, kein Füllsatz, keine Dopplung in irgendeinem Geschichtsthema (400 Seeds)', () => {
+    const released = new Set(
+      buildGeschichteGymOfficialGrades()
+        .flatMap((g) => g.areas.flatMap((a) => a.topics))
+        .filter((t) => t.released === true)
+        .map((t) => t.id),
+    )
+    const problems = new Set<string>()
+    for (const id of new Set([...filledIds, ...Object.keys(GESCHICHTE_NEU_GENERATORS)])) {
+      const gen = resolveGeschichteGenerate(id)!
+      for (let seed = 1; seed <= 400; seed++) {
+        const task = gen(createRng(seed))
+        const fw = task.fachwissen?.text?.trim() ?? ''
+        const text = [task.question, task.solution, task.explanation, fw].join(' ')
+        if (GESCHICHTE_FILLER.test(text)) problems.add(`${id}: Füllsatz bei "${task.question}"`)
+        // Freigegebene K6-Zuordnungen behalten bis zur Freigabe den alten Ersatz-Distraktor in den Optionen.
+        const options = released.has(id) ? '' : JSON.stringify(task.interactive ?? null)
+        if (GESCHICHTE_FOREIGN.test(`${text} ${options}`)) problems.add(`${id}: fachfremd bei "${task.question}"`)
+        // K6 LB1 Rom: Fachwissen mit Bildnachweisen, eigene Tests.
+        if (id.startsWith('ge-k6-lb1-')) continue
+        if (geschichteSentences(fw).length < 2) problems.add(`${id}: Fachwissen < 2 Sätze: ${fw}`)
+        if (duplicatedSentences(fw).length) problems.add(`${id}: doppelter Satz: ${fw}`)
+      }
+    }
+    expect([...problems].slice(0, 20)).toEqual([])
   })
 
   it('non-Rom topics stay conceptually distinct from stub placeholder text', () => {

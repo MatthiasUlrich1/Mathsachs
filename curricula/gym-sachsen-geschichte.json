@@ -4,8 +4,8 @@
   "region": "Sachsen",
   "school": "Gymnasium",
   "subject": "Geschichte",
-  "version": "1.11.0",
-  "changelog": "K5 Neu-Themen mit hand-authored Aufgabenbanken (Archäologie, Jetztmensch, Gesellschaftspyramide, Polis, Mitbestimmung, Ressourcen, Landschaft); neu+gesperrt bis Freigabe. Polis-Bildbeschriftung mit Commons-Karte. 332 Themen.",
+  "version": "1.14.0",
+  "changelog": "Oberstufe neu gegliedert (81 Leistungskurs-Titel nach Lehrplan, Grundkurs-Umwidmungen), sechs Oberstufen-Themen und ein leeres Klasse-6-Thema gestrichen, neu und gesperrt: Partizipation in den USA und zwei Themen zum Zweiten Weltkrieg; Fakten in den Aufgaben geprüft und korrigiert. Neu und gesperrt: Aufgabenkopien für Klasse 5 und 6 mit Karten, Zeitstrahlen, Quellen, Verfassungsschemata und Bildern. 386 Themen.",
   "official": [
     {
       "id": "geschichte-klasse-5",
@@ -39,6 +39,19 @@
               ]
             },
             {
+              "id": "ge-k5-lb1-orientierung__neu",
+              "title": "Orientierung – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zeitstrahl",
+                "Quellen"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k5-lb1-quellen",
               "title": "Quellen und Quellenkritik",
               "pointsPerTask": 10,
@@ -49,6 +62,19 @@
                 "Primärquelle",
                 "Quellenkritik"
               ]
+            },
+            {
+              "id": "ge-k5-lb1-quellen__neu",
+              "title": "Quellen und Quellenkritik · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Primärquelle",
+                "Quellenkritik"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k5-lb1-zeitrechnung",
@@ -64,8 +90,37 @@
               ]
             },
             {
+              "id": "ge-k5-lb1-zeitrechnung__neu",
+              "title": "Zeitrechnung und Chronologie · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zeitstrahl",
+                "Epoche",
+                "v. Chr."
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k5-lb1-archaologie-sachsen",
               "title": "Regionalgeschichte: Archäologische Funde in Sachsen",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "neu": true,
+              "keywords": [
+                "Archäologie",
+                "Sachsen",
+                "Funde",
+                "Regionalgeschichte"
+              ]
+            },
+            {
+              "id": "ge-k5-lb1-archaologie-sachsen__neu",
+              "title": "Regionalgeschichte: Archäologische Funde in Sachsen · Neu (Prüfung)",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
@@ -99,6 +154,20 @@
               ]
             },
             {
+              "id": "ge-k5-lb2-steinzeit-hochkultur__neu",
+              "title": "Steinzeit zur Hochkultur – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Steinzeit",
+                "Hochkultur",
+                "Zusammenleben"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k5-lb2-steinzeit",
               "title": "Steinzeit und Sesshaftigkeit",
               "pointsPerTask": 10,
@@ -110,6 +179,20 @@
                 "Jungsteinzeit",
                 "Sesshaftigkeit"
               ]
+            },
+            {
+              "id": "ge-k5-lb2-steinzeit__neu",
+              "title": "Steinzeit und Sesshaftigkeit · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Altsteinzeit",
+                "Jungsteinzeit",
+                "Sesshaftigkeit"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k5-lb2-aegypten",
@@ -125,6 +208,20 @@
               ]
             },
             {
+              "id": "ge-k5-lb2-aegypten__neu",
+              "title": "Ägypten als Hochkultur · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nil",
+                "Pharao",
+                "Hieroglyphen"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k5-lb2-metallzeit",
               "title": "Metallzeit und frühe Hochkulturen",
               "pointsPerTask": 10,
@@ -136,6 +233,20 @@
                 "Mesopotamien",
                 "Keilschrift"
               ]
+            },
+            {
+              "id": "ge-k5-lb2-metallzeit__neu",
+              "title": "Metallzeit und frühe Hochkulturen · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bronze",
+                "Mesopotamien",
+                "Keilschrift"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k5-lb2-jetztmensch",
@@ -153,8 +264,39 @@
               ]
             },
             {
+              "id": "ge-k5-lb2-jetztmensch__neu",
+              "title": "Entwicklungsstufen zum Jetztmenschen · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "neu": true,
+              "keywords": [
+                "Evolution",
+                "Jetztmensch",
+                "Homo sapiens",
+                "Steinzeit"
+              ]
+            },
+            {
               "id": "ge-k5-lb2-gesellschaftspyramide",
               "title": "Ägypten: Gesellschaftspyramide und Schriftlichkeit",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "neu": true,
+              "keywords": [
+                "Gesellschaftspyramide",
+                "Pharao",
+                "Beamte",
+                "Hieroglyphen",
+                "Pyramiden"
+              ]
+            },
+            {
+              "id": "ge-k5-lb2-gesellschaftspyramide__neu",
+              "title": "Ägypten: Gesellschaftspyramide und Schriftlichkeit · Neu (Prüfung)",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
@@ -189,8 +331,38 @@
               ]
             },
             {
+              "id": "ge-k5-lb3-griechenland__neu",
+              "title": "Antikes Griechenland – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Griechenland",
+                "Antike",
+                "Götterwelt"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k5-lb3-polis",
               "title": "Die griechische Polis",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "neu": true,
+              "keywords": [
+                "Polis",
+                "Stadtstaat",
+                "Bürger",
+                "Agora",
+                "Autonomie"
+              ]
+            },
+            {
+              "id": "ge-k5-lb3-polis__neu",
+              "title": "Die griechische Polis · Neu (Prüfung)",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
@@ -218,6 +390,20 @@
               ]
             },
             {
+              "id": "ge-k5-lb3-athen__neu",
+              "title": "Athen und attische Demokratie · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Volksversammlung",
+                "Scherbengericht",
+                "Bürgerrecht"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k5-lb3-sparta",
               "title": "Sparta als Militärstaat",
               "pointsPerTask": 10,
@@ -229,6 +415,20 @@
                 "Heloten",
                 "Militärstaat"
               ]
+            },
+            {
+              "id": "ge-k5-lb3-sparta__neu",
+              "title": "Sparta als Militärstaat · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Spartiaten",
+                "Heloten",
+                "Militärstaat"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k5-lb3-kultur",
@@ -244,8 +444,38 @@
               ]
             },
             {
+              "id": "ge-k5-lb3-kultur__neu",
+              "title": "Götterwelt, Spiele und Kultur · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Götter",
+                "Olympia",
+                "Tempel"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k5-lb3-ohne-mitbestimmung",
               "title": "Attische Demokratie: Gruppen ohne Mitbestimmung",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "neu": true,
+              "keywords": [
+                "Sklaven",
+                "Frauen",
+                "Metöken",
+                "Bürgerrecht",
+                "Demokratie"
+              ]
+            },
+            {
+              "id": "ge-k5-lb3-ohne-mitbestimmung__neu",
+              "title": "Attische Demokratie: Gruppen ohne Mitbestimmung · Neu (Prüfung)",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
@@ -279,6 +509,19 @@
               ]
             },
             {
+              "id": "ge-k5-lb4-mensch-natur__neu",
+              "title": "Längsschnitt: Mensch und Natur · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mensch",
+                "Natur"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k5-lb4-ressourcen",
               "title": "Ressourcen: Wasser, Boden, Ernährung",
               "pointsPerTask": 10,
@@ -293,8 +536,36 @@
               ]
             },
             {
+              "id": "ge-k5-lb4-ressourcen__neu",
+              "title": "Ressourcen: Wasser, Boden, Ernährung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "neu": true,
+              "keywords": [
+                "Wasser",
+                "Boden",
+                "Ressource"
+              ]
+            },
+            {
               "id": "ge-k5-lb4-landschaft",
               "title": "Landschaftswandel: Rodung und Nutzung",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "neu": true,
+              "keywords": [
+                "Rodung",
+                "Erosion",
+                "Technik"
+              ]
+            },
+            {
+              "id": "ge-k5-lb4-landschaft__neu",
+              "title": "Landschaftswandel: Rodung und Nutzung · Neu (Prüfung)",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
@@ -325,6 +596,19 @@
               ]
             },
             {
+              "id": "ge-k5-lbw-hellenismus-alexander__neu",
+              "title": "Hellenismus – Alexander „der Große“? · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hellenismus",
+                "Alexander"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k5-lbw-hellenismus-alexandria",
               "title": "Hellenismus – Alexandria als Begegnungsstätte",
               "pointsPerTask": 10,
@@ -337,6 +621,19 @@
               ]
             },
             {
+              "id": "ge-k5-lbw-hellenismus-alexandria__neu",
+              "title": "Hellenismus – Alexandria als Begegnungsstätte · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hellenismus",
+                "Alexandria"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k5-lbw-hellenismus-geschichten",
               "title": "Hellenismus – Geschichten und Geschichte um Alexander",
               "pointsPerTask": 10,
@@ -347,6 +644,19 @@
                 "Hellenismus",
                 "Alexander"
               ]
+            },
+            {
+              "id": "ge-k5-lbw-hellenismus-geschichten__neu",
+              "title": "Hellenismus – Geschichten und Geschichte um Alexander · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hellenismus",
+                "Alexander"
+              ],
+              "neu": true
             }
           ]
         }
@@ -386,6 +696,21 @@
               ]
             },
             {
+              "id": "ge-k6-lb1-jahreszahlen__neu",
+              "title": "Jahreszahlen (nur LB1) · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "753",
+                "500",
+                "264",
+                "146"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k6-lb1-chronologie",
               "title": "Chronologie (Reihenfolge)",
               "pointsPerTask": 10,
@@ -396,6 +721,19 @@
                 "Zeitstrahl",
                 "Reihenfolge"
               ]
+            },
+            {
+              "id": "ge-k6-lb1-chronologie__neu",
+              "title": "Chronologie (Reihenfolge) · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zeitstrahl",
+                "Reihenfolge"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k6-lb1-anfaenge",
@@ -411,6 +749,20 @@
               ]
             },
             {
+              "id": "ge-k6-lb1-anfaenge__neu",
+              "title": "Die Anfänge Roms · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Romulus",
+                "Etrusker",
+                "Tiber"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k6-lb1-begriffe",
               "title": "Senat, Republik, Patrizier und Plebejer",
               "pointsPerTask": 10,
@@ -422,6 +774,20 @@
                 "Patrizier",
                 "Plebejer"
               ]
+            },
+            {
+              "id": "ge-k6-lb1-begriffe__neu",
+              "title": "Senat, Republik, Patrizier und Plebejer · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Senat",
+                "Patrizier",
+                "Plebejer"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k6-lb1-aemter",
@@ -437,6 +803,20 @@
               ]
             },
             {
+              "id": "ge-k6-lb1-aemter__neu",
+              "title": "Ämter und Institutionen der Republik · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Konsuln",
+                "Volkstribune",
+                "Magistrate"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k6-lb1-punische-kriege",
               "title": "Punische Kriege – Rom und Karthago",
               "pointsPerTask": 10,
@@ -448,6 +828,20 @@
                 "Karthago",
                 "Scipio"
               ]
+            },
+            {
+              "id": "ge-k6-lb1-punische-kriege__neu",
+              "title": "Punische Kriege – Rom und Karthago · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hannibal",
+                "Karthago",
+                "Scipio"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k6-lb1-weltreich",
@@ -463,6 +857,20 @@
               ]
             },
             {
+              "id": "ge-k6-lb1-weltreich__neu",
+              "title": "Vom Stadtstaat zum Weltreich (Mare Nostrum) · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Weltreich",
+                "Mittelmeer",
+                "Karte"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k6-lb1-buergerrecht",
               "title": "Was bringt das Bürgerrecht?",
               "pointsPerTask": 10,
@@ -473,6 +881,19 @@
                 "Bürgerrecht",
                 "Rechte"
               ]
+            },
+            {
+              "id": "ge-k6-lb1-buergerrecht__neu",
+              "title": "Was bringt das Bürgerrecht? · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bürgerrecht",
+                "Rechte"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k6-lb1-rom",
@@ -488,6 +909,20 @@
               ]
             },
             {
+              "id": "ge-k6-lb1-rom__neu",
+              "title": "Prägende Wirkung für Europa · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Latein",
+                "Recht",
+                "Straßen"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k6-lb1-caesar-augustus",
               "title": "Vom Volk und Senat zur Alleinherrschaft: Caesar und Augustus",
               "pointsPerTask": 10,
@@ -500,7 +935,8 @@
                 "Republik",
                 "Prinzipat",
                 "Senat"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k6-lb1-kaiserzeit-gesellschaft",
@@ -515,7 +951,8 @@
                 "Alltag",
                 "Wohlstand",
                 "Gesellschaft"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k6-lb1-germanen",
@@ -530,7 +967,8 @@
                 "Limes",
                 "Lehnwörter",
                 "Kulturkontakt"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -553,6 +991,20 @@
               ]
             },
             {
+              "id": "ge-k6-lb2-mittelalter__neu",
+              "title": "Mittelalter – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mittelalter",
+                "Herrschaft",
+                "Leben"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k6-lb2-frankenreich",
               "title": "Frankenreich und Karl der Große",
               "pointsPerTask": 10,
@@ -564,6 +1016,20 @@
                 "Frankenreich",
                 "Karl der Große"
               ]
+            },
+            {
+              "id": "ge-k6-lb2-frankenreich__neu",
+              "title": "Frankenreich und Karl der Große · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Völkerwanderung",
+                "Frankenreich",
+                "Karl der Große"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k6-lb2-reichsbildung",
@@ -579,6 +1045,20 @@
               ]
             },
             {
+              "id": "ge-k6-lb2-reichsbildung__neu",
+              "title": "Reichsteilung und Staatenbildung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reichsteilung",
+                "Nachfolgestaaten",
+                "Karten"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k6-lb2-missionierung",
               "title": "Missionierung und Christianisierung",
               "pointsPerTask": 10,
@@ -590,6 +1070,20 @@
                 "Christentum",
                 "Bekehrung"
               ]
+            },
+            {
+              "id": "ge-k6-lb2-missionierung__neu",
+              "title": "Missionierung und Christianisierung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mission",
+                "Christentum",
+                "Bekehrung"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k6-lb2-ostkolonisation",
@@ -605,6 +1099,20 @@
               ]
             },
             {
+              "id": "ge-k6-lb2-ostkolonisation__neu",
+              "title": "Ostkolonisation · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ostsiedlung",
+                "Kolonisation",
+                "Landesausbau"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k6-lb2-heiliges-reich",
               "title": "Heiliges Römisches Reich",
               "pointsPerTask": 10,
@@ -616,6 +1124,20 @@
                 "Kaiser",
                 "Spätmittelalter"
               ]
+            },
+            {
+              "id": "ge-k6-lb2-heiliges-reich__neu",
+              "title": "Heiliges Römisches Reich · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "HRR",
+                "Kaiser",
+                "Spätmittelalter"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k6-lb2-weltlich-geistlich",
@@ -631,6 +1153,20 @@
               ]
             },
             {
+              "id": "ge-k6-lb2-weltlich-geistlich__neu",
+              "title": "Weltliche und geistliche Macht · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kaiser",
+                "Papst",
+                "Investitur"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k6-lb2-lehnswesen",
               "title": "Lehnswesen und Vasallität",
               "pointsPerTask": 10,
@@ -642,6 +1178,20 @@
                 "Vasall",
                 "Treueeid"
               ]
+            },
+            {
+              "id": "ge-k6-lb2-lehnswesen__neu",
+              "title": "Lehnswesen und Vasallität · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lehen",
+                "Vasall",
+                "Treueeid"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k6-lb2-grundherrschaft",
@@ -657,6 +1207,20 @@
               ]
             },
             {
+              "id": "ge-k6-lb2-grundherrschaft__neu",
+              "title": "Grundherrschaft, Abgaben und Dienste · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Grundherrschaft",
+                "Frondienst",
+                "Abgaben"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k6-lb2-alltag-staende",
               "title": "Ständeordnung und Alltag",
               "pointsPerTask": 10,
@@ -668,6 +1232,20 @@
                 "Bauern",
                 "Adel"
               ]
+            },
+            {
+              "id": "ge-k6-lb2-alltag-staende__neu",
+              "title": "Ständeordnung und Alltag · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stände",
+                "Bauern",
+                "Adel"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k6-lb2-staedte",
@@ -684,6 +1262,21 @@
               ]
             },
             {
+              "id": "ge-k6-lb2-staedte__neu",
+              "title": "Stadt, Bürger, Zünfte und Hanse · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Markt",
+                "Zunft",
+                "Hanse",
+                "Patrizier"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k6-lb2-burg-ritter",
               "title": "Burg, Rittertum und höfische Kultur",
               "pointsPerTask": 10,
@@ -695,6 +1288,20 @@
                 "Ritter",
                 "Minne"
               ]
+            },
+            {
+              "id": "ge-k6-lb2-burg-ritter__neu",
+              "title": "Burg, Rittertum und höfische Kultur · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Burg",
+                "Ritter",
+                "Minne"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k6-lb2-alltag-froemmigkeit",
@@ -710,6 +1317,20 @@
               ]
             },
             {
+              "id": "ge-k6-lb2-alltag-froemmigkeit__neu",
+              "title": "Christliche Durchdringung des Alltags · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Pfarrkirche",
+                "Festkalender",
+                "Volksfrömmigkeit"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k6-lb2-kloester",
               "title": "Klöster: Lebensform und Ausstrahlung",
               "pointsPerTask": 10,
@@ -721,6 +1342,20 @@
                 "Mönche",
                 "Regel"
               ]
+            },
+            {
+              "id": "ge-k6-lb2-kloester__neu",
+              "title": "Klöster: Lebensform und Ausstrahlung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kloster",
+                "Mönche",
+                "Regel"
+              ],
+              "neu": true
             }
           ]
         },
@@ -743,6 +1378,20 @@
               ]
             },
             {
+              "id": "ge-k6-lb3-religionen__neu",
+              "title": "Religionen und Kulturen – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Religion",
+                "Kultur",
+                "Begegnung"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k6-lb3-juden",
               "title": "Juden als Minderheit und Mitgestalter",
               "pointsPerTask": 10,
@@ -755,6 +1404,21 @@
                 "Bildung",
                 "Medizin"
               ]
+            },
+            {
+              "id": "ge-k6-lb3-juden__neu",
+              "title": "Juden als Minderheit und Mitgestalter · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Juden",
+                "Handel",
+                "Bildung",
+                "Medizin"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k6-lb3-juden-verfolgung",
@@ -770,6 +1434,20 @@
               ]
             },
             {
+              "id": "ge-k6-lb3-juden-verfolgung__neu",
+              "title": "Duldung, Verfolgung und Pogrome · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ghetto",
+                "Pogrom",
+                "Schwarzer Tod"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k6-lb3-islam",
               "title": "Entstehung und Ausbreitung des Islams",
               "pointsPerTask": 10,
@@ -781,6 +1459,20 @@
                 "Medina",
                 "Koran"
               ]
+            },
+            {
+              "id": "ge-k6-lb3-islam__neu",
+              "title": "Entstehung und Ausbreitung des Islams · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mekka",
+                "Medina",
+                "Koran"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k6-lb3-kreuzzuege",
@@ -796,6 +1488,20 @@
               ]
             },
             {
+              "id": "ge-k6-lb3-kreuzzuege__neu",
+              "title": "Kreuzzüge und „Heilige Kriege“ · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kreuzzug",
+                "Dschihad",
+                "Jerusalem"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k6-lb3-al-andalus",
               "title": "Südspanien: Austausch und Duldung",
               "pointsPerTask": 10,
@@ -807,6 +1513,20 @@
                 "Córdoba",
                 "Konvivenz"
               ]
+            },
+            {
+              "id": "ge-k6-lb3-al-andalus__neu",
+              "title": "Südspanien: Austausch und Duldung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Al-Andalus",
+                "Córdoba",
+                "Konvivenz"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k6-lb3-kulturtransfer",
@@ -822,6 +1542,20 @@
               ]
             },
             {
+              "id": "ge-k6-lb3-kulturtransfer__neu",
+              "title": "Medizin, Wissenschaft und Handel · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wissenschaft",
+                "Medizin",
+                "Handel"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k6-lb3-begegnung",
               "title": "Absolutheitsanspruch, Duldung und Austausch",
               "pointsPerTask": 10,
@@ -835,6 +1569,20 @@
               ]
             },
             {
+              "id": "ge-k6-lb3-begegnung__neu",
+              "title": "Absolutheitsanspruch, Duldung und Austausch · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Toleranz",
+                "Konflikt",
+                "Austausch"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k6-lb3-toleranz-heute",
               "title": "Kulturelle Vielfalt und Toleranz heute",
               "pointsPerTask": 10,
@@ -846,6 +1594,20 @@
                 "Toleranz",
                 "Religionsfreiheit"
               ]
+            },
+            {
+              "id": "ge-k6-lb3-toleranz-heute__neu",
+              "title": "Kulturelle Vielfalt und Toleranz heute · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Vielfalt",
+                "Toleranz",
+                "Religionsfreiheit"
+              ],
+              "neu": true
             }
           ]
         },
@@ -867,8 +1629,21 @@
               ]
             },
             {
+              "id": "ge-k6-lb4-buerger__neu",
+              "title": "Durch die Zeiten: Erziehung zum Bürger · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bürger",
+                "Erziehung"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k6-lb4-polis",
-              "title": "Bürger in der griechischen Polis",
+              "title": "Erziehung in der griechischen Polis",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
@@ -877,11 +1652,12 @@
                 "Polis",
                 "Bürgerrecht",
                 "Pflichten"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k6-lb4-rom",
-              "title": "Römisches Bürgerrecht",
+              "title": "Erziehung im alten Rom",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
@@ -890,11 +1666,12 @@
                 "Rom",
                 "Bürgerrecht",
                 "Rechtsstatus"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k6-lb4-stadt",
-              "title": "Bürger in der mittelalterlichen Stadt",
+              "title": "Erziehung in der mittelalterlichen Stadt",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
@@ -903,11 +1680,12 @@
                 "Stadt",
                 "Stadtluft",
                 "Zunft"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k6-lb4-vergleich",
-              "title": "Bürgerrechte im Epochenvergleich",
+              "title": "Erziehung im Epochenvergleich",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
@@ -915,8 +1693,9 @@
               "keywords": [
                 "Vergleich",
                 "Wandel",
-                "Ausschluss"
-              ]
+                "Erziehung"
+              ],
+              "neu": true
             }
           ]
         },
@@ -937,6 +1716,19 @@
               ]
             },
             {
+              "id": "ge-k6-lbw-besiedlung__neu",
+              "title": "Regionalgeschichte – Besiedlung Sachsens · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sachsen",
+                "Besiedlung"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k6-lbw-kurfuerstentum",
               "title": "Regionalgeschichte – Sachsens Weg zum Kurfürstentum",
               "pointsPerTask": 10,
@@ -947,6 +1739,19 @@
                 "Sachsen",
                 "Kurfürstentum"
               ]
+            },
+            {
+              "id": "ge-k6-lbw-kurfuerstentum__neu",
+              "title": "Regionalgeschichte – Sachsens Weg zum Kurfürstentum · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sachsen",
+                "Kurfürstentum"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k6-lbw-selbstverstaendnis",
@@ -961,16 +1766,17 @@
               ]
             },
             {
-              "id": "ge-k6-lbw-regional",
-              "title": "Regionalgeschichte Mittelalter in Sachsen",
+              "id": "ge-k6-lbw-selbstverstaendnis__neu",
+              "title": "Regionalgeschichte – Ausdrucksformen sächsischen Selbstverständnisses · Neu (Prüfung)",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "regional",
-                "lbw"
-              ]
+                "Sachsen",
+                "Identität"
+              ],
+              "neu": true
             }
           ]
         }
@@ -2062,6 +2868,35 @@
               ]
             },
             {
+              "id": "ge-k9-lb3-krieg-verlauf",
+              "title": "Zweiter Weltkrieg: Verlauf und Vernichtungskrieg im Osten",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "neu": true,
+              "keywords": [
+                "Zweiter Weltkrieg",
+                "Kriegsphasen",
+                "Vernichtungskrieg"
+              ]
+            },
+            {
+              "id": "ge-k9-lb3-krieg-folgen",
+              "title": "Kriegsfolgen: Bombenkrieg, Kriegsgefangene, Flucht und Vertreibung",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "neu": true,
+              "keywords": [
+                "Bombenkrieg",
+                "Kriegsgefangene",
+                "Flucht",
+                "Vertreibung"
+              ]
+            },
+            {
               "id": "ge-k9-lb3-volksgemeinschaft",
               "title": "Ideologie der „Volksgemeinschaft“",
               "pointsPerTask": 10,
@@ -2671,38 +3506,42 @@
             },
             {
               "id": "ge-gk-lb1-aufklaerung-staat",
-              "title": "Staatsideen der Aufklärung",
+              "title": "England als Vorreiter der Industrialisierung",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "aufklaerung staat",
-                "lb1"
+                "England",
+                "Industrialisierung",
+                "Vorreiter"
               ]
             },
             {
               "id": "ge-gk-lb1-revolutionen",
-              "title": "Atlantische Revolutionen",
+              "title": "Revolution 1848/49: konservative und liberale Kräfte",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "revolutionen",
-                "lb1"
+                "Revolution 1848",
+                "Liberale",
+                "Konservative"
               ]
             },
             {
               "id": "ge-gk-lb1-buergertum",
-              "title": "Bürgertum und Öffentlichkeit",
+              "title": "Nation, Militarismus, Festkultur",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "buergertum",
-                "lb1"
+                "Nation",
+                "Militarismus",
+                "Denkmal",
+                "Verein"
               ]
             },
             {
@@ -2731,38 +3570,41 @@
             },
             {
               "id": "ge-gk-lb1-sozialstruktur",
-              "title": "Sozialstruktur im Umbau",
+              "title": "Soziale Frage und Lösungsansätze",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "sozialstruktur",
-                "lb1"
+                "Soziale Frage",
+                "Staat",
+                "Kirchen",
+                "Unternehmer"
               ]
             },
             {
               "id": "ge-gk-lb1-geschlecht-recht",
-              "title": "Rechte und Geschlechterordnungen",
+              "title": "Industrialisierung in Sachsen",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "geschlecht recht",
-                "lb1"
+                "Sachsen",
+                "Industrialisierung"
               ]
             },
             {
               "id": "ge-gk-lb1-quellen-aufklaerung",
-              "title": "Quellen der Aufklärungsepoche",
+              "title": "Arbeiterbewegung, Parteien, Gewerkschaften",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "quellen aufklaerung",
-                "lb1"
+                "Arbeiterbewegung",
+                "Parteien",
+                "Gewerkschaften"
               ]
             }
           ]
@@ -2956,27 +3798,16 @@
               ]
             },
             {
-              "id": "ge-gk-lb3-sowjet-system",
-              "title": "Sowjetisches Herrschaftssystem",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "sowjet system",
-                "lb3"
-              ]
-            },
-            {
               "id": "ge-gk-lb3-ddr-staat",
-              "title": "Herrschaft in der DDR",
+              "title": "Herrschaft in der DDR: Krisen 1953 und 1961",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "ddr staat",
-                "lb3"
+                "17. Juni 1953",
+                "Mauerbau",
+                "DDR"
               ]
             },
             {
@@ -3041,14 +3872,16 @@
             },
             {
               "id": "ge-gk-lb3-quellen-diktatur",
-              "title": "Quellen zu Diktaturerfahrung",
+              "title": "Bundesrepublik: Rechtsstaat und Kritik",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "quellen diktatur",
-                "lb3"
+                "Rechtsstaat",
+                "APO",
+                "RAF",
+                "Kritik"
               ]
             }
           ]
@@ -3145,14 +3978,15 @@
             },
             {
               "id": "ge-gk-lb4-aktuelle-konflikte",
-              "title": "Aktuelle Konfliktfelder",
+              "title": "Europäische Integration und Westbindung",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "aktuelle konflikte",
-                "lb4"
+                "Westintegration",
+                "EGKS",
+                "Europäische Union"
               ]
             }
           ]
@@ -3232,42 +4066,6 @@
                 "Feindbild",
                 "Nation"
               ]
-            },
-            {
-              "id": "ge-gk-lbw-regional-os",
-              "title": "Regionalgeschichte Sachsen OS",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "regional os",
-                "lbw"
-              ]
-            },
-            {
-              "id": "ge-gk-lbw-biografie",
-              "title": "Biografisches Arbeiten",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "biografie",
-                "lbw"
-              ]
-            },
-            {
-              "id": "ge-gk-lbw-medienprojekt",
-              "title": "Geschichtsprojekt Medien",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "medienprojekt",
-                "lbw"
-              ]
             }
           ]
         }
@@ -3346,338 +4144,368 @@
             },
             {
               "id": "ge-lk11-lb1-theorie",
-              "title": "Politische Ordnung/Partizipation: Theorien und Begriffe",
+              "title": "Französische Revolution 1789–1791: Menschenrechte und konstitutionelle Monarchie",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "theorie",
-                "lb1"
+                "Französische Revolution",
+                "Menschenrechte",
+                "konstitutionelle Monarchie"
               ]
             },
             {
               "id": "ge-lk11-lb1-fallstudie-1",
-              "title": "Politische Ordnung/Partizipation: Fallstudie I",
+              "title": "Republik und Terreur 1792–1799",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "fallstudie 1",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb1-fallstudie-2",
-              "title": "Politische Ordnung/Partizipation: Fallstudie II",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "fallstudie 2",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb1-vergleich",
-              "title": "Politische Ordnung/Partizipation: Historischer Vergleich",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "vergleich",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb1-quellen",
-              "title": "Politische Ordnung/Partizipation: Quellenarbeit",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "quellen",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb1-akteure",
-              "title": "Politische Ordnung/Partizipation: Akteure und Interessen",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "akteure",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb1-strukturen",
-              "title": "Politische Ordnung/Partizipation: Strukturen und Prozesse",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "strukturen",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb1-alltag",
-              "title": "Politische Ordnung/Partizipation: Alltag und Erfahrung",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "alltag",
-                "lb1"
+                "Terreur",
+                "Republik",
+                "Direktorium"
               ]
             },
             {
               "id": "ge-lk11-lb1-ideen",
-              "title": "Politische Ordnung/Partizipation: Ideen und Ideologien",
+              "title": "Liberalismus, Nationalismus, Konservatismus 1815–1848",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "ideen",
-                "lb1"
+                "Liberalismus",
+                "Nationalismus",
+                "Konservatismus",
+                "Vormärz"
               ]
             },
             {
-              "id": "ge-lk11-lb1-gewalt",
-              "title": "Politische Ordnung/Partizipation: Gewalt und Konflikt",
+              "id": "ge-lk11-lb1-akteure",
+              "title": "Revolution 1848/49: Bürgertum, Volk und Fürsten",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "gewalt",
-                "lb1"
+                "Revolution 1848",
+                "Bürgertum",
+                "Fürsten"
               ]
             },
             {
               "id": "ge-lk11-lb1-recht",
-              "title": "Politische Ordnung/Partizipation: Recht und Verfassung",
+              "title": "Die Paulskirchenverfassung von 1849",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "recht",
-                "lb1"
+                "Paulskirche",
+                "Verfassung 1849",
+                "Grundrechte"
               ]
             },
             {
-              "id": "ge-lk11-lb1-wirtschaft",
-              "title": "Politische Ordnung/Partizipation: Wirtschaft und Gesellschaft",
+              "id": "ge-lk11-lb1-vergleich",
+              "title": "Verfassungskonflikt und Reichseinigung 1862–1871: „Einheit vor Freiheit“",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "wirtschaft",
-                "lb1"
+                "Verfassungskonflikt",
+                "Reichseinigung",
+                "Indemnität"
               ]
             },
             {
-              "id": "ge-lk11-lb1-geschlecht",
-              "title": "Politische Ordnung/Partizipation: Geschlecht und Teilhabe",
+              "id": "ge-lk11-lb1-strukturen",
+              "title": "Die Reichsverfassung von 1871",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "geschlecht",
-                "lb1"
+                "Reichsverfassung 1871",
+                "Bundesrat",
+                "Reichstag"
               ]
             },
             {
               "id": "ge-lk11-lb1-religion",
-              "title": "Politische Ordnung/Partizipation: Religion und Weltbilder",
+              "title": "Bismarcks Innenpolitik: Kulturkampf und Sozialistengesetz",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "religion",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb1-medien",
-              "title": "Politische Ordnung/Partizipation: Medien und Öffentlichkeit",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "medien",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb1-erinnerung",
-              "title": "Politische Ordnung/Partizipation: Erinnerung und Deutung",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "erinnerung",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb1-international",
-              "title": "Politische Ordnung/Partizipation: Internationale Bezüge",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "international",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb1-regional",
-              "title": "Politische Ordnung/Partizipation: Regionalgeschichte",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "regional",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb1-methoden",
-              "title": "Politische Ordnung/Partizipation: Methoden historischen Arbeitens",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "methoden",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb1-urteil",
-              "title": "Politische Ordnung/Partizipation: Historisches Urteilen",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "urteil",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb1-kontinuitaet",
-              "title": "Politische Ordnung/Partizipation: Kontinuität und Wandel",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "kontinuitaet",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb1-zaesur",
-              "title": "Politische Ordnung/Partizipation: Zäsuren und Periodisierung",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "zaesur",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb1-macht",
-              "title": "Politische Ordnung/Partizipation: Macht und Herrschaft",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "macht",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb1-widerstand",
-              "title": "Politische Ordnung/Partizipation: Widerstand und Anpassung",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "widerstand",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb1-migration",
-              "title": "Politische Ordnung/Partizipation: Migration und Mobilität",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "migration",
-                "lb1"
+                "Kulturkampf",
+                "Sozialistengesetz",
+                "Bismarck"
               ]
             },
             {
               "id": "ge-lk11-lb1-kultur",
-              "title": "Politische Ordnung/Partizipation: Kultur und Symbolik",
+              "title": "Nation und Militarismus im Kaiserreich",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "kultur",
-                "lb1"
+                "Nation",
+                "Militarismus",
+                "Kaiserreich"
               ]
             },
             {
-              "id": "ge-lk11-lb1-technik",
-              "title": "Politische Ordnung/Partizipation: Technik und Umwelt",
+              "id": "ge-lk11-lb1-zaesur",
+              "title": "Novemberrevolution 1918/19: Räte oder Parlament?",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "technik",
-                "lb1"
+                "Novemberrevolution",
+                "Räte",
+                "Parlament"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb1-urteil",
+              "title": "Die Weimarer Reichsverfassung: demokratisch und obrigkeitsstaatlich",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Weimarer Reichsverfassung",
+                "Artikel 48"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb1-regional",
+              "title": "1923: Hitlerputsch und Reichsexekution gegen Sachsen",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hitlerputsch",
+                "Reichsexekution",
+                "Sachsen 1923"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb1-methoden",
+              "title": "Endphase von Weimar und Erklärungen des Scheiterns",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ende der Weimarer Republik",
+                "Präsidialkabinette",
+                "Forschungsansätze"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb1-quellen",
+              "title": "1933/34: Gleichschaltung und Herrschaftsstruktur des NS-Staats",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gleichschaltung",
+                "Führerstaat",
+                "Polykratie",
+                "Doppelstaat"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb1-medien",
+              "title": "NS-Propaganda und Selbstdarstellung",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "NS-Propaganda",
+                "Plakat",
+                "Film"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb1-wirtschaft",
+              "title": "Warum Zustimmung? NS-Sozial-, Wirtschafts- und Revisionspolitik",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zustimmung",
+                "NS-Sozialpolitik",
+                "Revisionspolitik"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb1-gewalt",
+              "title": "NS-Terror: Gestapo, Lager, Volksgerichtshof, „Euthanasie“",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gestapo",
+                "Konzentrationslager",
+                "Volksgerichtshof",
+                "Pirna-Sonnenstein"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb1-migration",
+              "title": "Entrechtung der Juden und Holocaust",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Entrechtung",
+                "Holocaust",
+                "Shoah"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb1-widerstand",
+              "title": "Verweigerung und Widerstand im NS-Staat",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Widerstand",
+                "Verweigerung",
+                "NS-Staat"
               ]
             },
             {
               "id": "ge-lk11-lb1-bildung",
-              "title": "Politische Ordnung/Partizipation: Bildung und Sozialisation",
+              "title": "Das Grundgesetz 1948/49: Entstehung und Legitimation",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "bildung",
-                "lb1"
+                "Grundgesetz",
+                "Parlamentarischer Rat",
+                "Legitimation"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb1-alltag",
+              "title": "Opposition in der Ära Adenauer und Wiederbewaffnung",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Adenauer",
+                "Opposition",
+                "Wiederbewaffnung"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb1-erinnerung",
+              "title": "„Spiegel“-Affäre, APO und 1968",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Spiegel-Affäre",
+                "APO",
+                "1968"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb1-geschlecht",
+              "title": "Demokratie unter Druck: RAF, Rechtsradikalismus, neue Kräfte („Die Grünen“)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "RAF",
+                "Rechtsradikalismus",
+                "Die Grünen"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb1-macht",
+              "title": "DDR-Gründung 1948/49: Legitimation und Herrschaftsanspruch der SED",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "DDR-Gründung",
+                "SED",
+                "Verfassung 1949"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb1-technik",
+              "title": "SED-Herrschaft und Ministerium für Staatssicherheit",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "SED",
+                "Staatssicherheit",
+                "MfS"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb1-fallstudie-2",
+              "title": "17. Juni 1953, Mauerbau und die Haltung der Bevölkerung",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "17. Juni 1953",
+                "Mauerbau",
+                "DDR"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb1-kontinuitaet",
+              "title": "Systemkrise, Opposition und Friedliche Revolution",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Friedliche Revolution",
+                "Opposition",
+                "1989"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb1-international",
+              "title": "Diktaturen vergleichen: NS, Stalinismus, DDR",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Diktaturvergleich",
+                "Stalinismus",
+                "Totalitarismus"
               ]
             }
           ]
@@ -3741,195 +4569,209 @@
               ]
             },
             {
-              "id": "ge-lk11-lb2-theorie",
-              "title": "Industrialisierung international: Theorien und Begriffe",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "theorie",
-                "lb2"
-              ]
-            },
-            {
               "id": "ge-lk11-lb2-fallstudie-1",
-              "title": "Industrialisierung international: Fallstudie I",
+              "title": "Pionierland England: Faktoren, Leitsektoren, Träger",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "fallstudie 1",
-                "lb2"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb2-fallstudie-2",
-              "title": "Industrialisierung international: Fallstudie II",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "fallstudie 2",
-                "lb2"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb2-vergleich",
-              "title": "Industrialisierung international: Historischer Vergleich",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "vergleich",
-                "lb2"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb2-quellen",
-              "title": "Industrialisierung international: Quellenarbeit",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "quellen",
-                "lb2"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb2-akteure",
-              "title": "Industrialisierung international: Akteure und Interessen",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "akteure",
-                "lb2"
+                "England",
+                "Industrialisierung",
+                "Leitsektoren"
               ]
             },
             {
               "id": "ge-lk11-lb2-strukturen",
-              "title": "Industrialisierung international: Strukturen und Prozesse",
+              "title": "Deutschlands später Start: Reformen, Zollverein, Pionierland Sachsen",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "strukturen",
-                "lb2"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb2-alltag",
-              "title": "Industrialisierung international: Alltag und Erfahrung",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "alltag",
-                "lb2"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb2-ideen",
-              "title": "Industrialisierung international: Ideen und Ideologien",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "ideen",
-                "lb2"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb2-gewalt",
-              "title": "Industrialisierung international: Gewalt und Konflikt",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "gewalt",
-                "lb2"
-              ]
-            },
-            {
-              "id": "ge-lk11-lb2-recht",
-              "title": "Industrialisierung international: Recht und Verfassung",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "recht",
-                "lb2"
+                "Zollverein",
+                "Reformen",
+                "Sachsen"
               ]
             },
             {
               "id": "ge-lk11-lb2-wirtschaft",
-              "title": "Industrialisierung international: Wirtschaft und Gesellschaft",
+              "title": "Vom Take-off zum Fließband: Deutschland bis in die 1920er Jahre",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "wirtschaft",
-                "lb2"
+                "Take-off",
+                "Fließband",
+                "Massenproduktion"
               ]
             },
             {
-              "id": "ge-lk11-lb2-geschlecht",
-              "title": "Industrialisierung international: Geschlecht und Teilhabe",
+              "id": "ge-lk11-lb2-quellen",
+              "title": "Bevölkerung, Verkehr, Umwelt, Zeitgefühl",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "geschlecht",
-                "lb2"
+                "Bevölkerung",
+                "Verkehr",
+                "Umwelt",
+                "Zeitgefühl"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb2-alltag",
+              "title": "Arbeiterschaft: Arbeit, Wohnen, Familie",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Arbeiterschaft",
+                "Wohnen",
+                "Familie"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb2-ideen",
+              "title": "Karl Marx: Analyse, Klassenkampf, Gesellschaftsentwurf",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Karl Marx",
+                "Klassenkampf"
               ]
             },
             {
               "id": "ge-lk11-lb2-religion",
-              "title": "Industrialisierung international: Religion und Weltbilder",
+              "title": "Soziale Frage: Antworten von Kirchen und Unternehmern",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "religion",
-                "lb2"
+                "Soziale Frage",
+                "Kirchen",
+                "Unternehmer"
               ]
             },
             {
-              "id": "ge-lk11-lb2-medien",
-              "title": "Industrialisierung international: Medien und Öffentlichkeit",
+              "id": "ge-lk11-lb2-recht",
+              "title": "Soziale Frage: der Staat (Sozialgesetze bis in die 1920er)",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "medien",
-                "lb2"
+                "Soziale Frage",
+                "Sozialgesetze",
+                "Staat"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb2-akteure",
+              "title": "Arbeiterbewegung: Parteien und Gewerkschaften",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Arbeiterbewegung",
+                "Parteien",
+                "Gewerkschaften"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb2-vergleich",
+              "title": "USA: Pionierzeit und 1920er – Land der „unbegrenzten Möglichkeiten“?",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "USA",
+                "Frontier",
+                "1920er Jahre"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb2-fallstudie-2",
+              "title": "UdSSR: Industrialisierung unter staatlicher Lenkung",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "UdSSR",
+                "Planwirtschaft",
+                "Stalin"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb2-theorie",
+              "title": "Weltwirtschaftskrise: Deflationspolitik und New Deal",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Weltwirtschaftskrise",
+                "Deflationspolitik",
+                "New Deal"
               ]
             },
             {
               "id": "ge-lk11-lb2-erinnerung",
-              "title": "Industrialisierung international: Erinnerung und Deutung",
+              "title": "Wirtschaftswunder und Soziale Marktwirtschaft",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "erinnerung",
-                "lb2"
+                "Wirtschaftswunder",
+                "Soziale Marktwirtschaft"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb2-gewalt",
+              "title": "Die 1970er: Ölkrise und Strukturwandel",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ölkrise",
+                "Strukturwandel",
+                "1970er"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb2-medien",
+              "title": "DDR: Wirtschafts- und Sozialpolitik zwischen Plan und Wirklichkeit",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "DDR",
+                "Planwirtschaft",
+                "Sozialpolitik"
+              ]
+            },
+            {
+              "id": "ge-lk11-lb2-geschlecht",
+              "title": "Postindustrielle Gesellschaft und digitale Revolution",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "postindustrielle Gesellschaft",
+                "digitale Revolution"
               ]
             }
           ]
@@ -3963,27 +4805,18 @@
               ]
             },
             {
-              "id": "ge-lk11-lbw-projekt-partizipation",
-              "title": "Projekt: Partizipation vor Ort",
+              "id": "ge-lk11-lbw-usa",
+              "title": "Politische Partizipation in den USA",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
+              "neu": true,
               "keywords": [
-                "projekt partizipation",
-                "lbw"
-              ]
-            },
-            {
-              "id": "ge-lk11-lbw-debatte",
-              "title": "Historische Debatte moderieren",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "debatte",
-                "lbw"
+                "USA",
+                "Partizipation",
+                "Wahlrecht",
+                "Bürgerrechtsbewegung"
               ]
             }
           ]
@@ -4045,279 +4878,293 @@
               ]
             },
             {
-              "id": "ge-lk12-lb1-theorie",
-              "title": "Herausforderung Frieden: Theorien und Begriffe",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "theorie",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb1-fallstudie-1",
-              "title": "Herausforderung Frieden: Fallstudie I",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "fallstudie 1",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb1-fallstudie-2",
-              "title": "Herausforderung Frieden: Fallstudie II",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "fallstudie 2",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb1-vergleich",
-              "title": "Herausforderung Frieden: Historischer Vergleich",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "vergleich",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb1-quellen",
-              "title": "Herausforderung Frieden: Quellenarbeit",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "quellen",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb1-akteure",
-              "title": "Herausforderung Frieden: Akteure und Interessen",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "akteure",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb1-strukturen",
-              "title": "Herausforderung Frieden: Strukturen und Prozesse",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "strukturen",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb1-alltag",
-              "title": "Herausforderung Frieden: Alltag und Erfahrung",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "alltag",
-                "lb1"
-              ]
-            },
-            {
               "id": "ge-lk12-lb1-ideen",
-              "title": "Herausforderung Frieden: Ideen und Ideologien",
+              "title": "1792: Revolution gegen monarchisches Prinzip",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "ideen",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb1-gewalt",
-              "title": "Herausforderung Frieden: Gewalt und Konflikt",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "gewalt",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb1-recht",
-              "title": "Herausforderung Frieden: Recht und Verfassung",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "recht",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb1-wirtschaft",
-              "title": "Herausforderung Frieden: Wirtschaft und Gesellschaft",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "wirtschaft",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb1-geschlecht",
-              "title": "Herausforderung Frieden: Geschlecht und Teilhabe",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "geschlecht",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb1-religion",
-              "title": "Herausforderung Frieden: Religion und Weltbilder",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "religion",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb1-medien",
-              "title": "Herausforderung Frieden: Medien und Öffentlichkeit",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "medien",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb1-erinnerung",
-              "title": "Herausforderung Frieden: Erinnerung und Deutung",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "erinnerung",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb1-international",
-              "title": "Herausforderung Frieden: Internationale Bezüge",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "international",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb1-regional",
-              "title": "Herausforderung Frieden: Regionalgeschichte",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "regional",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb1-methoden",
-              "title": "Herausforderung Frieden: Methoden historischen Arbeitens",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "methoden",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb1-urteil",
-              "title": "Herausforderung Frieden: Historisches Urteilen",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "urteil",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb1-kontinuitaet",
-              "title": "Herausforderung Frieden: Kontinuität und Wandel",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "kontinuitaet",
-                "lb1"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb1-zaesur",
-              "title": "Herausforderung Frieden: Zäsuren und Periodisierung",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "zaesur",
-                "lb1"
+                "Revolutionskrieg 1792",
+                "monarchisches Prinzip"
               ]
             },
             {
               "id": "ge-lk12-lb1-macht",
-              "title": "Herausforderung Frieden: Macht und Herrschaft",
+              "title": "Napoleon und Preußen 1806/07",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "macht",
-                "lb1"
+                "Napoleon",
+                "Preußen",
+                "Tilsit"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb1-zaesur",
+              "title": "Preußische Reformen und Befreiungskriege",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Preußische Reformen",
+                "Befreiungskriege"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb1-strukturen",
+              "title": "Wiener Kongress: Friedensordnung durch Ausgleich",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wiener Kongress",
+                "Pentarchie",
+                "Deutscher Bund"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb1-akteure",
+              "title": "Bismarcks Bündnisse und die Berliner Konferenz",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bismarck",
+                "Bündnissystem",
+                "Berliner Konferenz"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb1-fallstudie-1",
+              "title": "Wege in den Ersten Weltkrieg: Imperialismus und Nationalismus",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Erster Weltkrieg",
+                "Imperialismus",
+                "Nationalismus"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb1-methoden",
+              "title": "Julikrise 1914 und die Kriegsschuldkontroverse",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Julikrise",
+                "Kriegsschuld",
+                "Kontroverse"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb1-gewalt",
+              "title": "Totaler Krieg: Kriegführung und Waffentechnik",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "totaler Krieg",
+                "Waffentechnik",
+                "Weltkriege"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb1-medien",
+              "title": "Krieg um die Köpfe: Propaganda in beiden Weltkriegen",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Propaganda",
+                "Weltkriege"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb1-alltag",
+              "title": "Heimatfront: Hunger, Bombenkrieg, Dresden, Vertreibung",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Heimatfront",
+                "Bombenkrieg",
+                "Vertreibung"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb1-recht",
+              "title": "Die Pariser Friedensordnung 1919/20: Machtfrieden",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Versailles",
+                "Pariser Friedensordnung"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb1-fallstudie-2",
+              "title": "Wege in den Zweiten Weltkrieg",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zweiter Weltkrieg",
+                "Außenpolitik",
+                "Ideologie"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb1-urteil",
+              "title": "Appeasement: Nachgeben gegenüber dem Aggressor?",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Appeasement",
+                "Münchener Abkommen"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb1-regional",
+              "title": "Vernichtungskrieg und Besatzung in Polen und der Sowjetunion",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Vernichtungskrieg",
+                "Besatzung",
+                "Polen",
+                "Sowjetunion"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb1-vergleich",
+              "title": "Potsdam 1945: Nachkriegsordnung in der Konfrontation",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Potsdamer Konferenz",
+                "Nachkriegsordnung"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb1-theorie",
+              "title": "Kubakrise und „Gleichgewicht des Schreckens“",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kubakrise",
+                "Abschreckung"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb1-international",
+              "title": "Westintegration und deutsch-französische Aussöhnung",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Westintegration",
+                "deutsch-französische Aussöhnung"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb1-wirtschaft",
+              "title": "Europäische Integration: von der EGKS zur EU",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "EGKS",
+                "Europäische Union",
+                "Integration"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb1-quellen",
+              "title": "Neue Ostpolitik: Ostverträge und innerdeutsche Verträge",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Neue Ostpolitik",
+                "Ostverträge",
+                "Grundlagenvertrag"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb1-erinnerung",
+              "title": "KSZE und die Schlussakte von Helsinki",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "KSZE",
+                "Helsinki"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb1-religion",
+              "title": "Friedensbewegungen: „Schwerter zu Pflugscharen“ und Nachrüstungsprotest",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Friedensbewegung",
+                "Schwerter zu Pflugscharen",
+                "Nachrüstung"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb1-kontinuitaet",
+              "title": "Zwei-plus-Vier: Ende der Nachkriegsordnung",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zwei-plus-Vier",
+                "Nachkriegsordnung"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb1-geschlecht",
+              "title": "Konflikte heute: Staaten, NGOs, Privatleute",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Konflikte heute",
+                "NGOs",
+                "Staaten"
               ]
             }
           ]
@@ -4381,171 +5228,177 @@
               ]
             },
             {
-              "id": "ge-lk12-lb2-theorie",
-              "title": "Geschichtskultur/Identität: Theorien und Begriffe",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "theorie",
-                "lb2"
-              ]
-            },
-            {
               "id": "ge-lk12-lb2-fallstudie-1",
-              "title": "Geschichtskultur/Identität: Fallstudie I",
+              "title": "Feindbilder: Deutsche und Polen von Grunwald bis 1945",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "fallstudie 1",
-                "lb2"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb2-fallstudie-2",
-              "title": "Geschichtskultur/Identität: Fallstudie II",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "fallstudie 2",
-                "lb2"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb2-vergleich",
-              "title": "Geschichtskultur/Identität: Historischer Vergleich",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "vergleich",
-                "lb2"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb2-quellen",
-              "title": "Geschichtskultur/Identität: Quellenarbeit",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "quellen",
-                "lb2"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb2-akteure",
-              "title": "Geschichtskultur/Identität: Akteure und Interessen",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "akteure",
-                "lb2"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb2-strukturen",
-              "title": "Geschichtskultur/Identität: Strukturen und Prozesse",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "strukturen",
-                "lb2"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb2-alltag",
-              "title": "Geschichtskultur/Identität: Alltag und Erfahrung",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "alltag",
-                "lb2"
+                "Feindbilder",
+                "Deutsche und Polen",
+                "Grunwald"
               ]
             },
             {
               "id": "ge-lk12-lb2-ideen",
-              "title": "Geschichtskultur/Identität: Ideen und Ideologien",
+              "title": "Kulturnation wird Staatsnation: Mythen im Kaiserreich",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "ideen",
-                "lb2"
+                "Kulturnation",
+                "Staatsnation",
+                "Mythen",
+                "Kaiserreich"
               ]
             },
             {
-              "id": "ge-lk12-lb2-gewalt",
-              "title": "Geschichtskultur/Identität: Gewalt und Konflikt",
+              "id": "ge-lk12-lb2-fallstudie-2",
+              "title": "Die Dolchstoßlegende",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "gewalt",
-                "lb2"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb2-recht",
-              "title": "Geschichtskultur/Identität: Recht und Verfassung",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "recht",
-                "lb2"
-              ]
-            },
-            {
-              "id": "ge-lk12-lb2-wirtschaft",
-              "title": "Geschichtskultur/Identität: Wirtschaft und Gesellschaft",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "wirtschaft",
-                "lb2"
+                "Dolchstoßlegende",
+                "Mythos"
               ]
             },
             {
               "id": "ge-lk12-lb2-geschlecht",
-              "title": "Geschichtskultur/Identität: Geschlecht und Teilhabe",
+              "title": "Preußenkult im Film",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "geschlecht",
-                "lb2"
+                "Preußenkult",
+                "Film"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb2-recht",
+              "title": "Die Nürnberger Prozesse",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nürnberger Prozesse",
+                "NS-Verbrechen"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb2-strukturen",
+              "title": "Entnazifizierung: individuell und strukturell",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Entnazifizierung",
+                "Besatzungsmächte"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb2-theorie",
+              "title": "Antifaschismus als Staatsdoktrin der DDR",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Antifaschismus",
+                "DDR"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb2-gewalt",
+              "title": "Bundesrepublik: der Umgang mit NS-Verbrechen",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "NS-Verbrechen",
+                "Bundesrepublik",
+                "Aufarbeitung"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb2-akteure",
+              "title": "Wie vom Krieg erzählen? Deutungen in der Bundesrepublik",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kriegserinnerung",
+                "Bundesrepublik",
+                "Deutungen"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb2-quellen",
+              "title": "Das Erbe von 1848 und „Erbe und Tradition“ in der DDR",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "1848",
+                "Erbe und Tradition",
+                "DDR"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb2-alltag",
+              "title": "DDR-Identitäten: verordnet und eigen",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "DDR-Identität",
+                "Identifikation"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb2-vergleich",
+              "title": "Entfeindung und Versöhnung: die Oder-Neiße-Grenze",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Oder-Neiße-Grenze",
+                "Versöhnung"
               ]
             },
             {
               "id": "ge-lk12-lb2-religion",
-              "title": "Geschichtskultur/Identität: Religion und Weltbilder",
+              "title": "Europa als Erinnerungsgemeinschaft?",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "religion",
-                "lb2"
+                "Europa",
+                "Erinnerungsgemeinschaft"
+              ]
+            },
+            {
+              "id": "ge-lk12-lb2-wirtschaft",
+              "title": "Geschichte in digitalen Medien",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "digitale Medien",
+                "Geschichtsdarstellung"
               ]
             }
           ]
@@ -4594,5 +5447,5 @@
     }
   ],
   "extras": [],
-  "contentHash": "fff2fa99"
+  "contentHash": "eea7ddfb"
 }

@@ -83,6 +83,14 @@ export type UserInput =
   | { kind: 'curveDraw'; mode: 'draw' | 'points'; curve: Array<[number, number]>; anchors?: Array<[number, number]> }
   /** Food web: drawn arrows [eaten, eater] and assigned roles per node id; both empty = untouched. */
   | { kind: 'foodWeb'; edges: Array<[string, string]>; roles: Record<string, string> }
+  /** Timeline: year per placed card, the two ends of a period and the typed duration (signed years, no year 0); all empty = untouched. */
+  | { kind: 'timeline'; positions: Record<string, number>; span: [number | null, number | null]; duration: string }
+  /** Quellenwerkstatt: category per marked segment id and meaning per picture point id; both empty = untouched. */
+  | { kind: 'sourceAnalysis'; marks: Record<string, string>; links: Record<string, string> }
+  /** Constitution scheme: chip per box, drawn arrows [from, to, kind], category per box, marked boxes / arrows; all empty = untouched. */
+  | { kind: 'constitution'; placed: Record<string, string>; arrows: Array<[string, string, string]>; classes: Record<string, string>; marked: string[] }
+  /** History map: marked areas / places, category per area, places of a route in order; all empty = untouched. */
+  | { kind: 'historyMap'; selected: string[]; colors: Record<string, string>; route: string[] }
   /** Punnett square: typed gametes of the two axes (parent 1 = columns, parent 2 = rows) and the offspring genotypes row-major; '' = empty. */
   | { kind: 'punnett'; cols: string[]; rows: string[]; cells: string[] }
   /** Pedigree analysis: chosen mode of inheritance (null = none), marked person ids, selected genotypes per person id (no entry = none). */
@@ -158,6 +166,10 @@ export const emptyInput = (
   if (kind === 'pieChart') return { kind: 'pieChart', percents: null }
   if (kind === 'curveDraw') return { kind: 'curveDraw', mode: 'draw', curve: [] }
   if (kind === 'foodWeb') return { kind: 'foodWeb', edges: [], roles: {} }
+  if (kind === 'timeline') return { kind: 'timeline', positions: {}, span: [null, null], duration: '' }
+  if (kind === 'sourceAnalysis') return { kind: 'sourceAnalysis', marks: {}, links: {} }
+  if (kind === 'historyMap') return { kind: 'historyMap', selected: [], colors: {}, route: [] }
+  if (kind === 'constitution') return { kind: 'constitution', placed: {}, arrows: [], classes: {}, marked: [] }
   if (kind === 'clock') return { kind: 'clock', h: 0, m: 0, touched: false }
   if (kind === 'symmetryDraw') return { kind: 'symmetryDraw', cells: [] }
   if (kind === 'equationSteps') return { kind: 'equationSteps', ops: [] }
@@ -200,6 +212,10 @@ export interface InteractiveConfig {
     | 'pieChart'
     | 'curveDraw'
     | 'foodWeb'
+    | 'timeline'
+    | 'sourceAnalysis'
+    | 'historyMap'
+    | 'constitution'
     | 'punnett'
     | 'pedigree'
     | 'idKey'

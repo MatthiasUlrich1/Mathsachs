@@ -119,3 +119,19 @@ describe('textTask / cloze use central tolerance', () => {
     expect(task.check({ kind: 'value', value: '=' })).toBe(false)
   })
 })
+
+describe('Zahlen in Antworten', () => {
+  it.each([
+    ['56 Jahre', ['57', '57 Jahre'], false],
+    ['57 Jahre', ['57', '57 Jahre'], true],
+    ['57', ['57', '57 Jahre'], true],
+    ['etwa 57 Jahre', ['57 Jahre'], true],
+    ['9000 Siedler', ['10 000 Siedler'], false],
+    ['10.000 Siedler', ['10 000 Siedler'], true],
+    ['8. Mai 1945', ['Mai 1945'], true],
+    ['acht Beine', ['8 Beine'], true],
+    ['1492 Kolumbus', ['Kolumbus'], true],
+  ])('%s gegen %j → %s', (given, accepted, expected) => {
+    expect(gapAnswerMatches(given, accepted)).toBe(expected)
+  })
+})

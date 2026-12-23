@@ -107,6 +107,17 @@ function tokensStemMatch(given: string, accepted: string): boolean {
   return false
 }
 
+/** Zahlen im Text, Tausendertrennung entfernt („10 000“, „10.000“ → 10000). */
+function numbersIn(text: string): string[] {
+  return text.replace(/(\d)[.\s](?=\d{3}(?!\d))/g, '$1').replace(/\./g, ',').match(/\d+(?:,\d+)?/g) ?? []
+}
+
+/** Beide nennen Zahlen, aber eine verlangte Zahl fehlt („56 Jahre“ ≠ „57 Jahre“). */
+function numbersConflict(given: string, accepted: string): boolean {
+  const g = numbersIn(given)
+  return g.length > 0 && numbersIn(accepted).some((n) => !g.includes(n))
+}
+
 /**
  * True when `given` matches any entry in `accepted`
  * (exact after normalize, stem, or significant multi-word token).
@@ -134,6 +145,7 @@ export function gapAnswerMatches(given: string, accepted: readonly string[]): bo
     if (!aLetters) continue
 
     if (nLetters === aLetters) return true
+    if (numbersConflict(given, raw)) continue
 
     if (aLetters.includes(' ')) {
       const parts = aLetters.split(' ').filter((p) => p.length >= 4)

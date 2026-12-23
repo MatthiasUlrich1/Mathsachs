@@ -32,6 +32,10 @@ import { numberLineMultiPrintSvg, nlmDefaultLabelEvery } from './numberLineMulti
 import { barChartPrintSvg, bcValidateAxis } from './barChartLogic'
 import { clockPrintSvg } from './clockLogic'
 import { foodWebPrintSvg, FW_ROLE_LABEL, type FwEdge, type FwNode, type FwRole } from './foodWebLogic'
+import { saPrintParts, type SaView } from './sourceAnalysisLogic'
+import { hmPrintParts, type HmView } from './historyMapLogic'
+import { csPrintParts, type CsView } from './constitutionLogic'
+import { timelinePrintSvg, tlUnitWord, type TlAxis, type TlCard, type TlMode } from './timelineLogic'
 import { curveDrawPrintSvg, cdValidateAxis, cdValidateBackground, type CdAxis, type CdBackground } from './curveDrawLogic'
 import { symmetryPrintSvg, symValidate, type SymAxis, type SymConfig, type SymPoint } from './symmetryDrawLogic'
 import { pieChartPrintSvg, pcValidateAxis, PC_DEFAULT_SNAP } from './pieChartLogic'
@@ -732,6 +736,77 @@ export function worksheetPrintExtras(task: Task): WorksheetPrintExtras {
         visualHtml,
         paperHint: ask === 'edges' ? arrowHint : ask === 'roles' ? roleHint : `${arrowHint} ${roleHint}`,
         answerBlank: '',
+      }
+    }
+
+    case 'timeline': {
+      // Paper: the axis (with the cards to mark, or the marked period); never the solution.
+      const axis = props.axis as TlAxis | undefined
+      const mode: TlMode = props.mode === 'span' ? 'span' : props.mode === 'duration' ? 'duration' : 'place'
+      const given = props.given as { from: number; to: number; label?: string } | undefined
+      let drawing = ''
+      try {
+        drawing = axis ? timelinePrintSvg({ axis, mode, cards: props.cards as TlCard[] | undefined, from: given?.from, to: given?.to, label: given?.label }) : ''
+      } catch {
+        drawing = ''
+      }
+      const visualHtml = [fromVisual.visualHtml, drawing].filter(Boolean).join('') || undefined
+      return {
+        visualHtml,
+        paperHint:
+          mode === 'place'
+            ? 'Markiere für jede Karte den Zeitpunkt mit einem Strich am Zeitstrahl, schreibe den Buchstaben dazu und notiere die Zeitangabe.'
+            : mode === 'span'
+              ? 'Markiere den Zeitraum farbig am Zeitstrahl und beschrifte Anfang und Ende mit der Zeitangabe.'
+              : axis && (axis.unit ?? 'year') !== 'year'
+                ? `Berechne, wie viele ${tlUnitWord(axis)} zwischen Anfang und Ende liegen.`
+                : 'Berechne, wie viele Jahre der markierte Zeitraum dauert. Ein Jahr 0 gibt es nicht.',
+        answerBlank: mode === 'duration' ? `Dauer: ______ ${tlUnitWord(axis)}` : '',
+      }
+    }
+
+    case 'historyMap': {
+      // Paper: black and white map with numbers; never the solution.
+      let parts: ReturnType<typeof hmPrintParts> | undefined
+      try {
+        parts = hmPrintParts(props as unknown as HmView)
+      } catch {
+        parts = undefined
+      }
+      return {
+        visualHtml: [fromVisual.visualHtml, parts?.html].filter(Boolean).join('') || undefined,
+        paperHint: parts?.paperHint,
+        answerBlank: parts?.answerBlank ?? '',
+      }
+    }
+
+    case 'constitution': {
+      // Paper: black and white scheme with empty boxes / without the missing arrows; never the solution.
+      let parts: ReturnType<typeof csPrintParts> | undefined
+      try {
+        parts = csPrintParts(props as unknown as CsView)
+      } catch {
+        parts = undefined
+      }
+      return {
+        visualHtml: [fromVisual.visualHtml, parts?.html].filter(Boolean).join('') || undefined,
+        paperHint: parts?.paperHint,
+        answerBlank: parts?.answerBlank ?? '',
+      }
+    }
+
+    case 'sourceAnalysis': {
+      // Paper: numbered segments or numbered picture points; never the solution.
+      let parts: ReturnType<typeof saPrintParts> | undefined
+      try {
+        parts = saPrintParts(props as unknown as SaView)
+      } catch {
+        parts = undefined
+      }
+      return {
+        visualHtml: [fromVisual.visualHtml, parts?.html].filter(Boolean).join('') || undefined,
+        paperHint: parts?.paperHint,
+        answerBlank: parts?.answerBlank ?? '',
       }
     }
 

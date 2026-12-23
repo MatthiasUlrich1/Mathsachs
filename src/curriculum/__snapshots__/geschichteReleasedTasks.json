@@ -1,0 +1,5731 @@
+{
+ "ge-k6-lb1-jahreszahlen": [
+  {
+   "question": "Gründung Roms (Sage: Romulus und Remus)\n\nWelches Jahr?",
+   "solution": "753 v. Chr.",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "1000 v. Chr.",
+    "500 v. Chr.",
+    "146 v. Chr.",
+    "753 v. Chr."
+   ],
+   "dedupeKey": "rom-year:753",
+   "contentIds": null,
+   "rest": "d377fc142926"
+  },
+  {
+   "question": "Beginn der römischen Republik (ca.; Königssturz laut Überlieferung)\n\nWelches Jahr?",
+   "solution": "500 v. Chr.",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "500 v. Chr.",
+    "201 v. Chr.",
+    "264 v. Chr.",
+    "753 v. Chr."
+   ],
+   "dedupeKey": "rom-year:500",
+   "contentIds": null,
+   "rest": "dff084c147e1"
+  },
+  {
+   "question": "Gründung Roms (Sage: Romulus und Remus)\n\nWelches Jahr?",
+   "solution": "753 v. Chr.",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "753 v. Chr.",
+    "146 v. Chr.",
+    "264 v. Chr.",
+    "201 v. Chr."
+   ],
+   "dedupeKey": "rom-year:753",
+   "contentIds": null,
+   "rest": "71bcf26426a1"
+  },
+  {
+   "question": "Was geschah 500 v. Chr.?",
+   "solution": "Rom wird laut Überlieferung Republik",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Rom wird laut Überlieferung Republik",
+    "Scipio besiegt Hannibal bei Zama",
+    "Der Zweite Punische Krieg endet",
+    "Hannibal zieht über die Alpen"
+   ],
+   "dedupeKey": "rom-year:500",
+   "contentIds": null,
+   "rest": "56d608ea89ff"
+  },
+  {
+   "question": "Ende des Zweiten Punischen Krieges\n\nWelches Jahr?",
+   "solution": "201 v. Chr.",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "700 v. Chr.",
+    "149 v. Chr.",
+    "201 v. Chr.",
+    "753 v. Chr."
+   ],
+   "dedupeKey": "rom-year:201",
+   "contentIds": null,
+   "rest": "53af1bcb250e"
+  },
+  {
+   "question": "Gründung Roms (Sage: Romulus und Remus)\n\nWelches Jahr?",
+   "solution": "753 v. Chr.",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "1000 v. Chr.",
+    "500 v. Chr.",
+    "149 v. Chr.",
+    "753 v. Chr."
+   ],
+   "dedupeKey": "rom-year:753",
+   "contentIds": null,
+   "rest": "5d4263b7d1fa"
+  },
+  {
+   "question": "Jahreszahl: Gründung Roms (Sage: Romulus und Remus)\n\nJahr v. Chr.:",
+   "solution": "753",
+   "answerKind": "integer",
+   "unit": null,
+   "kind": null,
+   "choices": null,
+   "dedupeKey": "rom-year:753",
+   "contentIds": null,
+   "rest": "da1e90701c07"
+  },
+  {
+   "question": "In welchem Jahr v. Chr. geschah Folgendes?\n\nBeginn des Zweiten Punischen Krieges; Hannibal überquert die Alpen\n\n(Nur die Jahreszahl tippen)",
+   "solution": "218",
+   "answerKind": "integer",
+   "unit": null,
+   "kind": null,
+   "choices": null,
+   "dedupeKey": "rom-year:218",
+   "contentIds": null,
+   "rest": "7deafd6ff94c"
+  },
+  {
+   "question": "In welchem Jahr v. Chr. geschah Folgendes?\n\nBeginn des Dritten Punischen Krieges\n\n(Nur die Jahreszahl tippen)",
+   "solution": "149",
+   "answerKind": "integer",
+   "unit": null,
+   "kind": null,
+   "choices": null,
+   "dedupeKey": "rom-year:149",
+   "contentIds": null,
+   "rest": "299b059625d6"
+  },
+  {
+   "question": "Zerstörung Karthagos (Ende des Dritten Punischen Krieges)\n\nWelches Jahr?",
+   "solution": "146 v. Chr.",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "201 v. Chr.",
+    "146 v. Chr.",
+    "1000 v. Chr.",
+    "241 v. Chr."
+   ],
+   "dedupeKey": "rom-year:146",
+   "contentIds": null,
+   "rest": "2e4652d6239f"
+  }
+ ],
+ "ge-k6-lb1-chronologie": [
+  {
+   "question": "Ordne die Expansionsphasen (klein → groß):",
+   "solution": "Stadtstaat → Italien → Westmittelmeer → Mare Nostrum",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "5fd5236746fa"
+  },
+  {
+   "question": "Ordne: Welcher Schwerpunkt passt zu welchem Konflikt?",
+   "solution": "Sizilien · Hannibal/Zama · Zerstörung",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSlots",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "7b45a868770b"
+  },
+  {
+   "question": "Ordne: Welcher Schwerpunkt passt zu welchem Konflikt?",
+   "solution": "Sizilien · Hannibal/Zama · Zerstörung",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSlots",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "1a911642bf1f"
+  },
+  {
+   "question": "Was kommt zeitlich zuerst?",
+   "solution": "Beginn der Republik",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Zerstörung Karthagos",
+    "Hannibal über die Alpen",
+    "Krieg um Sizilien",
+    "Beginn der Republik"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "c8ca54b54539"
+  },
+  {
+   "question": "Ordne: Welcher Schwerpunkt passt zu welchem Konflikt?",
+   "solution": "Sizilien · Hannibal/Zama · Zerstörung",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSlots",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "2a151055e065"
+  },
+  {
+   "question": "Ordne die Expansionsphasen (klein → groß):",
+   "solution": "Stadtstaat → Italien → Westmittelmeer → Mare Nostrum",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "b53857bf0e41"
+  },
+  {
+   "question": "Ordne die Ereignisse chronologisch (früh → spät):",
+   "solution": "Gründung → Republik → Sizilien → Alpen → Karthago zerstört",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "b34eaa079ef2"
+  },
+  {
+   "question": "Ordne die Ereignisse chronologisch (früh → spät):",
+   "solution": "Gründung → Republik → Sizilien → Alpen → Karthago zerstört",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "0e70249ce060"
+  },
+  {
+   "question": "Ordne diese Ereignisse chronologisch (früh → spät):",
+   "solution": "Sizilien → Hannibal/Zama → Zerstörung Karthagos",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "a7494065ec2a"
+  },
+  {
+   "question": "Ordne die Expansionsphasen (klein → groß):",
+   "solution": "Stadtstaat → Italien → Westmittelmeer → Mare Nostrum",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "2f8192ff5f6c"
+  }
+ ],
+ "ge-k6-lb1-anfaenge": [
+  {
+   "question": "Wer gründete Rom der Sage nach?",
+   "solution": "Romulus und Remus",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Romulus und Remus",
+    "Scipio und Hannibal",
+    "Etruskische Könige",
+    "Die Konsuln Roms"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "d945f57089d8"
+  },
+  {
+   "question": "Sabiner und Latiner (Hirten/Bauern) …",
+   "solution": "siedeln früh am Tiber in Dörfern",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "siedeln früh am Tiber in Dörfern",
+    "herrschen als Kaiser über Italien",
+    "gründen Städte jenseits der Alpen",
+    "kommen als Siedler aus Karthago"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "dbaced761d34"
+  },
+  {
+   "question": "Wer gründete Rom der Sage nach?",
+   "solution": "Romulus und Remus",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Die Konsuln Roms",
+    "Etruskische Könige",
+    "Romulus und Remus",
+    "Scipio und Hannibal"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "fb2a4995748e"
+  },
+  {
+   "question": "Was gehört zu den Anfängen Roms? (mehrere möglich)",
+   "solution": "Sage, Tiber-Siedlung, Etrusker, sieben Hügel — keine Gründung durch Karthago.",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "multiSelect",
+   "choices": [
+    "Sage von Romulus und Remus",
+    "Siedlung am Tiber",
+    "Etruskischer Einfluss",
+    "Gründung durch Siedler aus Karthago",
+    "Lage auf sieben Hügeln"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "b9bfa04c56b0"
+  },
+  {
+   "question": "Die Königszeit Roms liegt …",
+   "solution": "vor dem Beginn der Republik",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "zur Zeit der Punischen Kriege",
+    "zur Zeit des Kaisers Augustus",
+    "nach dem Ende der Republik",
+    "vor dem Beginn der Republik"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "b5619bb1f3af"
+  },
+  {
+   "question": "Wer gründete Rom der Sage nach?",
+   "solution": "Romulus und Remus",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Etruskische Könige",
+    "Scipio und Hannibal",
+    "Romulus und Remus",
+    "Die Konsuln Roms"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "532e8d3758ac"
+  },
+  {
+   "question": "Ordne den frühen Phasen Roms die passende Aussage zu:",
+   "solution": "Sage · Siedlung · Etrusker · Hügel",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSlots",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "cb3768374c35"
+  },
+  {
+   "question": "Ordne den frühen Phasen Roms die passende Aussage zu:",
+   "solution": "Sage · Siedlung · Etrusker · Hügel",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSlots",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "148d5574f0fa"
+  },
+  {
+   "question": "Ordne den frühen Phasen Roms die passende Aussage zu:",
+   "solution": "Sage · Siedlung · Etrusker · Hügel",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSlots",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "a2aabc975cd8"
+  },
+  {
+   "question": "Wer hatte in der Königszeit oft Einfluss auf Rom?",
+   "solution": "die Etrusker",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "die Karthager",
+    "die Etrusker",
+    "die Gallier",
+    "die Germanen"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "b49d8938e168"
+  }
+ ],
+ "ge-k6-lb1-begriffe": [
+  {
+   "question": "Welche Aussagen zur frühen Republik stimmen? (mehrere möglich)",
+   "solution": "Res publica, Senat, Patrizier, Plebejer — keine Konsuln auf Lebenszeit.",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "multiSelect",
+   "choices": [
+    "Der Senat berät die Magistrate",
+    "Plebejer gehören nicht zum Adel",
+    "Patrizier sind adlige Familien",
+    "Res publica heißt öffentliche Sache",
+    "Die Konsuln amtieren auf Lebenszeit"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "95d5b3762145"
+  },
+  {
+   "question": "Welche Aussagen zur frühen Republik stimmen? (mehrere möglich)",
+   "solution": "Res publica, Senat, Patrizier, Plebejer — keine Konsuln auf Lebenszeit.",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "multiSelect",
+   "choices": [
+    "Der Senat berät die Magistrate",
+    "Plebejer gehören nicht zum Adel",
+    "Patrizier sind adlige Familien",
+    "Res publica heißt öffentliche Sache",
+    "Die Konsuln amtieren auf Lebenszeit"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "95d5b3762145"
+  },
+  {
+   "question": "Welche Aussagen zur frühen Republik stimmen? (mehrere möglich)",
+   "solution": "Res publica, Senat, Patrizier, Plebejer — keine Konsuln auf Lebenszeit.",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "multiSelect",
+   "choices": [
+    "Der Senat berät die Magistrate",
+    "Plebejer gehören nicht zum Adel",
+    "Patrizier sind adlige Familien",
+    "Res publica heißt öffentliche Sache",
+    "Die Konsuln amtieren auf Lebenszeit"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "95d5b3762145"
+  },
+  {
+   "question": "Lateinisch: Wie heißt „öffentliche Sache“? (zwei Wörter)",
+   "solution": "res publica",
+   "answerKind": "text",
+   "unit": null,
+   "kind": null,
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "c0fed3459ba4"
+  },
+  {
+   "question": "Welche Aussagen zur frühen Republik stimmen? (mehrere möglich)",
+   "solution": "Res publica, Senat, Patrizier, Plebejer — keine Konsuln auf Lebenszeit.",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "multiSelect",
+   "choices": [
+    "Der Senat berät die Magistrate",
+    "Plebejer gehören nicht zum Adel",
+    "Patrizier sind adlige Familien",
+    "Res publica heißt öffentliche Sache",
+    "Die Konsuln amtieren auf Lebenszeit"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "95d5b3762145"
+  },
+  {
+   "question": "„Republik“ kommt von lat. res publica und bedeutet …",
+   "solution": "öffentliche Sache",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Versammlung der Alten",
+    "Herrschaft des Königs",
+    "öffentliche Sache",
+    "Volk ohne jeden Adel"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "b24a77fa3956"
+  },
+  {
+   "question": "Ordne: Begriff → Bedeutung",
+   "solution": "Republik · Senat · Patrizier · Plebejer",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSlots",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "5cce922f36c1"
+  },
+  {
+   "question": "Ordne: Begriff → Bedeutung",
+   "solution": "Republik · Senat · Patrizier · Plebejer",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSlots",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "4789d59c7ec5"
+  },
+  {
+   "question": "Ordne: Begriff → Bedeutung",
+   "solution": "Republik · Senat · Patrizier · Plebejer",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSlots",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "e2f5b036822c"
+  },
+  {
+   "question": "Plebejer erkämpften sich später u. a. …",
+   "solution": "eigene Vertreter: die Volkstribunen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "die Abschaffung des römischen Senats",
+    "eigene Vertreter: die Volkstribunen",
+    "die Vertreibung aller Patrizier aus Rom",
+    "das Recht, einen König zu ernennen"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "04fa12cc4ea9"
+  }
+ ],
+ "ge-k6-lb1-aemter": [
+  {
+   "question": "Welche Aufgabe hatten die beiden Konsuln?",
+   "solution": "die oberste Leitung des Staates",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "die oberste Leitung des Staates",
+    "die Verwaltung der Staatskasse",
+    "die Zählung der Bürger",
+    "das Veto für die Plebejer"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "b3154b3410cb"
+  },
+  {
+   "question": "Ein Diktator in der Republik …",
+   "solution": "bekam in der Not auf Zeit große Macht",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "bekam in der Not auf Zeit große Macht",
+    "übernahm jedes Jahr die Finanzen der Stadt",
+    "wurde von den Sklaven zum Anführer gewählt",
+    "wurde als König auf Lebenszeit eingesetzt"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "d95e262f1f6e"
+  },
+  {
+   "question": "Welche Aufgabe hatten die beiden Konsuln?",
+   "solution": "die oberste Leitung des Staates",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "das Veto für die Plebejer",
+    "die Zählung der Bürger",
+    "die oberste Leitung des Staates",
+    "die Verwaltung der Staatskasse"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "449b95ab89dc"
+  },
+  {
+   "question": "Welche Ämter/Organe gehören zur römischen Republik? (mehrere möglich)",
+   "solution": "Konsuln, Prätoren, Tribune, Senat — Kaiser gab es erst nach der Republik.",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "multiSelect",
+   "choices": [
+    "Prätoren",
+    "Volkstribune",
+    "Senat",
+    "Kaiser",
+    "Konsuln"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "1548fbf6c442"
+  },
+  {
+   "question": "Warum gab es zwei Konsuln?",
+   "solution": "damit keiner allein herrschen konnte",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "weil einer stets die Kasse verwaltete",
+    "damit einer dauerhaft Diktator blieb",
+    "weil jeder Stand einen König stellte",
+    "damit keiner allein herrschen konnte"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "80725a94cb52"
+  },
+  {
+   "question": "Ordne Prinzipien der Ämterordnung:",
+   "solution": "Annuität · Kollegialität · Veto · Imperium",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSlots",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "3ae73b7d97bf"
+  },
+  {
+   "question": "Ordne den Ämtern die Zuständigkeit zu:",
+   "solution": "Konsuln · Prätoren · Ädile · Quästoren",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSlots",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "2fccbc8b1b88"
+  },
+  {
+   "question": "Ordne den Ämtern die Zuständigkeit zu:",
+   "solution": "Konsuln · Prätoren · Ädile · Quästoren",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSlots",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "4079f8f3ea27"
+  },
+  {
+   "question": "Ordne den Ämtern die Zuständigkeit zu:",
+   "solution": "Konsuln · Prätoren · Ädile · Quästoren",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSlots",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "0e5e593d9c5d"
+  },
+  {
+   "question": "Ordne Prinzipien der Ämterordnung:",
+   "solution": "Annuität · Kollegialität · Veto · Imperium",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSlots",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "16114d85c157"
+  }
+ ],
+ "ge-k6-lb1-punische-kriege": [
+  {
+   "question": "Wo lag die Stadt Karthago?",
+   "solution": "in Nordafrika",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "in Nordafrika",
+    "auf Sizilien",
+    "in Griechenland",
+    "in Spanien"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "bdf7ddb50de0"
+  },
+  {
+   "question": "Was forderte Cato immer wieder im Senat?",
+   "solution": "Karthago solle zerstört werden",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Karthago solle zerstört werden",
+    "Rom solle Sizilien aufgeben",
+    "Rom solle mit Karthago handeln",
+    "Karthago solle Bündner werden"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "20b8696958d3"
+  },
+  {
+   "question": "Wo lag die Stadt Karthago?",
+   "solution": "in Nordafrika",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "in Spanien",
+    "in Griechenland",
+    "in Nordafrika",
+    "auf Sizilien"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "13634d00a4cc"
+  },
+  {
+   "question": "Was gehört zu den Kriegen gegen Karthago? (mehrere möglich)",
+   "solution": "Sizilien, Hannibal, Zama, Zerstörung — Gallien gehört nicht dazu.",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "multiSelect",
+   "choices": [
+    "Eroberung Galliens durch Caesar",
+    "Zerstörung Karthagos",
+    "Kampf um Sizilien",
+    "Hannibals Alpenzug",
+    "Schlacht bei Zama"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "4ee4bb8606ae"
+  },
+  {
+   "question": "Was passierte am Ende mit Karthago?",
+   "solution": "Die Stadt wurde zerstört",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Die Stadt eroberte Sizilien zurück",
+    "Die Stadt wurde neue Hauptstadt",
+    "Die Stadt wurde Bündnerin Roms",
+    "Die Stadt wurde zerstört"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "d840062da7f6"
+  },
+  {
+   "question": "Wo lag die Stadt Karthago?",
+   "solution": "in Nordafrika",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "in Griechenland",
+    "auf Sizilien",
+    "in Nordafrika",
+    "in Spanien"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "74866077acb5"
+  },
+  {
+   "question": "Ordne Personen und Orte den Konflikten mit Karthago zu:",
+   "solution": "Karthago · Hannibal · Scipio · Cato",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSlots",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "761190034cff"
+  },
+  {
+   "question": "Ordne Personen und Orte den Konflikten mit Karthago zu:",
+   "solution": "Karthago · Hannibal · Scipio · Cato",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSlots",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "77de5bd31ffe"
+  },
+  {
+   "question": "Ordne Personen und Orte den Konflikten mit Karthago zu:",
+   "solution": "Karthago · Hannibal · Scipio · Cato",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSlots",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "b31860b3749b"
+  },
+  {
+   "question": "„Punisch“ bezieht sich auf …",
+   "solution": "die Karthager",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "die Etrusker",
+    "die Karthager",
+    "die Sizilianer",
+    "die Griechen"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "36983f66800b"
+  }
+ ],
+ "ge-k6-lb1-weltreich": [
+  {
+   "question": "Wie nannten die Römer das beherrschte Mittelmeer?",
+   "solution": "Mare Nostrum",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Mare Nostrum",
+    "Mare Adriaticum",
+    "Pontus Euxinus",
+    "Mare Germanicum"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "57c81d381146"
+  },
+  {
+   "question": "Lateinisch: Wie nannten die Römer das Mittelmeer? (zwei Wörter)",
+   "solution": "Mare Nostrum",
+   "answerKind": "text",
+   "unit": null,
+   "kind": null,
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "d1f4d41188ef"
+  },
+  {
+   "question": "Lateinisch: Wie nannten die Römer das Mittelmeer? (zwei Wörter)",
+   "solution": "Mare Nostrum",
+   "answerKind": "text",
+   "unit": null,
+   "kind": null,
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "d1f4d41188ef"
+  },
+  {
+   "question": "Was gehört zur Expansion Roms? (mehrere möglich)",
+   "solution": "Stadtstaat → Italien → Westmittelmeer → Mare Nostrum.",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "multiSelect",
+   "choices": [
+    "Stadtstaat am Tiber",
+    "starke Macht im Westmittelmeer",
+    "Mare Nostrum",
+    "Unterwerfung ganz Germaniens",
+    "Kontrolle Italiens"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "a1262315e071"
+  },
+  {
+   "question": "Lateinisch: Wie nannten die Römer das Mittelmeer? (zwei Wörter)",
+   "solution": "Mare Nostrum",
+   "answerKind": "text",
+   "unit": null,
+   "kind": null,
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "d1f4d41188ef"
+  },
+  {
+   "question": "Wie nannten die Römer das beherrschte Mittelmeer?",
+   "solution": "Mare Nostrum",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Pontus Euxinus",
+    "Mare Adriaticum",
+    "Mare Nostrum",
+    "Mare Germanicum"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "c38884bd447b"
+  },
+  {
+   "question": "Was zeigt die grüne Farbe auf dieser Karte?",
+   "solution": "753 v. Chr. — kleiner Kern um Rom",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "753 v. Chr. — kleiner Kern um Rom",
+    "700 v. Chr. — erste Erweiterung um Rom",
+    "500 v. Chr. — größeres Gebiet in Latium"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "3324db168c88"
+  },
+  {
+   "question": "Was zeigt die dunkelrote Farbe auf dieser Karte?",
+   "solution": "218 v. Chr. — vor dem Hannibalkrieg",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "218 v. Chr. — vor dem Hannibalkrieg",
+    "14 n. Chr. — Tod des Kaisers Augustus",
+    "44 v. Chr. — Ende der Zeit Caesars",
+    "133 v. Chr. — nach den Siegen im Westen"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "eb6e81665f0a"
+  },
+  {
+   "question": "Was zeigt die gelbe Farbe auf dieser Karte?",
+   "solution": "14 n. Chr. — Tod des Kaisers Augustus",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "44 v. Chr. — Ende der Zeit Caesars",
+    "218 v. Chr. — vor dem Hannibalkrieg",
+    "133 v. Chr. — nach den Siegen im Westen",
+    "14 n. Chr. — Tod des Kaisers Augustus"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "736d8bc8ec98"
+  },
+  {
+   "question": "Was bedeutet Mare Nostrum wörtlich?",
+   "solution": "unser Meer",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "fremdes Meer",
+    "unser Meer",
+    "leeres Meer",
+    "kaltes Meer"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "749af09303fe"
+  }
+ ],
+ "ge-k6-lb1-buergerrecht": [
+  {
+   "question": "Das Bürgerrecht schützte vor …",
+   "solution": "willkürlicher Gewalt durch Beamte",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "willkürlicher Gewalt durch Beamte",
+    "jeder Form von Abgaben an den Staat",
+    "jeder Anklage vor einem Gericht",
+    "dem Dienst als Soldat im Heer"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "7666643894f0"
+  },
+  {
+   "question": "Hatten Bürger Wahlrecht in der Volksversammlung?",
+   "solution": "ja, die Männer, mit Abstufungen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "ja, die Männer, mit Abstufungen",
+    "nein, gewählt hat allein der Senat",
+    "nein, nur Sklaven durften abstimmen",
+    "ja, alle Männer und Frauen gleich"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "1b27205009a7"
+  },
+  {
+   "question": "Das Bürgerrecht schützte vor …",
+   "solution": "willkürlicher Gewalt durch Beamte",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "dem Dienst als Soldat im Heer",
+    "jeder Anklage vor einem Gericht",
+    "willkürlicher Gewalt durch Beamte",
+    "jeder Form von Abgaben an den Staat"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "8be6dae2c6c2"
+  },
+  {
+   "question": "Ordne: Wer hat typischerweise welches Verhältnis zum Bürgerrecht?",
+   "solution": "Bürger · Sklave · Peregrinus · Freigelassener",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSlots",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "aaae65f036c2"
+  },
+  {
+   "question": "Warum war das Bürgerrecht attraktiv?",
+   "solution": "Es gab Schutz und Mitbestimmung",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Es sicherte jedem einen Sitz im Senat",
+    "Es machte jeden Bürger zum Patrizier",
+    "Es befreite von jedem Kriegsdienst",
+    "Es gab Schutz und Mitbestimmung"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "538c9af388b7"
+  },
+  {
+   "question": "Das Bürgerrecht schützte vor …",
+   "solution": "willkürlicher Gewalt durch Beamte",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "jeder Anklage vor einem Gericht",
+    "jeder Form von Abgaben an den Staat",
+    "willkürlicher Gewalt durch Beamte",
+    "dem Dienst als Soldat im Heer"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "5b6426239c4e"
+  },
+  {
+   "question": "Was gehörte zum römischen Bürgerrecht? (mehrere möglich)",
+   "solution": "Rechte und Schutz — aber kein Sitz im Senat für jeden.",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "multiSelect",
+   "choices": [
+    "Testamente verfassen",
+    "Schutz vor Willkür / Folter",
+    "ein fester Sitz im Senat für jeden Bürger",
+    "Wahlrecht in der Volksversammlung",
+    "Geschäftsverträge abschließen"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "5d094b44b4c4"
+  },
+  {
+   "question": "Was gehörte zum römischen Bürgerrecht? (mehrere möglich)",
+   "solution": "Rechte und Schutz — aber kein Sitz im Senat für jeden.",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "multiSelect",
+   "choices": [
+    "Testamente verfassen",
+    "Schutz vor Willkür / Folter",
+    "ein fester Sitz im Senat für jeden Bürger",
+    "Wahlrecht in der Volksversammlung",
+    "Geschäftsverträge abschließen"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "5d094b44b4c4"
+  },
+  {
+   "question": "Was gehörte zum römischen Bürgerrecht? (mehrere möglich)",
+   "solution": "Rechte und Schutz — aber kein Sitz im Senat für jeden.",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "multiSelect",
+   "choices": [
+    "Testamente verfassen",
+    "Schutz vor Willkür / Folter",
+    "ein fester Sitz im Senat für jeden Bürger",
+    "Wahlrecht in der Volksversammlung",
+    "Geschäftsverträge abschließen"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "5d094b44b4c4"
+  },
+  {
+   "question": "Das Bürgerrecht macht aus einem Menschen …",
+   "solution": "eine Person mit Rechten und Pflichten",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "ein Mitglied des Adels auf Lebenszeit",
+    "eine Person mit Rechten und Pflichten",
+    "einen Klienten ohne eigene Rechte",
+    "einen Beamten mit eigener Befehlsmacht"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "93b61fd2d8ad"
+  }
+ ],
+ "ge-k6-lb1-rom": [
+  {
+   "question": "Warum gilt die römische Zivilisation als prägend für Europa?",
+   "solution": "Sprache, Recht und Bauten wirken nach",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Sprache, Recht und Bauten wirken nach",
+    "Die Könige Roms regieren bis heute",
+    "Rom beherrschte jedes Land Europas",
+    "Alle Europäer sprechen noch Latein"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "2c5758b55c53"
+  },
+  {
+   "question": "Römische Straßen stehen sinnbildlich für …",
+   "solution": "die Verbindung eines großen Reiches",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "die Verbindung eines großen Reiches",
+    "die Herrschaft Karthagos über Italien",
+    "das Ende von Handel und Verwaltung",
+    "den Rückzug Roms auf sieben Hügel"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "ec2df74ff1af"
+  },
+  {
+   "question": "Warum gilt die römische Zivilisation als prägend für Europa?",
+   "solution": "Sprache, Recht und Bauten wirken nach",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Alle Europäer sprechen noch Latein",
+    "Rom beherrschte jedes Land Europas",
+    "Sprache, Recht und Bauten wirken nach",
+    "Die Könige Roms regieren bis heute"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "b93f751a5632"
+  },
+  {
+   "question": "Was wirkt aus der römischen Zivilisation nach? (mehrere möglich)",
+   "solution": "Sprache, Recht, Infrastruktur, Stadt — Konsuln gibt es so heute nicht mehr.",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "multiSelect",
+   "choices": [
+    "Latein / romanische Sprachen",
+    "die römischen Konsuln als heutiges Amt",
+    "städtisches Leben / Forum",
+    "Rechtsideen (Vertrag, Bürger)",
+    "Straßen und Infrastruktur"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "a7d612ae2b85"
+  },
+  {
+   "question": "Öffentliche Bauten (Thermen, Theater, Aquädukte) zeigen …",
+   "solution": "ein gut versorgtes Stadtleben",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "die Macht einzelner Sklaven",
+    "ein Verbot öffentlicher Feste",
+    "reines Leben auf dem Land",
+    "ein gut versorgtes Stadtleben"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "f81fe6e2eece"
+  },
+  {
+   "question": "Warum gilt die römische Zivilisation als prägend für Europa?",
+   "solution": "Sprache, Recht und Bauten wirken nach",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Rom beherrschte jedes Land Europas",
+    "Die Könige Roms regieren bis heute",
+    "Sprache, Recht und Bauten wirken nach",
+    "Alle Europäer sprechen noch Latein"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "c20effd9cf3a"
+  },
+  {
+   "question": "Was wirkt aus Rom bis heute in Europa nach?",
+   "solution": "Latein · Recht · Straßen · Städte",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSlots",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "04d04ef0e56b"
+  },
+  {
+   "question": "Was wirkt aus Rom bis heute in Europa nach?",
+   "solution": "Latein · Recht · Straßen · Städte",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSlots",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "925cf39a8309"
+  },
+  {
+   "question": "Was wirkt aus Rom bis heute in Europa nach?",
+   "solution": "Latein · Recht · Straßen · Städte",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSlots",
+   "choices": null,
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "d6109db31351"
+  },
+  {
+   "question": "Welche Aussage ist richtig?",
+   "solution": "Europa hat römische und andere Wurzeln",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Europa verdankt alles allein den Römern",
+    "Europa hat römische und andere Wurzeln",
+    "Europa sprach nach Rom nur noch Latein",
+    "Europa hat von Rom nichts übernommen"
+   ],
+   "dedupeKey": null,
+   "contentIds": null,
+   "rest": "3ece0e9e0dcf"
+  }
+ ],
+ "ge-k6-lb2-mittelalter": [
+  {
+   "question": "Ordne die Ereignisse vom frühesten zum spätesten:",
+   "solution": "Karl der Große wird Kaiser → Vertrag von Verdun → Otto I. wird Kaiser",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:mittelalter:s1",
+   "contentIds": [
+    "ge:k6:mittelalter:s1"
+   ],
+   "rest": "e5af73eeb852"
+  },
+  {
+   "question": "Was meint dieser Rechtssatz im mittelalterlichen Kontext?",
+   "solution": "In der Stadt konnten Abhängige frei werden",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "In der Stadt konnten Abhängige frei werden",
+    "In der Stadt durfte nur der Adel frei leben",
+    "In der Stadt galten weder Regeln noch Abgaben",
+    "Wer die Stadt betrat, war sofort für immer frei"
+   ],
+   "dedupeKey": "ge:k6:mittelalter:src-stadtluft",
+   "contentIds": [
+    "ge:k6:mittelalter:src-stadtluft"
+   ],
+   "rest": "c176e44e15d2"
+  },
+  {
+   "question": "Was meint dieser Rechtssatz im mittelalterlichen Kontext?",
+   "solution": "In der Stadt konnten Abhängige frei werden",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "In der Stadt durfte nur der Adel frei leben",
+    "In der Stadt galten weder Regeln noch Abgaben",
+    "In der Stadt konnten Abhängige frei werden",
+    "Wer die Stadt betrat, war sofort für immer frei"
+   ],
+   "dedupeKey": "ge:k6:mittelalter:src-stadtluft",
+   "contentIds": [
+    "ge:k6:mittelalter:src-stadtluft"
+   ],
+   "rest": "09275d393854"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (4 Paare).",
+   "solution": "Stadt baut Mauern und Tore → Schutz und kontrollierter Zugang zum Rechtsraum; Handwerker schließen sich in Zünften zusammen → Ausbildung, Qualität und Preise werden geregelt; Vasall erhält ein Lehen → Er schuldet Treue und oft Heeresfolge; Bauern stehen unter Grundherrschaft → Sie leisten Abgaben und oft Frondienste",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:mittelalter:ce-grund+ge:k6:mittelalter:ce-lehen+ge:k6:mittelalter:ce-mauer+ge:k6:mittelalter:ce-zunft",
+   "contentIds": [
+    "ge:k6:mittelalter:ce-mauer",
+    "ge:k6:mittelalter:ce-zunft",
+    "ge:k6:mittelalter:ce-lehen",
+    "ge:k6:mittelalter:ce-grund"
+   ],
+   "rest": "59ac56a02548"
+  },
+  {
+   "question": "Was meint dieser Rechtssatz im mittelalterlichen Kontext?",
+   "solution": "In der Stadt konnten Abhängige frei werden",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "In der Stadt durfte nur der Adel frei leben",
+    "In der Stadt galten weder Regeln noch Abgaben",
+    "Wer die Stadt betrat, war sofort für immer frei",
+    "In der Stadt konnten Abhängige frei werden"
+   ],
+   "dedupeKey": "ge:k6:mittelalter:src-stadtluft",
+   "contentIds": [
+    "ge:k6:mittelalter:src-stadtluft"
+   ],
+   "rest": "b8ca7c683572"
+  },
+  {
+   "question": "Ordne die Ereignisse vom frühesten zum spätesten:",
+   "solution": "Karl der Große wird Kaiser → Vertrag von Verdun → Otto I. wird Kaiser",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:mittelalter:s1",
+   "contentIds": [
+    "ge:k6:mittelalter:s1"
+   ],
+   "rest": "80f17e97cec3"
+  },
+  {
+   "question": "Was war ein Lehen im Mittelalter?",
+   "solution": "Land oder ein Recht gegen Treue und Dienst",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Ein Stück Land, das der Bauer frei besaß",
+    "Land oder ein Recht gegen Treue und Dienst",
+    "Ein Schutzbrief des Königs für die Kaufleute",
+    "Eine Abgabe der Bauern an die Kirche jedes Jahr"
+   ],
+   "dedupeKey": "ge:k6:mittelalter:lehnswesen",
+   "contentIds": [
+    "ge:k6:mittelalter:lehnswesen"
+   ],
+   "rest": "31a0f048320b"
+  },
+  {
+   "question": "Welche Aufgabe hatte eine Zunft?",
+   "solution": "Sie regelte ein Handwerk in der Stadt",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Sie sprach Recht über alle Stadtbewohner",
+    "Sie führte das Ritterheer des Königs an",
+    "Sie verwaltete die Fronhöfe auf dem Land",
+    "Sie regelte ein Handwerk in der Stadt"
+   ],
+   "dedupeKey": "ge:k6:mittelalter:zunft",
+   "contentIds": [
+    "ge:k6:mittelalter:zunft"
+   ],
+   "rest": "d21ec76fca91"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Grundherrschaft → Ländliche Herrschaft über Land und abhängige Bauern; Lehnswesen → Persönliches Treueverhältnis zwischen Herr und Vasall; Zunft → Zusammenschluss von Handwerkern eines Berufs",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:mittelalter:p1+ge:k6:mittelalter:p2+ge:k6:mittelalter:p3",
+   "contentIds": [
+    "ge:k6:mittelalter:p2",
+    "ge:k6:mittelalter:p1",
+    "ge:k6:mittelalter:p3"
+   ],
+   "rest": "ec19627931ac"
+  },
+  {
+   "question": "Ordne die Ereignisse vom frühesten zum spätesten:",
+   "solution": "Karl der Große wird Kaiser → Vertrag von Verdun → Otto I. wird Kaiser",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:mittelalter:s1",
+   "contentIds": [
+    "ge:k6:mittelalter:s1"
+   ],
+   "rest": "80f17e97cec3"
+  }
+ ],
+ "ge-k6-lb2-frankenreich": [
+  {
+   "question": "Ordne chronologisch (früh → spät):",
+   "solution": "Völkerwanderung (spätantik) → Kaiserkrönung Karls des Großen → Vertrag von Verdun",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:frankenreich:zeit",
+   "contentIds": [
+    "ge:k6:frankenreich:zeit"
+   ],
+   "rest": "6171b4e6d3ae"
+  },
+  {
+   "question": "Was betont die Quelle vor allem?",
+   "solution": "Kontrolle der Herrschaft durch Königsboten",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Kontrolle der Herrschaft durch Königsboten",
+    "Der König will das Reich unter Söhnen teilen",
+    "Die Kirche soll an der Stelle des Königs richten",
+    "Die Grafschaften sollen sich selbst verwalten"
+   ],
+   "dedupeKey": "ge:k6:frankenreich:src1",
+   "contentIds": [
+    "ge:k6:frankenreich:src1"
+   ],
+   "rest": "12710d7e88ae"
+  },
+  {
+   "question": "Was betont die Quelle vor allem?",
+   "solution": "Kontrolle der Herrschaft durch Königsboten",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Der König will das Reich unter Söhnen teilen",
+    "Die Kirche soll an der Stelle des Königs richten",
+    "Kontrolle der Herrschaft durch Königsboten",
+    "Die Grafschaften sollen sich selbst verwalten"
+   ],
+   "dedupeKey": "ge:k6:frankenreich:src1",
+   "contentIds": [
+    "ge:k6:frankenreich:src1"
+   ],
+   "rest": "6c5e7b797723"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (4 Paare).",
+   "solution": "Sachsenkriege → Unterwerfung und Christianisierung der Sachsen; Förderung von Schulen und Schrift → Karolingische Renaissance; Herrschaft über weite Gebiete → Grafen und Königsboten zur Kontrolle nötig; Kaiserkrönung 800 → Christliche Legitimation königlicher Macht",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:frankenreich:foerderung-von-schulen-und-schrift+ge:k6:frankenreich:herrschaft-ueber-weite-gebiete+ge:k6:frankenreich:kaiserkroenung-800+ge:k6:frankenreich:sachsenkriege",
+   "contentIds": [
+    "ge:k6:frankenreich:sachsenkriege",
+    "ge:k6:frankenreich:foerderung-von-schulen-und-schrift",
+    "ge:k6:frankenreich:herrschaft-ueber-weite-gebiete",
+    "ge:k6:frankenreich:kaiserkroenung-800"
+   ],
+   "rest": "83b6430e7189"
+  },
+  {
+   "question": "Was betont die Quelle vor allem?",
+   "solution": "Kontrolle der Herrschaft durch Königsboten",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Der König will das Reich unter Söhnen teilen",
+    "Die Kirche soll an der Stelle des Königs richten",
+    "Die Grafschaften sollen sich selbst verwalten",
+    "Kontrolle der Herrschaft durch Königsboten"
+   ],
+   "dedupeKey": "ge:k6:frankenreich:src1",
+   "contentIds": [
+    "ge:k6:frankenreich:src1"
+   ],
+   "rest": "57644412c69c"
+  },
+  {
+   "question": "Ordne chronologisch (früh → spät):",
+   "solution": "Völkerwanderung (spätantik) → Kaiserkrönung Karls des Großen → Vertrag von Verdun",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:frankenreich:zeit",
+   "contentIds": [
+    "ge:k6:frankenreich:zeit"
+   ],
+   "rest": "89d91a27990e"
+  },
+  {
+   "question": "Wer waren die Franken?",
+   "solution": "Germanen, die ein Großreich gründeten",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Slawen, die östlich der Elbe siedelten",
+    "Germanen, die ein Großreich gründeten",
+    "Araber, die aus Spanien einwanderten",
+    "Römer, die aus Italien nach Norden zogen"
+   ],
+   "dedupeKey": "ge:k6:frankenreich:franken",
+   "contentIds": [
+    "ge:k6:frankenreich:franken"
+   ],
+   "rest": "80f88c31a0bb"
+  },
+  {
+   "question": "Was waren Kapitularien?",
+   "solution": "Königliche Verordnungen in Kapiteln",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Kirchen neben der Pfalz des Königs",
+    "Treueeide der Vasallen auf den König",
+    "Abgaben der Bauern an ihre Grundherren",
+    "Königliche Verordnungen in Kapiteln"
+   ],
+   "dedupeKey": "ge:k6:frankenreich:kapitularien",
+   "contentIds": [
+    "ge:k6:frankenreich:kapitularien"
+   ],
+   "rest": "6e6b94bc23d5"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Kapitularien → Königliche Verordnungen; Völkerwanderung → Spätantike Wanderungsbewegungen; Missi dominici → Königsboten zur Kontrolle; Aachen → Wichtige Residenz Karls",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:frankenreich:p2+ge:k6:frankenreich:p3+ge:k6:frankenreich:p4+ge:k6:frankenreich:p5",
+   "contentIds": [
+    "ge:k6:frankenreich:p5",
+    "ge:k6:frankenreich:p2",
+    "ge:k6:frankenreich:p3",
+    "ge:k6:frankenreich:p4"
+   ],
+   "rest": "9f2aea0e9bb0"
+  },
+  {
+   "question": "Ordne chronologisch (früh → spät):",
+   "solution": "Völkerwanderung (spätantik) → Kaiserkrönung Karls des Großen → Vertrag von Verdun",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:frankenreich:zeit",
+   "contentIds": [
+    "ge:k6:frankenreich:zeit"
+   ],
+   "rest": "89d91a27990e"
+  }
+ ],
+ "ge-k6-lb2-reichsbildung": [
+  {
+   "question": "Ordne die Schritte in die richtige Reihenfolge:",
+   "solution": "Weite Herrschaft unter Karl → Reichsteilung (z. B. Verdun) → Dauerhafte Nachfolgestaaten",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:reichsbildung:folge",
+   "contentIds": [
+    "ge:k6:reichsbildung:folge"
+   ],
+   "rest": "db4512db5c7a"
+  },
+  {
+   "question": "Ordne die Schritte in die richtige Reihenfolge:",
+   "solution": "Weite Herrschaft unter Karl → Reichsteilung (z. B. Verdun) → Dauerhafte Nachfolgestaaten",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:reichsbildung:folge",
+   "contentIds": [
+    "ge:k6:reichsbildung:folge"
+   ],
+   "rest": "f6adbebebd08"
+  },
+  {
+   "question": "Ordne die Schritte in die richtige Reihenfolge:",
+   "solution": "Weite Herrschaft unter Karl → Reichsteilung (z. B. Verdun) → Dauerhafte Nachfolgestaaten",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:reichsbildung:folge",
+   "contentIds": [
+    "ge:k6:reichsbildung:folge"
+   ],
+   "rest": "acf6bafc61f7"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (4 Paare).",
+   "solution": "Vertrag von Verdun 843 → Politische Vorzeichnung späterer Staaten; Nutzung von Geschichtskarten → Teilungen räumlich nachvollziehbar; Erbteilung des Frankenreichs → Entstehung west- und ostfränkischer Räume; Zerfall des Mittelreichs → Grenzkonflikte und Machtverschiebungen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:reichsbildung:erbteilung-des-frankenreichs+ge:k6:reichsbildung:nutzung-von-geschichtskarten+ge:k6:reichsbildung:vertrag-von-verdun-843+ge:k6:reichsbildung:zerfall-des-mittelreichs",
+   "contentIds": [
+    "ge:k6:reichsbildung:vertrag-von-verdun-843",
+    "ge:k6:reichsbildung:nutzung-von-geschichtskarten",
+    "ge:k6:reichsbildung:erbteilung-des-frankenreichs",
+    "ge:k6:reichsbildung:zerfall-des-mittelreichs"
+   ],
+   "rest": "5d2cf7784003"
+  },
+  {
+   "question": "Ordne die Schritte in die richtige Reihenfolge:",
+   "solution": "Weite Herrschaft unter Karl → Reichsteilung (z. B. Verdun) → Dauerhafte Nachfolgestaaten",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:reichsbildung:folge",
+   "contentIds": [
+    "ge:k6:reichsbildung:folge"
+   ],
+   "rest": "f6adbebebd08"
+  },
+  {
+   "question": "Ordne die Schritte in die richtige Reihenfolge:",
+   "solution": "Weite Herrschaft unter Karl → Reichsteilung (z. B. Verdun) → Dauerhafte Nachfolgestaaten",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:reichsbildung:folge",
+   "contentIds": [
+    "ge:k6:reichsbildung:folge"
+   ],
+   "rest": "acf6bafc61f7"
+  },
+  {
+   "question": "Was geschah nach Karls Tod langfristig mit dem Frankenreich?",
+   "solution": "Es zerfiel in Nachfolgereiche",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Es blieb ein einziges Reich",
+    "Es zerfiel in Nachfolgereiche",
+    "Es fiel an das Ostreich Byzanz",
+    "Es wurde zum Kirchenstaat"
+   ],
+   "dedupeKey": "ge:k6:reichsbildung:teilung",
+   "contentIds": [
+    "ge:k6:reichsbildung:teilung"
+   ],
+   "rest": "146298384f68"
+  },
+  {
+   "question": "Welche Folge hatten Erbteilungen oft?",
+   "solution": "Streit um Grenzen und Ansprüche",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Wahl der Könige durch das Volk",
+    "Dauerhaften Frieden unter den Erben",
+    "Stärkere Macht eines Gesamtkönigs",
+    "Streit um Grenzen und Ansprüche"
+   ],
+   "dedupeKey": "ge:k6:reichsbildung:konflikt",
+   "contentIds": [
+    "ge:k6:reichsbildung:konflikt"
+   ],
+   "rest": "c82c1bc76de5"
+  },
+  {
+   "question": "Welcher Vertrag teilte 843 das Frankenreich unter Karls Enkeln?",
+   "solution": "Der Vertrag von Verdun",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Der Vertrag von Meerssen",
+    "Das Wormser Konkordat",
+    "Der Vertrag von Verdun",
+    "Der Vertrag von Ribemont"
+   ],
+   "dedupeKey": "ge:k6:reichsbildung:dec-t1",
+   "contentIds": [
+    "ge:k6:reichsbildung:dec-t1"
+   ],
+   "rest": "504bd9da27ea"
+  },
+  {
+   "question": "Ordne die Schritte in die richtige Reihenfolge:",
+   "solution": "Weite Herrschaft unter Karl → Reichsteilung (z. B. Verdun) → Dauerhafte Nachfolgestaaten",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:reichsbildung:folge",
+   "contentIds": [
+    "ge:k6:reichsbildung:folge"
+   ],
+   "rest": "acf6bafc61f7"
+  }
+ ],
+ "ge-k6-lb2-missionierung": [
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Kloster → Stützpunkt von Mission und Bildung; Bistum → Kirchlicher Verwaltungsbezirk; Taufe → Aufnahme in die Glaubensgemeinschaft",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:missionierung:p2+ge:k6:missionierung:p3+ge:k6:missionierung:p4",
+   "contentIds": [
+    "ge:k6:missionierung:p4",
+    "ge:k6:missionierung:p3",
+    "ge:k6:missionierung:p2"
+   ],
+   "rest": "99eb67a7876f"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Taufe großer Gruppen → Zugehörigkeit zur christlichen Gemeinschaft; Verbindung von Herrschaft und Glauben → Legitimation politischer Macht; Missionierung neuer Gebiete → Christliche Organisation durch Bistümer und Klöster",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:missionierung:missionierung-neuer-gebiete+ge:k6:missionierung:taufe-grosser-gruppen+ge:k6:missionierung:verbindung-von-herrschaft-und-glauben",
+   "contentIds": [
+    "ge:k6:missionierung:taufe-grosser-gruppen",
+    "ge:k6:missionierung:verbindung-von-herrschaft-und-glauben",
+    "ge:k6:missionierung:missionierung-neuer-gebiete"
+   ],
+   "rest": "2f3af941f611"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Taufe großer Gruppen → Zugehörigkeit zur christlichen Gemeinschaft; Verbindung von Herrschaft und Glauben → Legitimation politischer Macht; Missionierung neuer Gebiete → Christliche Organisation durch Bistümer und Klöster",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:missionierung:missionierung-neuer-gebiete+ge:k6:missionierung:taufe-grosser-gruppen+ge:k6:missionierung:verbindung-von-herrschaft-und-glauben",
+   "contentIds": [
+    "ge:k6:missionierung:taufe-grosser-gruppen",
+    "ge:k6:missionierung:verbindung-von-herrschaft-und-glauben",
+    "ge:k6:missionierung:missionierung-neuer-gebiete"
+   ],
+   "rest": "593d17ecaca4"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Taufe großer Gruppen → Zugehörigkeit zur christlichen Gemeinschaft; Verbindung von Herrschaft und Glauben → Legitimation politischer Macht; Missionierung neuer Gebiete → Christliche Organisation durch Bistümer und Klöster",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:missionierung:missionierung-neuer-gebiete+ge:k6:missionierung:taufe-grosser-gruppen+ge:k6:missionierung:verbindung-von-herrschaft-und-glauben",
+   "contentIds": [
+    "ge:k6:missionierung:taufe-grosser-gruppen",
+    "ge:k6:missionierung:verbindung-von-herrschaft-und-glauben",
+    "ge:k6:missionierung:missionierung-neuer-gebiete"
+   ],
+   "rest": "b1ae74ca6abf"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Taufe großer Gruppen → Zugehörigkeit zur christlichen Gemeinschaft; Missionierung neuer Gebiete → Christliche Organisation durch Bistümer und Klöster; Verbindung von Herrschaft und Glauben → Legitimation politischer Macht",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:missionierung:missionierung-neuer-gebiete+ge:k6:missionierung:taufe-grosser-gruppen+ge:k6:missionierung:verbindung-von-herrschaft-und-glauben",
+   "contentIds": [
+    "ge:k6:missionierung:taufe-grosser-gruppen",
+    "ge:k6:missionierung:missionierung-neuer-gebiete",
+    "ge:k6:missionierung:verbindung-von-herrschaft-und-glauben"
+   ],
+   "rest": "854227b5f02d"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Bistum → Kirchlicher Verwaltungsbezirk; Kloster → Stützpunkt von Mission und Bildung; Taufe → Aufnahme in die Glaubensgemeinschaft",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:missionierung:p2+ge:k6:missionierung:p3+ge:k6:missionierung:p4",
+   "contentIds": [
+    "ge:k6:missionierung:p3",
+    "ge:k6:missionierung:p4",
+    "ge:k6:missionierung:p2"
+   ],
+   "rest": "013148c0127b"
+  },
+  {
+   "question": "Was bedeutet Missionierung im Mittelalter?",
+   "solution": "Verbreitung des christlichen Glaubens",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Vergabe von Land gegen Treue und Dienst",
+    "Verbreitung des christlichen Glaubens",
+    "Einsetzung von Bischöfen durch den König",
+    "Besiedlung und Rodung neuer Gebiete"
+   ],
+   "dedupeKey": "ge:k6:missionierung:mission",
+   "contentIds": [
+    "ge:k6:missionierung:mission"
+   ],
+   "rest": "e5a518bd7a3b"
+  },
+  {
+   "question": "Welche Langzeitfolge hatte Christianisierung für den Jahreslauf?",
+   "solution": "Kirchliche Feste gliederten das Jahr",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Die Arbeit ruhte das halbe Jahr lang",
+    "Alle alten Bräuche verschwanden sofort",
+    "Die Ernte bestimmte keine Arbeit mehr",
+    "Kirchliche Feste gliederten das Jahr"
+   ],
+   "dedupeKey": "ge:k6:missionierung:alltag",
+   "contentIds": [
+    "ge:k6:missionierung:alltag"
+   ],
+   "rest": "dda4b996bd22"
+  },
+  {
+   "question": "Wie konnte Missionierung mit Herrschaft zusammenhängen?",
+   "solution": "Sie konnte mit Zwang und Krieg verbunden sein",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Sie verlief stets friedlich und ganz freiwillig",
+    "Sie wurde von den Königen meist unterbunden",
+    "Sie konnte mit Zwang und Krieg verbunden sein",
+    "Sie blieb ohne jeden Schutz durch Herrscher"
+   ],
+   "dedupeKey": "ge:k6:missionierung:dec-t1",
+   "contentIds": [
+    "ge:k6:missionierung:dec-t1"
+   ],
+   "rest": "aa949c138804"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Missionierung → Verbreitung des Christentums; Taufe → Aufnahme in die Glaubensgemeinschaft; Bistum → Kirchlicher Verwaltungsbezirk",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:missionierung:p1+ge:k6:missionierung:p2+ge:k6:missionierung:p3",
+   "contentIds": [
+    "ge:k6:missionierung:p1",
+    "ge:k6:missionierung:p2",
+    "ge:k6:missionierung:p3"
+   ],
+   "rest": "c8a5482cce30"
+  }
+ ],
+ "ge-k6-lb2-ostkolonisation": [
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Stadtrecht → Rechtliche Ordnung neuer Städte; Zisterzienser → Orden mit starkem Landesausbau; Lokator → Organisator von Siedlungen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:ostkolonisation:p2+ge:k6:ostkolonisation:p3+ge:k6:ostkolonisation:p4",
+   "contentIds": [
+    "ge:k6:ostkolonisation:p4",
+    "ge:k6:ostkolonisation:p3",
+    "ge:k6:ostkolonisation:p2"
+   ],
+   "rest": "42fde8ea277f"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Klösterlicher Landesausbau → Wirtschaftliche Erschließung neuer Gebiete; Stadtneugründungen → Wachstum von Markt und Handwerk; Lockende Siedlerrechte → Zuzug von Bauern und Handwerkern",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:ostkolonisation:kloesterlicher-landesausbau+ge:k6:ostkolonisation:lockende-siedlerrechte+ge:k6:ostkolonisation:stadtneugruendungen",
+   "contentIds": [
+    "ge:k6:ostkolonisation:kloesterlicher-landesausbau",
+    "ge:k6:ostkolonisation:stadtneugruendungen",
+    "ge:k6:ostkolonisation:lockende-siedlerrechte"
+   ],
+   "rest": "1fa454652507"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Klösterlicher Landesausbau → Wirtschaftliche Erschließung neuer Gebiete; Stadtneugründungen → Wachstum von Markt und Handwerk; Lockende Siedlerrechte → Zuzug von Bauern und Handwerkern",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:ostkolonisation:kloesterlicher-landesausbau+ge:k6:ostkolonisation:lockende-siedlerrechte+ge:k6:ostkolonisation:stadtneugruendungen",
+   "contentIds": [
+    "ge:k6:ostkolonisation:kloesterlicher-landesausbau",
+    "ge:k6:ostkolonisation:stadtneugruendungen",
+    "ge:k6:ostkolonisation:lockende-siedlerrechte"
+   ],
+   "rest": "aa9d6576b915"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Klösterlicher Landesausbau → Wirtschaftliche Erschließung neuer Gebiete; Stadtneugründungen → Wachstum von Markt und Handwerk; Lockende Siedlerrechte → Zuzug von Bauern und Handwerkern",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:ostkolonisation:kloesterlicher-landesausbau+ge:k6:ostkolonisation:lockende-siedlerrechte+ge:k6:ostkolonisation:stadtneugruendungen",
+   "contentIds": [
+    "ge:k6:ostkolonisation:kloesterlicher-landesausbau",
+    "ge:k6:ostkolonisation:stadtneugruendungen",
+    "ge:k6:ostkolonisation:lockende-siedlerrechte"
+   ],
+   "rest": "858c44f77c03"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Klösterlicher Landesausbau → Wirtschaftliche Erschließung neuer Gebiete; Lockende Siedlerrechte → Zuzug von Bauern und Handwerkern; Stadtneugründungen → Wachstum von Markt und Handwerk",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:ostkolonisation:kloesterlicher-landesausbau+ge:k6:ostkolonisation:lockende-siedlerrechte+ge:k6:ostkolonisation:stadtneugruendungen",
+   "contentIds": [
+    "ge:k6:ostkolonisation:kloesterlicher-landesausbau",
+    "ge:k6:ostkolonisation:lockende-siedlerrechte",
+    "ge:k6:ostkolonisation:stadtneugruendungen"
+   ],
+   "rest": "09dc9bd478b9"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Zisterzienser → Orden mit starkem Landesausbau; Stadtrecht → Rechtliche Ordnung neuer Städte; Lokator → Organisator von Siedlungen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:ostkolonisation:p2+ge:k6:ostkolonisation:p3+ge:k6:ostkolonisation:p4",
+   "contentIds": [
+    "ge:k6:ostkolonisation:p3",
+    "ge:k6:ostkolonisation:p4",
+    "ge:k6:ostkolonisation:p2"
+   ],
+   "rest": "d7e50dff935a"
+  },
+  {
+   "question": "Was meint Ostkolonisation / Ostsiedlung grob?",
+   "solution": "Siedlung und Landesausbau nach Osten",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Wanderungen der Völker in der Spätantike",
+    "Siedlung und Landesausbau nach Osten",
+    "Handelsfahrten der Hanse über die Ostsee",
+    "Kriegszüge christlicher Heere nach Jerusalem"
+   ],
+   "dedupeKey": "ge:k6:ostkolonisation:begriff",
+   "contentIds": [
+    "ge:k6:ostkolonisation:begriff"
+   ],
+   "rest": "60e94190ccfa"
+  },
+  {
+   "question": "Welche kulturellen Folgen gab es?",
+   "solution": "Sprache, Recht und Wirtschaft wandelten sich",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Der Ackerbau wurde in den Regionen aufgegeben",
+    "Alle Zuwanderer übernahmen nur slawisches Recht",
+    "Die Regionen blieben in allem unverändert",
+    "Sprache, Recht und Wirtschaft wandelten sich"
+   ],
+   "dedupeKey": "ge:k6:ostkolonisation:kultur",
+   "contentIds": [
+    "ge:k6:ostkolonisation:kultur"
+   ],
+   "rest": "0d2e16c2a47d"
+  },
+  {
+   "question": "Was meint Ostkolonisation / Ostsiedlung?",
+   "solution": "Landesausbau und Siedlung im Osten",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Eroberung Italiens durch die Kaiser",
+    "Aufteilung des Reichs unter drei Erben",
+    "Landesausbau und Siedlung im Osten",
+    "Pilgerfahrten ins Heilige Land"
+   ],
+   "dedupeKey": "ge:k6:ostkolonisation:dec-t1",
+   "contentIds": [
+    "ge:k6:ostkolonisation:dec-t1"
+   ],
+   "rest": "9fcd9df83aa8"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Ostsiedlung → Mittelalterlicher Landesausbau nach Osten; Lokator → Organisator von Siedlungen; Zisterzienser → Orden mit starkem Landesausbau",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:ostkolonisation:p1+ge:k6:ostkolonisation:p2+ge:k6:ostkolonisation:p3",
+   "contentIds": [
+    "ge:k6:ostkolonisation:p1",
+    "ge:k6:ostkolonisation:p2",
+    "ge:k6:ostkolonisation:p3"
+   ],
+   "rest": "2e0fead4af1a"
+  }
+ ],
+ "ge-k6-lb2-heiliges-reich": [
+  {
+   "question": "Ordne die Herrschaftsebenen von oben nach unten (vereinfacht)",
+   "solution": "Kaiser → Fürsten / Kurfürsten → Lokale Herren und Städte",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:heiliges-reich:ebenen",
+   "contentIds": [
+    "ge:k6:heiliges-reich:ebenen"
+   ],
+   "rest": "71895786c4ba"
+  },
+  {
+   "question": "Ordne die Herrschaftsebenen von oben nach unten (vereinfacht)",
+   "solution": "Kaiser → Fürsten / Kurfürsten → Lokale Herren und Städte",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:heiliges-reich:ebenen",
+   "contentIds": [
+    "ge:k6:heiliges-reich:ebenen"
+   ],
+   "rest": "5148701ced9c"
+  },
+  {
+   "question": "Ordne die Herrschaftsebenen von oben nach unten (vereinfacht)",
+   "solution": "Kaiser → Fürsten / Kurfürsten → Lokale Herren und Städte",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:heiliges-reich:ebenen",
+   "contentIds": [
+    "ge:k6:heiliges-reich:ebenen"
+   ],
+   "rest": "4f4d61145d27"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Viele Territorien → Dezentrale Herrschaftsstruktur; Geistliche Fürsten → Verflechtung von Kirche und Herrschaft; Wahl durch Kurfürsten → Kaiserliche Macht oft verhandelbar",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:heiliges-reich:geistliche-fuersten+ge:k6:heiliges-reich:viele-territorien+ge:k6:heiliges-reich:wahl-durch-kurfuersten",
+   "contentIds": [
+    "ge:k6:heiliges-reich:viele-territorien",
+    "ge:k6:heiliges-reich:geistliche-fuersten",
+    "ge:k6:heiliges-reich:wahl-durch-kurfuersten"
+   ],
+   "rest": "4185c09d0fd8"
+  },
+  {
+   "question": "Ordne die Herrschaftsebenen von oben nach unten (vereinfacht)",
+   "solution": "Kaiser → Fürsten / Kurfürsten → Lokale Herren und Städte",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:heiliges-reich:ebenen",
+   "contentIds": [
+    "ge:k6:heiliges-reich:ebenen"
+   ],
+   "rest": "5148701ced9c"
+  },
+  {
+   "question": "Ordne die Herrschaftsebenen von oben nach unten (vereinfacht)",
+   "solution": "Kaiser → Fürsten / Kurfürsten → Lokale Herren und Städte",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:heiliges-reich:ebenen",
+   "contentIds": [
+    "ge:k6:heiliges-reich:ebenen"
+   ],
+   "rest": "4f4d61145d27"
+  },
+  {
+   "question": "Was war das Heilige Römische Reich?",
+   "solution": "Ein Herrschaftsverband in Mitteleuropa",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Die Fortsetzung der römischen Republik",
+    "Ein Herrschaftsverband in Mitteleuropa",
+    "Ein Bund freier Handelsstädte an der See",
+    "Ein Staat mit fester Hauptstadt Rom"
+   ],
+   "dedupeKey": "ge:k6:heiliges-reich:name",
+   "contentIds": [
+    "ge:k6:heiliges-reich:name"
+   ],
+   "rest": "c3a2597b46e7"
+  },
+  {
+   "question": "Warum ist „Reich“ hier kein moderner Nationalstaat?",
+   "solution": "Es beruhte auf Herrschaftsrechten, nicht auf Nation",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Es umfasste nur Menschen mit derselben Sprache",
+    "Es wurde von einem gewählten Parlament regiert",
+    "Es hatte eine Hauptstadt mit zentraler Verwaltung",
+    "Es beruhte auf Herrschaftsrechten, nicht auf Nation"
+   ],
+   "dedupeKey": "ge:k6:heiliges-reich:grenze",
+   "contentIds": [
+    "ge:k6:heiliges-reich:grenze"
+   ],
+   "rest": "b84fea4bbbe1"
+  },
+  {
+   "question": "Woraus bestand das Heilige Römische Reich vor allem?",
+   "solution": "Aus vielen Territorien unter einem Kaiser",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Aus einem Einheitsstaat mit einer Hauptstadt",
+    "Aus den Besitzungen des Papstes in Italien",
+    "Aus vielen Territorien unter einem Kaiser",
+    "Aus freien Städten ohne Fürsten und Kaiser"
+   ],
+   "dedupeKey": "ge:k6:heiliges-reich:dec-t1",
+   "contentIds": [
+    "ge:k6:heiliges-reich:dec-t1"
+   ],
+   "rest": "88a890ee3c4f"
+  },
+  {
+   "question": "Ordne die Herrschaftsebenen von oben nach unten (vereinfacht)",
+   "solution": "Kaiser → Fürsten / Kurfürsten → Lokale Herren und Städte",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:heiliges-reich:ebenen",
+   "contentIds": [
+    "ge:k6:heiliges-reich:ebenen"
+   ],
+   "rest": "4f4d61145d27"
+  }
+ ],
+ "ge-k6-lb2-weltlich-geistlich": [
+  {
+   "question": "Welche Deutung passt am ehesten?",
+   "solution": "Wer Bischöfe einsetzt, gewinnt weltlichen Einfluss",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Wer Bischöfe einsetzt, gewinnt weltlichen Einfluss",
+    "Wer Bischof wird, verliert allen Besitz an Land",
+    "Der König hat mit geistlichen Ämtern nichts zu tun",
+    "Die Vergabe des Stabes betrifft allein den Glauben"
+   ],
+   "dedupeKey": "ge:k6:weltlich-geistlich:src1",
+   "contentIds": [
+    "ge:k6:weltlich-geistlich:src1"
+   ],
+   "rest": "076e74b6aab9"
+  },
+  {
+   "question": "Welche Deutung passt am ehesten?",
+   "solution": "Wer Bischöfe einsetzt, gewinnt weltlichen Einfluss",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Wer Bischöfe einsetzt, gewinnt weltlichen Einfluss",
+    "Die Vergabe des Stabes betrifft allein den Glauben",
+    "Der König hat mit geistlichen Ämtern nichts zu tun",
+    "Wer Bischof wird, verliert allen Besitz an Land"
+   ],
+   "dedupeKey": "ge:k6:weltlich-geistlich:src1",
+   "contentIds": [
+    "ge:k6:weltlich-geistlich:src1"
+   ],
+   "rest": "e4749ac30e4a"
+  },
+  {
+   "question": "Welche Deutung passt am ehesten?",
+   "solution": "Wer Bischöfe einsetzt, gewinnt weltlichen Einfluss",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Die Vergabe des Stabes betrifft allein den Glauben",
+    "Der König hat mit geistlichen Ämtern nichts zu tun",
+    "Wer Bischöfe einsetzt, gewinnt weltlichen Einfluss",
+    "Wer Bischof wird, verliert allen Besitz an Land"
+   ],
+   "dedupeKey": "ge:k6:weltlich-geistlich:src1",
+   "contentIds": [
+    "ge:k6:weltlich-geistlich:src1"
+   ],
+   "rest": "94e40186411b"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Doppelrolle der Bischöfe → Verflechtung von Kirche und Landesherrschaft; Konflikt Kaiser–Papst → Öffentliche Machtproben und Kompromisse; Recht zur Investitur → Einfluss auf Bischöfe und Kirchengut",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:weltlich-geistlich:doppelrolle-der-bischoefe+ge:k6:weltlich-geistlich:konflikt-kaiser-papst+ge:k6:weltlich-geistlich:recht-zur-investitur",
+   "contentIds": [
+    "ge:k6:weltlich-geistlich:doppelrolle-der-bischoefe",
+    "ge:k6:weltlich-geistlich:konflikt-kaiser-papst",
+    "ge:k6:weltlich-geistlich:recht-zur-investitur"
+   ],
+   "rest": "5766ad58e5e8"
+  },
+  {
+   "question": "Welche Deutung passt am ehesten?",
+   "solution": "Wer Bischöfe einsetzt, gewinnt weltlichen Einfluss",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Die Vergabe des Stabes betrifft allein den Glauben",
+    "Der König hat mit geistlichen Ämtern nichts zu tun",
+    "Wer Bischof wird, verliert allen Besitz an Land",
+    "Wer Bischöfe einsetzt, gewinnt weltlichen Einfluss"
+   ],
+   "dedupeKey": "ge:k6:weltlich-geistlich:src1",
+   "contentIds": [
+    "ge:k6:weltlich-geistlich:src1"
+   ],
+   "rest": "75cab0a7100b"
+  },
+  {
+   "question": "Welche Deutung passt am ehesten?",
+   "solution": "Wer Bischöfe einsetzt, gewinnt weltlichen Einfluss",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Der König hat mit geistlichen Ämtern nichts zu tun",
+    "Wer Bischof wird, verliert allen Besitz an Land",
+    "Wer Bischöfe einsetzt, gewinnt weltlichen Einfluss",
+    "Die Vergabe des Stabes betrifft allein den Glauben"
+   ],
+   "dedupeKey": "ge:k6:weltlich-geistlich:src1",
+   "contentIds": [
+    "ge:k6:weltlich-geistlich:src1"
+   ],
+   "rest": "dffe162fdbeb"
+  },
+  {
+   "question": "Was meint Verflechtung weltlicher und geistlicher Macht?",
+   "solution": "Herrscher und Kirche waren eng verbunden",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Herrscher mischten sich nie in Kirchenfragen",
+    "Herrscher und Kirche waren eng verbunden",
+    "Bischöfe durften nur in Klöstern leben",
+    "Die Kirche blieb ohne Land und Herrschaft"
+   ],
+   "dedupeKey": "ge:k6:weltlich-geistlich:verflechtung",
+   "contentIds": [
+    "ge:k6:weltlich-geistlich:verflechtung"
+   ],
+   "rest": "429902280f9e"
+  },
+  {
+   "question": "Welche Folge hatte die Verflechtung?",
+   "solution": "Zusammenarbeit und Machtkämpfe",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Das Ende der Königsherrschaft in Europa",
+    "Die Auflösung aller Bistümer im Reich",
+    "Dauerhaften Frieden zwischen beiden",
+    "Zusammenarbeit und Machtkämpfe"
+   ],
+   "dedupeKey": "ge:k6:weltlich-geistlich:konflikt",
+   "contentIds": [
+    "ge:k6:weltlich-geistlich:konflikt"
+   ],
+   "rest": "85271aab5fac"
+  },
+  {
+   "question": "Wie verhielten sich weltliche und geistliche Macht im Mittelalter?",
+   "solution": "Sie waren eng verflochten",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Sie waren streng getrennt",
+    "Die Kirche besaß keine Macht",
+    "Sie waren eng verflochten",
+    "Könige waren zugleich Päpste"
+   ],
+   "dedupeKey": "ge:k6:weltlich-geistlich:dec-t1",
+   "contentIds": [
+    "ge:k6:weltlich-geistlich:dec-t1"
+   ],
+   "rest": "1d3eb9b13c00"
+  },
+  {
+   "question": "Welche Deutung passt am ehesten?",
+   "solution": "Wer Bischöfe einsetzt, gewinnt weltlichen Einfluss",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Wer Bischof wird, verliert allen Besitz an Land",
+    "Wer Bischöfe einsetzt, gewinnt weltlichen Einfluss",
+    "Der König hat mit geistlichen Ämtern nichts zu tun",
+    "Die Vergabe des Stabes betrifft allein den Glauben"
+   ],
+   "dedupeKey": "ge:k6:weltlich-geistlich:src1",
+   "contentIds": [
+    "ge:k6:weltlich-geistlich:src1"
+   ],
+   "rest": "85aee2fb03cb"
+  }
+ ],
+ "ge-k6-lb2-lehnswesen": [
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Treueeid → Bekräftigt die Bindung; Vasall → Treuepflichtiger Gefolgsmann; Lehen → Gut oder Recht gegen Dienst",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:lehnswesen:p1+ge:k6:lehnswesen:p2+ge:k6:lehnswesen:p3",
+   "contentIds": [
+    "ge:k6:lehnswesen:p3",
+    "ge:k6:lehnswesen:p2",
+    "ge:k6:lehnswesen:p1"
+   ],
+   "rest": "eb084a4b60b3"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Ein Lehen wurde ohne jede Gegenleistung vergeben.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:lehnswesen:t1",
+   "contentIds": [
+    "ge:k6:lehnswesen:t1"
+   ],
+   "rest": "a97e6c0f7270"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Ein Lehen wurde ohne jede Gegenleistung vergeben.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:lehnswesen:t1",
+   "contentIds": [
+    "ge:k6:lehnswesen:t1"
+   ],
+   "rest": "a97e6c0f7270"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Ein Lehen wurde ohne jede Gegenleistung vergeben.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:lehnswesen:t1",
+   "contentIds": [
+    "ge:k6:lehnswesen:t1"
+   ],
+   "rest": "a97e6c0f7270"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Ein Lehen wurde ohne jede Gegenleistung vergeben.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:lehnswesen:t1",
+   "contentIds": [
+    "ge:k6:lehnswesen:t1"
+   ],
+   "rest": "a97e6c0f7270"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Treueeid → Bekräftigt die Bindung; Vasall → Treuepflichtiger Gefolgsmann; Lehen → Gut oder Recht gegen Dienst",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:lehnswesen:p1+ge:k6:lehnswesen:p2+ge:k6:lehnswesen:p3",
+   "contentIds": [
+    "ge:k6:lehnswesen:p3",
+    "ge:k6:lehnswesen:p2",
+    "ge:k6:lehnswesen:p1"
+   ],
+   "rest": "dab851ff8b74"
+  },
+  {
+   "question": "Was war ein Lehen im Mittelalter?",
+   "solution": "Land oder ein Recht gegen Treue und Dienst",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Ein Stück Land, das der Bauer frei besaß",
+    "Land oder ein Recht gegen Treue und Dienst",
+    "Ein Schutzbrief des Königs für die Kaufleute",
+    "Eine Abgabe der Bauern an die Kirche jedes Jahr"
+   ],
+   "dedupeKey": "ge:k6:lehnswesen:lehen",
+   "contentIds": [
+    "ge:k6:lehnswesen:lehen"
+   ],
+   "rest": "4489f63f35c8"
+  },
+  {
+   "question": "Wie hängen Lehnswesen und Grundherrschaft zusammen?",
+   "solution": "Beide ordnen Herrschaft über Land",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Beide dienen allein der Mission",
+    "Beide gelten nur für die Städte",
+    "Beide regeln die Wahl des Königs",
+    "Beide ordnen Herrschaft über Land"
+   ],
+   "dedupeKey": "ge:k6:lehnswesen:grund",
+   "contentIds": [
+    "ge:k6:lehnswesen:grund"
+   ],
+   "rest": "645433d49132"
+  },
+  {
+   "question": "Wozu diente der Treueeid?",
+   "solution": "Er band Herr und Vasall aneinander",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Er befreite den Vasallen von Diensten",
+    "Er machte den Vasallen zum Eigentümer",
+    "Er band Herr und Vasall aneinander",
+    "Er ersetzte die Vergabe eines Lehens"
+   ],
+   "dedupeKey": "ge:k6:lehnswesen:eid",
+   "contentIds": [
+    "ge:k6:lehnswesen:eid"
+   ],
+   "rest": "29e7bdfb2c24"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Lehen → Gut oder Recht gegen Dienst; Vasall → Treuepflichtiger Gefolgsmann; Treueeid → Bekräftigt die Bindung",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:lehnswesen:p1+ge:k6:lehnswesen:p2+ge:k6:lehnswesen:p3",
+   "contentIds": [
+    "ge:k6:lehnswesen:p1",
+    "ge:k6:lehnswesen:p2",
+    "ge:k6:lehnswesen:p3"
+   ],
+   "rest": "e612e7841fef"
+  }
+ ],
+ "ge-k6-lb2-grundherrschaft": [
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Fronhof → Zentrum der Herrenwirtschaft; Abgabe → Teil der Ernte an den Herrn; Frondienst → Arbeitsleistung für den Herrn",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:grundherrschaft:p2+ge:k6:grundherrschaft:p3+ge:k6:grundherrschaft:p4",
+   "contentIds": [
+    "ge:k6:grundherrschaft:p4",
+    "ge:k6:grundherrschaft:p3",
+    "ge:k6:grundherrschaft:p2"
+   ],
+   "rest": "35b4bfbc4355"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Frondienste der Bauern → Bewirtschaftung des Herrenlandes; Schutz durch den Herrn → Eingeschränkte persönliche Freiheit; Bodenbesitz des Herrn → Anspruch auf Abgaben und Dienste",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:grundherrschaft:bodenbesitz-des-herrn+ge:k6:grundherrschaft:frondienste-der-bauern+ge:k6:grundherrschaft:schutz-durch-den-herrn",
+   "contentIds": [
+    "ge:k6:grundherrschaft:frondienste-der-bauern",
+    "ge:k6:grundherrschaft:schutz-durch-den-herrn",
+    "ge:k6:grundherrschaft:bodenbesitz-des-herrn"
+   ],
+   "rest": "4e4aaf18d3cd"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Frondienste der Bauern → Bewirtschaftung des Herrenlandes; Schutz durch den Herrn → Eingeschränkte persönliche Freiheit; Bodenbesitz des Herrn → Anspruch auf Abgaben und Dienste",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:grundherrschaft:bodenbesitz-des-herrn+ge:k6:grundherrschaft:frondienste-der-bauern+ge:k6:grundherrschaft:schutz-durch-den-herrn",
+   "contentIds": [
+    "ge:k6:grundherrschaft:frondienste-der-bauern",
+    "ge:k6:grundherrschaft:schutz-durch-den-herrn",
+    "ge:k6:grundherrschaft:bodenbesitz-des-herrn"
+   ],
+   "rest": "738bf5c9cfb2"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Frondienste der Bauern → Bewirtschaftung des Herrenlandes; Schutz durch den Herrn → Eingeschränkte persönliche Freiheit; Bodenbesitz des Herrn → Anspruch auf Abgaben und Dienste",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:grundherrschaft:bodenbesitz-des-herrn+ge:k6:grundherrschaft:frondienste-der-bauern+ge:k6:grundherrschaft:schutz-durch-den-herrn",
+   "contentIds": [
+    "ge:k6:grundherrschaft:frondienste-der-bauern",
+    "ge:k6:grundherrschaft:schutz-durch-den-herrn",
+    "ge:k6:grundherrschaft:bodenbesitz-des-herrn"
+   ],
+   "rest": "fff69b89b12a"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Frondienste der Bauern → Bewirtschaftung des Herrenlandes; Bodenbesitz des Herrn → Anspruch auf Abgaben und Dienste; Schutz durch den Herrn → Eingeschränkte persönliche Freiheit",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:grundherrschaft:bodenbesitz-des-herrn+ge:k6:grundherrschaft:frondienste-der-bauern+ge:k6:grundherrschaft:schutz-durch-den-herrn",
+   "contentIds": [
+    "ge:k6:grundherrschaft:frondienste-der-bauern",
+    "ge:k6:grundherrschaft:bodenbesitz-des-herrn",
+    "ge:k6:grundherrschaft:schutz-durch-den-herrn"
+   ],
+   "rest": "80cb2e1baf50"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Abgabe → Teil der Ernte an den Herrn; Fronhof → Zentrum der Herrenwirtschaft; Frondienst → Arbeitsleistung für den Herrn",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:grundherrschaft:p2+ge:k6:grundherrschaft:p3+ge:k6:grundherrschaft:p4",
+   "contentIds": [
+    "ge:k6:grundherrschaft:p3",
+    "ge:k6:grundherrschaft:p4",
+    "ge:k6:grundherrschaft:p2"
+   ],
+   "rest": "8259a490c6e6"
+  },
+  {
+   "question": "Was ist Grundherrschaft?",
+   "solution": "Herrschaft über Land und abhängige Bauern",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Treuebund zwischen König und Kurfürsten",
+    "Herrschaft über Land und abhängige Bauern",
+    "Selbstverwaltung freier Dörfer ohne Herrn",
+    "Herrschaft der Zünfte über das Handwerk"
+   ],
+   "dedupeKey": "ge:k6:grundherrschaft:begriff",
+   "contentIds": [
+    "ge:k6:grundherrschaft:begriff"
+   ],
+   "rest": "52edaf5d7b0e"
+  },
+  {
+   "question": "Welche Frage stellt Grundherrschaft für das Verständnis von Freiheit?",
+   "solution": "Wie Schutz und Abhängigkeit zusammenhängen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Weshalb Grundherren keine Rechte besaßen",
+    "Wie Städte ganz ohne Regeln auskamen",
+    "Warum alle Bauern ihren Herrn wählten",
+    "Wie Schutz und Abhängigkeit zusammenhängen"
+   ],
+   "dedupeKey": "ge:k6:grundherrschaft:vergleich",
+   "contentIds": [
+    "ge:k6:grundherrschaft:vergleich"
+   ],
+   "rest": "7359dbdd175c"
+  },
+  {
+   "question": "Was bedeutet Grundherrschaft?",
+   "solution": "Herrschaft über Land und Bauern",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Herrschaft des Rates über die Stadt",
+    "Herrschaft des Papstes über Könige",
+    "Herrschaft über Land und Bauern",
+    "Herrschaft der Bauern über ihr Land"
+   ],
+   "dedupeKey": "ge:k6:grundherrschaft:dec-t1",
+   "contentIds": [
+    "ge:k6:grundherrschaft:dec-t1"
+   ],
+   "rest": "0f71953b5e19"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Grundherrschaft → Herrschaft über Land und Bauern; Frondienst → Arbeitsleistung für den Herrn; Abgabe → Teil der Ernte an den Herrn",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:grundherrschaft:p1+ge:k6:grundherrschaft:p2+ge:k6:grundherrschaft:p3",
+   "contentIds": [
+    "ge:k6:grundherrschaft:p1",
+    "ge:k6:grundherrschaft:p2",
+    "ge:k6:grundherrschaft:p3"
+   ],
+   "rest": "987dee50146d"
+  }
+ ],
+ "ge-k6-lb2-alltag-staende": [
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Klerus → Geistlicher Stand; Frondienst → Arbeitsleistung für den Grundherrn; Ständeordnung → Gruppen mit unterschiedlichen Rechten",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:alltag-staende:p1+ge:k6:alltag-staende:p2+ge:k6:alltag-staende:p3",
+   "contentIds": [
+    "ge:k6:alltag-staende:p3",
+    "ge:k6:alltag-staende:p2",
+    "ge:k6:alltag-staende:p1"
+   ],
+   "rest": "231c3215335f"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Im Mittelalter hatten alle Menschen dieselben Rechte unabhängig vom Stand.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:alltag-staende:t1",
+   "contentIds": [
+    "ge:k6:alltag-staende:t1"
+   ],
+   "rest": "8b29f9b01749"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Im Mittelalter hatten alle Menschen dieselben Rechte unabhängig vom Stand.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:alltag-staende:t1",
+   "contentIds": [
+    "ge:k6:alltag-staende:t1"
+   ],
+   "rest": "8b29f9b01749"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Im Mittelalter hatten alle Menschen dieselben Rechte unabhängig vom Stand.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:alltag-staende:t1",
+   "contentIds": [
+    "ge:k6:alltag-staende:t1"
+   ],
+   "rest": "8b29f9b01749"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Im Mittelalter hatten alle Menschen dieselben Rechte unabhängig vom Stand.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:alltag-staende:t1",
+   "contentIds": [
+    "ge:k6:alltag-staende:t1"
+   ],
+   "rest": "8b29f9b01749"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Klerus → Geistlicher Stand; Frondienst → Arbeitsleistung für den Grundherrn; Ständeordnung → Gruppen mit unterschiedlichen Rechten",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:alltag-staende:p1+ge:k6:alltag-staende:p2+ge:k6:alltag-staende:p3",
+   "contentIds": [
+    "ge:k6:alltag-staende:p3",
+    "ge:k6:alltag-staende:p2",
+    "ge:k6:alltag-staende:p1"
+   ],
+   "rest": "706d0803ef90"
+  },
+  {
+   "question": "Was meint die mittelalterliche Ständeordnung grob?",
+   "solution": "Gruppen mit ungleichen Rechten und Pflichten",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Wahl des Standes durch jeden mit 14 Jahren",
+    "Gruppen mit ungleichen Rechten und Pflichten",
+    "Ämter, die jedes Jahr neu vergeben werden",
+    "Gleiche Rechte für Adlige, Bürger und Bauern"
+   ],
+   "dedupeKey": "ge:k6:alltag-staende:staende",
+   "contentIds": [
+    "ge:k6:alltag-staende:staende"
+   ],
+   "rest": "798d42817b9d"
+  },
+  {
+   "question": "Was meint „Stadtluft macht frei“ grob?",
+   "solution": "In der Stadt konnten Abhängige frei werden",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "In der Stadt hatten alle die gleichen Rechte",
+    "Vom Land aus durfte niemand in die Stadt ziehen",
+    "In der Stadt galten keine Regeln und Gesetze",
+    "In der Stadt konnten Abhängige frei werden"
+   ],
+   "dedupeKey": "ge:k6:alltag-staende:freiheit",
+   "contentIds": [
+    "ge:k6:alltag-staende:freiheit"
+   ],
+   "rest": "306c96db0b6c"
+  },
+  {
+   "question": "Warum spricht man von christlicher Durchdringung des Alltags?",
+   "solution": "Glaube und Kirchenjahr prägten das Leben",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Nur Mönche und Priester befolgten Gebote",
+    "Der Glaube spielte nur am Königshof mit",
+    "Glaube und Kirchenjahr prägten das Leben",
+    "Kirche und Alltag waren streng getrennt"
+   ],
+   "dedupeKey": "ge:k6:alltag-staende:christlich",
+   "contentIds": [
+    "ge:k6:alltag-staende:christlich"
+   ],
+   "rest": "096707a40d61"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Ständeordnung → Gruppen mit unterschiedlichen Rechten; Frondienst → Arbeitsleistung für den Grundherrn; Klerus → Geistlicher Stand",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:alltag-staende:p1+ge:k6:alltag-staende:p2+ge:k6:alltag-staende:p3",
+   "contentIds": [
+    "ge:k6:alltag-staende:p1",
+    "ge:k6:alltag-staende:p2",
+    "ge:k6:alltag-staende:p3"
+   ],
+   "rest": "ebceaf921cbd"
+  }
+ ],
+ "ge-k6-lb2-staedte": [
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Patrizier → Städtische Oberschicht; Stadtmauer → Schutz und Rechtsgrenze; Hanse → Kaufleute- und Städtebund; Markt → Ort des Handels",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:staedte:p2+ge:k6:staedte:p3+ge:k6:staedte:p4+ge:k6:staedte:p5",
+   "contentIds": [
+    "ge:k6:staedte:p5",
+    "ge:k6:staedte:p2",
+    "ge:k6:staedte:p4",
+    "ge:k6:staedte:p3"
+   ],
+   "rest": "cfb9d0e98907"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Mittelalterliche Städte hatten weder Markt noch Handwerk.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:staedte:t1",
+   "contentIds": [
+    "ge:k6:staedte:t1"
+   ],
+   "rest": "5c5a53d71050"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Mittelalterliche Städte hatten weder Markt noch Handwerk.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:staedte:t1",
+   "contentIds": [
+    "ge:k6:staedte:t1"
+   ],
+   "rest": "5c5a53d71050"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Mittelalterliche Städte hatten weder Markt noch Handwerk.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:staedte:t1",
+   "contentIds": [
+    "ge:k6:staedte:t1"
+   ],
+   "rest": "5c5a53d71050"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Mittelalterliche Städte hatten weder Markt noch Handwerk.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:staedte:t1",
+   "contentIds": [
+    "ge:k6:staedte:t1"
+   ],
+   "rest": "5c5a53d71050"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Hanse → Kaufleute- und Städtebund; Stadtmauer → Schutz und Rechtsgrenze; Patrizier → Städtische Oberschicht; Markt → Ort des Handels",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:staedte:p2+ge:k6:staedte:p3+ge:k6:staedte:p4+ge:k6:staedte:p5",
+   "contentIds": [
+    "ge:k6:staedte:p4",
+    "ge:k6:staedte:p2",
+    "ge:k6:staedte:p5",
+    "ge:k6:staedte:p3"
+   ],
+   "rest": "8d091bd15e4b"
+  },
+  {
+   "question": "Warum war der Markt für Städte zentral?",
+   "solution": "Dort wurde gehandelt und getauscht",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Dort fanden die Königswahlen statt",
+    "Dort wurde gehandelt und getauscht",
+    "Dort lag die Burg des Grundherrn",
+    "Dort wurde das Korn angebaut"
+   ],
+   "dedupeKey": "ge:k6:staedte:markt",
+   "contentIds": [
+    "ge:k6:staedte:markt"
+   ],
+   "rest": "c281a993f92f"
+  },
+  {
+   "question": "Warum zogen Städte Menschen an?",
+   "solution": "Wegen Arbeit und mehr Freiheit",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Wegen größerer Äcker für jede Familie",
+    "Wegen völliger Freiheit von Abgaben",
+    "Wegen kostenloser Wohnungen für alle",
+    "Wegen Arbeit und mehr Freiheit"
+   ],
+   "dedupeKey": "ge:k6:staedte:attraktiv",
+   "contentIds": [
+    "ge:k6:staedte:attraktiv"
+   ],
+   "rest": "2d8f2d09c0c0"
+  },
+  {
+   "question": "Was war die Hanse?",
+   "solution": "Ein Bund von Kaufleuten und Städten",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Ein Zusammenschluss der Handwerker einer Stadt",
+    "Ein Bündnis der Kurfürsten zur Königswahl",
+    "Ein Bund von Kaufleuten und Städten",
+    "Ein Ritterorden zum Schutz der Pilger"
+   ],
+   "dedupeKey": "ge:k6:staedte:hanse",
+   "contentIds": [
+    "ge:k6:staedte:hanse"
+   ],
+   "rest": "e333803ac90f"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Stadtmauer → Schutz und Rechtsgrenze; Zunft → Handwerkerzusammenschluss; Hanse → Kaufleute- und Städtebund; Markt → Ort des Handels",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:staedte:p1+ge:k6:staedte:p2+ge:k6:staedte:p3+ge:k6:staedte:p4",
+   "contentIds": [
+    "ge:k6:staedte:p2",
+    "ge:k6:staedte:p1",
+    "ge:k6:staedte:p4",
+    "ge:k6:staedte:p3"
+   ],
+   "rest": "85ccc55179af"
+  }
+ ],
+ "ge-k6-lb2-burg-ritter": [
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Turnier → Ritualisierter Wettkampf; Minne → Höfische Liebes- und Dienstkultur; Ritter → Adliger Krieger zu Pferd",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:burg-ritter:p2+ge:k6:burg-ritter:p3+ge:k6:burg-ritter:p4",
+   "contentIds": [
+    "ge:k6:burg-ritter:p4",
+    "ge:k6:burg-ritter:p3",
+    "ge:k6:burg-ritter:p2"
+   ],
+   "rest": "ddf094d94e89"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Ritterliche Ausbildung → Kampfkraft und Standesbewusstsein; Höfische Kultur → Darstellung von Prestige und Idealen; Erhöhung und Mauern der Burg → Bessere Verteidigung und Kontrolle",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:burg-ritter:erhoehung-und-mauern-der-burg+ge:k6:burg-ritter:hoefische-kultur+ge:k6:burg-ritter:ritterliche-ausbildung",
+   "contentIds": [
+    "ge:k6:burg-ritter:ritterliche-ausbildung",
+    "ge:k6:burg-ritter:hoefische-kultur",
+    "ge:k6:burg-ritter:erhoehung-und-mauern-der-burg"
+   ],
+   "rest": "7784d1440a24"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Ritterliche Ausbildung → Kampfkraft und Standesbewusstsein; Höfische Kultur → Darstellung von Prestige und Idealen; Erhöhung und Mauern der Burg → Bessere Verteidigung und Kontrolle",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:burg-ritter:erhoehung-und-mauern-der-burg+ge:k6:burg-ritter:hoefische-kultur+ge:k6:burg-ritter:ritterliche-ausbildung",
+   "contentIds": [
+    "ge:k6:burg-ritter:ritterliche-ausbildung",
+    "ge:k6:burg-ritter:hoefische-kultur",
+    "ge:k6:burg-ritter:erhoehung-und-mauern-der-burg"
+   ],
+   "rest": "aff7c5f280db"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Ritterliche Ausbildung → Kampfkraft und Standesbewusstsein; Höfische Kultur → Darstellung von Prestige und Idealen; Erhöhung und Mauern der Burg → Bessere Verteidigung und Kontrolle",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:burg-ritter:erhoehung-und-mauern-der-burg+ge:k6:burg-ritter:hoefische-kultur+ge:k6:burg-ritter:ritterliche-ausbildung",
+   "contentIds": [
+    "ge:k6:burg-ritter:ritterliche-ausbildung",
+    "ge:k6:burg-ritter:hoefische-kultur",
+    "ge:k6:burg-ritter:erhoehung-und-mauern-der-burg"
+   ],
+   "rest": "b41ff018ab76"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Ritterliche Ausbildung → Kampfkraft und Standesbewusstsein; Erhöhung und Mauern der Burg → Bessere Verteidigung und Kontrolle; Höfische Kultur → Darstellung von Prestige und Idealen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:burg-ritter:erhoehung-und-mauern-der-burg+ge:k6:burg-ritter:hoefische-kultur+ge:k6:burg-ritter:ritterliche-ausbildung",
+   "contentIds": [
+    "ge:k6:burg-ritter:ritterliche-ausbildung",
+    "ge:k6:burg-ritter:erhoehung-und-mauern-der-burg",
+    "ge:k6:burg-ritter:hoefische-kultur"
+   ],
+   "rest": "1ca85c847ba8"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Minne → Höfische Liebes- und Dienstkultur; Turnier → Ritualisierter Wettkampf; Ritter → Adliger Krieger zu Pferd",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:burg-ritter:p2+ge:k6:burg-ritter:p3+ge:k6:burg-ritter:p4",
+   "contentIds": [
+    "ge:k6:burg-ritter:p3",
+    "ge:k6:burg-ritter:p4",
+    "ge:k6:burg-ritter:p2"
+   ],
+   "rest": "60dda147746b"
+  },
+  {
+   "question": "Wozu dienten Burgen vor allem?",
+   "solution": "Als Wehr- und Wohnsitz des Adels",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Als Schule und Spital der Mönche",
+    "Als Wehr- und Wohnsitz des Adels",
+    "Als Fluchtort allein für Kaufleute",
+    "Als Markt- und Lagerort der Zünfte"
+   ],
+   "dedupeKey": "ge:k6:burg-ritter:burg",
+   "contentIds": [
+    "ge:k6:burg-ritter:burg"
+   ],
+   "rest": "46b4ef1b389e"
+  },
+  {
+   "question": "Welche Ideale verband das Rittertum oft?",
+   "solution": "Tapferkeit, Treue und höfisches Benehmen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Gehorsam, Feldarbeit und Frondienst",
+    "Fleiß, Sparsamkeit und guter Handel",
+    "Armut, Keuschheit und stilles Gebet im Kloster",
+    "Tapferkeit, Treue und höfisches Benehmen"
+   ],
+   "dedupeKey": "ge:k6:burg-ritter:ideale",
+   "contentIds": [
+    "ge:k6:burg-ritter:ideale"
+   ],
+   "rest": "2a46b945836f"
+  },
+  {
+   "question": "Wozu dienten Burgen im Mittelalter?",
+   "solution": "Als Wehr-, Wohn- und Herrschaftssitz",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Als Sitz der Zünfte und Stadträte",
+    "Als Lager für den Handel der Hanse",
+    "Als Wehr-, Wohn- und Herrschaftssitz",
+    "Als Ort für das Gebet der Mönche"
+   ],
+   "dedupeKey": "ge:k6:burg-ritter:dec-t1",
+   "contentIds": [
+    "ge:k6:burg-ritter:dec-t1"
+   ],
+   "rest": "d52003252da1"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Burg → Wehr- und Herrschaftssitz; Ritter → Adliger Krieger zu Pferd; Minne → Höfische Liebes- und Dienstkultur",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:burg-ritter:p1+ge:k6:burg-ritter:p2+ge:k6:burg-ritter:p3",
+   "contentIds": [
+    "ge:k6:burg-ritter:p1",
+    "ge:k6:burg-ritter:p2",
+    "ge:k6:burg-ritter:p3"
+   ],
+   "rest": "27f414c81114"
+  }
+ ],
+ "ge-k6-lb2-alltag-froemmigkeit": [
+  {
+   "question": "Worauf zielt die Haltung der Quelle?",
+   "solution": "Gute Werke und Buße sollen der Seele nützen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Gute Werke und Buße sollen der Seele nützen",
+    "Almosen sollen dem Geber Land und Lehen bringen",
+    "Wer glaubt, braucht weder Gaben noch Buße",
+    "Buße soll allein vor dem Stadtgericht schützen"
+   ],
+   "dedupeKey": "ge:k6:alltag-froemmigkeit:src1",
+   "contentIds": [
+    "ge:k6:alltag-froemmigkeit:src1"
+   ],
+   "rest": "f20874043de9"
+  },
+  {
+   "question": "Worauf zielt die Haltung der Quelle?",
+   "solution": "Gute Werke und Buße sollen der Seele nützen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Gute Werke und Buße sollen der Seele nützen",
+    "Buße soll allein vor dem Stadtgericht schützen",
+    "Wer glaubt, braucht weder Gaben noch Buße",
+    "Almosen sollen dem Geber Land und Lehen bringen"
+   ],
+   "dedupeKey": "ge:k6:alltag-froemmigkeit:src1",
+   "contentIds": [
+    "ge:k6:alltag-froemmigkeit:src1"
+   ],
+   "rest": "82f184a707e3"
+  },
+  {
+   "question": "Worauf zielt die Haltung der Quelle?",
+   "solution": "Gute Werke und Buße sollen der Seele nützen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Buße soll allein vor dem Stadtgericht schützen",
+    "Wer glaubt, braucht weder Gaben noch Buße",
+    "Gute Werke und Buße sollen der Seele nützen",
+    "Almosen sollen dem Geber Land und Lehen bringen"
+   ],
+   "dedupeKey": "ge:k6:alltag-froemmigkeit:src1",
+   "contentIds": [
+    "ge:k6:alltag-froemmigkeit:src1"
+   ],
+   "rest": "8e12df507a51"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Angst vor dem Gericht Gottes → Buße, Almosen und Stiftungen; Pfarrkirche vor Ort → Gemeinsame Rituale der Gemeinde; Kirchlicher Festkalender → Gliederung von Arbeit und Feiern",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:alltag-froemmigkeit:angst-vor-dem-gericht-gottes+ge:k6:alltag-froemmigkeit:kirchlicher-festkalender+ge:k6:alltag-froemmigkeit:pfarrkirche-vor-ort",
+   "contentIds": [
+    "ge:k6:alltag-froemmigkeit:angst-vor-dem-gericht-gottes",
+    "ge:k6:alltag-froemmigkeit:pfarrkirche-vor-ort",
+    "ge:k6:alltag-froemmigkeit:kirchlicher-festkalender"
+   ],
+   "rest": "65e4035d27e0"
+  },
+  {
+   "question": "Worauf zielt die Haltung der Quelle?",
+   "solution": "Gute Werke und Buße sollen der Seele nützen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Buße soll allein vor dem Stadtgericht schützen",
+    "Wer glaubt, braucht weder Gaben noch Buße",
+    "Almosen sollen dem Geber Land und Lehen bringen",
+    "Gute Werke und Buße sollen der Seele nützen"
+   ],
+   "dedupeKey": "ge:k6:alltag-froemmigkeit:src1",
+   "contentIds": [
+    "ge:k6:alltag-froemmigkeit:src1"
+   ],
+   "rest": "3f8238b8386f"
+  },
+  {
+   "question": "Worauf zielt die Haltung der Quelle?",
+   "solution": "Gute Werke und Buße sollen der Seele nützen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Wer glaubt, braucht weder Gaben noch Buße",
+    "Almosen sollen dem Geber Land und Lehen bringen",
+    "Gute Werke und Buße sollen der Seele nützen",
+    "Buße soll allein vor dem Stadtgericht schützen"
+   ],
+   "dedupeKey": "ge:k6:alltag-froemmigkeit:src1",
+   "contentIds": [
+    "ge:k6:alltag-froemmigkeit:src1"
+   ],
+   "rest": "048fcc8c87cf"
+  },
+  {
+   "question": "Was meint Volksfrömmigkeit?",
+   "solution": "Gelebter Glaube der Menschen im Alltag",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Beschlüsse der Päpste über Kirchenrecht",
+    "Gelebter Glaube der Menschen im Alltag",
+    "Regeln, die allein für Mönche galten",
+    "Lehre der Theologen an den Universitäten"
+   ],
+   "dedupeKey": "ge:k6:alltag-froemmigkeit:volks",
+   "contentIds": [
+    "ge:k6:alltag-froemmigkeit:volks"
+   ],
+   "rest": "3a21e377bb39"
+  },
+  {
+   "question": "Wo prägte christliche Frömmigkeit den Alltag?",
+   "solution": "In Stadt und Land, in vielen Formen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Allein an den Höfen der Könige",
+    "Vor allem in Städten, kaum auf dem Land",
+    "Fast nur in den Klöstern der Mönche",
+    "In Stadt und Land, in vielen Formen"
+   ],
+   "dedupeKey": "ge:k6:alltag-froemmigkeit:stadtland",
+   "contentIds": [
+    "ge:k6:alltag-froemmigkeit:stadtland"
+   ],
+   "rest": "9c99c4dea575"
+  },
+  {
+   "question": "Was gliederte den mittelalterlichen Alltag mit Festen und Fastenzeiten?",
+   "solution": "Das Kirchenjahr",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Das Amtsjahr",
+    "Die Zunftordnung",
+    "Das Kirchenjahr",
+    "Der Lehnseid"
+   ],
+   "dedupeKey": "ge:k6:alltag-froemmigkeit:dec-t1",
+   "contentIds": [
+    "ge:k6:alltag-froemmigkeit:dec-t1"
+   ],
+   "rest": "eb56b8c90212"
+  },
+  {
+   "question": "Worauf zielt die Haltung der Quelle?",
+   "solution": "Gute Werke und Buße sollen der Seele nützen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Almosen sollen dem Geber Land und Lehen bringen",
+    "Gute Werke und Buße sollen der Seele nützen",
+    "Wer glaubt, braucht weder Gaben noch Buße",
+    "Buße soll allein vor dem Stadtgericht schützen"
+   ],
+   "dedupeKey": "ge:k6:alltag-froemmigkeit:src1",
+   "contentIds": [
+    "ge:k6:alltag-froemmigkeit:src1"
+   ],
+   "rest": "5974e5c050b8"
+  }
+ ],
+ "ge-k6-lb2-kloester": [
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Nonnenkloster → Frauengemeinschaft nach Regel; Zisterzienser → Orden mit starkem Landesausbau; Skriptorium → Schreibstube im Kloster",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:kloester:p2+ge:k6:kloester:p3+ge:k6:kloester:p4",
+   "contentIds": [
+    "ge:k6:kloester:p4",
+    "ge:k6:kloester:p3",
+    "ge:k6:kloester:p2"
+   ],
+   "rest": "bc38c2ce5399"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Skriptorien und Schulen → Bewahrung und Weitergabe von Wissen; Landbesitz der Klöster → Wirtschaftliche und politische Ausstrahlung; Regelgebundenes Gemeinschaftsleben → Stabile Ordnung von Gebet und Arbeit",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:kloester:landbesitz-der-kloester+ge:k6:kloester:regelgebundenes-gemeinschaftsleben+ge:k6:kloester:skriptorien-und-schulen",
+   "contentIds": [
+    "ge:k6:kloester:skriptorien-und-schulen",
+    "ge:k6:kloester:landbesitz-der-kloester",
+    "ge:k6:kloester:regelgebundenes-gemeinschaftsleben"
+   ],
+   "rest": "f5c1775939db"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Skriptorien und Schulen → Bewahrung und Weitergabe von Wissen; Landbesitz der Klöster → Wirtschaftliche und politische Ausstrahlung; Regelgebundenes Gemeinschaftsleben → Stabile Ordnung von Gebet und Arbeit",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:kloester:landbesitz-der-kloester+ge:k6:kloester:regelgebundenes-gemeinschaftsleben+ge:k6:kloester:skriptorien-und-schulen",
+   "contentIds": [
+    "ge:k6:kloester:skriptorien-und-schulen",
+    "ge:k6:kloester:landbesitz-der-kloester",
+    "ge:k6:kloester:regelgebundenes-gemeinschaftsleben"
+   ],
+   "rest": "e98fc4eff429"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Skriptorien und Schulen → Bewahrung und Weitergabe von Wissen; Landbesitz der Klöster → Wirtschaftliche und politische Ausstrahlung; Regelgebundenes Gemeinschaftsleben → Stabile Ordnung von Gebet und Arbeit",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:kloester:landbesitz-der-kloester+ge:k6:kloester:regelgebundenes-gemeinschaftsleben+ge:k6:kloester:skriptorien-und-schulen",
+   "contentIds": [
+    "ge:k6:kloester:skriptorien-und-schulen",
+    "ge:k6:kloester:landbesitz-der-kloester",
+    "ge:k6:kloester:regelgebundenes-gemeinschaftsleben"
+   ],
+   "rest": "3421194d16e8"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Skriptorien und Schulen → Bewahrung und Weitergabe von Wissen; Regelgebundenes Gemeinschaftsleben → Stabile Ordnung von Gebet und Arbeit; Landbesitz der Klöster → Wirtschaftliche und politische Ausstrahlung",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:kloester:landbesitz-der-kloester+ge:k6:kloester:regelgebundenes-gemeinschaftsleben+ge:k6:kloester:skriptorien-und-schulen",
+   "contentIds": [
+    "ge:k6:kloester:skriptorien-und-schulen",
+    "ge:k6:kloester:regelgebundenes-gemeinschaftsleben",
+    "ge:k6:kloester:landbesitz-der-kloester"
+   ],
+   "rest": "ff8815db68f8"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Zisterzienser → Orden mit starkem Landesausbau; Nonnenkloster → Frauengemeinschaft nach Regel; Skriptorium → Schreibstube im Kloster",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:kloester:p2+ge:k6:kloester:p3+ge:k6:kloester:p4",
+   "contentIds": [
+    "ge:k6:kloester:p3",
+    "ge:k6:kloester:p4",
+    "ge:k6:kloester:p2"
+   ],
+   "rest": "fecfdfb3ea39"
+  },
+  {
+   "question": "Was kennzeichnet klösterliche Lebensform?",
+   "solution": "Leben nach Regel mit Gebet und Arbeit",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Leben allein, ohne Gemeinschaft und Vorsteher",
+    "Leben nach Regel mit Gebet und Arbeit",
+    "Leben mit eigenem Besitz und eigener Familie",
+    "Leben als Ritter mit Lehen und Gefolge"
+   ],
+   "dedupeKey": "ge:k6:kloester:lebensform",
+   "contentIds": [
+    "ge:k6:kloester:lebensform"
+   ],
+   "rest": "dfb6ef29429e"
+  },
+  {
+   "question": "Warum sind Klosteranlagen als Quellen wertvoll?",
+   "solution": "Sie machen Leben und Arbeit dort sichtbar",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Sie zeigen vor allem den Alltag der Ritter",
+    "Sie ersetzen jede schriftliche Überlieferung",
+    "Sie sehen noch heute alle wie damals aus",
+    "Sie machen Leben und Arbeit dort sichtbar"
+   ],
+   "dedupeKey": "ge:k6:kloester:exkursion",
+   "contentIds": [
+    "ge:k6:kloester:exkursion"
+   ],
+   "rest": "c561d1931e87"
+  },
+  {
+   "question": "Welche Bereiche verbanden Klöster im Mittelalter?",
+   "solution": "Gebet, Arbeit, Wirtschaft und Bildung",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Kriegsdienst, Turniere und Jagd",
+    "Ratsherrschaft, Zölle und Fernhandel",
+    "Gebet, Arbeit, Wirtschaft und Bildung",
+    "Königswahl, Heerbann und Gericht"
+   ],
+   "dedupeKey": "ge:k6:kloester:dec-t1",
+   "contentIds": [
+    "ge:k6:kloester:dec-t1"
+   ],
+   "rest": "5c95226e21c2"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Klosterregel → Ordnung für Gebet und Arbeit; Skriptorium → Schreibstube im Kloster; Zisterzienser → Orden mit starkem Landesausbau",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:kloester:p1+ge:k6:kloester:p2+ge:k6:kloester:p3",
+   "contentIds": [
+    "ge:k6:kloester:p1",
+    "ge:k6:kloester:p2",
+    "ge:k6:kloester:p3"
+   ],
+   "rest": "61619cf5bcb2"
+  }
+ ],
+ "ge-k6-lb3-religionen": [
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Kreuzzüge → Religiös begründete Kriegszüge in den Mittelmeerraum; Jerusalem → Heilige Stadt für Judentum, Christentum und Islam; Koran → Heilige Schrift des Islam",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:religionen:p1+ge:k6:religionen:p2+ge:k6:religionen:p3",
+   "contentIds": [
+    "ge:k6:religionen:p3",
+    "ge:k6:religionen:p2",
+    "ge:k6:religionen:p1"
+   ],
+   "rest": "aa766b48d948"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Im Mittelalter gab es zwischen Christen, Juden und Muslimen keinerlei Austausch von Handel oder Wissen.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:religionen:t1",
+   "contentIds": [
+    "ge:k6:religionen:t1"
+   ],
+   "rest": "69025441ebc9"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Im Mittelalter gab es zwischen Christen, Juden und Muslimen keinerlei Austausch von Handel oder Wissen.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:religionen:t1",
+   "contentIds": [
+    "ge:k6:religionen:t1"
+   ],
+   "rest": "69025441ebc9"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Im Mittelalter gab es zwischen Christen, Juden und Muslimen keinerlei Austausch von Handel oder Wissen.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:religionen:t1",
+   "contentIds": [
+    "ge:k6:religionen:t1"
+   ],
+   "rest": "69025441ebc9"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Im Mittelalter gab es zwischen Christen, Juden und Muslimen keinerlei Austausch von Handel oder Wissen.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:religionen:t1",
+   "contentIds": [
+    "ge:k6:religionen:t1"
+   ],
+   "rest": "69025441ebc9"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Kreuzzüge → Religiös begründete Kriegszüge in den Mittelmeerraum; Jerusalem → Heilige Stadt für Judentum, Christentum und Islam; Koran → Heilige Schrift des Islam",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:religionen:p1+ge:k6:religionen:p2+ge:k6:religionen:p3",
+   "contentIds": [
+    "ge:k6:religionen:p3",
+    "ge:k6:religionen:p2",
+    "ge:k6:religionen:p1"
+   ],
+   "rest": "1d7707d7214a"
+  },
+  {
+   "question": "Wer steht im Mittelpunkt des Christentums?",
+   "solution": "Jesus Christus",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Der Prophet Mose",
+    "Jesus Christus",
+    "Der Apostel Petrus",
+    "Der Prophet Mohammed"
+   ],
+   "dedupeKey": "ge:k6:religionen:christentum",
+   "contentIds": [
+    "ge:k6:religionen:christentum"
+   ],
+   "rest": "0429de9f5916"
+  },
+  {
+   "question": "War das Zusammenleben von Christen, Juden und Muslimen im Mittelalter nur friedlich oder nur feindlich?",
+   "solution": "Weder noch: Austausch und Gewalt kamen vor",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Weder noch: Die Gruppen trafen sich nie",
+    "Nur feindlich: Es gab keinerlei Handel",
+    "Nur friedlich: Alle hatten die gleichen Rechte",
+    "Weder noch: Austausch und Gewalt kamen vor"
+   ],
+   "dedupeKey": "ge:k6:religionen:zusammenleben",
+   "contentIds": [
+    "ge:k6:religionen:zusammenleben"
+   ],
+   "rest": "853829559bae"
+  },
+  {
+   "question": "Warum waren islamische Zentren wie Bagdad oder Córdoba für Europa bedeutsam?",
+   "solution": "Dort wurde Wissen gesammelt und erweitert",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Dort wurde antikes Wissen streng verboten",
+    "Dort wählten Fürsten die Könige Europas",
+    "Dort wurde Wissen gesammelt und erweitert",
+    "Dort wurden die Bischöfe Europas geweiht"
+   ],
+   "dedupeKey": "ge:k6:religionen:wissenschaft",
+   "contentIds": [
+    "ge:k6:religionen:wissenschaft"
+   ],
+   "rest": "5e91816d5d9e"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Koran → Heilige Schrift des Islam; Jerusalem → Heilige Stadt für Judentum, Christentum und Islam; Kreuzzüge → Religiös begründete Kriegszüge in den Mittelmeerraum",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:religionen:p1+ge:k6:religionen:p2+ge:k6:religionen:p3",
+   "contentIds": [
+    "ge:k6:religionen:p1",
+    "ge:k6:religionen:p2",
+    "ge:k6:religionen:p3"
+   ],
+   "rest": "3d5db6969b05"
+  }
+ ],
+ "ge-k6-lb3-juden": [
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Mitgestalter → Beitrag zu Wirtschaft und Bildung; Schutzbrief → Herrscherliche Duldungszusage; Synagoge → Zentrum jüdischen Gemeindelebens",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:juden:p2+ge:k6:juden:p3+ge:k6:juden:p4",
+   "contentIds": [
+    "ge:k6:juden:p4",
+    "ge:k6:juden:p3",
+    "ge:k6:juden:p2"
+   ],
+   "rest": "7157e0d1b9fe"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Tätigkeit in Handel und Medizin → Wirtschaftlicher und kultureller Beitrag; Leben in der Stadt → Nähe zu Markt und Gemeindezentrum; Sonderrechtliche Duldung → Abhängigkeit vom Schutz des Herrn",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:juden:leben-in-der-stadt+ge:k6:juden:sonderrechtliche-duldung+ge:k6:juden:taetigkeit-in-handel-und-medizin",
+   "contentIds": [
+    "ge:k6:juden:taetigkeit-in-handel-und-medizin",
+    "ge:k6:juden:leben-in-der-stadt",
+    "ge:k6:juden:sonderrechtliche-duldung"
+   ],
+   "rest": "a0ac055fb74d"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Tätigkeit in Handel und Medizin → Wirtschaftlicher und kultureller Beitrag; Leben in der Stadt → Nähe zu Markt und Gemeindezentrum; Sonderrechtliche Duldung → Abhängigkeit vom Schutz des Herrn",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:juden:leben-in-der-stadt+ge:k6:juden:sonderrechtliche-duldung+ge:k6:juden:taetigkeit-in-handel-und-medizin",
+   "contentIds": [
+    "ge:k6:juden:taetigkeit-in-handel-und-medizin",
+    "ge:k6:juden:leben-in-der-stadt",
+    "ge:k6:juden:sonderrechtliche-duldung"
+   ],
+   "rest": "050ca9530f88"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Tätigkeit in Handel und Medizin → Wirtschaftlicher und kultureller Beitrag; Leben in der Stadt → Nähe zu Markt und Gemeindezentrum; Sonderrechtliche Duldung → Abhängigkeit vom Schutz des Herrn",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:juden:leben-in-der-stadt+ge:k6:juden:sonderrechtliche-duldung+ge:k6:juden:taetigkeit-in-handel-und-medizin",
+   "contentIds": [
+    "ge:k6:juden:taetigkeit-in-handel-und-medizin",
+    "ge:k6:juden:leben-in-der-stadt",
+    "ge:k6:juden:sonderrechtliche-duldung"
+   ],
+   "rest": "f8e340880f98"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Tätigkeit in Handel und Medizin → Wirtschaftlicher und kultureller Beitrag; Sonderrechtliche Duldung → Abhängigkeit vom Schutz des Herrn; Leben in der Stadt → Nähe zu Markt und Gemeindezentrum",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:juden:leben-in-der-stadt+ge:k6:juden:sonderrechtliche-duldung+ge:k6:juden:taetigkeit-in-handel-und-medizin",
+   "contentIds": [
+    "ge:k6:juden:taetigkeit-in-handel-und-medizin",
+    "ge:k6:juden:sonderrechtliche-duldung",
+    "ge:k6:juden:leben-in-der-stadt"
+   ],
+   "rest": "7683529a3480"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Schutzbrief → Herrscherliche Duldungszusage; Mitgestalter → Beitrag zu Wirtschaft und Bildung; Synagoge → Zentrum jüdischen Gemeindelebens",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:juden:p2+ge:k6:juden:p3+ge:k6:juden:p4",
+   "contentIds": [
+    "ge:k6:juden:p3",
+    "ge:k6:juden:p4",
+    "ge:k6:juden:p2"
+   ],
+   "rest": "a3f43008fea4"
+  },
+  {
+   "question": "Welche besondere Stellung hatten Juden im christlichen Mittelalter?",
+   "solution": "Eine religiöse Minderheit mit Sonderrecht",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Die Mehrheit in den meisten großen Städten",
+    "Eine religiöse Minderheit mit Sonderrecht",
+    "Ein eigener Stand unter den Reichsfürsten",
+    "Eine Gruppe mit denselben Rechten wie Christen"
+   ],
+   "dedupeKey": "ge:k6:juden:minderheit",
+   "contentIds": [
+    "ge:k6:juden:minderheit"
+   ],
+   "rest": "8300a98e0b51"
+  },
+  {
+   "question": "Welche Rolle spielten Juden in der Medizin?",
+   "solution": "Manche waren angesehene Ärzte",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Sie mieden jede Beschäftigung damit",
+    "Sie führten alle Spitäler der Kirche",
+    "Nur Mönche durften Kranke heilen",
+    "Manche waren angesehene Ärzte"
+   ],
+   "dedupeKey": "ge:k6:juden:medizin",
+   "contentIds": [
+    "ge:k6:juden:medizin"
+   ],
+   "rest": "1ada5aa2f759"
+  },
+  {
+   "question": "In welchen Bereichen wirkten Juden im Mittelalter mit?",
+   "solution": "In Handel, Bildung und Medizin",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Als Bischöfe in Domkirchen",
+    "Als Ritter in Kreuzzugsheeren",
+    "In Handel, Bildung und Medizin",
+    "Als Meister in vielen Zünften"
+   ],
+   "dedupeKey": "ge:k6:juden:dec-t1",
+   "contentIds": [
+    "ge:k6:juden:dec-t1"
+   ],
+   "rest": "d395c70b1f88"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Minderheit → Religiöse Gruppe unter Mehrheit; Synagoge → Zentrum jüdischen Gemeindelebens; Schutzbrief → Herrscherliche Duldungszusage",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:juden:p1+ge:k6:juden:p2+ge:k6:juden:p3",
+   "contentIds": [
+    "ge:k6:juden:p1",
+    "ge:k6:juden:p2",
+    "ge:k6:juden:p3"
+   ],
+   "rest": "ddd9c8891410"
+  }
+ ],
+ "ge-k6-lb3-juden-verfolgung": [
+  {
+   "question": "Welche Haltung zeigt die Quelle?",
+   "solution": "Sie entlarvt den Schutz als Vorwand zur Trennung",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Sie entlarvt den Schutz als Vorwand zur Trennung",
+    "Sie lobt die eigenen Gassen als echten Schutz",
+    "Sie berichtet von gleichen Rechten für alle",
+    "Sie fordert, die Trennung noch strenger zu machen"
+   ],
+   "dedupeKey": "ge:k6:juden-verfolgung:src1",
+   "contentIds": [
+    "ge:k6:juden-verfolgung:src1"
+   ],
+   "rest": "09a8ca524872"
+  },
+  {
+   "question": "Welche Haltung zeigt die Quelle?",
+   "solution": "Sie entlarvt den Schutz als Vorwand zur Trennung",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Sie entlarvt den Schutz als Vorwand zur Trennung",
+    "Sie fordert, die Trennung noch strenger zu machen",
+    "Sie berichtet von gleichen Rechten für alle",
+    "Sie lobt die eigenen Gassen als echten Schutz"
+   ],
+   "dedupeKey": "ge:k6:juden-verfolgung:src1",
+   "contentIds": [
+    "ge:k6:juden-verfolgung:src1"
+   ],
+   "rest": "fa71aef1e866"
+  },
+  {
+   "question": "Welche Haltung zeigt die Quelle?",
+   "solution": "Sie entlarvt den Schutz als Vorwand zur Trennung",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Sie fordert, die Trennung noch strenger zu machen",
+    "Sie berichtet von gleichen Rechten für alle",
+    "Sie entlarvt den Schutz als Vorwand zur Trennung",
+    "Sie lobt die eigenen Gassen als echten Schutz"
+   ],
+   "dedupeKey": "ge:k6:juden-verfolgung:src1",
+   "contentIds": [
+    "ge:k6:juden-verfolgung:src1"
+   ],
+   "rest": "e7153f0e800c"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Feindbilder und Legenden → Rechtfertigung von Pogromen; Widerruf der Duldung → Vertreibung oder Vernichtung; Pestangst und Gerüchte → Gewalt gegen jüdische Gemeinden",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:juden-verfolgung:feindbilder-und-legenden+ge:k6:juden-verfolgung:pestangst-und-geruechte+ge:k6:juden-verfolgung:widerruf-der-duldung",
+   "contentIds": [
+    "ge:k6:juden-verfolgung:feindbilder-und-legenden",
+    "ge:k6:juden-verfolgung:widerruf-der-duldung",
+    "ge:k6:juden-verfolgung:pestangst-und-geruechte"
+   ],
+   "rest": "e9787f26841b"
+  },
+  {
+   "question": "Welche Haltung zeigt die Quelle?",
+   "solution": "Sie entlarvt den Schutz als Vorwand zur Trennung",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Sie fordert, die Trennung noch strenger zu machen",
+    "Sie berichtet von gleichen Rechten für alle",
+    "Sie lobt die eigenen Gassen als echten Schutz",
+    "Sie entlarvt den Schutz als Vorwand zur Trennung"
+   ],
+   "dedupeKey": "ge:k6:juden-verfolgung:src1",
+   "contentIds": [
+    "ge:k6:juden-verfolgung:src1"
+   ],
+   "rest": "825d8968e33f"
+  },
+  {
+   "question": "Welche Haltung zeigt die Quelle?",
+   "solution": "Sie entlarvt den Schutz als Vorwand zur Trennung",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Sie berichtet von gleichen Rechten für alle",
+    "Sie lobt die eigenen Gassen als echten Schutz",
+    "Sie entlarvt den Schutz als Vorwand zur Trennung",
+    "Sie fordert, die Trennung noch strenger zu machen"
+   ],
+   "dedupeKey": "ge:k6:juden-verfolgung:src1",
+   "contentIds": [
+    "ge:k6:juden-verfolgung:src1"
+   ],
+   "rest": "c484e962a71d"
+  },
+  {
+   "question": "Was meint Duldung hier?",
+   "solution": "Eine Erlaubnis, die widerrufen werden konnte",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Volle Gleichstellung mit den christlichen Bürgern",
+    "Eine Erlaubnis, die widerrufen werden konnte",
+    "Ein Verbot, sich in der Stadt niederzulassen",
+    "Ein Recht, das für alle Zeiten gesichert war"
+   ],
+   "dedupeKey": "ge:k6:juden-verfolgung:duldung",
+   "contentIds": [
+    "ge:k6:juden-verfolgung:duldung"
+   ],
+   "rest": "dbd8d810acac"
+  },
+  {
+   "question": "Was zeigen Pogrome und Sündenbock-Logik über Gewalt?",
+   "solution": "Vorurteile und Angst treffen Minderheiten",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Angst führt von selbst zu mehr Toleranz",
+    "Gewalt entsteht nur durch Kriege von außen",
+    "Gewalt trifft alle Gruppen stets gleich",
+    "Vorurteile und Angst treffen Minderheiten"
+   ],
+   "dedupeKey": "ge:k6:juden-verfolgung:urteil",
+   "contentIds": [
+    "ge:k6:juden-verfolgung:urteil"
+   ],
+   "rest": "8624ce186884"
+  },
+  {
+   "question": "Was geschah Juden zur Zeit des Schwarzen Todes häufig?",
+   "solution": "Sie wurden zu Unrecht beschuldigt und verfolgt",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Sie wurden überall unter besonderen Schutz gestellt",
+    "Sie erhielten dieselben Rechte wie Christen",
+    "Sie wurden zu Unrecht beschuldigt und verfolgt",
+    "Sie blieben von allen Vorwürfen völlig verschont"
+   ],
+   "dedupeKey": "ge:k6:juden-verfolgung:dec-t1",
+   "contentIds": [
+    "ge:k6:juden-verfolgung:dec-t1"
+   ],
+   "rest": "cdc1cade4e1f"
+  },
+  {
+   "question": "Welche Haltung zeigt die Quelle?",
+   "solution": "Sie entlarvt den Schutz als Vorwand zur Trennung",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Sie lobt die eigenen Gassen als echten Schutz",
+    "Sie entlarvt den Schutz als Vorwand zur Trennung",
+    "Sie berichtet von gleichen Rechten für alle",
+    "Sie fordert, die Trennung noch strenger zu machen"
+   ],
+   "dedupeKey": "ge:k6:juden-verfolgung:src1",
+   "contentIds": [
+    "ge:k6:juden-verfolgung:src1"
+   ],
+   "rest": "b4477677999f"
+  }
+ ],
+ "ge-k6-lb3-islam": [
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Fünf Säulen → Zentrale religiöse Pflichten; Mekka → Heiliger Ort und Wallfahrtsziel; Koran → Heilige Schrift des Islam",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:islam:p1+ge:k6:islam:p2+ge:k6:islam:p3",
+   "contentIds": [
+    "ge:k6:islam:p3",
+    "ge:k6:islam:p2",
+    "ge:k6:islam:p1"
+   ],
+   "rest": "af5744a162b5"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Der Islam entstand im 7. Jahrhundert auf der Arabischen Halbinsel.“",
+   "solution": "Richtig",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Falsch",
+    "Richtig"
+   ],
+   "dedupeKey": "ge:k6:islam:t1",
+   "contentIds": [
+    "ge:k6:islam:t1"
+   ],
+   "rest": "ecd15e4e6b5a"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Der Islam entstand im 7. Jahrhundert auf der Arabischen Halbinsel.“",
+   "solution": "Richtig",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Falsch",
+    "Richtig"
+   ],
+   "dedupeKey": "ge:k6:islam:t1",
+   "contentIds": [
+    "ge:k6:islam:t1"
+   ],
+   "rest": "ecd15e4e6b5a"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Der Islam entstand im 7. Jahrhundert auf der Arabischen Halbinsel.“",
+   "solution": "Richtig",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Falsch",
+    "Richtig"
+   ],
+   "dedupeKey": "ge:k6:islam:t1",
+   "contentIds": [
+    "ge:k6:islam:t1"
+   ],
+   "rest": "ecd15e4e6b5a"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Der Islam entstand im 7. Jahrhundert auf der Arabischen Halbinsel.“",
+   "solution": "Richtig",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Falsch",
+    "Richtig"
+   ],
+   "dedupeKey": "ge:k6:islam:t1",
+   "contentIds": [
+    "ge:k6:islam:t1"
+   ],
+   "rest": "ecd15e4e6b5a"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Fünf Säulen → Zentrale religiöse Pflichten; Mekka → Heiliger Ort und Wallfahrtsziel; Koran → Heilige Schrift des Islam",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:islam:p1+ge:k6:islam:p2+ge:k6:islam:p3",
+   "contentIds": [
+    "ge:k6:islam:p3",
+    "ge:k6:islam:p2",
+    "ge:k6:islam:p1"
+   ],
+   "rest": "4c5c81b8382d"
+  },
+  {
+   "question": "Wann und wo entstand der Islam?",
+   "solution": "Im 7. Jahrhundert in Arabien",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Im 11. Jahrhundert in Spanien",
+    "Im 7. Jahrhundert in Arabien",
+    "Im 4. Jahrhundert in Ägypten",
+    "Im 1. Jahrhundert in Palästina"
+   ],
+   "dedupeKey": "ge:k6:islam:entstehung",
+   "contentIds": [
+    "ge:k6:islam:entstehung"
+   ],
+   "rest": "4ceaf6e65b4d"
+  },
+  {
+   "question": "Welche kulturellen Leistungen entstanden in islamischen Reichen?",
+   "solution": "Wissenschaft, Baukunst und Schriftkultur",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Allein Kriegstechnik und Festungsbau",
+    "Minnesang, Ritterturniere und Wappenkunst",
+    "Buchdruck, Dampfkraft und Fabrikarbeit",
+    "Wissenschaft, Baukunst und Schriftkultur"
+   ],
+   "dedupeKey": "ge:k6:islam:kultur",
+   "contentIds": [
+    "ge:k6:islam:kultur"
+   ],
+   "rest": "c8c911d32369"
+  },
+  {
+   "question": "Warum ist der Islam keine einheitliche politische Form?",
+   "solution": "Es entstanden verschiedene Reiche und Richtungen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Er hatte seit Beginn nur einen einzigen Herrscher",
+    "Er verbot seinen Anhängern jede Art von Staat",
+    "Es entstanden verschiedene Reiche und Richtungen",
+    "Er blieb stets auf eine einzige Stadt beschränkt"
+   ],
+   "dedupeKey": "ge:k6:islam:vielfalt",
+   "contentIds": [
+    "ge:k6:islam:vielfalt"
+   ],
+   "rest": "fdf470a62e59"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Koran → Heilige Schrift des Islam; Mekka → Heiliger Ort und Wallfahrtsziel; Fünf Säulen → Zentrale religiöse Pflichten",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:islam:p1+ge:k6:islam:p2+ge:k6:islam:p3",
+   "contentIds": [
+    "ge:k6:islam:p1",
+    "ge:k6:islam:p2",
+    "ge:k6:islam:p3"
+   ],
+   "rest": "bc40e870208e"
+  }
+ ],
+ "ge-k6-lb3-kreuzzuege": [
+  {
+   "question": "Ordne die Ereignisse vom frühesten zum spätesten:",
+   "solution": "Aufruf zum Ersten Kreuzzug → Vertrag zwischen Richard Löwenherz und Saladin → Kreuzfahrer plündern Konstantinopel",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:kreuzzuege:motive",
+   "contentIds": [
+    "ge:k6:kreuzzuege:motive"
+   ],
+   "rest": "780946333416"
+  },
+  {
+   "question": "Ordne die Ereignisse vom frühesten zum spätesten:",
+   "solution": "Aufruf zum Ersten Kreuzzug → Vertrag zwischen Richard Löwenherz und Saladin → Kreuzfahrer plündern Konstantinopel",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:kreuzzuege:motive",
+   "contentIds": [
+    "ge:k6:kreuzzuege:motive"
+   ],
+   "rest": "8e39df77d3cb"
+  },
+  {
+   "question": "Ordne die Ereignisse vom frühesten zum spätesten:",
+   "solution": "Aufruf zum Ersten Kreuzzug → Vertrag zwischen Richard Löwenherz und Saladin → Kreuzfahrer plündern Konstantinopel",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:kreuzzuege:motive",
+   "contentIds": [
+    "ge:k6:kreuzzuege:motive"
+   ],
+   "rest": "1b06e3502f00"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Religiöse Absolutheitsansprüche → Legitimation von Gewalt; Krieg und Kontakt zugleich → Mit- und Gegeneinander der Kulturen; Heiligkeit Jerusalems → Starke Mobilisierung von Kreuzfahrern",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:kreuzzuege:heiligkeit-jerusalems+ge:k6:kreuzzuege:krieg-und-kontakt-zugleich+ge:k6:kreuzzuege:religioese-absolutheitsansprueche",
+   "contentIds": [
+    "ge:k6:kreuzzuege:religioese-absolutheitsansprueche",
+    "ge:k6:kreuzzuege:krieg-und-kontakt-zugleich",
+    "ge:k6:kreuzzuege:heiligkeit-jerusalems"
+   ],
+   "rest": "f23bc26d07f1"
+  },
+  {
+   "question": "Ordne die Ereignisse vom frühesten zum spätesten:",
+   "solution": "Aufruf zum Ersten Kreuzzug → Vertrag zwischen Richard Löwenherz und Saladin → Kreuzfahrer plündern Konstantinopel",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:kreuzzuege:motive",
+   "contentIds": [
+    "ge:k6:kreuzzuege:motive"
+   ],
+   "rest": "8e39df77d3cb"
+  },
+  {
+   "question": "Ordne die Ereignisse vom frühesten zum spätesten:",
+   "solution": "Aufruf zum Ersten Kreuzzug → Vertrag zwischen Richard Löwenherz und Saladin → Kreuzfahrer plündern Konstantinopel",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:kreuzzuege:motive",
+   "contentIds": [
+    "ge:k6:kreuzzuege:motive"
+   ],
+   "rest": "1b06e3502f00"
+  },
+  {
+   "question": "Was waren die Kreuzzüge?",
+   "solution": "Kriegszüge mit religiösem Anspruch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Handelsfahrten italienischer Städte",
+    "Kriegszüge mit religiösem Anspruch",
+    "Siedlungszüge nach Osten zur Elbe",
+    "Pilgerreisen gänzlich ohne Waffen"
+   ],
+   "dedupeKey": "ge:k6:kreuzzuege:begriff",
+   "contentIds": [
+    "ge:k6:kreuzzuege:begriff"
+   ],
+   "rest": "79969ed5e453"
+  },
+  {
+   "question": "Gab es trotz Kriegen Kontakt?",
+   "solution": "Ja, Handel und Austausch liefen weiter",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Nein, der Handel war völlig unterbrochen",
+    "Ja, aber nur auf den Schlachtfeldern",
+    "Nein, beide Seiten mieden jeden Kontakt",
+    "Ja, Handel und Austausch liefen weiter"
+   ],
+   "dedupeKey": "ge:k6:kreuzzuege:handel",
+   "contentIds": [
+    "ge:k6:kreuzzuege:handel"
+   ],
+   "rest": "c40de38312d0"
+  },
+  {
+   "question": "Warum brauchen Kreuzzüge kritisches Urteil?",
+   "solution": "Gewalt wurde religiös gerechtfertigt",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Es sind keine Quellen überliefert",
+    "Sie verliefen völlig ohne Opfer",
+    "Gewalt wurde religiös gerechtfertigt",
+    "Sie hatten keinerlei religiösen Anspruch"
+   ],
+   "dedupeKey": "ge:k6:kreuzzuege:dec-t1",
+   "contentIds": [
+    "ge:k6:kreuzzuege:dec-t1"
+   ],
+   "rest": "99adfba2af48"
+  },
+  {
+   "question": "Ordne die Ereignisse vom frühesten zum spätesten:",
+   "solution": "Aufruf zum Ersten Kreuzzug → Vertrag zwischen Richard Löwenherz und Saladin → Kreuzfahrer plündern Konstantinopel",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "dragDropSort",
+   "choices": null,
+   "dedupeKey": "ge:k6:kreuzzuege:motive",
+   "contentIds": [
+    "ge:k6:kreuzzuege:motive"
+   ],
+   "rest": "1b06e3502f00"
+  }
+ ],
+ "ge-k6-lb3-al-andalus": [
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Konvivenz → Zusammenleben verschiedener Gruppen; Duldung → Zulassung unter Auflagen; Córdoba → Kultur- und Wissenschaftszentrum",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:al-andalus:p2+ge:k6:al-andalus:p3+ge:k6:al-andalus:p4",
+   "contentIds": [
+    "ge:k6:al-andalus:p4",
+    "ge:k6:al-andalus:p3",
+    "ge:k6:al-andalus:p2"
+   ],
+   "rest": "289ddd2483fa"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Gelehrtenkultur in Córdoba → Blüte von Wissenschaft und Architektur; Wechselnde Machtverhältnisse → Phasen von Druck und Konflikt; Muslimische Herrschaft in Südspanien → Duldung anderer Religionen unter Auflagen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:al-andalus:gelehrtenkultur-in-c-rdoba+ge:k6:al-andalus:muslimische-herrschaft-in-suedspanien+ge:k6:al-andalus:wechselnde-machtverhaeltnisse",
+   "contentIds": [
+    "ge:k6:al-andalus:gelehrtenkultur-in-c-rdoba",
+    "ge:k6:al-andalus:wechselnde-machtverhaeltnisse",
+    "ge:k6:al-andalus:muslimische-herrschaft-in-suedspanien"
+   ],
+   "rest": "98ca1e2dfb3e"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Gelehrtenkultur in Córdoba → Blüte von Wissenschaft und Architektur; Wechselnde Machtverhältnisse → Phasen von Druck und Konflikt; Muslimische Herrschaft in Südspanien → Duldung anderer Religionen unter Auflagen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:al-andalus:gelehrtenkultur-in-c-rdoba+ge:k6:al-andalus:muslimische-herrschaft-in-suedspanien+ge:k6:al-andalus:wechselnde-machtverhaeltnisse",
+   "contentIds": [
+    "ge:k6:al-andalus:gelehrtenkultur-in-c-rdoba",
+    "ge:k6:al-andalus:wechselnde-machtverhaeltnisse",
+    "ge:k6:al-andalus:muslimische-herrschaft-in-suedspanien"
+   ],
+   "rest": "b7543cfd471e"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Gelehrtenkultur in Córdoba → Blüte von Wissenschaft und Architektur; Wechselnde Machtverhältnisse → Phasen von Druck und Konflikt; Muslimische Herrschaft in Südspanien → Duldung anderer Religionen unter Auflagen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:al-andalus:gelehrtenkultur-in-c-rdoba+ge:k6:al-andalus:muslimische-herrschaft-in-suedspanien+ge:k6:al-andalus:wechselnde-machtverhaeltnisse",
+   "contentIds": [
+    "ge:k6:al-andalus:gelehrtenkultur-in-c-rdoba",
+    "ge:k6:al-andalus:wechselnde-machtverhaeltnisse",
+    "ge:k6:al-andalus:muslimische-herrschaft-in-suedspanien"
+   ],
+   "rest": "80731a01c4a0"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Gelehrtenkultur in Córdoba → Blüte von Wissenschaft und Architektur; Muslimische Herrschaft in Südspanien → Duldung anderer Religionen unter Auflagen; Wechselnde Machtverhältnisse → Phasen von Druck und Konflikt",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:al-andalus:gelehrtenkultur-in-c-rdoba+ge:k6:al-andalus:muslimische-herrschaft-in-suedspanien+ge:k6:al-andalus:wechselnde-machtverhaeltnisse",
+   "contentIds": [
+    "ge:k6:al-andalus:gelehrtenkultur-in-c-rdoba",
+    "ge:k6:al-andalus:muslimische-herrschaft-in-suedspanien",
+    "ge:k6:al-andalus:wechselnde-machtverhaeltnisse"
+   ],
+   "rest": "25364a6af379"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Duldung → Zulassung unter Auflagen; Konvivenz → Zusammenleben verschiedener Gruppen; Córdoba → Kultur- und Wissenschaftszentrum",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:al-andalus:p2+ge:k6:al-andalus:p3+ge:k6:al-andalus:p4",
+   "contentIds": [
+    "ge:k6:al-andalus:p3",
+    "ge:k6:al-andalus:p4",
+    "ge:k6:al-andalus:p2"
+   ],
+   "rest": "d3c69c64bab2"
+  },
+  {
+   "question": "Was war Al-Andalus?",
+   "solution": "Das muslimisch beherrschte Iberien",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Ein Kreuzfahrerstaat im Orient",
+    "Das muslimisch beherrschte Iberien",
+    "Die Hauptstadt des Byzantinischen Reichs",
+    "Das christliche Reich der Franken"
+   ],
+   "dedupeKey": "ge:k6:al-andalus:begriff",
+   "contentIds": [
+    "ge:k6:al-andalus:begriff"
+   ],
+   "rest": "e655bf276f51"
+  },
+  {
+   "question": "Warum ist Al-Andalus ein wichtiges Beispiel?",
+   "solution": "Dort trafen drei Religionen aufeinander",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Dort gab es niemals Krieg und Streit",
+    "Dort herrschten durchgehend die Päpste",
+    "Dort lebte nur eine Religion für sich",
+    "Dort trafen drei Religionen aufeinander"
+   ],
+   "dedupeKey": "ge:k6:al-andalus:lehrplan",
+   "contentIds": [
+    "ge:k6:al-andalus:lehrplan"
+   ],
+   "rest": "a5c6aa555bd4"
+  },
+  {
+   "question": "Wofür ist Al-Andalus ein historisches Beispiel?",
+   "solution": "Für die Begegnung von Religionen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Für die Ostsiedlung an der Elbe",
+    "Für die Teilung des Frankenreichs",
+    "Für die Begegnung von Religionen",
+    "Für den Streit um die Investitur"
+   ],
+   "dedupeKey": "ge:k6:al-andalus:dec-t1",
+   "contentIds": [
+    "ge:k6:al-andalus:dec-t1"
+   ],
+   "rest": "2ccd0d675a8c"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Al-Andalus → Muslimisch beherrschtes Iberien; Córdoba → Kultur- und Wissenschaftszentrum; Duldung → Zulassung unter Auflagen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:al-andalus:p1+ge:k6:al-andalus:p2+ge:k6:al-andalus:p3",
+   "contentIds": [
+    "ge:k6:al-andalus:p1",
+    "ge:k6:al-andalus:p2",
+    "ge:k6:al-andalus:p3"
+   ],
+   "rest": "a0c402b16e33"
+  }
+ ],
+ "ge-k6-lb3-kulturtransfer": [
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Gelehrtenkultur → Pflege von Wissenschaft; Handelsnetz → Wege für Waren und Ideen; Medizin → Heilkunde als Transferfeld",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:kulturtransfer:p2+ge:k6:kulturtransfer:p3+ge:k6:kulturtransfer:p4",
+   "contentIds": [
+    "ge:k6:kulturtransfer:p4",
+    "ge:k6:kulturtransfer:p3",
+    "ge:k6:kulturtransfer:p2"
+   ],
+   "rest": "d33c3f3f8caf"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Weite Handelsnetze → Zirkulation von Waren und Ideen; Gelehrtenzentren → Blüte von Medizin und Astronomie; Übersetzungen wissenschaftlicher Texte → Weitergabe von Wissen über Sprachgrenzen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:kulturtransfer:gelehrtenzentren+ge:k6:kulturtransfer:uebersetzungen-wissenschaftlicher-texte+ge:k6:kulturtransfer:weite-handelsnetze",
+   "contentIds": [
+    "ge:k6:kulturtransfer:weite-handelsnetze",
+    "ge:k6:kulturtransfer:gelehrtenzentren",
+    "ge:k6:kulturtransfer:uebersetzungen-wissenschaftlicher-texte"
+   ],
+   "rest": "980624f7cd3a"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Weite Handelsnetze → Zirkulation von Waren und Ideen; Gelehrtenzentren → Blüte von Medizin und Astronomie; Übersetzungen wissenschaftlicher Texte → Weitergabe von Wissen über Sprachgrenzen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:kulturtransfer:gelehrtenzentren+ge:k6:kulturtransfer:uebersetzungen-wissenschaftlicher-texte+ge:k6:kulturtransfer:weite-handelsnetze",
+   "contentIds": [
+    "ge:k6:kulturtransfer:weite-handelsnetze",
+    "ge:k6:kulturtransfer:gelehrtenzentren",
+    "ge:k6:kulturtransfer:uebersetzungen-wissenschaftlicher-texte"
+   ],
+   "rest": "e70833e02231"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Weite Handelsnetze → Zirkulation von Waren und Ideen; Gelehrtenzentren → Blüte von Medizin und Astronomie; Übersetzungen wissenschaftlicher Texte → Weitergabe von Wissen über Sprachgrenzen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:kulturtransfer:gelehrtenzentren+ge:k6:kulturtransfer:uebersetzungen-wissenschaftlicher-texte+ge:k6:kulturtransfer:weite-handelsnetze",
+   "contentIds": [
+    "ge:k6:kulturtransfer:weite-handelsnetze",
+    "ge:k6:kulturtransfer:gelehrtenzentren",
+    "ge:k6:kulturtransfer:uebersetzungen-wissenschaftlicher-texte"
+   ],
+   "rest": "37e3256c5f1d"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Weite Handelsnetze → Zirkulation von Waren und Ideen; Übersetzungen wissenschaftlicher Texte → Weitergabe von Wissen über Sprachgrenzen; Gelehrtenzentren → Blüte von Medizin und Astronomie",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:kulturtransfer:gelehrtenzentren+ge:k6:kulturtransfer:uebersetzungen-wissenschaftlicher-texte+ge:k6:kulturtransfer:weite-handelsnetze",
+   "contentIds": [
+    "ge:k6:kulturtransfer:weite-handelsnetze",
+    "ge:k6:kulturtransfer:uebersetzungen-wissenschaftlicher-texte",
+    "ge:k6:kulturtransfer:gelehrtenzentren"
+   ],
+   "rest": "f313b9367fb8"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Handelsnetz → Wege für Waren und Ideen; Gelehrtenkultur → Pflege von Wissenschaft; Medizin → Heilkunde als Transferfeld",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:kulturtransfer:p2+ge:k6:kulturtransfer:p3+ge:k6:kulturtransfer:p4",
+   "contentIds": [
+    "ge:k6:kulturtransfer:p3",
+    "ge:k6:kulturtransfer:p4",
+    "ge:k6:kulturtransfer:p2"
+   ],
+   "rest": "f5a413044e9c"
+  },
+  {
+   "question": "Welche Rolle spielte Medizin im Kulturkontakt?",
+   "solution": "Heilwissen wurde übersetzt und gelehrt",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Heilwissen wanderte nur von Europa nach Osten",
+    "Heilwissen wurde übersetzt und gelehrt",
+    "Ärzte lehnten fremde Bücher durchweg ab",
+    "Heilwissen blieb streng geheim in einer Stadt"
+   ],
+   "dedupeKey": "ge:k6:kulturtransfer:medizin",
+   "contentIds": [
+    "ge:k6:kulturtransfer:medizin"
+   ],
+   "rest": "6ee64c864a5e"
+  },
+  {
+   "question": "Woran erkennt man Transfer in Quellen?",
+   "solution": "An Übersetzungen und übernommenen Formen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "An Verboten, fremde Waren zu besitzen",
+    "Allein an der Zahl der geführten Schlachten",
+    "An völlig getrennten Sprachen und Schriften",
+    "An Übersetzungen und übernommenen Formen"
+   ],
+   "dedupeKey": "ge:k6:kulturtransfer:quelle",
+   "contentIds": [
+    "ge:k6:kulturtransfer:quelle"
+   ],
+   "rest": "403c7e4ada4f"
+  },
+  {
+   "question": "Welche Felder trugen den Kulturkontakt besonders?",
+   "solution": "Medizin, Wissenschaft und Handel",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Ritterturniere, Minne und Jagd",
+    "Lehnswesen, Fron und Zehnt",
+    "Medizin, Wissenschaft und Handel",
+    "Königswahl, Investitur und Bann"
+   ],
+   "dedupeKey": "ge:k6:kulturtransfer:dec-t1",
+   "contentIds": [
+    "ge:k6:kulturtransfer:dec-t1"
+   ],
+   "rest": "d2b916de7a3e"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Übersetzung → Vermittlung von Wissen zwischen Sprachen; Medizin → Heilkunde als Transferfeld; Handelsnetz → Wege für Waren und Ideen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:kulturtransfer:p1+ge:k6:kulturtransfer:p2+ge:k6:kulturtransfer:p3",
+   "contentIds": [
+    "ge:k6:kulturtransfer:p1",
+    "ge:k6:kulturtransfer:p2",
+    "ge:k6:kulturtransfer:p3"
+   ],
+   "rest": "1d5e46c259bf"
+  }
+ ],
+ "ge-k6-lb3-begegnung": [
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Feindbild → Vereinfachte Abwertung einer Gruppe; Jerusalem → Heilige Stadt mehrerer Religionen; Kreuzzug → Militärische Unternehmung mit religiösem Anspruch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:begegnung:p1+ge:k6:begegnung:p2+ge:k6:begegnung:p3",
+   "contentIds": [
+    "ge:k6:begegnung:p3",
+    "ge:k6:begegnung:p2",
+    "ge:k6:begegnung:p1"
+   ],
+   "rest": "5bcee953b84b"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Begegnung von Christentum und Islam bestand nur aus Frieden ohne Konflikte.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:begegnung:t1",
+   "contentIds": [
+    "ge:k6:begegnung:t1"
+   ],
+   "rest": "b065685e1aa6"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Begegnung von Christentum und Islam bestand nur aus Frieden ohne Konflikte.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:begegnung:t1",
+   "contentIds": [
+    "ge:k6:begegnung:t1"
+   ],
+   "rest": "b065685e1aa6"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Begegnung von Christentum und Islam bestand nur aus Frieden ohne Konflikte.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:begegnung:t1",
+   "contentIds": [
+    "ge:k6:begegnung:t1"
+   ],
+   "rest": "b065685e1aa6"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Begegnung von Christentum und Islam bestand nur aus Frieden ohne Konflikte.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:begegnung:t1",
+   "contentIds": [
+    "ge:k6:begegnung:t1"
+   ],
+   "rest": "b065685e1aa6"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Feindbild → Vereinfachte Abwertung einer Gruppe; Jerusalem → Heilige Stadt mehrerer Religionen; Kreuzzug → Militärische Unternehmung mit religiösem Anspruch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:begegnung:p1+ge:k6:begegnung:p2+ge:k6:begegnung:p3",
+   "contentIds": [
+    "ge:k6:begegnung:p3",
+    "ge:k6:begegnung:p2",
+    "ge:k6:begegnung:p1"
+   ],
+   "rest": "bd9ea286500e"
+  },
+  {
+   "question": "Was waren die Kreuzzüge?",
+   "solution": "Kriegszüge christlicher Heere in den Orient",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Handelsreisen italienischer Städte in den Orient",
+    "Kriegszüge christlicher Heere in den Orient",
+    "Siedlungszüge deutscher Bauern nach Osten",
+    "Friedliche Pilgerfahrten ohne Waffen nach Rom"
+   ],
+   "dedupeKey": "ge:k6:begegnung:kreuzzug",
+   "contentIds": [
+    "ge:k6:begegnung:kreuzzug"
+   ],
+   "rest": "887ea7860b04"
+  },
+  {
+   "question": "Welche Folgen hatten Kreuzzüge?",
+   "solution": "Gewalt, neue Herrschaften und Feindbilder",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Die Vereinigung der Kirchen in Ost und West",
+    "Das Ende des Handels im gesamten Mittelmeer",
+    "Dauerhaften Frieden zwischen den Religionen",
+    "Gewalt, neue Herrschaften und Feindbilder"
+   ],
+   "dedupeKey": "ge:k6:begegnung:folgen",
+   "contentIds": [
+    "ge:k6:begegnung:folgen"
+   ],
+   "rest": "5a9e80f28588"
+  },
+  {
+   "question": "Warum ist kritisches Urteil hier wichtig?",
+   "solution": "Gewalt und Vorurteile müssen geprüft werden",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Die Quellen berichten stets unparteiisch",
+    "Die Sieger hatten in jedem Fall recht",
+    "Gewalt und Vorurteile müssen geprüft werden",
+    "Heutige Maßstäbe erklären bereits alles"
+   ],
+   "dedupeKey": "ge:k6:begegnung:urteil",
+   "contentIds": [
+    "ge:k6:begegnung:urteil"
+   ],
+   "rest": "5e7cb44233e4"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Kreuzzug → Militärische Unternehmung mit religiösem Anspruch; Jerusalem → Heilige Stadt mehrerer Religionen; Feindbild → Vereinfachte Abwertung einer Gruppe",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:begegnung:p1+ge:k6:begegnung:p2+ge:k6:begegnung:p3",
+   "contentIds": [
+    "ge:k6:begegnung:p1",
+    "ge:k6:begegnung:p2",
+    "ge:k6:begegnung:p3"
+   ],
+   "rest": "877643de98cd"
+  }
+ ],
+ "ge-k6-lb3-toleranz-heute": [
+  {
+   "question": "Welche Forderung steckt in der Aussage?",
+   "solution": "Auch dem Fanatismus im eigenen Glauben widersprechen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Auch dem Fanatismus im eigenen Glauben widersprechen",
+    "Nur dem Fanatismus anderer Religionen widersprechen",
+    "Zu Glaubensfragen am besten gar nichts sagen",
+    "Religionsfreiheit allein für die Mehrheit sichern"
+   ],
+   "dedupeKey": "ge:k6:toleranz-heute:src1",
+   "contentIds": [
+    "ge:k6:toleranz-heute:src1"
+   ],
+   "rest": "be21283699c9"
+  },
+  {
+   "question": "Welche Forderung steckt in der Aussage?",
+   "solution": "Auch dem Fanatismus im eigenen Glauben widersprechen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Auch dem Fanatismus im eigenen Glauben widersprechen",
+    "Religionsfreiheit allein für die Mehrheit sichern",
+    "Zu Glaubensfragen am besten gar nichts sagen",
+    "Nur dem Fanatismus anderer Religionen widersprechen"
+   ],
+   "dedupeKey": "ge:k6:toleranz-heute:src1",
+   "contentIds": [
+    "ge:k6:toleranz-heute:src1"
+   ],
+   "rest": "fbbd9cbce0e0"
+  },
+  {
+   "question": "Welche Forderung steckt in der Aussage?",
+   "solution": "Auch dem Fanatismus im eigenen Glauben widersprechen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Religionsfreiheit allein für die Mehrheit sichern",
+    "Zu Glaubensfragen am besten gar nichts sagen",
+    "Auch dem Fanatismus im eigenen Glauben widersprechen",
+    "Nur dem Fanatismus anderer Religionen widersprechen"
+   ],
+   "dedupeKey": "ge:k6:toleranz-heute:src1",
+   "contentIds": [
+    "ge:k6:toleranz-heute:src1"
+   ],
+   "rest": "f869b485e092"
+  },
+  {
+   "question": "Ordne Ursache und Wirkung zu (3 Paare).",
+   "solution": "Religionsfreiheit → Schutz vielfältiger Überzeugungen; Historisches Urteil üben → Bessere Einschätzung aktueller Konflikte; Absolutheitsanspruch → Gefahr von Intoleranz und Gewalt",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "causeEffect",
+   "choices": null,
+   "dedupeKey": "cause:ge:k6:toleranz-heute:absolutheitsanspruch+ge:k6:toleranz-heute:historisches-urteil-ueben+ge:k6:toleranz-heute:religionsfreiheit",
+   "contentIds": [
+    "ge:k6:toleranz-heute:religionsfreiheit",
+    "ge:k6:toleranz-heute:historisches-urteil-ueben",
+    "ge:k6:toleranz-heute:absolutheitsanspruch"
+   ],
+   "rest": "975db7f3bd2a"
+  },
+  {
+   "question": "Welche Forderung steckt in der Aussage?",
+   "solution": "Auch dem Fanatismus im eigenen Glauben widersprechen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Religionsfreiheit allein für die Mehrheit sichern",
+    "Zu Glaubensfragen am besten gar nichts sagen",
+    "Nur dem Fanatismus anderer Religionen widersprechen",
+    "Auch dem Fanatismus im eigenen Glauben widersprechen"
+   ],
+   "dedupeKey": "ge:k6:toleranz-heute:src1",
+   "contentIds": [
+    "ge:k6:toleranz-heute:src1"
+   ],
+   "rest": "eb8948a416b5"
+  },
+  {
+   "question": "Welche Forderung steckt in der Aussage?",
+   "solution": "Auch dem Fanatismus im eigenen Glauben widersprechen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Zu Glaubensfragen am besten gar nichts sagen",
+    "Nur dem Fanatismus anderer Religionen widersprechen",
+    "Auch dem Fanatismus im eigenen Glauben widersprechen",
+    "Religionsfreiheit allein für die Mehrheit sichern"
+   ],
+   "dedupeKey": "ge:k6:toleranz-heute:src1",
+   "contentIds": [
+    "ge:k6:toleranz-heute:src1"
+   ],
+   "rest": "8ac59698577e"
+  },
+  {
+   "question": "Was meint kulturelle Vielfalt?",
+   "solution": "Zusammenleben verschiedener Lebensweisen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Getrennte Länder für jede einzelne Kultur",
+    "Zusammenleben verschiedener Lebensweisen",
+    "Vorrang der ältesten Kultur vor anderen",
+    "Anpassung aller an eine Lebensweise"
+   ],
+   "dedupeKey": "ge:k6:toleranz-heute:vielfalt",
+   "contentIds": [
+    "ge:k6:toleranz-heute:vielfalt"
+   ],
+   "rest": "bead29d19f03"
+  },
+  {
+   "question": "Warum hilft Geschichte bei aktuellen Debatten?",
+   "solution": "Man erkennt Muster von Konflikt und Austausch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Man kann die Gegenwart ohne Prüfung deuten",
+    "Man sieht, dass sich alles genau wiederholt",
+    "Man findet für jede Frage eine fertige Lösung",
+    "Man erkennt Muster von Konflikt und Austausch"
+   ],
+   "dedupeKey": "ge:k6:toleranz-heute:geschichte",
+   "contentIds": [
+    "ge:k6:toleranz-heute:geschichte"
+   ],
+   "rest": "4d2dd6e277d9"
+  },
+  {
+   "question": "Wozu hilft historisches Wissen zum Kulturzusammentreffen?",
+   "solution": "Aktuelle Beispiele besser zu verstehen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Die Zukunft sicher vorherzusagen",
+    "Heutige Konflikte gleichzusetzen",
+    "Aktuelle Beispiele besser zu verstehen",
+    "Eine Kultur als beste zu beweisen"
+   ],
+   "dedupeKey": "ge:k6:toleranz-heute:dec-t1",
+   "contentIds": [
+    "ge:k6:toleranz-heute:dec-t1"
+   ],
+   "rest": "8bff29484f76"
+  },
+  {
+   "question": "Welche Forderung steckt in der Aussage?",
+   "solution": "Auch dem Fanatismus im eigenen Glauben widersprechen",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "sourceQuote",
+   "choices": [
+    "Nur dem Fanatismus anderer Religionen widersprechen",
+    "Auch dem Fanatismus im eigenen Glauben widersprechen",
+    "Zu Glaubensfragen am besten gar nichts sagen",
+    "Religionsfreiheit allein für die Mehrheit sichern"
+   ],
+   "dedupeKey": "ge:k6:toleranz-heute:src1",
+   "contentIds": [
+    "ge:k6:toleranz-heute:src1"
+   ],
+   "rest": "c21c1e6d9fcf"
+  }
+ ],
+ "ge-k6-lb4-buerger": [
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Stadtbürger → Bewohner mit Rechten in einer mittelalterlichen Stadt; römisches Bürgerrecht → Rechtsstatus im römischen Gemeinwesen; Polisbürger → Mitglied eines griechischen Stadtstaats",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:buerger:p1+ge:k6:buerger:p2+ge:k6:buerger:p3",
+   "contentIds": [
+    "ge:k6:buerger:p3",
+    "ge:k6:buerger:p2",
+    "ge:k6:buerger:p1"
+   ],
+   "rest": "9e107571e2ca"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Der Vergleich „Durch die Zeiten“ zu Bürgern zeigt, dass Bürgerrechte in allen Epochen unverändert blieben.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:buerger:t1",
+   "contentIds": [
+    "ge:k6:buerger:t1"
+   ],
+   "rest": "9629271be650"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Der Vergleich „Durch die Zeiten“ zu Bürgern zeigt, dass Bürgerrechte in allen Epochen unverändert blieben.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:buerger:t1",
+   "contentIds": [
+    "ge:k6:buerger:t1"
+   ],
+   "rest": "9629271be650"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Der Vergleich „Durch die Zeiten“ zu Bürgern zeigt, dass Bürgerrechte in allen Epochen unverändert blieben.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:buerger:t1",
+   "contentIds": [
+    "ge:k6:buerger:t1"
+   ],
+   "rest": "9629271be650"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Der Vergleich „Durch die Zeiten“ zu Bürgern zeigt, dass Bürgerrechte in allen Epochen unverändert blieben.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:buerger:t1",
+   "contentIds": [
+    "ge:k6:buerger:t1"
+   ],
+   "rest": "9629271be650"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Stadtbürger → Bewohner mit Rechten in einer mittelalterlichen Stadt; römisches Bürgerrecht → Rechtsstatus im römischen Gemeinwesen; Polisbürger → Mitglied eines griechischen Stadtstaats",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:buerger:p1+ge:k6:buerger:p2+ge:k6:buerger:p3",
+   "contentIds": [
+    "ge:k6:buerger:p3",
+    "ge:k6:buerger:p2",
+    "ge:k6:buerger:p1"
+   ],
+   "rest": "71dfaf8b0572"
+  },
+  {
+   "question": "Was bedeutete Bürgersein in einer griechischen Polis?",
+   "solution": "Zugehörigkeit mit Rechten und Pflichten",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Wohnen in der Stadt, gleich welcher Herkunft",
+    "Zugehörigkeit mit Rechten und Pflichten",
+    "Mitgliedschaft im römischen Senat",
+    "Abhängigkeit von einem Grundherrn"
+   ],
+   "dedupeKey": "ge:k6:buerger:polis",
+   "contentIds": [
+    "ge:k6:buerger:polis"
+   ],
+   "rest": "5f8056f57b48"
+  },
+  {
+   "question": "Was hatten Polis, Rom und mittelalterliche Städte gemeinsam?",
+   "solution": "Nicht alle Bewohner waren vollberechtigt",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Ein König ernannte jeden neuen Bürger",
+    "Frauen und Männer hatten gleiche Rechte",
+    "Alle Bewohner durften gleich abstimmen",
+    "Nicht alle Bewohner waren vollberechtigt"
+   ],
+   "dedupeKey": "ge:k6:buerger:ausschluss",
+   "contentIds": [
+    "ge:k6:buerger:ausschluss"
+   ],
+   "rest": "416aa02db3be"
+  },
+  {
+   "question": "Welche Rolle spielte politische Mitwirkung beim Bürgerbegriff?",
+   "solution": "Sie war je nach Epoche verschieden ausgeprägt",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Sie war zu allen Zeiten für alle genau gleich",
+    "Sie spielte in keiner Epoche eine Rolle",
+    "Sie war je nach Epoche verschieden ausgeprägt",
+    "Sie stand in jeder Epoche allen Bewohnern zu"
+   ],
+   "dedupeKey": "ge:k6:buerger:mitwirkung",
+   "contentIds": [
+    "ge:k6:buerger:mitwirkung"
+   ],
+   "rest": "57c0e08749ff"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Polisbürger → Mitglied eines griechischen Stadtstaats; römisches Bürgerrecht → Rechtsstatus im römischen Gemeinwesen; Stadtbürger → Bewohner mit Rechten in einer mittelalterlichen Stadt",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:buerger:p1+ge:k6:buerger:p2+ge:k6:buerger:p3",
+   "contentIds": [
+    "ge:k6:buerger:p1",
+    "ge:k6:buerger:p2",
+    "ge:k6:buerger:p3"
+   ],
+   "rest": "6d9d34d1d83f"
+  }
+ ],
+ "ge-k6-lbw-besiedlung": [
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Waldhufendorf → Planmäßig angelegtes Dorf mit langgestreckten Flurstücken; Ostsiedlung → Mittelalterliche Ausweitung von Siedlung und Herrschaft nach Osten; Sorben → Westslawische Minderheit in der Lausitz",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:besiedlung:p1+ge:k6:besiedlung:p2+ge:k6:besiedlung:p3",
+   "contentIds": [
+    "ge:k6:besiedlung:p3",
+    "ge:k6:besiedlung:p2",
+    "ge:k6:besiedlung:p1"
+   ],
+   "rest": "cecc1acff817"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Vor der deutschen Ostsiedlung war das Gebiet des heutigen Sachsen weitgehend unbewohnt.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:besiedlung:t1",
+   "contentIds": [
+    "ge:k6:besiedlung:t1"
+   ],
+   "rest": "e4d72097a192"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Vor der deutschen Ostsiedlung war das Gebiet des heutigen Sachsen weitgehend unbewohnt.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:besiedlung:t1",
+   "contentIds": [
+    "ge:k6:besiedlung:t1"
+   ],
+   "rest": "e4d72097a192"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Vor der deutschen Ostsiedlung war das Gebiet des heutigen Sachsen weitgehend unbewohnt.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:besiedlung:t1",
+   "contentIds": [
+    "ge:k6:besiedlung:t1"
+   ],
+   "rest": "e4d72097a192"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Vor der deutschen Ostsiedlung war das Gebiet des heutigen Sachsen weitgehend unbewohnt.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:besiedlung:t1",
+   "contentIds": [
+    "ge:k6:besiedlung:t1"
+   ],
+   "rest": "e4d72097a192"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Waldhufendorf → Planmäßig angelegtes Dorf mit langgestreckten Flurstücken; Ostsiedlung → Mittelalterliche Ausweitung von Siedlung und Herrschaft nach Osten; Sorben → Westslawische Minderheit in der Lausitz",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:besiedlung:p1+ge:k6:besiedlung:p2+ge:k6:besiedlung:p3",
+   "contentIds": [
+    "ge:k6:besiedlung:p3",
+    "ge:k6:besiedlung:p2",
+    "ge:k6:besiedlung:p1"
+   ],
+   "rest": "16cd6d4eec60"
+  },
+  {
+   "question": "Wer lebte im frühen Mittelalter in großen Teilen des heutigen Sachsen?",
+   "solution": "Slawen, darunter Vorfahren der Sorben",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Fränkische Kaufleute in großen Steinstädten",
+    "Slawen, darunter Vorfahren der Sorben",
+    "Niemand, das Gebiet war weitgehend unbewohnt",
+    "Römische Siedler aus den Provinzen am Rhein"
+   ],
+   "dedupeKey": "ge:k6:besiedlung:slawen",
+   "contentIds": [
+    "ge:k6:besiedlung:slawen"
+   ],
+   "rest": "5948061d92a9"
+  },
+  {
+   "question": "Was können Ortsnamen wie auf -itz oder -ow über die Geschichte Sachsens verraten?",
+   "solution": "Sie weisen oft auf slawischen Ursprung hin",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Sie stammen erst aus der Zeit nach 1500",
+    "Sie zeigen meist fränkische Königshöfe an",
+    "Sie weisen oft auf römische Gründungen hin",
+    "Sie weisen oft auf slawischen Ursprung hin"
+   ],
+   "dedupeKey": "ge:k6:besiedlung:ortsnamen",
+   "contentIds": [
+    "ge:k6:besiedlung:ortsnamen"
+   ],
+   "rest": "dee472c9395a"
+  },
+  {
+   "question": "Warum wurden im Raum Sachsen Burgen und Herrschaftszentren wichtig?",
+   "solution": "Sie sicherten Herrschaft, Wege und Abgaben",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Sie dienten vor allem als Klosterschulen",
+    "Sie ersetzten die Dörfer der Bauern völlig",
+    "Sie sicherten Herrschaft, Wege und Abgaben",
+    "Sie waren Märkte ohne jede Befestigung"
+   ],
+   "dedupeKey": "ge:k6:besiedlung:burgen",
+   "contentIds": [
+    "ge:k6:besiedlung:burgen"
+   ],
+   "rest": "38c39cfafcd3"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Sorben → Westslawische Minderheit in der Lausitz; Ostsiedlung → Mittelalterliche Ausweitung von Siedlung und Herrschaft nach Osten; Waldhufendorf → Planmäßig angelegtes Dorf mit langgestreckten Flurstücken",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:besiedlung:p1+ge:k6:besiedlung:p2+ge:k6:besiedlung:p3",
+   "contentIds": [
+    "ge:k6:besiedlung:p1",
+    "ge:k6:besiedlung:p2",
+    "ge:k6:besiedlung:p3"
+   ],
+   "rest": "c6b2724ea288"
+  }
+ ],
+ "ge-k6-lbw-kurfuerstentum": [
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Wettiner → Herrscherdynastie, die Sachsen lange prägte; Goldene Bulle → Reichsgesetz von 1356 zur Ordnung der Königswahl; Kurfürst → Reichsfürst mit Wahlrecht für den König",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:kurfuerstentum:p1+ge:k6:kurfuerstentum:p2+ge:k6:kurfuerstentum:p3",
+   "contentIds": [
+    "ge:k6:kurfuerstentum:p3",
+    "ge:k6:kurfuerstentum:p2",
+    "ge:k6:kurfuerstentum:p1"
+   ],
+   "rest": "4b7bac9a0f37"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Die Goldene Bulle von 1356 machte Sachsen zu einer Seemacht mit Kolonien.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:kurfuerstentum:t1",
+   "contentIds": [
+    "ge:k6:kurfuerstentum:t1"
+   ],
+   "rest": "37cd212959fa"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Die Goldene Bulle von 1356 machte Sachsen zu einer Seemacht mit Kolonien.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:kurfuerstentum:t1",
+   "contentIds": [
+    "ge:k6:kurfuerstentum:t1"
+   ],
+   "rest": "37cd212959fa"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Die Goldene Bulle von 1356 machte Sachsen zu einer Seemacht mit Kolonien.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:kurfuerstentum:t1",
+   "contentIds": [
+    "ge:k6:kurfuerstentum:t1"
+   ],
+   "rest": "37cd212959fa"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Die Goldene Bulle von 1356 machte Sachsen zu einer Seemacht mit Kolonien.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:kurfuerstentum:t1",
+   "contentIds": [
+    "ge:k6:kurfuerstentum:t1"
+   ],
+   "rest": "37cd212959fa"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Wettiner → Herrscherdynastie, die Sachsen lange prägte; Goldene Bulle → Reichsgesetz von 1356 zur Ordnung der Königswahl; Kurfürst → Reichsfürst mit Wahlrecht für den König",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:kurfuerstentum:p1+ge:k6:kurfuerstentum:p2+ge:k6:kurfuerstentum:p3",
+   "contentIds": [
+    "ge:k6:kurfuerstentum:p3",
+    "ge:k6:kurfuerstentum:p2",
+    "ge:k6:kurfuerstentum:p1"
+   ],
+   "rest": "447131e4a954"
+  },
+  {
+   "question": "Was war ein Kurfürst im Heiligen Römischen Reich?",
+   "solution": "Ein Fürst, der den König mitwählen durfte",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Ein Bürgermeister an der Spitze einer Stadt",
+    "Ein Fürst, der den König mitwählen durfte",
+    "Ein Vasall, der kein eigenes Land besaß",
+    "Ein Graf, der als Königsbote Recht sprach"
+   ],
+   "dedupeKey": "ge:k6:kurfuerstentum:kurfuerst",
+   "contentIds": [
+    "ge:k6:kurfuerstentum:kurfuerst"
+   ],
+   "rest": "1ce4e4a93faa"
+  },
+  {
+   "question": "Zu welchem größeren politischen Verband gehörte Sachsen im Mittelalter?",
+   "solution": "Zum Heiligen Römischen Reich",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Zum Königreich Polen",
+    "Zum Byzantinischen Reich",
+    "Zum Königreich Frankreich",
+    "Zum Heiligen Römischen Reich"
+   ],
+   "dedupeKey": "ge:k6:kurfuerstentum:heiliges-roemisches-reich",
+   "contentIds": [
+    "ge:k6:kurfuerstentum:heiliges-roemisches-reich"
+   ],
+   "rest": "e202c2ffd067"
+  },
+  {
+   "question": "Wer wurde von den Kurfürsten gewählt?",
+   "solution": "Der römisch-deutsche König",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Der Papst in Rom",
+    "Der Herzog von Sachsen",
+    "Der römisch-deutsche König",
+    "Der König von Frankreich"
+   ],
+   "dedupeKey": "ge:k6:kurfuerstentum:wahlkoenig",
+   "contentIds": [
+    "ge:k6:kurfuerstentum:wahlkoenig"
+   ],
+   "rest": "60cd9c5e4027"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Kurfürst → Reichsfürst mit Wahlrecht für den König; Goldene Bulle → Reichsgesetz von 1356 zur Ordnung der Königswahl; Wettiner → Herrscherdynastie, die Sachsen lange prägte",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:kurfuerstentum:p1+ge:k6:kurfuerstentum:p2+ge:k6:kurfuerstentum:p3",
+   "contentIds": [
+    "ge:k6:kurfuerstentum:p1",
+    "ge:k6:kurfuerstentum:p2",
+    "ge:k6:kurfuerstentum:p3"
+   ],
+   "rest": "00d543cd5dd1"
+  }
+ ],
+ "ge-k6-lbw-selbstverstaendnis": [
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Meißner Porzellan → Kulturelles Prestigeprodukt Sachsens; Dresden → Bedeutende sächsische Residenz- und Kulturstadt; Residenzstadt → Sitz eines Herrscherhofes mit Verwaltung und Repräsentation",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:selbstverstaendnis:p1+ge:k6:selbstverstaendnis:p2+ge:k6:selbstverstaendnis:p3",
+   "contentIds": [
+    "ge:k6:selbstverstaendnis:p3",
+    "ge:k6:selbstverstaendnis:p2",
+    "ge:k6:selbstverstaendnis:p1"
+   ],
+   "rest": "6ec522daa094"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Sächsisches Selbstverständnis hat nur mit Politik zu tun, nicht mit Kultur oder Erinnerungsorten.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:selbstverstaendnis:t1",
+   "contentIds": [
+    "ge:k6:selbstverstaendnis:t1"
+   ],
+   "rest": "5f21e95dd2ab"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Sächsisches Selbstverständnis hat nur mit Politik zu tun, nicht mit Kultur oder Erinnerungsorten.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:selbstverstaendnis:t1",
+   "contentIds": [
+    "ge:k6:selbstverstaendnis:t1"
+   ],
+   "rest": "5f21e95dd2ab"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Sächsisches Selbstverständnis hat nur mit Politik zu tun, nicht mit Kultur oder Erinnerungsorten.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:selbstverstaendnis:t1",
+   "contentIds": [
+    "ge:k6:selbstverstaendnis:t1"
+   ],
+   "rest": "5f21e95dd2ab"
+  },
+  {
+   "question": "Stimmt die Aussage?\n\n„Sächsisches Selbstverständnis hat nur mit Politik zu tun, nicht mit Kultur oder Erinnerungsorten.“",
+   "solution": "Falsch",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Richtig",
+    "Falsch"
+   ],
+   "dedupeKey": "ge:k6:selbstverstaendnis:t1",
+   "contentIds": [
+    "ge:k6:selbstverstaendnis:t1"
+   ],
+   "rest": "5f21e95dd2ab"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Meißner Porzellan → Kulturelles Prestigeprodukt Sachsens; Dresden → Bedeutende sächsische Residenz- und Kulturstadt; Residenzstadt → Sitz eines Herrscherhofes mit Verwaltung und Repräsentation",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:selbstverstaendnis:p1+ge:k6:selbstverstaendnis:p2+ge:k6:selbstverstaendnis:p3",
+   "contentIds": [
+    "ge:k6:selbstverstaendnis:p3",
+    "ge:k6:selbstverstaendnis:p2",
+    "ge:k6:selbstverstaendnis:p1"
+   ],
+   "rest": "1fe32bfd73cf"
+  },
+  {
+   "question": "Was ist eine Residenzstadt?",
+   "solution": "Eine Stadt, in der ein Fürst seinen Hof hat",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "choicePick",
+   "choices": [
+    "Eine Stadt, die vor allem vom Fernhandel lebt",
+    "Eine Stadt, in der ein Fürst seinen Hof hat",
+    "Eine Stadt, in der ein Bischof begraben liegt",
+    "Eine Stadt, die ohne Herrn sich selbst regiert"
+   ],
+   "dedupeKey": "ge:k6:selbstverstaendnis:residenz",
+   "contentIds": [
+    "ge:k6:selbstverstaendnis:residenz"
+   ],
+   "rest": "949b986b46ff"
+  },
+  {
+   "question": "Warum sind Schlösser, Dome und Sammlungen für das Selbstverständnis eines Landes wichtig?",
+   "solution": "Sie machen Geschichte und Kultur sichtbar",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Sie zeigen vor allem den Alltag der Bauern",
+    "Sie ersetzen alle schriftlichen Quellen",
+    "Sie beweisen, dass sich nie etwas änderte",
+    "Sie machen Geschichte und Kultur sichtbar"
+   ],
+   "dedupeKey": "ge:k6:selbstverstaendnis:bauwerke",
+   "contentIds": [
+    "ge:k6:selbstverstaendnis:bauwerke"
+   ],
+   "rest": "f62a8d151c84"
+  },
+  {
+   "question": "Was zeigen symbolische Orte wie Residenzen oder historische Stadtkerne?",
+   "solution": "Sie verbinden Politik und Erinnerung",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "flashcardFlip",
+   "choices": [
+    "Sie haben keine historische Bedeutung",
+    "Sie zeigen nur die Geschichte des Handels",
+    "Sie verbinden Politik und Erinnerung",
+    "Sie entstanden erst in jüngster Zeit"
+   ],
+   "dedupeKey": "ge:k6:selbstverstaendnis:symbolorte",
+   "contentIds": [
+    "ge:k6:selbstverstaendnis:symbolorte"
+   ],
+   "rest": "43fa9365195b"
+  },
+  {
+   "question": "Ordne Begriff und Erklärung einander zu (Klick-Paare).",
+   "solution": "Residenzstadt → Sitz eines Herrscherhofes mit Verwaltung und Repräsentation; Dresden → Bedeutende sächsische Residenz- und Kulturstadt; Meißner Porzellan → Kulturelles Prestigeprodukt Sachsens",
+   "answerKind": "text",
+   "unit": null,
+   "kind": "pairMatch",
+   "choices": null,
+   "dedupeKey": "pair:ge:k6:selbstverstaendnis:p1+ge:k6:selbstverstaendnis:p2+ge:k6:selbstverstaendnis:p3",
+   "contentIds": [
+    "ge:k6:selbstverstaendnis:p1",
+    "ge:k6:selbstverstaendnis:p2",
+    "ge:k6:selbstverstaendnis:p3"
+   ],
+   "rest": "868d2eedc7f8"
+  }
+ ]
+}

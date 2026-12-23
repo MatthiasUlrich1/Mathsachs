@@ -28,6 +28,10 @@ import {
   pieChartTask,
   curveDrawTask,
   foodWebTask,
+  timelineTask,
+  sourceAnalysisTask,
+  historyMapTask,
+  constitutionTask,
   idKeyTask,
   microscopeTask,
   sequenceTask,
@@ -43,6 +47,10 @@ import {
 import type { ClockTaskInput, SymmetryDrawTaskInput } from '../curriculum/taskHelpers'
 import { symParseCells } from './symmetryDrawLogic'
 import { cdParseFeatureLine, cdParsePointLines, type CdFeature } from './curveDrawLogic'
+import { saParsePointLines, saParseSegmentLines, type SaSource, type SaSourceKind } from './sourceAnalysisLogic'
+import type { HmBuildInput, HmMode } from './historyMapLogic'
+import { CS_KINDS, type CsBuildInput, type CsKind, type CsMode, type CsSchemeInput } from './constitutionLogic'
+import { tlParseDateText, tlParseEventLines, tlParseYear } from './timelineLogic'
 import { fwParseEdgeLines, fwParseNodeLines, fwParseRoleLines } from './foodWebLogic'
 import { PEDIGREE_MODES, pedigreeParsePartnerLines, pedigreeParsePersonLines, type InheritanceMode, type PedigreeAsk } from './pedigreeLogic'
 import { idkParseCoupletLines, idkParseTaxonLines } from './idKeyLogic'
@@ -135,6 +143,10 @@ export type AuthoringElementType =
   | 'pieChart'
   | 'curveDraw'
   | 'foodWeb'
+  | 'timeline'
+  | 'sourceAnalysis'
+  | 'historyMap'
+  | 'constitution'
   | 'punnett'
   | 'pedigree'
   | 'idKey'
@@ -184,6 +196,10 @@ export const AUTHORING_ELEMENT_OPTIONS: Array<{
   { id: 'pieChart', label: 'Kreisdiagramm zeichnen (Sektorgrenzen ziehen)' },
   { id: 'curveDraw', label: 'Kurve zeichnen (freihand oder über Stützpunkte)' },
   { id: 'foodWeb', label: 'Nahrungsnetz (Pfeile zeichnen, Rollen zuordnen)' },
+  { id: 'timeline', label: 'Zeitstrahl (Ereignisse legen, Zeitraum markieren, Dauer bestimmen)' },
+  { id: 'sourceAnalysis', label: 'Quellenwerkstatt (Text markieren, Belege suchen, Bildpunkte deuten)' },
+  { id: 'historyMap', label: 'Geschichtskarte (Gebiete antippen oder färben, Route legen, Stände vergleichen)' },
+  { id: 'constitution', label: 'Verfassungsschema (Kästen füllen, Pfeile legen, Gewalten zuordnen, Schemata vergleichen)' },
   { id: 'punnett', label: 'Kreuzungsschema / Punnett-Quadrat (Gameten und Genotypen eintragen)' },
   { id: 'pedigree', label: 'Stammbaum-Analyse (Erbgang bestimmen, Genotypen wählen)' },
   { id: 'idKey', label: 'Bestimmungsschlüssel (Weg durch den Schlüssel, Art wählen, Lebewesen einordnen)' },
@@ -703,6 +719,46 @@ export function validateDraft(draft: DraftAuthoringTask): string[] {
       }
       break
     }
+    case 'timeline': {
+      try {
+        timelineTask({ question: 'q', solution: 's', explanation: 'e', ...timelineInputFromProps(p) })
+      } catch (e) {
+        errors.push(
+          `Zeitstrahl: Achse mit Anfang und Ende (z. B. „800 v. Chr.“, „-800“, „600“, bei Datumsachsen „28.06.1914“), Ereignisse je Zeile als „Name | Jahr | Toleranz“ (3–7), Zeitraum mit „von“ und „bis“. (${e instanceof Error ? e.message : String(e)})`,
+        )
+      }
+      break
+    }
+    case 'historyMap': {
+      try {
+        historyMapTask({ question: 'q', solution: 's', explanation: 'e', ...historyMapInputFromProps(p) })
+      } catch (e) {
+        errors.push(
+          `Geschichtskarte: Karten-ID, Gebiets- oder Orts-IDs durch Komma getrennt, Kategorien je Zeile als „Name: id, id“. (${e instanceof Error ? e.message : String(e)})`,
+        )
+      }
+      break
+    }
+    case 'constitution': {
+      try {
+        constitutionTask({ question: 'q', solution: 's', explanation: 'e', ...constitutionInputFromProps(p) })
+      } catch (e) {
+        errors.push(
+          `Verfassungsschema: Kästen je Zeile als „id | Name | Reihe | Spalte | Breite | Gruppe“ ("/" trennt lange Wörter), Pfeile als „von > nach | wählt | fehlt“, Kategorien durch Komma, Lösung als „id = Kategorie“. (${e instanceof Error ? e.message : String(e)})`,
+        )
+      }
+      break
+    }
+    case 'sourceAnalysis': {
+      try {
+        sourceAnalysisTask({ question: 'q', solution: 's', explanation: 'e', ...sourceAnalysisInputFromProps(p) })
+      } catch (e) {
+        errors.push(
+          `Quellenwerkstatt: Quellenbeleg (Autor, Titel, Jahr, Fundstelle) vollständig; Abschnitte je Zeile als „Text | Kategorie“ (bei Belegsuche „Text | x“); Bildpunkte je Zeile als „x | y | Deutung | Beschreibung“. (${e instanceof Error ? e.message : String(e)})`,
+        )
+      }
+      break
+    }
     case 'pieChart': {
       try {
         pieChartTask({ question: 'q', solution: 's', explanation: 'e', ...pieChartInputFromProps(p) })
@@ -1073,6 +1129,14 @@ export function draftToTask(draft: DraftAuthoringTask): Task {
       return withVisual(sequenceTask({ question, solution, explanation, ...sequenceInputFromProps(p) }))
     case 'foodWeb':
       return withVisual(foodWebTask({ question, solution, explanation, ...foodWebInputFromProps(p) }))
+    case 'historyMap':
+      return withVisual(historyMapTask({ question, solution, explanation, ...historyMapInputFromProps(p) }))
+    case 'constitution':
+      return withVisual(constitutionTask({ question, solution, explanation, ...constitutionInputFromProps(p) }))
+    case 'sourceAnalysis':
+      return withVisual(sourceAnalysisTask({ question, solution, explanation, ...sourceAnalysisInputFromProps(p) }))
+    case 'timeline':
+      return withVisual(timelineTask({ question, solution, explanation, ...timelineInputFromProps(p) }))
     case 'curveDraw':
       return withVisual(curveDrawTask({ question, solution, explanation, ...curveDrawInputFromProps(p) }))
     case 'pedigree':
@@ -1505,6 +1569,63 @@ ${lines.join('\n')}
   question: ${q},
 ${f.variant === 'chain' ? `  variant: 'chain',\n` : ''}  nodes: ${JSON.stringify(f.nodes)},
 ${f.edges ? `  edges: ${JSON.stringify(f.edges)},\n` : ''}${f.optionalEdges.length ? `  optionalEdges: ${JSON.stringify(f.optionalEdges)},\n` : ''}${f.givenEdges.length ? `  givenEdges: ${JSON.stringify(f.givenEdges)},\n` : ''}${Object.keys(f.roles).length ? `  roles: ${JSON.stringify(f.roles)},\n` : ''}  solution: ${sol},
+  explanation: ${expl},
+})`
+      break
+    }
+    case 'timeline': {
+      const t = timelineInputFromProps(p)
+      const body =
+        t.mode === 'place'
+          ? `  events: ${JSON.stringify(t.events)},\n`
+          : `  from: ${JSON.stringify(t.from)},\n  to: ${JSON.stringify(t.to)},\n${t.tolerance !== undefined ? `  tolerance: ${t.tolerance},\n` : ''}${t.mode === 'duration' && t.label ? `  label: ${JSON.stringify(t.label)},\n` : ''}`
+      call = `timelineTask({
+  mode: '${t.mode}',
+  question: ${q},
+  axis: ${JSON.stringify(t.axis)},
+${body}  solution: ${sol},
+  explanation: ${expl},
+})`
+      break
+    }
+    case 'historyMap': {
+      const t = historyMapInputFromProps(p)
+      const extra = Object.entries(t)
+        .filter(([key, v]) => key !== 'mode' && v !== undefined)
+        .map(([key, v]) => `  ${key}: ${JSON.stringify(v)},\n`)
+        .join('')
+      call = `historyMapTask({
+  mode: '${t.mode}',
+  question: ${q},
+${extra}  solution: ${sol},
+  explanation: ${expl},
+})`
+      break
+    }
+    case 'constitution': {
+      const t = constitutionInputFromProps(p)
+      const extra = Object.entries(t)
+        .filter(([key, v]) => key !== 'mode' && v !== undefined)
+        .map(([key, v]) => `  ${key}: ${JSON.stringify(v)},\n`)
+        .join('')
+      call = `constitutionTask({
+  mode: '${t.mode}',
+  question: ${q},
+${extra}  solution: ${sol},
+  explanation: ${expl},
+})`
+      break
+    }
+    case 'sourceAnalysis': {
+      const t = sourceAnalysisInputFromProps(p)
+      const extra = Object.entries(t)
+        .filter(([key, v]) => key !== 'mode' && v !== undefined)
+        .map(([key, v]) => `  ${key}: ${JSON.stringify(v)},\n`)
+        .join('')
+      call = `sourceAnalysisTask({
+  mode: '${t.mode}',
+  question: ${q},
+${extra}  solution: ${sol},
   explanation: ${expl},
 })`
       break
@@ -2080,6 +2201,165 @@ const foodWebInputFromProps = (p: Record<string, unknown>) => {
     optionalEdges: fwParseEdgeLines(String(p.optionalEdges ?? ''), nodes),
     givenEdges: fwParseEdgeLines(String(p.givenEdges ?? ''), nodes),
     roles: fwParseRoleLines(String(p.roles ?? ''), nodes),
+  }
+}
+
+/** Builds the timelineTask input of an authoring draft (validated beforehand); years as "753 v. Chr.", "-753" or "476". */
+const timelineInputFromProps = (p: Record<string, unknown>) => {
+  const text = (v: unknown): string => String(v ?? '').trim()
+  const whole = (v: unknown): number | undefined => (text(v) ? Number(text(v).replace(',', '.')) : undefined)
+  const dates = p.unit === 'date'
+  const when = (v: unknown): number | string => (dates ? tlParseDateText(text(v)) : tlParseYear(text(v)))
+  const axis = dates
+    ? {
+        unit: 'date' as const,
+        min: tlParseDateText(text(p.min)),
+        max: tlParseDateText(text(p.max)),
+        ...(p.dateStep === 'month' ? { step: 'month' as const } : {}),
+      }
+    : {
+        min: tlParseYear(text(p.min)),
+        max: tlParseYear(text(p.max)),
+        ...(whole(p.step) !== undefined ? { step: whole(p.step) } : {}),
+        ...(whole(p.tickStep) !== undefined ? { tickStep: whole(p.tickStep) } : {}),
+      }
+  const mode = p.mode === 'span' || p.mode === 'duration' ? p.mode : 'place'
+  if (mode === 'place') return { mode: 'place' as const, axis, events: tlParseEventLines(text(p.events), dates) }
+  const period = {
+    axis,
+    from: when(p.from),
+    to: when(p.to),
+    ...(whole(p.tolerance) !== undefined ? { tolerance: whole(p.tolerance) } : {}),
+  }
+  return mode === 'span' ? { mode: 'span' as const, ...period } : { mode: 'duration' as const, ...period, ...(text(p.label) ? { label: text(p.label) } : {}) }
+}
+
+/** Builds the sourceAnalysisTask input of an authoring draft (validated beforehand). */
+const sourceAnalysisInputFromProps = (p: Record<string, unknown>) => {
+  const text = (v: unknown): string => String(v ?? '').trim()
+  const lines = (v: unknown): string[] =>
+    (Array.isArray(v) ? v.map(String) : text(v).split('\n')).map((l) => l.trim()).filter(Boolean)
+  const source = (suffix: string): SaSource => ({
+    author: text(p[`author${suffix}`]),
+    title: text(p[`title${suffix}`]),
+    year: text(p[`year${suffix}`]),
+    reference: text(p[`reference${suffix}`]),
+    kind: (text(p[`kind${suffix}`]) || 'original') as SaSourceKind,
+  })
+  const context = text(p.context) ? { context: text(p.context) } : {}
+  if (p.mode === 'image') {
+    return {
+      mode: 'image' as const,
+      source: source(''),
+      ...context,
+      image: {
+        src: text(p.imageSrc),
+        alt: text(p.imageAlt),
+        attribution: text(p.imageCredit),
+        width: Number(text(p.imageWidth)),
+        height: Number(text(p.imageHeight)),
+      },
+      points: saParsePointLines(lines(p.points).join('\n')),
+      ...(lines(p.distractors).length ? { distractors: lines(p.distractors) } : {}),
+    }
+  }
+  const mode = p.mode === 'evidence' ? ('evidence' as const) : ('text' as const)
+  const segments = saParseSegmentLines(lines(p.segments).join('\n'), mode)
+  const second = lines(p.segments2).length
+    ? { second: { source: source('2'), segments: saParseSegmentLines(lines(p.segments2).join('\n'), mode) } }
+    : {}
+  const base = { source: source(''), ...context, segments, ...second }
+  return mode === 'text'
+    ? { mode, categories: lines(p.categories), ...base }
+    : { mode, statement: text(p.statement), ...base }
+}
+
+/** Builds the constitutionTask input of an authoring draft. Boxes "id | Name | Reihe | Spalte | Breite | Gruppe", arrows "von > nach | art | fehlt". */
+const constitutionInputFromProps = (p: Record<string, unknown>): CsBuildInput => {
+  const text = (v: unknown): string => String(v ?? '').trim()
+  const rows = (v: unknown): string[] =>
+    text(v)
+      .split('\n')
+      .map((l) => l.trim())
+      .filter(Boolean)
+  const list = (v: unknown): string[] =>
+    text(v)
+      .split(/[\n,;]+/)
+      .map((s) => s.trim())
+      .filter(Boolean)
+  const pairs = (v: unknown): Array<[string, string]> =>
+    rows(v).map((l) => {
+      const cut = l.indexOf('=')
+      return [(cut < 0 ? l : l.slice(0, cut)).trim(), cut < 0 ? '' : l.slice(cut + 1).trim()]
+    })
+  const scheme = (suffix: string): CsSchemeInput => ({
+    title: text(p[`title${suffix}`]),
+    year: text(p[`year${suffix}`]),
+    boxes: rows(p[`boxes${suffix}`]).map((l) => {
+      // "|" separates the fields, so a line break inside the name is written as "/".
+      const [id = '', label = '', row = '', col = '', span = '', group = ''] = l.split('|').map((s) => s.trim())
+      return {
+        id,
+        label: label.replace(/\//g, '|'),
+        row: row === '' ? Number.NaN : Number(row),
+        col: col === '' ? Number.NaN : Number(col.replace(',', '.')),
+        ...(span ? { span: Number(span.replace(',', '.')) } : {}),
+        ...(group.toLowerCase() === 'gruppe' ? { group: true } : {}),
+      }
+    }),
+    relations: rows(p[`relations${suffix}`]).map((l) => {
+      const [ends = '', kind = '', missing = ''] = l.split('|').map((s) => s.trim())
+      const [from = '', to = ''] = ends.split('>').map((s) => s.trim())
+      const found = Object.entries(CS_KINDS).find(([key, k]) => key === kind || k.word === kind)
+      return { from, to, kind: (found?.[0] ?? kind) as CsKind, ...(missing.toLowerCase() === 'fehlt' ? { missing: true } : {}) }
+    }),
+  })
+  const mode = (text(p.mode) || 'place') as CsMode
+  const answers = pairs(p.answers)
+  const categories = list(p.categories)
+  return {
+    mode,
+    scheme: scheme(''),
+    ...(mode === 'compare' ? { before: scheme('Before') } : {}),
+    ...(mode === 'place' && list(p.blanks).length ? { blanks: list(p.blanks) } : {}),
+    ...(mode === 'place' && list(p.distractors).length ? { distractors: rows(p.distractors).map((d) => d.replace(/\//g, '|')) } : {}),
+    ...(mode === 'arrows' && list(p.kinds).length
+      ? { kinds: list(p.kinds).map((k) => (Object.entries(CS_KINDS).find(([key, x]) => key === k || x.word === k)?.[0] ?? k) as CsKind) }
+      : {}),
+    ...((mode === 'classify' || mode === 'compare') && categories.length ? { categories, answers: Object.fromEntries(answers) } : {}),
+    ...(mode === 'compare' && !categories.length ? { targets: list(p.targets) } : {}),
+  }
+}
+
+/** Builds the historyMapTask input of an authoring draft. Ids comma separated; categories one per line as "Name: id, id". */
+const historyMapInputFromProps = (p: Record<string, unknown>): HmBuildInput => {
+  const text = (v: unknown): string => String(v ?? '').trim()
+  const ids = (v: unknown): string[] =>
+    text(v)
+      .split(/[\n,;]+/)
+      .map((s) => s.trim())
+      .filter(Boolean)
+  const mode = (text(p.mode) || 'select') as HmMode
+  const rows = text(p.categories)
+    .split('\n')
+    .map((l) => l.trim())
+    .filter(Boolean)
+    .map((l) => {
+      const cut = l.indexOf(':')
+      return [(cut < 0 ? l : l.slice(0, cut)).trim(), ids(cut < 0 ? '' : l.slice(cut + 1))] as const
+    })
+  const window = ids(p.window).map(Number)
+  const colour = mode === 'color' || (mode === 'compare' && rows.length > 0)
+  return {
+    mode,
+    map: text(p.map),
+    ...(mode === 'compare' ? { before: text(p.before) } : {}),
+    ...(window.length === 4 ? { window: window as [number, number, number, number] } : {}),
+    ...(ids(p.regions).length ? { regions: ids(p.regions) } : {}),
+    ...(ids(p.places).length ? { places: ids(p.places) } : {}),
+    ...(colour ? { categories: rows.map(([n]) => n), answers: Object.fromEntries(rows) } : {}),
+    ...(mode === 'route' ? { route: ids(p.route) } : !colour ? { targets: ids(p.targets) } : {}),
+    ...(text(p.alt) ? { alt: text(p.alt) } : {}),
   }
 }
 

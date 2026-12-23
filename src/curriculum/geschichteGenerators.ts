@@ -1,5 +1,6 @@
 import { textTask } from './taskHelpers'
 import { allGeschichteTopicIds } from './geschichteGymTopics'
+import { GESCHICHTE_NEU_GENERATORS } from './geschichteNeuTopics'
 import { GESCHICHTE_K5_GENERATORS } from './geschichte5'
 import { GESCHICHTE_K5_NEU_TOPIC_GENERATORS } from './geschichteK5NeuTopics'
 import { GESCHICHTE_K6_GENERATORS } from './geschichte6'
@@ -28,6 +29,8 @@ const GESCHICHTE_ALL_GENERATORS: Record<string, Topic['generate']> = {
   ...GESCHICHTE_DENSE_GENERATORS,
   ...GESCHICHTE_DENSE_K6_LB23_GENERATORS,
   ...GESCHICHTE_DENSE_UPPER_GENERATORS,
+  // Neu-Banken: Kopien (`__neu`) und bisher leere Themen; bleiben gesperrt.
+  ...GESCHICHTE_NEU_GENERATORS,
 }
 
 /** Platzhalter-Generator bis echte Geschichtsaufgaben vorliegen. */

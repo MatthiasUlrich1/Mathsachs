@@ -1,0 +1,44 @@
+/**
+ * Geschichte Gymnasium Sachsen: Liste aller Neu-Dateien (Quelle der Wahrheit für die Registrierung).
+ *
+ * Jede Klassen-/Lernbereichs-Datei (z. B. `geschichteK5NeuErgA.ts`) exportiert ein
+ * `Record<string, Topic['generate']>` (Banken über `geschichteBankGenerate`) und trägt sich hier EINMAL ein:
+ *
+ *   import { GESCHICHTE_K5_NEU_ERG_A_GENERATORS } from './geschichteK5NeuErgA'
+ *   export const GESCHICHTE_NEU_FILES: readonly GeschichteNeuFile[] = [
+ *     { label: 'K5 Erg A', generators: GESCHICHTE_K5_NEU_ERG_A_GENERATORS },
+ *   ]
+ *
+ * Schlüssel im Record:
+ *   - `<parentId>__neu`  = Kopie eines bestehenden Themas (steht im Pack direkt hinter dem Parent).
+ *   - `<leereThemaId>`   = füllt ein leeres Thema unter seiner eigenen ID.
+ * Beides bleibt `neu: true` / `released: false` (nur Prüfer/Entwickler).
+ *
+ * Freigegebene Themen und Themen mit eigener Bank dürfen NICHT als Schlüssel auftauchen
+ * (Guard: geschichteNeuQuality.test.ts). Diese Datei darf keine Pack-/Topic-Module importieren
+ * (Zyklusgefahr), nur die Content-Dateien.
+ */
+import { GESCHICHTE_6_NEU_F_GENERATORS } from './geschichte6NeuFTopics'
+import { GESCHICHTE_K5_A_GENERATORS } from './geschichte5NeuATopics'
+import { GESCHICHTE_K5_B_GENERATORS } from './geschichte5NeuBTopics'
+import { GESCHICHTE_6_NEU_C_GENERATORS } from './geschichte6NeuCTopics'
+import { GESCHICHTE_6_NEU_E_GENERATORS } from './geschichte6NeuETopics'
+import { GESCHICHTE_6_NEU_D_GENERATORS } from './geschichte6NeuDTopics'
+import type { Topic } from './types'
+import { GESCHICHTE_6_NEU_G_GENERATORS } from './geschichte6NeuGTopics'
+
+export interface GeschichteNeuFile {
+  /** Kurzname für Testausgaben, z. B. 'K5 Erg A'. Eindeutig. */
+  label: string
+  generators: Record<string, Topic['generate']>
+}
+
+export const GESCHICHTE_NEU_FILES: readonly GeschichteNeuFile[] = [
+  { label: 'K6 C', generators: GESCHICHTE_6_NEU_C_GENERATORS },
+  { label: 'K6 E', generators: GESCHICHTE_6_NEU_E_GENERATORS },
+  { label: 'K5 A', generators: GESCHICHTE_K5_A_GENERATORS },
+  { label: 'K6 G', generators: GESCHICHTE_6_NEU_G_GENERATORS },
+  { label: 'K6 F', generators: GESCHICHTE_6_NEU_F_GENERATORS },
+  { label: 'K5 B', generators: GESCHICHTE_K5_B_GENERATORS },
+  { label: 'K6 D', generators: GESCHICHTE_6_NEU_D_GENERATORS },
+]

@@ -1,5 +1,6 @@
 import { useState, useRef, useCallback, useEffect } from 'react'
 import { SVG_COLOR } from '../lib/svgTokens'
+import { NUMBER_LINE_PADDING, NUMBER_LINE_WIDTH, numberLineValueAt } from '../lib/numberLineMath'
 import './NumberLineSlider.css'
 
 export interface NumberLineSliderProps {
@@ -39,9 +40,9 @@ export const NumberLineSlider: React.FC<NumberLineSliderProps> = ({
   const [isDragging, setIsDragging] = useState(false)
   const labelEvery = labelStep ?? step * 5
 
-  const width = 600
+  const width = NUMBER_LINE_WIDTH
   const height = 120
-  const padding = 40
+  const padding = NUMBER_LINE_PADDING
   const lineY = 60
 
   const formatNumber = (num: number) => {
@@ -53,14 +54,9 @@ export const NumberLineSlider: React.FC<NumberLineSliderProps> = ({
     (screenX: number): number => {
       const svg = svgRef.current
       if (!svg) return min
-      const rect = svg.getBoundingClientRect()
-      const relativeX = screenX - rect.left
-      const ratio = (relativeX - padding) / (width - 2 * padding)
-      const rawValue = min + ratio * (max - min)
-      const snapped = Math.round(rawValue / step) * step
-      return Math.max(min, Math.min(max, snapped))
+      return numberLineValueAt(screenX, svg.getBoundingClientRect(), { min, max, step })
     },
-    [min, max, step, padding, width],
+    [min, max, step],
   )
 
   const valueToX = (val: number) => {

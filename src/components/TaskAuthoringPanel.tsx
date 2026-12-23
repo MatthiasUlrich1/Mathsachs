@@ -32,6 +32,7 @@ import { initTaskInput, TaskInteractive, TaskVisual } from './TaskMedia'
 import { TaskAuthoringSvgPicker } from './TaskAuthoringSvgPicker'
 import { CoordinateClick } from './CoordinateClick'
 import type { UserInput } from '../curriculum/types'
+import { HISTORY_MAPS } from '../curriculum/historyMaps'
 
 interface Props {
   role: UserRole
@@ -202,6 +203,78 @@ function defaultPropsFor(type: AuthoringElementType): Record<string, unknown> {
         optionalEdges: '',
         givenEdges: '',
         roles: '',
+      }
+    case 'constitution':
+      return {
+        mode: 'place',
+        title: 'Römische Republik',
+        year: 'um 200 v. Chr.',
+        boxes: 'senat | Senat | 0 | 1\nkonsuln | 2 Konsuln | 1 | 0\ntribunen | Volks-/tribunen | 1 | 2\nvolk | Volks-/versammlungen | 2 | 1 | 1 | Gruppe',
+        relations: 'volk > konsuln | wählt\nvolk > tribunen | wählt\nsenat > konsuln | berät',
+        titleBefore: '',
+        yearBefore: '',
+        boxesBefore: '',
+        relationsBefore: '',
+        blanks: '',
+        distractors: 'König',
+        kinds: '',
+        categories: '',
+        answers: '',
+        targets: '',
+      }
+    case 'historyMap':
+      return {
+        mode: 'select',
+        map: 'sachsen',
+        before: 'europa-1914',
+        places: 'dresden, leipzig, meissen, chemnitz, torgau, zwickau',
+        regions: '',
+        targets: 'dresden, meissen, torgau',
+        categories: '',
+        route: '',
+        window: '',
+        alt: '',
+      }
+    case 'sourceAnalysis':
+      return {
+        mode: 'text',
+        context: '',
+        author: '',
+        title: '',
+        year: '',
+        reference: 'erfundener Beispieltext',
+        kind: 'example',
+        categories: 'Tatsachenbehauptung\nWertung\nForderung',
+        segments: '',
+        statement: '',
+        author2: '',
+        title2: '',
+        year2: '',
+        reference2: '',
+        kind2: 'example',
+        segments2: '',
+        imageSrc: '',
+        imageAlt: '',
+        imageCredit: '',
+        imageWidth: '',
+        imageHeight: '',
+        points: '',
+        distractors: '',
+      }
+    case 'timeline':
+      return {
+        mode: 'place',
+        unit: 'year',
+        dateStep: 'day',
+        min: '1400',
+        max: '1600',
+        step: 1,
+        tickStep: 50,
+        events: 'Eroberung Konstantinopels | 1453 | 5\nKolumbus erreicht Amerika | 1492 | 5\nLuthers Thesen | 1517 | 5',
+        from: '',
+        to: '',
+        tolerance: '',
+        label: '',
       }
     case 'pieChart':
       return { snapPercent: 5, items: 'Fußball = 40\nSchwimmen = 30\nTanzen = 30' }
@@ -1629,6 +1702,204 @@ function ElementPropsForm({
           {field('roles', 'Rollen als „Name = Produzent“, „Konsument 1“, „Konsument 2“, „Konsument 3“, „Destruent“ – für alle Lebewesen oder leer (optional)', true)}
         </>
       )
+    case 'timeline': {
+      const mode = propStr(draft, 'mode', 'place')
+      return (
+        <>
+          <div className="field">
+            <label className="field__label" htmlFor="prop-timeline-mode">
+              Art
+            </label>
+            <select id="prop-timeline-mode" value={mode} onChange={(e) => setDraft(setProp(draft, 'mode', e.target.value))}>
+              <option value="place">Ereigniskarten auf den Zeitstrahl legen</option>
+              <option value="span">Zeitraum mit Anfang und Ende markieren</option>
+              <option value="duration">Dauer eines markierten Zeitraums angeben</option>
+            </select>
+          </div>
+          <div className="field">
+            <label className="field__label" htmlFor="prop-timeline-unit">
+              Zeitachse
+            </label>
+            <select id="prop-timeline-unit" value={propStr(draft, 'unit', 'year')} onChange={(e) => setDraft(setProp(draft, 'unit', e.target.value))}>
+              <option value="year">Jahre (v. Chr. / n. Chr.)</option>
+              <option value="date">Kalenderdaten (Tage oder Monate)</option>
+            </select>
+          </div>
+          {field('min', 'Anfang der Achse (z. B. „800 v. Chr.“, „-800“, „1400“; bei Daten „01.06.1914“)')}
+          {field('max', 'Ende der Achse')}
+          {propStr(draft, 'unit', 'year') === 'date' ? (
+            <div className="field">
+              <label className="field__label" htmlFor="prop-timeline-datestep">
+                Raster
+              </label>
+              <select id="prop-timeline-datestep" value={propStr(draft, 'dateStep', 'day')} onChange={(e) => setDraft(setProp(draft, 'dateStep', e.target.value))}>
+                <option value="day">Tage</option>
+                <option value="month">Monate</option>
+              </select>
+            </div>
+          ) : (
+            <>
+              {field('step', 'Raster in Jahren (leer = Zehntel des Strichabstands)')}
+              {field('tickStep', 'Abstand der beschrifteten Striche in Jahren (leer = automatisch)')}
+            </>
+          )}
+          {mode === 'place' ? (
+            field('events', 'Ereignisse, eines pro Zeile als „Name | Jahr bzw. Datum | Toleranz in Rasterschritten“ (3–7; Toleranz optional; der Name darf keine Zeitangabe enthalten)', true)
+          ) : (
+            <>
+              {field('from', 'Zeitraum von (Jahr bzw. Datum)')}
+              {field('to', 'Zeitraum bis (Jahr bzw. Datum)')}
+              {field('tolerance', mode === 'span' ? 'Erlaubte Abweichung je Ende in Jahren (leer = ein Rasterschritt)' : 'Erlaubte Abweichung der Dauer in Jahren (leer = 0)')}
+              {mode === 'duration' ? field('label', 'Name des Zeitraums (optional)') : null}
+            </>
+          )}
+        </>
+      )
+    }
+    case 'historyMap': {
+      const mode = propStr(draft, 'mode', 'select')
+      const mapSelect = (key: string, label: string) => {
+        const id = propStr(draft, key)
+        const map = HISTORY_MAPS[id]
+        return (
+          <div className="field">
+            <label className="field__label" htmlFor={`prop-hm-${key}`}>
+              {label}
+            </label>
+            <select id={`prop-hm-${key}`} value={id} onChange={(e) => setDraft(setProp(draft, key, e.target.value))}>
+              {Object.values(HISTORY_MAPS).map((m) => (
+                <option key={m.id} value={m.id}>
+                  {m.title} ({m.stand})
+                </option>
+              ))}
+            </select>
+            {map && (
+              <details>
+                <summary>IDs dieser Karte</summary>
+                <p>{(map.regions.length ? map.regions : map.places).map((x) => `${x.id} = ${x.name}`).join('; ')}</p>
+              </details>
+            )}
+          </div>
+        )
+      }
+      return (
+        <>
+          <div className="field">
+            <label className="field__label" htmlFor="prop-hm-mode">
+              Art
+            </label>
+            <select id="prop-hm-mode" value={mode} onChange={(e) => setDraft(setProp(draft, 'mode', e.target.value))}>
+              <option value="select">Gebiete oder Orte antippen</option>
+              <option value="color">Gebiete einfärben</option>
+              <option value="route">Route legen</option>
+              <option value="compare">Kartenstände vergleichen</option>
+            </select>
+          </div>
+          {mode === 'compare' && mapSelect('before', 'Früherer Stand')}
+          {mapSelect('map', mode === 'compare' ? 'Späterer Stand' : 'Karte')}
+          {(mode === 'select' || mode === 'route') && field('places', 'Orts-IDs zur Wahl, durch Komma getrennt (leer = Gebiete antippen)')}
+          {mode !== 'route' && field('regions', 'Gebiets-IDs zur Wahl (leer = alle Gebiete der Karte)')}
+          {mode === 'route' && field('route', 'Orts-IDs in richtiger Reihenfolge (3–8)')}
+          {(mode === 'select' || mode === 'compare') && field('targets', 'Richtige IDs (höchstens die Hälfte der Auswahl)')}
+          {(mode === 'color' || mode === 'compare') && field('categories', 'Kategorien, eine pro Zeile als „Name: id, id“ (2–5)', true)}
+          {field('window', 'Ausschnitt (optional): West, Süd, Ost, Nord in Grad bzw. x0, y0, x1, y1')}
+          {field('alt', 'Alternativtext der Karte (optional, ohne Lösung)')}
+        </>
+      )
+    }
+    case 'constitution': {
+      const mode = propStr(draft, 'mode', 'place')
+      const schemeFields = (suffix: string, name: string) => (
+        <>
+          {field(`title${suffix}`, `Titel${name}`)}
+          {field(`year${suffix}`, `Jahr${name}`)}
+          {field(`boxes${suffix}`, `Kästen${name}, je Zeile „id | Name | Reihe (0 = oben) | Spalte (0–2) | Breite | Gruppe“; „/“ trennt lange Wörter`, true)}
+          {field(`relations${suffix}`, `Pfeile${name}, je Zeile „von > nach | wählt“${mode === 'arrows' ? ', zu zeichnende mit „| fehlt“' : ''}`, true)}
+        </>
+      )
+      return (
+        <>
+          <div className="field">
+            <label className="field__label" htmlFor="prop-cs-mode">
+              Art
+            </label>
+            <select id="prop-cs-mode" value={mode} onChange={(e) => setDraft(setProp(draft, 'mode', e.target.value))}>
+              <option value="place">Begriffe in leere Kästen setzen</option>
+              <option value="arrows">Fehlende Pfeile legen</option>
+              <option value="classify">Kästen zuordnen (z. B. Gewalten)</option>
+              <option value="compare">Zwei Schemata vergleichen</option>
+            </select>
+          </div>
+          {mode === 'compare' && schemeFields('Before', ' (früher)')}
+          {schemeFields('', mode === 'compare' ? ' (später)' : '')}
+          {mode === 'place' && field('blanks', 'IDs der leeren Kästen (leer = alle)')}
+          {mode === 'place' && field('distractors', 'Falsche Begriffe zur Wahl, einer pro Zeile', true)}
+          {mode === 'arrows' && field('kinds', 'Angebotene Pfeilarten (1–4, leer = die gebrauchten)')}
+          {(mode === 'classify' || mode === 'compare') && field('categories', 'Kategorien durch Komma (2–4)')}
+          {(mode === 'classify' || mode === 'compare') && field('answers', 'Lösung, je Zeile „id = Kategorie“ oder „id = keine“', true)}
+          {mode === 'compare' && field('targets', 'Ohne Kategorien: geänderte Kästen (IDs) oder Pfeile („von>nach:loest“)')}
+        </>
+      )
+    }
+    case 'sourceAnalysis': {
+      const mode = propStr(draft, 'mode', 'text')
+      const sourceFields = (suffix: string) => (
+        <>
+          {field(`author${suffix}`, `Autor der Quelle${suffix ? ' B' : ''}`)}
+          {field(`title${suffix}`, 'Titel')}
+          {field(`year${suffix}`, 'Jahr')}
+          {field(`reference${suffix}`, 'Fundstelle (Edition, Archiv, Adresse)')}
+          <div className="field">
+            <label className="field__label" htmlFor={`prop-sa-kind${suffix}`}>
+              Art des Textes
+            </label>
+            <select id={`prop-sa-kind${suffix}`} value={propStr(draft, `kind${suffix}`, 'original')} onChange={(e) => setDraft(setProp(draft, `kind${suffix}`, e.target.value))}>
+              <option value="original">Original</option>
+              <option value="translation">Übersetzung</option>
+              <option value="example">erfundener Beispieltext</option>
+            </select>
+          </div>
+        </>
+      )
+      const segmentLabel =
+        mode === 'evidence'
+          ? 'Abschnitte, einer pro Zeile; Belege mit „| x“ kennzeichnen (1–3 insgesamt)'
+          : 'Abschnitte, einer pro Zeile als „Text | Kategorie“ (ohne „|“ = neutral)'
+      return (
+        <>
+          <div className="field">
+            <label className="field__label" htmlFor="prop-sa-mode">
+              Art
+            </label>
+            <select id="prop-sa-mode" value={mode} onChange={(e) => setDraft(setProp(draft, 'mode', e.target.value))}>
+              <option value="text">Abschnitte Kategorien zuordnen</option>
+              <option value="evidence">Belegstellen markieren</option>
+              <option value="image">Bildpunkte deuten</option>
+            </select>
+          </div>
+          {field('context', 'Einordnungszeile über der Quelle (optional)')}
+          {sourceFields('')}
+          {mode === 'image' ? (
+            <>
+              {field('imageSrc', 'Bildpfad (/history/…, /maps/… oder /anatomy/…)')}
+              {field('imageAlt', 'Alternativtext (ohne Deutung)')}
+              {field('imageCredit', 'Bildnachweis (Urheber, Lizenz)')}
+              {field('imageWidth', 'Bildbreite in Pixeln')}
+              {field('imageHeight', 'Bildhöhe in Pixeln')}
+              {field('points', 'Bildpunkte, einer pro Zeile als „x | y | Deutung | Beschreibung“ (x und y in Prozent, 2–6)', true)}
+              {field('distractors', 'Zusätzliche falsche Deutungen, eine pro Zeile (optional)', true)}
+            </>
+          ) : (
+            <>
+              {mode === 'evidence' ? field('statement', 'Aussage bzw. Frage, die belegt werden soll') : field('categories', 'Kategorien, eine pro Zeile (2–4)', true)}
+              {field('segments', segmentLabel, true)}
+              {field('segments2', 'Zweite Quelle (optional): Abschnitte wie oben', true)}
+              {propStr(draft, 'segments2') ? sourceFields('2') : null}
+            </>
+          )}
+        </>
+      )
+    }
     case 'pieChart':
       return (
         <>

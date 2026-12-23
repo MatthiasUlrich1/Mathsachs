@@ -1,0 +1,324 @@
+.sa {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0 4px;
+  width: 100%;
+  box-sizing: border-box;
+  color: var(--graphite);
+}
+
+.sa__instruction,
+.sa__result {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--pencil);
+  text-align: center;
+  max-width: 640px;
+}
+
+.sa__context,
+.sa__statement {
+  margin: 0;
+  width: 100%;
+  max-width: 720px;
+  box-sizing: border-box;
+}
+
+.sa__context {
+  padding: 6px 10px;
+  border-left: 4px solid var(--svg-line);
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.sa__statement {
+  font-weight: 700;
+  text-align: center;
+}
+
+.sa__categories,
+.sa__pool {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.sa__category,
+.sa__meaning,
+.sa__tool {
+  font: inherit;
+  font-size: 0.9rem;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.4rem 0.7rem;
+  color: var(--graphite);
+  background: var(--surface);
+  border: 2px solid var(--line);
+  border-radius: var(--radius-control);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.sa__symbol {
+  margin-right: 0.35rem;
+}
+
+.sa__category.is-active,
+.sa__meaning.is-selected {
+  border-color: var(--ink);
+  background: color-mix(in srgb, var(--marker) 30%, var(--surface));
+  font-weight: 700;
+}
+
+.sa__meaning.is-used {
+  border-style: dashed;
+}
+
+.sa__tool:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.sa__category:disabled {
+  cursor: default;
+}
+
+/* Every category has its own line style, so colour is never the only mark. */
+.sa__mark--c1 .sa__underline,
+.sa__mark--e .sa__underline {
+  text-decoration: underline solid var(--ink) 2px;
+  text-underline-offset: 4px;
+}
+
+.sa__mark--c2 .sa__underline {
+  text-decoration: underline wavy var(--correction) 1.5px;
+  text-underline-offset: 4px;
+}
+
+.sa__mark--c3 .sa__underline {
+  text-decoration: underline double var(--tick);
+  text-underline-offset: 4px;
+}
+
+.sa__mark--c4 .sa__underline {
+  text-decoration: underline dashed var(--graphite) 2px;
+  text-underline-offset: 4px;
+}
+
+.sa__sources {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  width: 100%;
+  max-width: 720px;
+}
+
+.sa__sources--two {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+}
+
+.sa__source,
+.sa__figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-align: left;
+}
+
+.sa__head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  align-items: baseline;
+  font-size: 0.82rem;
+  color: var(--pencil);
+}
+
+.sa__head-label {
+  color: var(--graphite);
+}
+
+.sa__note {
+  padding: 0 6px;
+  border: 1px solid var(--pencil);
+  border-radius: var(--radius-chip);
+  color: var(--graphite);
+}
+
+.sa__segments,
+.sa__rows {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sa__segment,
+.sa__slot {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 10px;
+  font: inherit;
+  text-align: left;
+  color: var(--graphite);
+  background: var(--surface);
+  border: 2px solid var(--line);
+  border-radius: var(--radius-control);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.sa__segment.is-marked {
+  border-color: var(--ink);
+  background: color-mix(in srgb, var(--marker) 20%, var(--surface));
+}
+
+.sa__slot.is-selected {
+  border-color: var(--ink);
+  background: color-mix(in srgb, var(--marker) 30%, var(--surface));
+}
+
+.sa__segment:disabled,
+.sa__slot:disabled {
+  cursor: default;
+  color: var(--graphite);
+  opacity: 1;
+}
+
+.sa__segment.is-right,
+.sa__slot.is-right {
+  border-color: var(--tick);
+}
+
+.sa__segment.is-wrong,
+.sa__slot.is-wrong {
+  border-color: var(--correction);
+}
+
+.sa__segment.is-missed {
+  border-color: var(--tick);
+  border-style: dashed;
+}
+
+.sa__nr {
+  flex: none;
+  min-width: 1.6em;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.sa__body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.sa__tag {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--pencil);
+}
+
+.sa__status {
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+/* Portrait pictures are limited in height on large screens, but never narrower than a phone. */
+.sa__figure {
+  width: 100%;
+  max-width: min(560px, max(343px, calc(70vh * var(--sa-ratio, 1))));
+}
+
+.sa__picture {
+  position: relative;
+  width: 100%;
+}
+
+.sa__img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.sa__point {
+  position: absolute;
+  width: 44px;
+  height: 44px;
+  transform: translate(-50%, -50%);
+  padding: 0;
+  font: inherit;
+  font-weight: 700;
+  color: var(--graphite);
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  border: 3px solid var(--graphite);
+  border-radius: 50%;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.sa__point.is-linked {
+  border-style: double;
+  border-width: 5px;
+}
+
+.sa__point.is-selected,
+.sa__point:focus-visible {
+  background: var(--marker);
+  border-color: var(--ink);
+}
+
+.sa__point:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+.sa__point.is-right {
+  border-color: var(--tick);
+}
+
+.sa__point.is-wrong {
+  border-color: var(--correction);
+  border-style: dashed;
+}
+
+.sa__credit {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--pencil);
+}
+
+.sa__rows {
+  width: 100%;
+  max-width: 560px;
+}
+
+.sa__row {
+  display: flex;
+  gap: 6px;
+}
+
+.sa__empty {
+  color: var(--pencil);
+}
+
+/* Markers shrink with the picture (44 px at 343 px), so they never cover each other on narrower screens. */
+.sa__picture {
+  container-type: inline-size;
+}
+
+.sa__picture .sa__point {
+  width: min(44px, 12.8cqw);
+  height: min(44px, 12.8cqw);
+}

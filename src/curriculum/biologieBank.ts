@@ -121,6 +121,17 @@ export type BioBank = {
   causeEffects?: BioCauseEffect[]
 }
 
+/**
+ * Fächerabhängige Abweichungen für Banken anderer Fächer (z. B. Geschichte, siehe `geschichteBank.ts`).
+ * Ohne Angabe gilt das Biologie-Verhalten.
+ */
+export type BankOptions = {
+  /** false: zu kurzes Fachwissen nicht mit Biologie-Satz oder „Kurzfassung“ auffüllen. */
+  bioPadding?: boolean
+  /** Falsche Erklärung für Zuordnungen, wenn der Begriffspool keine eigene liefert. */
+  pairDistractor?: string
+}
+
 /** Thin / placeholder wissen that must never reach the UI as sole Fachwissen. */
 const PLACEHOLDER_WISSEN =
   /^(LB:?\s|Wahl:?\s|Wahlbereich|Anwendungen und Perspektiven|Grundlagen[,.]?\s|Lehrplanziel|Zellbiologie\.?$|Genregulation\.?$|Molekulare Genetik\.?$|Genexpression\.?$|Einordnung\.?$|Spezifität\.?$|Vernetzung\.?$|Systemdenken\.?$|Immunologie\.?$|Systematisierung|Populationsökologie\.?$|Dissimilation\.?$|Praxisbezug\.?$|Verstärkung\.?$|Klassische Ethologie\.?$|Differenzierung\.?$|Schutzziel\.?$|Evolutionärer Hintergrund\.?$|Nachhaltigkeitsdiskurs\.?$|Handlungsoptionen|Kommunikation zwischen Zellen\.?$|Biodiversität und ihre Entstehung\.?$|Verhalten von Tier|Redoxprozesse|Vergleich Fotosynthese|Zelluläre Organisation\.?$|Leben in der Wüste\.?$|Schlaukopf)/i
@@ -155,7 +166,9 @@ export function expandBioWissen(
     meaning?: string
     prompt?: string
   } = {},
+  options: BankOptions = {},
 ): string {
+  const bioPadding = options.bioPadding ?? true
   const raw = wissen.trim()
   if (raw && !isThinBioWissen(raw) && !PLACEHOLDER_WISSEN.test(raw)) {
     return raw
@@ -183,7 +196,7 @@ export function expandBioWissen(
   if (parts.length < 2 && ctx.meaning) push(ctx.meaning)
 
   let out = parts.join(' ').replace(/\s+/g, ' ').trim()
-  if (out.length < 80 && ctx.meaning) {
+  if (bioPadding && out.length < 80 && ctx.meaning) {
     const extra = `Kurzfassung: ${ctx.meaning}.`
     if (!out.includes(ctx.meaning.slice(0, 20))) out = `${out} ${extra}`.replace(/\s+/g, ' ').trim()
   }
@@ -193,7 +206,7 @@ export function expandBioWissen(
     }
   }
   // Neutral subject pad — never the solution string.
-  if (isThinBioWissen(out)) {
+  if (bioPadding && isThinBioWissen(out)) {
     const pad =
       'Biologische Merkmale lassen sich am Bau und an der Lebensweise einer Art erkennen.'
     if (!out.includes(pad.slice(0, 28))) {
@@ -214,8 +227,9 @@ function fw(
     term?: string
     meaning?: string
   },
+  options?: BankOptions,
 ) {
-  const expanded = expandBioWissen(text, ctx ?? {})
+  const expanded = expandBioWissen(text, ctx ?? {}, options)
   return bioFw(
     expanded,
     bank.quelle ?? 'Wikipedia: Biologie',
@@ -506,7 +520,7 @@ export function sanitizeBioBank(bank: BioBank): BioBank {
 }
 
 /** Build a playable Topic.generate from a knowledge bank. */
-export function bankGenerate(bank: BioBank): Topic['generate'] {
+export function bankGenerate(bank: BioBank, options: BankOptions = {}): Topic['generate'] {
   // Expand Begriff/fact pools first — existing wissen strings stay untouched.
   bank = sanitizeBioBank(deepenBioBank(bank))
   const prefix = bank.conceptPrefix
@@ -553,7 +567,7 @@ export function bankGenerate(bank: BioBank): Topic['generate'] {
           accepted: clozeAcc,
           solution: clozeAcc.map((a) => a[0]).join(' / '),
           explanation: f.explanation,
-          fachwissen: fw(bank, f.wissen, factCtx),
+          fachwissen: fw(bank, f.wissen, factCtx, options),
           dedupeKey: key,
           contentIds: [key],
         })
@@ -567,7 +581,7 @@ export function bankGenerate(bank: BioBank): Topic['generate'] {
             accepted: [gapAcc],
             solution: gapAcc[0]!,
             explanation: f.explanation,
-            fachwissen: fw(bank, f.wissen, factCtx),
+            fachwissen: fw(bank, f.wissen, factCtx, options),
             dedupeKey: key,
             contentIds: [key],
           })
@@ -577,7 +591,7 @@ export function bankGenerate(bank: BioBank): Topic['generate'] {
           accepted: gapAcc,
           solution: gapAcc[0]!,
           explanation: f.explanation,
-          fachwissen: fw(bank, f.wissen, factCtx),
+          fachwissen: fw(bank, f.wissen, factCtx, options),
           dedupeKey: key,
           contentIds: [key],
         })
@@ -594,7 +608,7 @@ export function bankGenerate(bank: BioBank): Topic['generate'] {
           accepted: enrichGapAccepted([f.answer, ...(f.gapAccepted ?? [])]),
           solution: f.answer,
           explanation: f.explanation,
-          fachwissen: fw(bank, f.wissen, factCtx),
+          fachwissen: fw(bank, f.wissen, factCtx, options),
           choices: shuffle(rng, [f.answer, ...flashWrong.slice(0, 3)]),
           dedupeKey: key,
           contentIds: [key],
@@ -605,7 +619,7 @@ export function bankGenerate(bank: BioBank): Topic['generate'] {
         correct: f.answer,
         wrong,
         explanation: f.explanation,
-        fachwissen: fw(bank, f.wissen, factCtx),
+        fachwissen: fw(bank, f.wissen, factCtx, options),
         dedupeKey: key,
         contentIds: [key],
       })
@@ -619,7 +633,7 @@ export function bankGenerate(bank: BioBank): Topic['generate'] {
       const distractor =
         distractorPool.length > 0
           ? pick(rng, distractorPool).meaning
-          : 'Photosynthese in Mitochondrien'
+          : (options.pairDistractor ?? 'Photosynthese in Mitochondrien')
       const keys = subset.map((p) => bioConceptKey(p.concept, prefix, p.term))
       const fwText = subset
         .map((p) =>
@@ -627,7 +641,7 @@ export function bankGenerate(bank: BioBank): Topic['generate'] {
             term: p.term,
             meaning: p.meaning,
             explanation: p.wissen,
-          }),
+          }, options),
         )
         .join(' ')
       const n = subset.length
@@ -641,7 +655,7 @@ export function bankGenerate(bank: BioBank): Topic['generate'] {
         distractor,
         solution: subset.map((p) => `${p.term} → ${p.meaning}`).join('; '),
         explanation: subset.map((p) => `${p.term}: ${p.wissen}`).join(' '),
-        fachwissen: fw(bank, fwText),
+        fachwissen: fw(bank, fwText, undefined, options),
         // Each Begriff concept blocks MC/TF/Match reuse in the same round (Bug A).
         dedupeKey: `pair:${[...keys].sort().join('+')}`,
         contentIds: keys,
@@ -664,7 +678,7 @@ export function bankGenerate(bank: BioBank): Topic['generate'] {
         fachwissen: fw(bank, t.wissen, {
           prompt: t.statement,
           explanation: t.explanation,
-        }),
+        }, options),
         dedupeKey: key,
         contentIds: [key],
       })
@@ -683,7 +697,7 @@ export function bankGenerate(bank: BioBank): Topic['generate'] {
         fachwissen: fw(bank, s.wissen, {
           prompt: s.question,
           explanation: s.explanation,
-        }),
+        }, options),
         dedupeKey: key,
         contentIds: [key],
       })
@@ -703,7 +717,7 @@ export function bankGenerate(bank: BioBank): Topic['generate'] {
           prompt: m.question,
           explanation: m.explanation,
           answer: m.correct.join(', '),
-        }),
+        }, options),
         dedupeKey: key,
         contentIds: [key],
       })
@@ -724,7 +738,7 @@ export function bankGenerate(bank: BioBank): Topic['generate'] {
         fachwissen: fw(bank, ic.wissen, {
           prompt: ic.question,
           explanation: ic.explanation,
-        }),
+        }, options),
         dedupeKey: key,
         contentIds: [key],
       })
@@ -750,7 +764,7 @@ export function bankGenerate(bank: BioBank): Topic['generate'] {
           prompt: s.question,
           explanation: s.explanation,
           answer: s.correct,
-        }),
+        }, options),
         dedupeKey: key,
         contentIds: [key],
       })
@@ -775,7 +789,7 @@ export function bankGenerate(bank: BioBank): Topic['generate'] {
         correctLinks[`c${i}`] = `e${i}`
       })
       const keys = subset.map((c) => bioConceptKey(c.concept, prefix, c.cause))
-      const fwText = subset.map((c) => expandBioWissen(c.wissen, { explanation: c.wissen })).join(' ')
+      const fwText = subset.map((c) => expandBioWissen(c.wissen, { explanation: c.wissen }, options)).join(' ')
       return causeEffectTask({
         question: `Ordne Ursache und Wirkung zu (${subset.length} Paare).`,
         left,
@@ -783,7 +797,7 @@ export function bankGenerate(bank: BioBank): Topic['generate'] {
         correctLinks,
         solution: subset.map((c) => `${c.cause} → ${c.effect}`).join('; '),
         explanation: subset.map((c) => `${c.cause}: ${c.effect}`).join(' '),
-        fachwissen: fw(bank, fwText),
+        fachwissen: fw(bank, fwText, undefined, options),
         dedupeKey: `cause:${[...keys].sort().join('+')}`,
         contentIds: keys,
       })
@@ -797,7 +811,7 @@ export function bankGenerate(bank: BioBank): Topic['generate'] {
         accepted: ['ok'],
         solution: 'ok',
         explanation: 'Platzhalter.',
-        fachwissen: fw(bank, 'Platzhalter.'),
+        fachwissen: fw(bank, 'Platzhalter.', undefined, options),
         dedupeKey: 'bio:placeholder',
         contentIds: ['bio:placeholder'],
       })

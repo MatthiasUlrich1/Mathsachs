@@ -9,6 +9,18 @@ der [Semantischen Versionierung](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+### Hinzugefügt
+- Geschichte Gymnasium Sachsen: neue, noch gesperrte Aufgaben für Klasse 5 und 6 mit Karten, Zeitstrahlen, Quellenarbeit, Verfassungsschemata und frei lizenzierten Bildern (Paket 1.14.0).
+- Vier neue Interaktionen: Zeitstrahl, Quellenwerkstatt, Geschichtskarte, Verfassungsschema.
+
+### Geändert
+- Geschichte Oberstufe nach Lehrplan neu gegliedert; leere Themen gestrichen.
+
+### Behoben
+- Geschichte: Faktenfehler und verräterische Antwortlängen in bestehenden Aufgaben korrigiert.
+- Zahlenstrahl: Auf schmalen Bildschirmen ist wieder der ganze Bereich erreichbar.
+- Texteingaben: Eine falsche Zahl mit richtiger Einheit gilt nicht mehr als richtig.
+
 ## [0.32.1] – 2026-12-19
 
 ### Behoben

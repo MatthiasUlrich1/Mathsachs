@@ -4,6 +4,10 @@ import { bcFormatNumber, bcTouched } from '../lib/barChartLogic'
 import { ckFormatTime, ckTouched } from '../lib/clockLogic'
 import { cdCurveSummary } from '../lib/curveDrawLogic'
 import { fwSummary } from '../lib/foodWebLogic'
+import { tlSummary, type TlAxis, type TlCard } from '../lib/timelineLogic'
+import { saSummary, type SaView } from '../lib/sourceAnalysisLogic'
+import { hmSummary, type HmView } from '../lib/historyMapLogic'
+import { csSummary, type CsView } from '../lib/constitutionLogic'
 import { symCountText, symTouched } from '../lib/symmetryDrawLogic'
 import { pcTouched } from '../lib/pieChartLogic'
 import { treePathLabel, type TreeLevel } from '../lib/treeDiagramLogic'
@@ -144,6 +148,20 @@ export const formatExamAnswer = (input: UserInput, task?: Task): string => {
   if (input.kind === 'foodWeb') {
     const nodes = task?.interactive?.type === 'foodWeb' ? (task.interactive.props.nodes as Array<{ id: string; label: string }> | undefined) : undefined
     return fwSummary(input, Object.fromEntries((nodes ?? []).map((n) => [n.id, n.label])))
+  }
+  if (input.kind === 'timeline') {
+    const cards = task?.interactive?.type === 'timeline' ? (task.interactive.props.cards as TlCard[] | undefined) : undefined
+    const axis = task?.interactive?.type === 'timeline' ? (task.interactive.props.axis as TlAxis | undefined) : undefined
+    return tlSummary(input, cards ?? [], axis)
+  }
+  if (input.kind === 'historyMap') {
+    return hmSummary(input, task?.interactive?.type === 'historyMap' ? (task.interactive.props as unknown as HmView) : undefined)
+  }
+  if (input.kind === 'constitution') {
+    return csSummary(input, task?.interactive?.type === 'constitution' ? (task.interactive.props as unknown as CsView) : undefined)
+  }
+  if (input.kind === 'sourceAnalysis') {
+    return saSummary(input, task?.interactive?.type === 'sourceAnalysis' ? (task.interactive.props as unknown as SaView) : undefined)
   }
   if (input.kind === 'curveDraw') {
     return cdCurveSummary(input.curve, input.mode, input.anchors?.length ?? 0)

@@ -24,6 +24,14 @@ import { BarChart } from './BarChart'
 import { PieChart } from './PieChart'
 import { CurveDraw } from './CurveDraw'
 import { FoodWeb } from './FoodWeb'
+import { Timeline } from './Timeline'
+import { SourceAnalysis } from './SourceAnalysis'
+import { HistoryMap } from './HistoryMap'
+import { ConstitutionScheme } from './ConstitutionScheme'
+import { csEmptyInput, type CsSpec, type CsView } from '../lib/constitutionLogic'
+import { hmEmptyInput, type HmSpec, type HmView } from '../lib/historyMapLogic'
+import { saEmptyInput, type SaSpec, type SaView } from '../lib/sourceAnalysisLogic'
+import { tlEmptyInput, type TlAxis, type TlCard, type TlMode, type TlSpec } from '../lib/timelineLogic'
 import type { FwAsk, FwEdge, FwNode, FwRole, FwSpec } from '../lib/foodWebLogic'
 import { Punnett } from './Punnett'
 import { Pedigree } from './Pedigree'
@@ -221,6 +229,22 @@ export const initTaskInput = (task: Task): UserInput => {
   if (task.interactive?.type === 'foodWeb') {
     // Only the cards (and fixed arrows) are shown: nothing drawn, no role, never depends on the solution.
     return { kind: 'foodWeb', edges: [], roles: {} }
+  }
+  if (task.interactive?.type === 'timeline') {
+    // Nothing placed, no end set, nothing typed: never depends on the solution.
+    return { kind: 'timeline', ...tlEmptyInput() }
+  }
+  if (task.interactive?.type === 'sourceAnalysis') {
+    // Nothing marked, no meaning assigned: never depends on the solution.
+    return { kind: 'sourceAnalysis', ...saEmptyInput() }
+  }
+  if (task.interactive?.type === 'historyMap') {
+    // Nothing marked, coloured or laid: never depends on the solution.
+    return { kind: 'historyMap', ...hmEmptyInput() }
+  }
+  if (task.interactive?.type === 'constitution') {
+    // Empty boxes, no own arrow, nothing assigned or marked: never depends on the solution.
+    return { kind: 'constitution', ...csEmptyInput() }
   }
   if (task.interactive?.type === 'pieChart') {
     // Untouched: the equal start shares are shown but not stored as an answer.
@@ -872,6 +896,55 @@ export function TaskInteractive({
           instruction={interactive.props.instruction}
           disabled={disabled}
           evalSpec={disabled && showSolutionFeedback ? (interactive.props.evalSpec as FwSpec | undefined) : undefined}
+        />
+      )}
+      {interactive.type === 'timeline' && (
+        <Timeline
+          mode={interactive.props.mode as TlMode}
+          axis={interactive.props.axis as TlAxis}
+          cards={interactive.props.cards as TlCard[] | undefined}
+          given={interactive.props.given as { from: number; to: number; label?: string } | undefined}
+          value={value.kind === 'timeline' ? value : { kind: 'timeline', ...tlEmptyInput() }}
+          onChange={onChange}
+          instruction={interactive.props.instruction}
+          disabled={disabled}
+          evalSpec={disabled && showSolutionFeedback ? (interactive.props.evalSpec as TlSpec | undefined) : undefined}
+        />
+      )}
+      {interactive.type === 'sourceAnalysis' && (
+        <SourceAnalysis
+          // New task, new widget: the chosen category or point must not carry over.
+          key={task.question + JSON.stringify(interactive.props.sources ?? interactive.props.points)}
+          {...(interactive.props as unknown as SaView)}
+          value={value.kind === 'sourceAnalysis' ? value : { kind: 'sourceAnalysis', ...saEmptyInput() }}
+          onChange={onChange}
+          instruction={interactive.props.instruction}
+          disabled={disabled}
+          evalSpec={disabled && showSolutionFeedback ? (interactive.props.evalSpec as SaSpec | undefined) : undefined}
+        />
+      )}
+      {interactive.type === 'historyMap' && (
+        <HistoryMap
+          // New task, new widget: the chosen category must not carry over.
+          key={task.question + JSON.stringify(interactive.props.items)}
+          {...(interactive.props as unknown as HmView)}
+          value={value.kind === 'historyMap' ? value : { kind: 'historyMap', ...hmEmptyInput() }}
+          onChange={onChange}
+          instruction={interactive.props.instruction}
+          disabled={disabled}
+          evalSpec={disabled && showSolutionFeedback ? (interactive.props.evalSpec as HmSpec | undefined) : undefined}
+        />
+      )}
+      {interactive.type === 'constitution' && (
+        <ConstitutionScheme
+          // New task, new widget: a chosen chip, box or arrow kind must not carry over.
+          key={task.question + JSON.stringify(interactive.props.picture)}
+          {...(interactive.props as unknown as CsView)}
+          value={value.kind === 'constitution' ? value : { kind: 'constitution', ...csEmptyInput() }}
+          onChange={onChange}
+          instruction={interactive.props.instruction}
+          disabled={disabled}
+          evalSpec={disabled && showSolutionFeedback ? (interactive.props.evalSpec as CsSpec | undefined) : undefined}
         />
       )}
       {interactive.type === 'pieChart' && (

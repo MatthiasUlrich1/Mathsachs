@@ -1,0 +1,276 @@
+.timeline {
+  --tl-inset: 24px;
+  --tl-card: 116px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0 4px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.timeline__instruction,
+.timeline__given {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--pencil);
+  text-align: center;
+  max-width: 640px;
+}
+
+.timeline__range {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--pencil);
+  text-align: center;
+}
+
+.timeline__given {
+  color: var(--graphite);
+  font-size: 1.05rem;
+}
+
+.timeline__board {
+  --tl-row: 56px;
+  /* Distance from the top of the axis block to the axis line. */
+  --tl-axis-line: 18px;
+  position: relative;
+  width: 100%;
+  max-width: 720px;
+  padding-top: 6px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-control);
+  user-select: none;
+  -webkit-user-select: none;
+  overflow: hidden;
+}
+
+/* Horizontal gestures belong to the widget, the page can still be scrolled vertically. */
+.timeline__board.is-editable {
+  touch-action: pan-y;
+  cursor: crosshair;
+}
+
+.timeline__board.has-feedback {
+  --tl-row: 68px;
+}
+
+.timeline__row {
+  position: relative;
+  height: var(--tl-row);
+}
+
+.timeline__guide {
+  position: absolute;
+  top: 50%;
+  border-left: 2px solid var(--svg-line);
+  pointer-events: none;
+}
+
+.timeline__target {
+  position: absolute;
+  top: 0;
+  margin-left: -2px;
+  border-left: 3px dashed var(--tick);
+  pointer-events: none;
+}
+
+.timeline__card {
+  position: absolute;
+  top: 3px;
+  left: 8px;
+  right: 8px;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  padding: 2px 4px;
+  font: inherit;
+  font-size: 0.8rem;
+  line-height: 1.15;
+  color: var(--graphite);
+  background: var(--surface);
+  border: 2px dashed var(--svg-line);
+  border-radius: var(--radius-control);
+  cursor: grab;
+  /* Cards are drag sources: they must not start a page scroll. */
+  touch-action: none;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+.timeline__card.is-placed {
+  right: auto;
+  width: var(--tl-card);
+  transform: translateX(-50%);
+  border-style: solid;
+}
+
+.timeline__board.has-feedback .timeline__card {
+  min-height: 62px;
+}
+
+.timeline__card.is-selected,
+.timeline__card:focus-visible {
+  background: color-mix(in srgb, var(--marker) 22%, var(--surface));
+  border-color: var(--ink);
+}
+
+.timeline__card:disabled {
+  cursor: default;
+  touch-action: auto;
+  color: var(--graphite);
+  /* Locked cards carry the result: keep them fully readable. */
+  opacity: 1;
+}
+
+.timeline__card.is-right {
+  border-color: var(--tick);
+}
+
+.timeline__card.is-wrong {
+  border-color: var(--correction);
+}
+
+.timeline__label {
+  font-weight: 700;
+}
+
+.timeline__year {
+  color: var(--ink);
+}
+
+.timeline__right {
+  color: var(--tick);
+}
+
+.timeline__axis {
+  position: relative;
+  height: 66px;
+}
+
+.timeline__line {
+  position: absolute;
+  top: 17px;
+  left: 8px;
+  right: 8px;
+  border-top: 3px solid var(--graphite);
+}
+
+.timeline__bar {
+  position: absolute;
+  top: 11px;
+  height: 15px;
+  min-width: 3px;
+  background: color-mix(in srgb, var(--ink) 45%, transparent);
+  border: 1px solid var(--ink);
+}
+
+.timeline__bar--solution {
+  top: 3px;
+  height: 7px;
+  background: var(--tick);
+  border-color: var(--tick);
+}
+
+.timeline__tick {
+  position: absolute;
+  top: 9px;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 19px;
+  font-size: 0.75rem;
+  line-height: 1.15;
+  color: var(--graphite);
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.timeline__tick::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  height: 17px;
+  border-left: 2px solid var(--graphite);
+}
+
+.timeline__era {
+  font-size: 0.68rem;
+  color: var(--pencil);
+}
+
+.timeline__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  justify-content: center;
+}
+
+.timeline__tool {
+  font: inherit;
+  font-size: 0.9rem;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.4rem 0.7rem;
+  border-radius: var(--radius-control);
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--graphite);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.timeline__tool:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.timeline__answer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--graphite);
+}
+
+.timeline__input {
+  font: inherit;
+  width: 8ch;
+  min-height: 44px;
+  padding: 0.3rem 0.5rem;
+  text-align: center;
+  color: var(--graphite);
+  background: var(--surface);
+  border: 2px solid var(--line);
+  border-radius: var(--radius-control);
+}
+
+.timeline__input.is-right {
+  border-color: var(--tick);
+}
+
+.timeline__input.is-wrong {
+  border-color: var(--correction);
+}
+
+.timeline__status {
+  margin: 0;
+  min-height: 1.2em;
+  font-size: 0.9rem;
+  color: var(--pencil);
+  text-align: center;
+}
+
+.timeline__hints {
+  margin: 0;
+  padding-left: 1.2rem;
+  max-width: 640px;
+  font-size: 0.9rem;
+  color: var(--graphite);
+}

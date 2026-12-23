@@ -3,7 +3,8 @@
  * Inspiration: Schlaukopf Geschichte (Gym) — Formulierungen original.
  * Lehrplan: Gym Sachsen Geschichte (lplanid=65). Fachwissen fragebezogen.
  */
-import { bankGenerate, type BioBank } from './biologieBank'
+import type { BioBank } from './biologieBank'
+import { geschichteBankGenerate } from './geschichteBank'
 import type { Topic } from './types'
 
 const orientierung: BioBank = {
@@ -14,11 +15,11 @@ const orientierung: BioBank = {
     {
       "concept": "ge:k5:o:quelle",
       "prompt": "Was ist eine historische Quelle?",
-      "answer": "Ein Zeugnis aus der Vergangenheit, aus dem Historiker Informationen gewinnen",
+      "answer": "Ein Zeugnis, aus dem man etwas über die Vergangenheit erfährt",
       "wrong": [
-        "Nur eine moderne Werbeanzeige ohne Vergangenheitsbezug",
-        "Eine Erfindung ohne Beleg",
-        "Nur heutige Wetterdaten"
+        "Ein heutiger Roman, der in einer früheren Zeit spielt",
+        "Eine Vermutung von Forschern, für die es keinen Beleg gibt",
+        "Ein Ort, an dem alte Bücher und Funde aufbewahrt werden"
       ],
       "explanation": "Quellen sind Überreste oder Überlieferungen aus der Vergangenheit.",
       "wissen": "Quellen sind Überreste oder Überlieferungen aus der Vergangenheit. Sie können schriftlich, bildlich oder gegenständlich sein. Historiker prüfen Herkunft, Absicht und Glaubwürdigkeit.",
@@ -33,9 +34,9 @@ const orientierung: BioBank = {
       "prompt": "Was ist eine Primärquelle?",
       "answer": "Ein Zeugnis aus der Zeit des Ereignisses selbst",
       "wrong": [
-        "Ein heutiges Schulbuch über das Ereignis",
-        "Nur eine Zeitung von morgen",
-        "Ein Quiz ohne Angabe"
+        "Ein später verfasstes Werk über das Ereignis",
+        "Das älteste Schulbuch, das das Ereignis erklärt",
+        "Die erste Quelle, die ein Forscher dazu liest"
       ],
       "explanation": "Primärquellen entstehen in der Zeit des Geschehens.",
       "wissen": "Primärquellen entstehen in der Zeit des Geschehens. Sekundärquellen werten sie später aus. Die Unterscheidung hilft, Nähe zum Ereignis einzuschätzen.",
@@ -49,9 +50,9 @@ const orientierung: BioBank = {
       "prompt": "Wozu dient ein Zeitstrahl?",
       "answer": "Ereignisse chronologisch einzuordnen",
       "wrong": [
-        "Nur Farben mischen",
-        "Wetter vorhersagen",
-        "Personen zählen"
+        "Entfernungen zwischen Orten abzulesen",
+        "Ursachen eines Ereignisses zu beweisen",
+        "Die Echtheit von Funden zu prüfen"
       ],
       "explanation": "Ein Zeitstrahl ordnet Ereignisse von früher nach später.",
       "wissen": "Ein Zeitstrahl ordnet Ereignisse von früher nach später. Abstände und Epochen werden sichtbar. Er ist ein zentrales Orientierungsinstrument.",
@@ -65,9 +66,9 @@ const orientierung: BioBank = {
       "prompt": "Was meint „Epoche“?",
       "answer": "Einen längeren Zeitraum mit gemeinsamen Merkmalen",
       "wrong": [
-        "Nur einen einzelnen Tag",
-        "Nur eine Namensliste",
-        "Nur ein Gebäude"
+        "Ein Jahr, in dem etwas Wichtiges geschah",
+        "Die Lebenszeit eines einzelnen Herrschers",
+        "Einen Zeitraum von genau hundert Jahren"
       ],
       "explanation": "Epochen fassen Zeiträume mit typischen Merkmalen zusammen.",
       "wissen": "Epochen fassen Zeiträume mit typischen Merkmalen zusammen. Grenzen sind oft fließend und von Historikern gesetzt. Sie dienen der Orientierung.",
@@ -79,11 +80,11 @@ const orientierung: BioBank = {
     {
       "concept": "ge:k5:o:vc",
       "prompt": "Was bedeutet „v. Chr.“?",
-      "answer": "Vor Christus — Jahre vor der christlichen Zeitrechnung",
+      "answer": "Vor Christus — Jahre vor Christi Geburt",
       "wrong": [
-        "Nach Christus",
-        "Vor dem Computer",
-        "Vor Charlemagne"
+        "Nach Christus — Jahre seit Christi Geburt",
+        "Von Christus — Jahre zu Christi Lebzeiten",
+        "Vor Chronik — Jahre ohne schriftliche Berichte"
       ],
       "explanation": "„v.",
       "wissen": "„v. Chr.“ zählt Jahre vor Beginn der christlichen Zeitrechnung rückwärts. „n. Chr.“ zählt vorwärts. Antike Daten sind oft Schätzungen oder Traditionen.",
@@ -96,11 +97,11 @@ const orientierung: BioBank = {
     {
       "concept": "ge:k5:o:arch",
       "prompt": "Womit arbeitet die Archäologie besonders?",
-      "answer": "Mit materiellen Überresten (Funde, Grabungen)",
+      "answer": "Mit Überresten aus Funden und Grabungen",
       "wrong": [
-        "Nur Instantnachrichten",
-        "Nur Wetterkarten",
-        "Nur Sportregeln"
+        "Mit Erzählungen noch lebender Zeugen",
+        "Mit Berichten späterer Geschichtsschreiber",
+        "Mit Vermutungen ohne Funde am Ort"
       ],
       "explanation": "Archäologie erschließt Vergangenheit über Funde und Grabungen.",
       "wissen": "Archäologie erschließt Vergangenheit über Funde und Grabungen. Für schriftlose Zeiten sind materielle Quellen zentral. Fundkontext hilft bei der Einordnung.",
@@ -114,9 +115,9 @@ const orientierung: BioBank = {
       "prompt": "Warum sind mündliche Überlieferungen vorsichtig zu nutzen?",
       "answer": "Weil sie sich beim Weitererzählen verändern können",
       "wrong": [
-        "Weil sie immer exakt datiert sind",
-        "Weil sie nie existieren",
-        "Weil sie nur aus Stein sind"
+        "Weil sie erst nachträglich aufgeschrieben wirken",
+        "Weil sie nur von Gelehrten weitergegeben werden",
+        "Weil sie stets frei erfundene Märchen enthalten"
       ],
       "explanation": "Sagen können Kernwahrheiten enthalten, verändern sich aber oft.",
       "wissen": "Sagen können Kernwahrheiten enthalten, verändern sich aber oft. Historiker vergleichen sie mit anderen Quellen. Mythos und Geschichte werden unterschieden.",
@@ -131,9 +132,9 @@ const orientierung: BioBank = {
       "prompt": "Warum können Berichte zum selben Ereignis differieren?",
       "answer": "Weil Verfasser unterschiedliche Standpunkte haben",
       "wrong": [
-        "Weil es nie zwei Quellen gibt",
-        "Weil Geschichte nur Zahlen sind",
-        "Weil Zeitrechnung unmöglich ist"
+        "Weil nur einer von ihnen die Wahrheit kennen darf",
+        "Weil jeder Bericht in einem anderen Jahr spielt",
+        "Weil Ereignisse sich beim Aufschreiben ändern"
       ],
       "explanation": "Quellen spiegeln Perspektiven und Absichten.",
       "wissen": "Quellen spiegeln Perspektiven und Absichten. Kritik heißt, den Blickwinkel mitzudenken. Mehrere Quellen erhöhen die Sicherheit.",
@@ -200,12 +201,12 @@ const orientierung: BioBank = {
       "sourceText": "„Ich berichte, was ich selbst gesehen habe, und was mir glaubwürdige Zeugen erzählten.“",
       "sourceLabel": "Quellennotiz",
       "sourceKind": "Chronik",
-      "attribution": "Typische Selbstauskunft eines Chronisten (nachgestellt)",
+      "attribution": "erfundener Beispieltext",
       "correct": "Der Verfasser beansprucht Augenzeugenschaft und Prüfung von Zeugen",
       "wrong": [
-        "Der Text ist eine moderne Wettervorhersage",
-        "Quellenkritik ist hier überflüssig",
-        "Es handelt sich um eine reine Zahlenliste ohne Absicht"
+        "Der Verfasser erzählt eine Sage, die er nicht prüfen will",
+        "Der Verfasser schreibt Jahrhunderte nach den Ereignissen",
+        "Der Verfasser nennt nur, was in amtlichen Listen stand"
       ],
       "explanation": "Chronisten betonen oft Nähe zum Geschehen und Glaubwürdigkeit.",
       "wissen": "Solche Formeln zeigen, dass Verfasser ihre Glaubwürdigkeit absichern wollen. Historiker prüfen trotzdem Absicht und Kontext. Quellenkritik bleibt nötig, auch wenn jemand Augenzeugenschaft behauptet."
@@ -215,12 +216,13 @@ const orientierung: BioBank = {
       "question": "Welche Quellenart liegt hier eher vor?",
       "sourceText": "Ein abgenutzter Feuerstein mit Bearbeitungsspuren aus einer Grabungsschicht.",
       "sourceLabel": "Fundbeschreibung",
+      "attribution": "erfundener Beispieltext",
       "sourceKind": "Überrest",
       "correct": "Ein materieller Überrest ohne Geschichtserzählungsabsicht",
       "wrong": [
         "Eine Traditionsquelle mit bewusster Heldengeschichte",
-        "Ein modernes Schulbuchkapitel",
-        "Eine politische Rede des 20. Jahrhunderts"
+        "Eine mündliche Überlieferung von Augenzeugen",
+        "Eine Darstellung aus der heutigen Forschung"
       ],
       "explanation": "Werkzeuge sind typische Überreste der Archäologie.",
       "wissen": "Überreste entstanden oft für den Alltag, nicht als Erzählung. Bearbeitungsspuren und Fundschicht helfen bei der Deutung. Archäologie erschließt so schriftlose Zeiten."
@@ -264,9 +266,9 @@ const steinzeit: BioBank = {
       "prompt": "Wovon lebten Menschen in der Altsteinzeit vor allem?",
       "answer": "Von Jagen, Sammeln und Fischen",
       "wrong": [
-        "Von industrieller Massentierhaltung",
-        "Von Großbanken",
-        "Von Dampfmaschinen"
+        "Von Ackerbau und dem Anbau von Getreide",
+        "Von der Zucht von Rindern und Schafen",
+        "Vom Handel mit Vorräten aus Städten"
       ],
       "explanation": "In der Altsteinzeit lebten Menschen als Jäger und Sammler.",
       "wissen": "In der Altsteinzeit lebten Menschen als Jäger und Sammler. Gruppen waren oft mobil. Werkzeuge aus Stein und Knochen prägten den Alltag.",
@@ -282,9 +284,9 @@ const steinzeit: BioBank = {
       "prompt": "Was kennzeichnet die Jungsteinzeit besonders?",
       "answer": "Ackerbau, Viehzucht und sesshafte Dörfer",
       "wrong": [
-        "Raumfahrt",
-        "Buchdruck",
-        "Dampfkraft"
+        "Jagd und Sammeln in wandernden Gruppen",
+        "Städte, Schrift und Könige in Palästen",
+        "Werkzeuge und Waffen aus Eisen"
       ],
       "explanation": "Im Neolithikum begannen Ackerbau und Viehzucht.",
       "wissen": "Im Neolithikum begannen Ackerbau und Viehzucht. Sesshaftigkeit veränderte Gesellschaft und Landschaft. Das gilt als Umbruch zum bäuerlichen Leben.",
@@ -299,9 +301,9 @@ const steinzeit: BioBank = {
       "prompt": "Welche Bedeutung hatte die Beherrschung des Feuers?",
       "answer": "Wärme, Schutz, Nahrung zubereiten, Licht",
       "wrong": [
-        "Nur für Stromnetze",
-        "Nur für Autoreifen",
-        "Nur für Smartphones"
+        "Schmelzen von Eisen für Werkzeuge und Waffen",
+        "Brennen der ersten Ziegel für große Städte",
+        "Antrieb für Räder und frühe Wagen"
       ],
       "explanation": "Feuer spendete Wärme und Licht und ermöglichte gekochte Nahrung.",
       "wissen": "Feuer spendete Wärme und Licht und ermöglichte gekochte Nahrung. Es war zentral für Lagerleben. Die Kontrolle über Feuer war ein Kulturtechnik-Schritt.",
@@ -314,11 +316,11 @@ const steinzeit: BioBank = {
     {
       "concept": "ge:k5:st:hoehle",
       "prompt": "Wofür sind Höhlenmalereien bekannt?",
-      "answer": "Als frühe Bildkunst mit möglichen Ritualbezügen",
+      "answer": "Als frühe Kunst, vielleicht für Rituale",
       "wrong": [
-        "Als Baupläne für Wolkenkratzer",
-        "Als Fahrpläne",
-        "Als Aktienkurse"
+        "Als erste Schrift mit festen Zeichen",
+        "Als genaue Karten der Jagdgebiete",
+        "Als Schmuck von Königspalästen"
       ],
       "explanation": "Höhlenmalereien zeigen Tiere und Zeichen der Eiszeit.",
       "wissen": "Höhlenmalereien zeigen Tiere und Zeichen der Eiszeit. Sie belegen symbolisches Denken. Der genaue Zweck wird diskutiert.",
@@ -331,11 +333,11 @@ const steinzeit: BioBank = {
     {
       "concept": "ge:k5:st:hoch",
       "prompt": "Was kennzeichnet frühe Hochkulturen grob?",
-      "answer": "Schrift, Städte, Spezialisierung, zentrale Herrschaft",
+      "answer": "Schrift, Städte, Arbeitsteilung, Herrschaft",
       "wrong": [
-        "Nur Nomadentum ohne Schrift",
-        "Nur Steinzeitjagd",
-        "Nur moderne Industrie"
+        "Wandernde Gruppen, Jagd, Zelte, Sammeln",
+        "Kleine Dörfer ohne Schrift und Herrscher",
+        "Fabriken, Maschinen, Eisenbahn, Handel"
       ],
       "explanation": "Hochkulturen entwickelten Städte, Verwaltung und oft Schrift.",
       "wissen": "Hochkulturen entwickelten Städte, Verwaltung und oft Schrift. Flusstäler boten günstige Bedingungen. Herrschaft und Religion waren eng verknüpft.",
@@ -350,9 +352,9 @@ const steinzeit: BioBank = {
       "prompt": "Warum war der Nil für Ägypten entscheidend?",
       "answer": "Überschwemmungen düngten die Felder",
       "wrong": [
-        "Weil er nie Wasser führte",
-        "Weil er nur gefror",
-        "Weil er nur Bergbau ermöglichte"
+        "Regenwolken über ihm bewässerten das Land",
+        "Er hielt die Felder das ganze Jahr trocken",
+        "Sein salziges Wasser schützte vor Schädlingen"
       ],
       "explanation": "Nilüberschwemmungen brachten fruchtbaren Schlamm.",
       "wissen": "Nilüberschwemmungen brachten fruchtbaren Schlamm. Landwirtschaft hing vom Fluss ab. Kalender und Verwaltung organisierten Aussaat.",
@@ -368,12 +370,12 @@ const steinzeit: BioBank = {
       "prompt": "Wo lag Mesopotamien?",
       "answer": "Zwischen Euphrat und Tigris",
       "wrong": [
-        "Zwischen Rhein und Donau",
-        "In Skandinavien",
-        "In Australien"
+        "Zwischen Nil und Rotem Meer",
+        "Zwischen Indus und Ganges",
+        "Zwischen Tiber und Arno"
       ],
       "explanation": "Mesopotamien liegt zwischen Euphrat und Tigris.",
-      "wissen": "Mesopotamien liegt zwischen Euphrat und Tigris. Dort entstanden Stadtstaaten und Keilschrift. Bewässerung war Grundlage der Landwirtschaft.",
+      "wissen": "Mesopotamien bedeutet „Land zwischen den Strömen“. Dort entstanden Stadtstaaten und eine frühe Schrift. Bewässerung war Grundlage der Landwirtschaft.",
       "gap": "Mesopotamien liegt zwischen ___ und Tigris.",
       "gapAccepted": [
         "Euphrat"
@@ -384,12 +386,12 @@ const steinzeit: BioBank = {
       "prompt": "Welche Schrift entstand in Mesopotamien?",
       "answer": "Keilschrift",
       "wrong": [
-        "Lateinische Blockschrift der Neuzeit",
-        "Morsezeichen",
-        "QR-Codes"
+        "Hieroglyphen",
+        "Runenschrift",
+        "Buchstabenschrift"
       ],
-      "explanation": "Keilschrift entstand in Mesopotamien, oft auf Tontafeln.",
-      "wissen": "Keilschrift entstand in Mesopotamien, oft auf Tontafeln. Sie diente Verwaltung und Literatur. Schrift macht komplexe Gesellschaften steuerbar.",
+      "explanation": "In Mesopotamien drückte man Schriftzeichen mit einem Griffel in feuchten Ton.",
+      "wissen": "In Mesopotamien drückte man Schriftzeichen mit einem Griffel in feuchten Ton. Sie diente Verwaltung und Literatur. Schrift macht komplexe Gesellschaften steuerbar.",
       "gap": "In Mesopotamien entstand die ___.",
       "gapAccepted": [
         "Keilschrift"
@@ -400,9 +402,9 @@ const steinzeit: BioBank = {
       "prompt": "Was bedeutet Sesshaftigkeit?",
       "answer": "Dauerhaftes Wohnen an einem Ort",
       "wrong": [
-        "Ständiges Umherziehen",
-        "Nur Seefahrt",
-        "Nur Weltraumleben"
+        "Ständiges Weiterziehen mit den Herden",
+        "Sitzen beim Herstellen von Werkzeugen",
+        "Gemeinsames Jagen in festen Gruppen"
       ],
       "explanation": "Sesshaftigkeit meint festes Wohnen mit Häusern und Feldern.",
       "wissen": "Sesshaftigkeit meint festes Wohnen mit Häusern und Feldern. Sie erleichtert Vorräte und Spezialisierung. Nomadisches Leben bleibt daneben bestehen.",
@@ -486,9 +488,9 @@ const griechenland: BioBank = {
       "prompt": "Was war eine Polis?",
       "answer": "Ein Stadtstaat mit Umland und eigener Ordnung",
       "wrong": [
-        "Ein modernes Bundesland",
-        "Nur ein Sportverein",
-        "Nur ein Fluss"
+        "Ein Königreich, das ganz Griechenland umfasste",
+        "Ein Tempelbezirk, in dem nur Priester wohnten",
+        "Ein Bündnis mehrerer Städte gegen die Perser"
       ],
       "explanation": "Die Polis war der typische griechische Stadtstaat.",
       "wissen": "Die Polis war der typische griechische Stadtstaat. Bürgerrechte und Politik waren lokal organisiert. Athen und Sparta sind bekannte Beispiele.",
@@ -502,9 +504,9 @@ const griechenland: BioBank = {
       "prompt": "Wofür ist Athen bekannt?",
       "answer": "Für Ansätze direkter Demokratie der Bürger",
       "wrong": [
-        "Für die Dampfmaschine",
-        "Für die Berliner Mauer",
-        "Für Feudalismus"
+        "Für die Herrschaft zweier Könige",
+        "Für die strengste Kriegerschule Griechenlands",
+        "Für die Austragung der Olympischen Spiele"
       ],
       "explanation": "In Athen konnten männliche Vollbürger in der Volksversammlung mitentscheiden.",
       "wissen": "In Athen konnten männliche Vollbürger in der Volksversammlung mitentscheiden. Frauen, Sklaven und Metöken waren ausgeschlossen. Das Modell prägte späteres Demokratieverständnis.",
@@ -516,11 +518,11 @@ const griechenland: BioBank = {
     {
       "concept": "ge:k5:gr:sparta",
       "prompt": "Wofür stand Sparta?",
-      "answer": "Für militärische Disziplin und strenge Erziehung",
+      "answer": "Für Kriegertum und strenge Erziehung",
       "wrong": [
-        "Für pazifistische Handelsrepublik",
-        "Nur Buchdruck",
-        "Nur Industrialisierung"
+        "Für Volksversammlung und Redefreiheit",
+        "Für weiten Seehandel und große Flotten",
+        "Für berühmtes Theater und Philosophie"
       ],
       "explanation": "Sparta betonte Kriegstüchtigkeit und strenge Erziehung.",
       "wissen": "Sparta betonte Kriegstüchtigkeit und strenge Erziehung. Heloten bearbeiteten die Felder. Die Ordnung unterschied sich stark von Athen.",
@@ -534,11 +536,11 @@ const griechenland: BioBank = {
     {
       "concept": "ge:k5:gr:olymp",
       "prompt": "Was waren die Olympischen Spiele der Antike?",
-      "answer": "Panhellenische Wettkämpfe zu Ehren des Zeus",
+      "answer": "Wettkämpfe aller Griechen zu Ehren des Zeus",
       "wrong": [
-        "Nur Fußball-WM",
-        "Nur Gladiatorenkämpfe",
-        "Nur Mittelalterturniere"
+        "Wettkämpfe nur der Athener zu Ehren der Athene",
+        "Kämpfe von Gladiatoren zu Ehren der Könige",
+        "Theaterspiele in Delphi zu Ehren des Dionysos"
       ],
       "explanation": "In Olympia fanden Wettkämpfe zu Ehren des Zeus statt.",
       "wissen": "In Olympia fanden Wettkämpfe zu Ehren des Zeus statt. Oft galt ein Gottesfriede. Sie verbanden Kult und Konkurrenz.",
@@ -552,12 +554,12 @@ const griechenland: BioBank = {
       "prompt": "Welche Denker gehören zur klassischen Philosophie?",
       "answer": "Sokrates, Platon und Aristoteles",
       "wrong": [
-        "Napoleon und Bismarck",
-        "Gutenberg und Watt",
-        "Karl der Große"
+        "Homer, Herodot und Thukydides",
+        "Solon, Kleisthenes und Perikles",
+        "Leonidas, Themistokles und Xerxes"
       ],
-      "explanation": "Sokrates, Platon und Aristoteles prägten Denken über Ethik und Staat.",
-      "wissen": "Sokrates, Platon und Aristoteles prägten Denken über Ethik und Staat. Philosophie fragt nach Gründen. Ihre Werke wurden später vielfach rezipiert.",
+      "explanation": "Die klassischen Denker Athens prägten das Nachdenken über Ethik und Staat.",
+      "wissen": "Die klassischen Denker Athens prägten das Nachdenken über Ethik und Staat. Philosophie fragt nach Gründen. Ihre Werke wurden später vielfach rezipiert.",
       "gap": "___ fragte kritisch nach Wissen und Tugend.",
       "gapAccepted": [
         "Sokrates"
@@ -568,9 +570,9 @@ const griechenland: BioBank = {
       "prompt": "Worum ging es in den Perserkriegen?",
       "answer": "Griechische Poleis wehrten das Perserreich ab",
       "wrong": [
-        "Entdeckung Amerikas",
-        "Dreißigjähriger Krieg",
-        "Industrialisierung"
+        "Athen und Sparta kämpften um die Vorherrschaft",
+        "Die Griechen eroberten Persien unter Alexander",
+        "Die Griechen stritten mit Rom um Sizilien"
       ],
       "explanation": "Im 5.",
       "wissen": "Im 5. Jh. v. Chr. griff Persien an; Marathon und Salamis sind Stationen. Der Widerstand festigte Selbstbewusstsein. Danach stieg Athens Einfluss.",
@@ -583,11 +585,11 @@ const griechenland: BioBank = {
     {
       "concept": "ge:k5:gr:sklav",
       "prompt": "Hatten alle Einwohner Athens volles Bürgerrecht?",
-      "answer": "Nein — Frauen, Sklaven und Metöken waren ausgeschlossen",
+      "answer": "Nein — Frauen, Sklaven und Fremde nicht",
       "wrong": [
-        "Ja, ausnahmslos jeder",
-        "Nur Sklaven hatten alle Rechte",
-        "Nur Kinder"
+        "Ja — auch Frauen und zugezogene Fremde",
+        "Ja — sogar Sklaven, wenn sie arbeiteten",
+        "Nein — nur die reichsten Adelsfamilien"
       ],
       "explanation": "Die athenische Demokratie galt nur für Bürger.",
       "wissen": "Die athenische Demokratie galt nur für Bürger. Viele Einwohner hatten keine politischen Rechte. Das relativiert „Demokratie für alle“.",
@@ -599,11 +601,11 @@ const griechenland: BioBank = {
     {
       "concept": "ge:k5:gr:thea",
       "prompt": "Welche Kulturform blühte in Athen?",
-      "answer": "Theater (Tragödie und Komödie)",
+      "answer": "Theater mit Tragödien und Komödien",
       "wrong": [
-        "Nur moderne Kinos",
-        "Nur Fernsehen",
-        "Nur Operetten des 19. Jh."
+        "Gladiatorenspiele in großen Arenen",
+        "Ritterturniere vor den Tempeln",
+        "Oper mit großen Chören"
       ],
       "explanation": "Dramen gehörten zum Festkult.",
       "wissen": "Dramen gehörten zum Festkult. Theater war Politik, Religion und Unterhaltung. Es prägte europäische Literatur.",
@@ -674,9 +676,9 @@ const menschNatur: BioBank = {
       "prompt": "Warum siedelten Hochkulturen oft an Flüssen?",
       "answer": "Wasser, Fruchtbarkeit und Transportwege",
       "wrong": [
-        "Weil Flüsse immer giftig waren",
-        "Wegen fehlender Sonne",
-        "Nur wegen Gebirgsgipfeln"
+        "Weil Flüsse sie vor jedem Hochwasser schützten",
+        "Weil es dort das ganze Jahr über genug regnete",
+        "Weil an Flüssen keine Feinde angreifen konnten"
       ],
       "explanation": "Flüsse lieferten Wasser und fruchtbare Böden und erleichterten Transport.",
       "wissen": "Flüsse lieferten Wasser und fruchtbare Böden und erleichterten Transport. Überschwemmungen konnten Segen und Gefahr sein. Herrschaft organisierte den Umgang damit.",
@@ -691,9 +693,9 @@ const menschNatur: BioBank = {
       "prompt": "Welche Folge hatte Rodung oft?",
       "answer": "Mehr Ackerland, aber auch Erosion",
       "wrong": [
-        "Immer sofortige Wüsten",
-        "Nur mehr Eiszeiten",
-        "Nur bessere Raumfahrt"
+        "Mehr Wald, weil der Boden sich sofort erholte",
+        "Weniger Ackerland, aber dafür fettere Böden",
+        "Mehr Regen, aber auch kühlere Sommer"
       ],
       "explanation": "Rodung schuf Felder, veränderte aber Ökosysteme.",
       "wissen": "Rodung schuf Felder, veränderte aber Ökosysteme. Holzknappheit und Erosion traten regional auf. Mensch-Natur-Beziehungen sind ambivalent.",
@@ -706,11 +708,11 @@ const menschNatur: BioBank = {
     {
       "concept": "ge:k5:mn:klima",
       "prompt": "Können Klimaänderungen Geschichte beeinflussen?",
-      "answer": "Ja — Ernten, Wanderungen und Krisen hängen oft damit zusammen",
+      "answer": "Ja — sie wirken auf Ernten und Wanderungen",
       "wrong": [
-        "Nein, Klima ist irrelevant",
-        "Nur für Sportwetten",
-        "Nur für Mode"
+        "Nein — Menschen lebten stets vom Klima unabhängig",
+        "Nein — erst seit den Fabriken ändert sich das Klima",
+        "Ja — aber nur auf Kleidung und Feste der Menschen"
       ],
       "explanation": "Dürre oder Kälte beeinflussten Ernten und Konflikte.",
       "wissen": "Dürre oder Kälte beeinflussten Ernten und Konflikte. Klima ist ein Faktor neben Politik und Wirtschaft. Es erklärt nicht alles allein.",
@@ -726,9 +728,9 @@ const menschNatur: BioBank = {
       "prompt": "Was ermöglicht Bewässerung?",
       "answer": "Landwirtschaft trotz geringer Niederschläge",
       "wrong": [
-        "Verbot von Ackerbau",
-        "Nur Eisberge",
-        "Nur Weltraumkolonien"
+        "Ackerbau ganz ohne Wasser und Arbeit",
+        "Regen über den Feldern zu erzeugen",
+        "Jagd auf Fische weit im Landesinneren"
       ],
       "explanation": "Kanäle leiten Wasser auf Felder.",
       "wissen": "Kanäle leiten Wasser auf Felder. Das erfordert Organisation. In Mesopotamien und Ägypten war Bewässerung zentral.",
@@ -743,9 +745,9 @@ const menschNatur: BioBank = {
       "prompt": "Warum sind Rohstoffe historisch umkämpft?",
       "answer": "Weil sie Macht, Technik und Wohlstand ermöglichen",
       "wrong": [
-        "Weil sie nie gebraucht werden",
-        "Weil sie unsichtbar sind",
-        "Nur aus Langeweile"
+        "Weil sie überall in gleicher Menge vorkommen",
+        "Weil man sie nur als Schmuck verwenden kann",
+        "Weil sie ohne jede Arbeit nachwachsen"
       ],
       "explanation": "Metalle, Holz oder später Kohle waren strategisch.",
       "wissen": "Metalle, Holz oder später Kohle waren strategisch. Kontrolle prägte Kriege und Handel. Umweltausbeutung ist Teil der Machtgeschichte.",
@@ -760,9 +762,9 @@ const menschNatur: BioBank = {
       "prompt": "Welche Rolle spielten domestizierte Tiere?",
       "answer": "Arbeit, Nahrung, Transport und Rohstoffe",
       "wrong": [
-        "Nur Haustierblogs",
-        "Nur Weltraumforschung",
-        "Nur als Münzen"
+        "Nur als Haustiere zum Spielen im Haus",
+        "Nur als Opfergaben in den Tempeln",
+        "Nur als Jagdbeute aus dem Wald"
       ],
       "explanation": "Rinder, Schafe und Pferde lieferten Milch, Fleisch, Wolle und Zugkraft.",
       "wissen": "Rinder, Schafe und Pferde lieferten Milch, Fleisch, Wolle und Zugkraft. Domestikation veränderte die Lebensweise. Tiere waren auch Statussymbole.",
@@ -808,7 +810,7 @@ const menschNatur: BioBank = {
       "concept": "ge:k5:mn:p6",
       "term": "Pflug",
       "meaning": "Bodenbearbeitung, tieferes Lockern",
-      "wissen": "Eisenpflug ermöglichte schwere Lehmböden."
+      "wissen": "Mit eiserner Pflugschar ließen sich auch härtere Böden besser bearbeiten."
     }
   ],
   "trueFalse": [
@@ -858,9 +860,9 @@ const menschNatur: BioBank = {
         "Holzknappheit für Bau und Feuer"
       ],
       "wrong": [
-        "Sofortige Wüstenbildung weltweit",
-        "Automatisch mehr Wildtiere",
-        "Keine Veränderung der Landschaft"
+        "Sofortige Wüstenbildung auf der ganzen Erde",
+        "Von selbst mehr Wildtiere auf den Feldern",
+        "Gar keine Veränderung der Landschaft"
       ],
       "explanation": "Rodung ist ambivalent: Gewinn an Fläche, Risiko für Boden.",
       "wissen": "Historisch führten großflächige Rodungen zu Erosion und Holznot. Wiederaufforstung war selten."
@@ -888,8 +890,8 @@ const menschNatur: BioBank = {
       {
         "concept": "ge:k5:mn:c4",
         "cause": "Einführung des Eisenpflugs",
-        "effect": "Schwere Lehmböden werden ackerbar",
-        "wissen": "Holzpflug brach auf leichten Böden. Eisenpflug (ab ca. 500 v. Chr.) öffnete schwere, fruchtbare Löss-/Lehmböden."
+        "effect": "Härtere Böden lassen sich besser bearbeiten",
+        "wissen": "Der Holzpflug eignete sich vor allem für leichte Böden. Mit eiserner Pflugschar ließen sich auch härtere Böden besser bearbeiten; schwere Lehmböden erschloss erst der Räderpflug des Mittelalters."
       }
     ],
   "sources": [
@@ -897,14 +899,14 @@ const menschNatur: BioBank = {
       "concept": "ge:k5:mn:src1",
       "question": "Was beschreibt dieser Text über das alte Ägypten?",
       "sourceText": "Der Nil steigt jedes Jahr, überflutet die Felder und hinterlässt schwarzen Schlamm, der fruchtbarer ist als jeder Dünger.",
-      "sourceLabel": "Herodot, Historien II, 5. Jh. v. Chr.",
+      "sourceLabel": "Beispieltext, angelehnt an Herodot (5. Jh. v. Chr.)",
       "sourceKind": "antike Quelle",
-      "attribution": "Herodot, gemeinfrei",
+      "attribution": "erfundener Beispieltext, kein wörtliches Zitat",
       "correct": "Die jährliche Nilüberschwemmung düngte die Äcker natürlich.",
       "wrong": [
-        "Der Nil war für die Landwirtschaft unwichtig.",
-        "Ägypter nutzten nur künstlichen Dünger.",
-        "Der Schlamm war giftig für Pflanzen."
+        "Der Nil war für die Felder der Bauern unwichtig.",
+        "Die Bauern düngten die Äcker nur mit Mist der Tiere.",
+        "Der Schlamm der Flut schadete den Pflanzen auf den Äckern."
       ],
       "explanation": "Herodot nannte Ägypten ‚Geschenk des Nils‘ — die Überschwemmung sicherte den Ertrag.",
       "wissen": "Antike Autoren wie Herodot sind wichtige Quellen für Umweltgeschichte. Ihre Berichte sind aber selektiv."
@@ -922,9 +924,9 @@ const alexander: BioBank = {
       "prompt": "Wer war Alexander „der Große“?",
       "answer": "König von Makedonien, der ein Großreich eroberte",
       "wrong": [
-        "Ein römischer Kaiser des 1. Jh.",
-        "Ein mittelalterlicher Papst",
-        "Ein Industrieller"
+        "König von Persien, der ganz Griechenland eroberte",
+        "König von Sparta, der gegen Athen Krieg führte",
+        "Feldherr Roms, der Karthago und Gallien eroberte"
       ],
       "explanation": "Alexander III.",
       "wissen": "Alexander III. (356–323 v. Chr.) eroberte das Perserreich. Sein Reich reichte bis nach Indien. Nach seinem Tod zerfiel es unter den Diadochen.",
@@ -938,12 +940,12 @@ const alexander: BioBank = {
       "prompt": "Welcher Philosoph unterrichtete Alexander?",
       "answer": "Aristoteles",
       "wrong": [
-        "Karl Marx",
-        "Immanuel Kant",
-        "Thomas Jefferson"
+        "Platon",
+        "Sokrates",
+        "Diogenes"
       ],
-      "explanation": "Aristoteles unterrichtete den jungen Alexander.",
-      "wissen": "Aristoteles unterrichtete den jungen Alexander. Die Verbindung von Macht und Bildung wurde stilisiert. Der Einfluss auf Politik ist umstritten.",
+      "explanation": "Der junge Alexander erhielt Unterricht bei einem berühmten Philosophen.",
+      "wissen": "Der junge Alexander erhielt Unterricht bei einem berühmten Philosophen. Die Verbindung von Macht und Bildung wurde stilisiert. Der Einfluss auf Politik ist umstritten.",
       "gap": "Alexander wurde von ___ unterrichtet.",
       "gapAccepted": [
         "Aristoteles"
@@ -952,11 +954,11 @@ const alexander: BioBank = {
     {
       "concept": "ge:k5:al:pers",
       "prompt": "Welches Reich besiegte Alexander?",
-      "answer": "Das Achämenidenreich (Perserreich)",
+      "answer": "Das Perserreich",
       "wrong": [
-        "Das Heilige Römische Reich",
-        "Das Britische Empire",
-        "Die USA"
+        "Das Römische Reich",
+        "Das Reich Karthagos",
+        "Das Reich der Hethiter"
       ],
       "explanation": "Bei Issos und Gaugamela besiegte Alexander die Perser.",
       "wissen": "Bei Issos und Gaugamela besiegte Alexander die Perser. Er übernahm Herrschaftsstrukturen. Der Weg nach Zentralasien und Indien öffnete sich.",
@@ -971,9 +973,9 @@ const alexander: BioBank = {
       "prompt": "Was meint Hellenismus?",
       "answer": "Ausbreitung griechischer Kultur und Mischformen im Osten",
       "wrong": [
-        "Nur Mittelalter in England",
-        "Nur Industrialisierung",
-        "Nur Feudalismus"
+        "Die Rückkehr aller Griechen in ihre Heimatstädte",
+        "Die Herrschaft der persischen Kultur über Athen",
+        "Die Übernahme römischer Sitten durch die Griechen"
       ],
       "explanation": "Nach Alexander vermischten sich griechische und orientalische Elemente.",
       "wissen": "Nach Alexander vermischten sich griechische und orientalische Elemente. Städte und Sprache verbreiteten sich. Der Hellenismus prägte den Osten.",
@@ -988,9 +990,9 @@ const alexander: BioBank = {
       "prompt": "Was geschah nach Alexanders Tod?",
       "answer": "Sein Reich zerfiel unter den Diadochen",
       "wrong": [
-        "Es blieb ewig ungeteilt",
-        "Es wurde sofort römisch",
-        "Es verschwand ohne Nachfolger"
+        "Sein Sohn regierte es lange ungeteilt",
+        "Es wurde sofort Teil des Römischen Reiches",
+        "Die Perser gewannen alles rasch zurück"
       ],
       "explanation": "Ohne klaren Erben kämpften Generäle um Teilreiche.",
       "wissen": "Ohne klaren Erben kämpften Generäle um Teilreiche. Ptolemäer und Seleukiden entstanden. Die Einheit endete rasch.",
@@ -1004,9 +1006,9 @@ const alexander: BioBank = {
       "prompt": "Warum ist „der Große“ umstritten?",
       "answer": "Weil Eroberung und Gewalt neben Kulturleistung stehen",
       "wrong": [
-        "Weil er nie existierte",
-        "Weil er nur Bauer war",
-        "Weil er den Buchdruck erfand"
+        "Weil er nie selbst an einer Schlacht teilnahm",
+        "Weil er keine einzige Stadt gegründet hat",
+        "Weil seine Siege nur in Märchen vorkommen"
       ],
       "explanation": "„Groß“ bewertet Macht — oft aus Siegerperspektive.",
       "wissen": "„Groß“ bewertet Macht — oft aus Siegerperspektive. Kritiker betonen Gewalt. Urteile hängen vom Maßstab ab.",
@@ -1068,7 +1070,7 @@ const alexander: BioBank = {
       "statement": "Alexander wurde von Platon unterrichtet.",
       "correct": false,
       "explanation": "Sein Lehrer war Aristoteles, nicht Platon.",
-      "wissen": "Aristoteles (Schüler Platons) unterrichtete Alexander ca. 343–340 v. Chr."
+      "wissen": "Aristoteles (Schüler Platons) unterrichtete Alexander ca. 343–340 v. Chr. in Makedonien. Der Unterricht fand in Mieza statt, abseits des Königshofs in Pella."
     },
     {
       "concept": "ge:k5:al:t3",
@@ -1085,7 +1087,7 @@ const alexander: BioBank = {
       "labels": [
         "Übergang nach Kleinasien (334 v. Chr.)",
         "Schlacht bei Issos (333 v. Chr.)",
-        "Eroberung Ägyptens, Gründung Alexandria (332 v. Chr.)",
+        "Eroberung Ägyptens, Gründung Alexandria (332/331 v. Chr.)",
         "Schlacht bei Gaugamela (331 v. Chr.)",
         "Vorstoß bis zum Indus (327–325 v. Chr.)"
       ],
@@ -1098,25 +1100,25 @@ const alexander: BioBank = {
       "concept": "ge:k5:al:m1",
       "question": "Welche drei Reiche/Dynastien entstanden aus den Diadochenkämpfen?",
       "correct": [
-        "Ptolemäer (Ägypten)",
-        "Seleukiden (Syrien, Mesopotamien, Persien)",
-        "Antigoniden (Makedonien, Griechenland)"
+        "Ptolemäer in Ägypten",
+        "Seleukiden in Vorderasien",
+        "Antigoniden in Makedonien"
       ],
       "wrong": [
-        "Römer, Karthager, Etrusker",
-        "Hohenzollern, Habsburg, Bourbon",
-        "Nur ein einziges Großreich blieb erhalten"
+        "Römer, Karthager und Etrusker",
+        "Perser, Meder und Babylonier",
+        "Athener, Spartaner und Thebaner"
       ],
       "explanation": "Drei große hellenistische Reiche teilten Alexanders Erbe.",
-      "wissen": "Kleinere Fürstentümer (Attaliden in Pergamon, Baktrien) kamen hinzu. Rom übernahm später alle."
+      "wissen": "Kleinere Reiche (Attaliden in Pergamon, Baktrien) kamen hinzu. Die westlichen Reiche fielen später an Rom, im Osten setzten sich unter anderem die Parther durch."
     }
   ],
   "causeEffects": [
     {
       "concept": "ge:k5:al:c1",
-      "cause": "Philipps Heereform (Phallanx, Sarissa)",
+      "cause": "Philipps Heeresreform (Phalanx, Sarissa)",
       "effect": "Makedonien wird militärische Großmacht",
-      "wissen": "Philippos II. reformierte das Heer: Phallanx mit langer Sarissa, Berufssoldaten, Belagerungstechnik. Basis für Alexanders Siege."
+      "wissen": "Philippos II. reformierte das Heer: Phalanx mit langer Sarissa, Berufssoldaten, Belagerungstechnik. Basis für Alexanders Siege."
     },
     {
       "concept": "ge:k5:al:c2",
@@ -1128,31 +1130,31 @@ const alexander: BioBank = {
       "concept": "ge:k5:al:c3",
       "cause": "Gründung griechischer Städte im Osten",
       "effect": "Verbreitung griechischer Sprache, Kultur, Polis-Struktur",
-      "wissen": "Über 20 Stadtgründungen (viele 'Alexandria'). Gymnasion, Theater, Polis-Verfassung exportiert. Hellenismus beginnt."
+      "wissen": "Zahlreiche Städtegründungen (viele davon „Alexandria“). Gymnasion, Theater, Polis-Verfassung exportiert. Hellenismus beginnt."
     },
     {
       "concept": "ge:k5:al:c4",
-      "cause": "Früher Tod ohne Erben (323 v. Chr.)",
+      "cause": "Früher Tod ohne regierungsfähigen Nachfolger (323 v. Chr.)",
       "effect": "Diadochenkämpfe, Zersplitterung in Teilreiche",
-      "wissen": "Alexander starb mit 32, ohne legitimen Erben. Generäle (Diadochen) kämpften 40 Jahre um das Erbe. Drei Großreiche entstanden."
+      "wissen": "Alexander starb mit 32, ohne regierungsfähigen Nachfolger; sein Sohn wurde erst nach seinem Tod geboren. Die Generäle (Diadochen) kämpften jahrzehntelang um das Erbe. Drei Großreiche entstanden."
     }
   ],
   "sources": [
     {
       "concept": "ge:k5:al:src1",
-      "question": "Was berichtet Arrian über Alexanders Tod?",
+      "question": "Was berichtet dieser Text über Alexanders Tod?",
       "sourceText": "Alexander starb im Palast des Nebukadnezar in Babylon, nachdem er zehn Tage gefiebert hatte. Er war 32 Jahre alt.",
-      "sourceLabel": "Arrian, Anabasis VII, 2. Jh. n. Chr.",
+      "sourceLabel": "Beispieltext, angelehnt an Arrian (2. Jh. n. Chr.)",
       "sourceKind": "antike Quelle",
-      "attribution": "Arrian, gemeinfrei",
+      "attribution": "erfundener Beispieltext, kein wörtliches Zitat",
       "correct": "Alexander starb 323 v. Chr. in Babylon mit 32 Jahren an Fieber.",
       "wrong": [
-        "Er wurde im Kampf getötet.",
-        "Er starb friedlich im Alter von 80 Jahren in Makedonien.",
-        "Er vergiftete sich selbst."
+        "Alexander fiel 323 v. Chr. in Babylon mit 32 Jahren im Kampf.",
+        "Alexander starb im hohen Alter friedlich in seiner Heimat Makedonien.",
+        "Alexander nahm sich 323 v. Chr. in Babylon selbst mit Gift das Leben."
       ],
       "explanation": "Arrian nutzte zeitgenössische Hofberichte (Ptolemaios, Aristobulos). Die Todesursache bleibt unklar (Fieber, Gift, Krankheit).",
-      "wissen": "Antike Biografien (Arrian, Plutarch, Curtius Rufus) basieren auf früheren, teils verlorenen Quellen. Vergleich ist nötig."
+      "wissen": "Antike Biografien (Arrian, Plutarch, Curtius Rufus) basieren auf früheren, teils verlorenen Quellen. Erst der Vergleich mehrerer Berichte zeigt, wo sie voneinander abweichen."
     }
   ]
 }
@@ -1167,9 +1169,9 @@ const alexandria: BioBank = {
       "prompt": "Wer gründete Alexandria in Ägypten?",
       "answer": "Alexander der Große",
       "wrong": [
-        "Karl der Große",
-        "Napoleon",
-        "Nur Augustus"
+        "Ptolemaios I.",
+        "König Philipp II.",
+        "Kaiser Augustus"
       ],
       "explanation": "Alexander gründete 331 v.",
       "wissen": "Alexander gründete 331 v. Chr. Alexandria. Die Stadt wurde hellenistisches Zentrum. Der Hafen förderte Handel.",
@@ -1182,11 +1184,11 @@ const alexandria: BioBank = {
     {
       "concept": "ge:k5:ax:b",
       "prompt": "Wofür war die Bibliothek berühmt?",
-      "answer": "Als bedeutende Wissenssammlung der Antike",
+      "answer": "Als große Wissenssammlung",
       "wrong": [
-        "Als einzige Bäckerei Roms",
-        "Als Fußballstadion",
-        "Als Bergwerk"
+        "Als größtes Theater der Griechen",
+        "Als Schatzhaus der Pharaonen",
+        "Als Grabstätte römischer Kaiser"
       ],
       "explanation": "Die Bibliothek sammelte Schriften und Gelehrte.",
       "wissen": "Die Bibliothek sammelte Schriften und Gelehrte. Sie symbolisiert hellenistische Wissenskultur. Umfang und Ende sind teils legendär.",
@@ -1199,11 +1201,11 @@ const alexandria: BioBank = {
     {
       "concept": "ge:k5:ax:l",
       "prompt": "Welches Weltwunder stand in Alexandria?",
-      "answer": "Der Leuchtturm (Pharos)",
+      "answer": "Der Pharos, ein Leuchtturm",
       "wrong": [
-        "Die Chinesische Mauer",
-        "Der Eiffelturm",
-        "Das Kolosseum"
+        "Die Hängenden Gärten",
+        "Der Koloss des Helios",
+        "Das Mausoleum des Mausolos"
       ],
       "explanation": "Der Pharos galt als Weltwunder.",
       "wissen": "Der Pharos galt als Weltwunder. Er leitete Schiffe. Technik und Prestige verbanden sich.",
@@ -1218,9 +1220,9 @@ const alexandria: BioBank = {
       "prompt": "Warum galt Alexandria als Begegnungsstätte?",
       "answer": "Griechen, Ägypter, Juden und andere trafen aufeinander",
       "wrong": [
-        "Weil niemand dort lebte",
-        "Weil es im Polargebiet lag",
-        "Wegen Isolation"
+        "Weil dort ausschließlich Makedonen wohnen durften",
+        "Weil die Stadt fern von allen Handelswegen lag",
+        "Weil nur ägyptische Priester Zutritt erhielten"
       ],
       "explanation": "Als Hafenstadt mischten sich Kulturen und Religionen.",
       "wissen": "Als Hafenstadt mischten sich Kulturen und Religionen. Handel förderte Austausch. Alexandria ist hellenistisches Modell.",
@@ -1235,12 +1237,12 @@ const alexandria: BioBank = {
       "prompt": "Welche Dynastie herrschte über hellenistisches Ägypten?",
       "answer": "Die Ptolemäer",
       "wrong": [
-        "Die Hohenzollern",
-        "Die Ottonen",
-        "Die Tudors"
+        "Die Seleukiden",
+        "Die Antigoniden",
+        "Die Achämeniden"
       ],
-      "explanation": "Die Ptolemäer regierten Ägypten.",
-      "wissen": "Die Ptolemäer regierten Ägypten. Kleopatra VII. war die letzte bekannte Herrscherin. Danach wurde Ägypten römisch.",
+      "explanation": "Nachfolger des Generals Ptolemaios regierten Ägypten.",
+      "wissen": "Nachfolger des Generals Ptolemaios regierten Ägypten. Kleopatra VII. war die letzte bekannte Herrscherin. Danach wurde Ägypten römisch.",
       "gap": "Hellenistisches Ägypten regierten die ___.",
       "gapAccepted": [
         "Ptolemäer"
@@ -1297,7 +1299,7 @@ const alexandria: BioBank = {
       "concept": "ge:k5:ax:t2",
       "statement": "Die Bibliothek von Alexandria brannte einmal komplett ab und war für immer weg.",
       "correct": false,
-      "explanation": "Mehrere Brände/Verluste über Jahrhunderte; Ende unklar (Caesar 48 v. Chr., Christen 391 n. Chr., Araber 642 n. Chr.).",
+      "explanation": "Mehrere Brände/Verluste über Jahrhunderte; Ende unklar (Brand unter Caesar 48 v. Chr., Zerstörung der Tochterbibliothek im Serapeum wohl 391 n. Chr.; die Verbrennung durch die Araber gilt als spätere Legende).",
       "wissen": "Der Mythos vom einen großen Brand vereinfacht. Bestand und Verluste streuten über Jahrhunderte."
     },
     {
@@ -1332,9 +1334,9 @@ const alexandria: BioBank = {
         "Bevölkerung: Griechen, Ägypter, Juden, Syrer u. a."
       ],
       "wrong": [
-        "Nur einheimische ägyptische Bevölkerung",
-        "Isolation vom Mittelmeerhandel",
-        "Keine religiöse Vielfalt"
+        "Eine Bevölkerung nur aus einheimischen Ägyptern",
+        "Völlige Abschottung vom Handel auf dem Mittelmeer",
+        "Ein Verbot aller Religionen außer der griechischen"
       ],
       "explanation": "Hafen, Wissen, Vielfalt — das hellenistische Modell.",
       "wissen": "Kulturmischung war Alltag. Septuaginta (griechische Bibel) entstand hier. Handel brachte Ideen und Waren."
@@ -1362,25 +1364,25 @@ const alexandria: BioBank = {
     {
       "concept": "ge:k5:ax:c4",
       "cause": "Römische Annexion (30 v. Chr.)",
-      "effect": "Ägypten wird Kornkammer Roms, Alexandria zweitgrößte Stadt des Reiches",
+      "effect": "Ägypten wird Kornkammer Roms, Alexandria eine der größten Städte des Reiches",
       "wissen": "Nach Actium (31 v. Chr.) und Tod Kleopatras VII. (30 v. Chr.) römische Provinz. Getreideversorgung Roms sicherte Alexandrias Bedeutung."
     }
   ],
   "sources": [
     {
       "concept": "ge:k5:ax:src1",
-      "question": "Was beschreibt Strabon über den Hafen von Alexandria?",
+      "question": "Was beschreibt dieser Text über den Hafen von Alexandria?",
       "sourceText": "Der Hafen ist so groß, dass er die größte Flotte aufnehmen kann; der Pharos leuchtet weit hinaus und weist den Schiffen den Weg.",
-      "sourceLabel": "Strabon, Geographika XVII, 1. Jh. v. Chr.",
+      "sourceLabel": "Beispieltext, angelehnt an Strabon (um Christi Geburt)",
       "sourceKind": "antike Quelle",
-      "attribution": "Strabon, gemeinfrei",
+      "attribution": "erfundener Beispieltext, kein wörtliches Zitat",
       "correct": "Der Hafen war riesig und der Leuchtturm (Pharos) ein berühmtes Weltwunder.",
       "wrong": [
-        "Der Hafen war winzig und nur für Fischerboote.",
-        "Es gab keinen Leuchtturm.",
-        "Schiffe mussten außen vor Anker liegen."
+        "Der Hafen war winzig und nur für die Boote der Fischer geeignet.",
+        "Der Hafen war groß, aber ohne Leuchtturm und nachts gesperrt.",
+        "Die Schiffe durften nicht einlaufen und ankerten weit draußen."
       ],
-      "explanation": "Strabon beschreibt die Infrastruktur, die Alexandria zum Handelszentrum machte.",
+      "explanation": "Der Text beschreibt Hafen und Leuchtturm, die Alexandria zum Handelszentrum machten.",
       "wissen": "Strabon bereiste die Region. Seine Geographie ist wichtige Quelle für hellenistische Stadtanlagen."
     }
   ]
@@ -1396,9 +1398,9 @@ const alexGeschichten: BioBank = {
       "prompt": "Warum vermischen sich bei Alexander Geschichte und Legende?",
       "answer": "Autoren stilisierten Heldentaten",
       "wrong": [
-        "Weil es keine Quellen gibt",
-        "Weil er im 20. Jh. lebte",
-        "Weil er anonym blieb"
+        "Weil über sein Leben gar nichts überliefert ist",
+        "Weil er alle Berichte eigenhändig verbrennen ließ",
+        "Weil seine Taten erst im Mittelalter geschahen"
       ],
       "explanation": "Berichte stammen von späteren Autoren und sind teils panegyrisch.",
       "wissen": "Berichte stammen von späteren Autoren und sind teils panegyrisch. Wundererzählungen wuchsen an. Quellenkritik trennt Plausibles von Ausschmückung.",
@@ -1411,11 +1413,11 @@ const alexGeschichten: BioBank = {
     {
       "concept": "ge:k5:ag:knot",
       "prompt": "Was meint die Sage vom gordischen Knoten?",
-      "answer": "Alexander löst ein unlösbares Problem",
+      "answer": "Alexander „löst“ ein unlösbares Problem",
       "wrong": [
-        "Er erfindet die Dampfmaschine",
-        "Er baut die Berliner Mauer",
-        "Er druckt die Gutenberg-Bibel"
+        "Alexander knüpft ein Bündnis mit den Persern",
+        "Alexander zähmt ein wildes, scheues Pferd",
+        "Alexander gründet eine Stadt am Nildelta"
       ],
       "explanation": "Der gordische Knoten stand für eine scheinbar unlösbare Aufgabe.",
       "wissen": "Der gordische Knoten stand für eine scheinbar unlösbare Aufgabe. Die Erzählung stilisiert Entschlossenheit. Der historische Kern ist unsicher.",
@@ -1430,9 +1432,9 @@ const alexGeschichten: BioBank = {
       "prompt": "Welche Episode stilisiert göttliche Legitimation?",
       "answer": "Besuch des Orakels von Siwa",
       "wrong": [
-        "Krönung in Aachen 800",
-        "Reformation 1517",
-        "1848 in Frankfurt"
+        "Die Zähmung des Pferdes Bukephalos",
+        "Die Umkehr des Heeres in Indien",
+        "Die Hochzeit mit der Fürstentochter Roxane"
       ],
       "explanation": "In Siwa soll Alexander als Sohn Ammons bestätigt worden sein.",
       "wissen": "In Siwa soll Alexander als Sohn Ammons bestätigt worden sein. Das stützt Herrscherideologie. Ob es genau so geschah, ist unklar.",
@@ -1447,9 +1449,9 @@ const alexGeschichten: BioBank = {
       "prompt": "Was sollten Schüler bei Heldengeschichten prüfen?",
       "answer": "Ob sie Macht verherrlichen und Opfer ausblenden",
       "wrong": [
-        "Ob sie nur aus Emojis bestehen",
-        "Ob sie immer falsch datiert sind",
-        "Ob sie nur Mathematik sind"
+        "Ob der Held alle Schlachten gewonnen hat",
+        "Ob die Geschichte spannend genug erzählt ist",
+        "Ob sie schon lange weitererzählt wird"
       ],
       "explanation": "Heldenerzählungen selektieren Ruhm.",
       "wissen": "Heldenerzählungen selektieren Ruhm. Multiperspektivität fragt nach Unterworfenen. Geschichte ist mehr als Siegererzählung.",
@@ -1464,9 +1466,9 @@ const alexGeschichten: BioBank = {
       "prompt": "Warum gibt es keine Autobiografie Alexanders?",
       "answer": "Erhaltene Berichte stammen von späteren Autoren",
       "wrong": [
-        "Weil er im Internet schrieb",
-        "Weil er nie existierte",
-        "Weil Rom 2020 alles vernichtete"
+        "Weil man damals noch keine Schrift kannte",
+        "Weil er selbst weder lesen noch schreiben konnte",
+        "Weil die Perser alle seine Bücher verbrannten"
       ],
       "explanation": "Zeitgenössische Hofberichte sind verloren.",
       "wissen": "Zeitgenössische Hofberichte sind verloren. Spätere Historiker erhöhen Unsicherheit. Vergleich mehrerer Traditionen ist nötig.",
@@ -1557,17 +1559,17 @@ const alexGeschichten: BioBank = {
       "concept": "ge:k5:ag:m1",
       "question": "Welche drei Legenden ranken sich um Alexander?",
       "correct": [
-        "Gordischer Knoten (durchhauen / lösen)",
-        "Orakel von Siwa (Sohn des Ammon/Zeus)",
-        "Bukephalos (unzähmbares Pferd, nur Alexander reitet es)"
+        "Das Lösen des gordischen Knotens",
+        "Der Besuch beim Orakel von Siwa",
+        "Die Zähmung des Pferdes Bukephalos"
       ],
       "wrong": [
-        "Er erfand den Buchdruck.",
-        "Er baute die Chinesische Mauer.",
-        "Er flog mit einem Drachen zum Mond."
+        "Er erfand den Buchdruck mit beweglichen Lettern.",
+        "Er ließ die Chinesische Mauer bauen.",
+        "Er flog auf einem Drachen bis zum Mond."
       ],
       "explanation": "Knoten, Siwa, Bukephalos — klassische Alexanderlegenden.",
-      "wissen": "Diese Episoden dienen Herrscherideologie: Entschlossenheit, göttliche Abstammung, Beherrschung der Natur."
+      "wissen": "Diese Episoden dienen Herrscherideologie: Entschlossenheit, göttliche Abstammung, Beherrschung der Natur. Antike Autoren wie Plutarch überliefern sie mit unterschiedlicher Ausschmückung."
     }
   ],
   "causeEffects": [
@@ -1599,16 +1601,16 @@ const alexGeschichten: BioBank = {
   "sources": [
     {
       "concept": "ge:k5:ag:src1",
-      "question": "Was schreibt Plutarch über Alexanders Tod?",
+      "question": "Was sagt dieser Text über Alexanders Tod?",
       "sourceText": "Manche sagen, er sei an einer Krankheit gestorben; andere, er sei vergiftet worden. Die Ärzte aber gaben keine klare Auskunft.",
-      "sourceLabel": "Plutarch, Alexander 75, 2. Jh. n. Chr.",
+      "sourceLabel": "Beispieltext, angelehnt an Plutarch (um 100 n. Chr.)",
       "sourceKind": "antike Quelle",
-      "attribution": "Plutarch, gemeinfrei",
-      "correct": "Plutarch nennt Krankheit und Gift als mögliche Todesursachen — sicher ist keins.",
+      "attribution": "erfundener Beispieltext, kein wörtliches Zitat",
+      "correct": "Krankheit und Gift werden genannt, sicher ist keines.",
       "wrong": [
-        "Er wurde im Kampf erschlagen.",
-        "Er starb an Altersschwäche in Makedonien.",
-        "Er vergiftete sich selbst absichtlich."
+        "Er wurde in Babylon im Kampf mit Feinden erschlagen.",
+        "Er starb in Makedonien friedlich an Altersschwäche.",
+        "Er wurde ganz sicher von seinen Feinden vergiftet."
       ],
       "explanation": "Plutarch wägt Varianten ab. Die Todesursache (Fieber, Malaria, Typhus, Gift) ist bis heute ungeklärt.",
       "wissen": "Plutarch nutzte frühere Quellen (Aristobulos, Ptolemaios). Sein Fokus liegt auf Charakter und Moral, nicht nur Fakten."
@@ -1617,11 +1619,11 @@ const alexGeschichten: BioBank = {
 }
 
 export const GESCHICHTE_K5_GENERATORS: Record<string, Topic['generate']> = {
-  'ge-k5-lb1-orientierung': bankGenerate(orientierung),
-  'ge-k5-lb2-steinzeit-hochkultur': bankGenerate(steinzeit),
-  'ge-k5-lb3-griechenland': bankGenerate(griechenland),
-  'ge-k5-lb4-mensch-natur': bankGenerate(menschNatur),
-  'ge-k5-lbw-hellenismus-alexander': bankGenerate(alexander),
-  'ge-k5-lbw-hellenismus-alexandria': bankGenerate(alexandria),
-  'ge-k5-lbw-hellenismus-geschichten': bankGenerate(alexGeschichten),
+  'ge-k5-lb1-orientierung': geschichteBankGenerate(orientierung),
+  'ge-k5-lb2-steinzeit-hochkultur': geschichteBankGenerate(steinzeit),
+  'ge-k5-lb3-griechenland': geschichteBankGenerate(griechenland),
+  'ge-k5-lb4-mensch-natur': geschichteBankGenerate(menschNatur),
+  'ge-k5-lbw-hellenismus-alexander': geschichteBankGenerate(alexander),
+  'ge-k5-lbw-hellenismus-alexandria': geschichteBankGenerate(alexandria),
+  'ge-k5-lbw-hellenismus-geschichten': geschichteBankGenerate(alexGeschichten),
 }

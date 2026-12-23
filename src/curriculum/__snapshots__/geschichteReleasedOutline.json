@@ -1,0 +1,395 @@
+[
+ {
+  "id": "ge-k6-lb1-jahreszahlen",
+  "title": "Jahreszahlen (nur LB1)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "753",
+   "500",
+   "264",
+   "146"
+  ]
+ },
+ {
+  "id": "ge-k6-lb1-chronologie",
+  "title": "Chronologie (Reihenfolge)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zeitstrahl",
+   "Reihenfolge"
+  ]
+ },
+ {
+  "id": "ge-k6-lb1-anfaenge",
+  "title": "Die Anfänge Roms",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Romulus",
+   "Etrusker",
+   "Tiber"
+  ]
+ },
+ {
+  "id": "ge-k6-lb1-begriffe",
+  "title": "Senat, Republik, Patrizier und Plebejer",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Senat",
+   "Patrizier",
+   "Plebejer"
+  ]
+ },
+ {
+  "id": "ge-k6-lb1-aemter",
+  "title": "Ämter und Institutionen der Republik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Konsuln",
+   "Volkstribune",
+   "Magistrate"
+  ]
+ },
+ {
+  "id": "ge-k6-lb1-punische-kriege",
+  "title": "Punische Kriege – Rom und Karthago",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Hannibal",
+   "Karthago",
+   "Scipio"
+  ]
+ },
+ {
+  "id": "ge-k6-lb1-weltreich",
+  "title": "Vom Stadtstaat zum Weltreich (Mare Nostrum)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Weltreich",
+   "Mittelmeer",
+   "Karte"
+  ]
+ },
+ {
+  "id": "ge-k6-lb1-buergerrecht",
+  "title": "Was bringt das Bürgerrecht?",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bürgerrecht",
+   "Rechte"
+  ]
+ },
+ {
+  "id": "ge-k6-lb1-rom",
+  "title": "Prägende Wirkung für Europa",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Latein",
+   "Recht",
+   "Straßen"
+  ]
+ },
+ {
+  "id": "ge-k6-lb2-mittelalter",
+  "title": "Mittelalter – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Mittelalter",
+   "Herrschaft",
+   "Leben"
+  ]
+ },
+ {
+  "id": "ge-k6-lb2-frankenreich",
+  "title": "Frankenreich und Karl der Große",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Völkerwanderung",
+   "Frankenreich",
+   "Karl der Große"
+  ]
+ },
+ {
+  "id": "ge-k6-lb2-reichsbildung",
+  "title": "Reichsteilung und Staatenbildung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Reichsteilung",
+   "Nachfolgestaaten",
+   "Karten"
+  ]
+ },
+ {
+  "id": "ge-k6-lb2-missionierung",
+  "title": "Missionierung und Christianisierung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Mission",
+   "Christentum",
+   "Bekehrung"
+  ]
+ },
+ {
+  "id": "ge-k6-lb2-ostkolonisation",
+  "title": "Ostkolonisation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Ostsiedlung",
+   "Kolonisation",
+   "Landesausbau"
+  ]
+ },
+ {
+  "id": "ge-k6-lb2-heiliges-reich",
+  "title": "Heiliges Römisches Reich",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "HRR",
+   "Kaiser",
+   "Spätmittelalter"
+  ]
+ },
+ {
+  "id": "ge-k6-lb2-weltlich-geistlich",
+  "title": "Weltliche und geistliche Macht",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kaiser",
+   "Papst",
+   "Investitur"
+  ]
+ },
+ {
+  "id": "ge-k6-lb2-lehnswesen",
+  "title": "Lehnswesen und Vasallität",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Lehen",
+   "Vasall",
+   "Treueeid"
+  ]
+ },
+ {
+  "id": "ge-k6-lb2-grundherrschaft",
+  "title": "Grundherrschaft, Abgaben und Dienste",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Grundherrschaft",
+   "Frondienst",
+   "Abgaben"
+  ]
+ },
+ {
+  "id": "ge-k6-lb2-alltag-staende",
+  "title": "Ständeordnung und Alltag",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Stände",
+   "Bauern",
+   "Adel"
+  ]
+ },
+ {
+  "id": "ge-k6-lb2-staedte",
+  "title": "Stadt, Bürger, Zünfte und Hanse",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Markt",
+   "Zunft",
+   "Hanse",
+   "Patrizier"
+  ]
+ },
+ {
+  "id": "ge-k6-lb2-burg-ritter",
+  "title": "Burg, Rittertum und höfische Kultur",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Burg",
+   "Ritter",
+   "Minne"
+  ]
+ },
+ {
+  "id": "ge-k6-lb2-alltag-froemmigkeit",
+  "title": "Christliche Durchdringung des Alltags",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Pfarrkirche",
+   "Festkalender",
+   "Volksfrömmigkeit"
+  ]
+ },
+ {
+  "id": "ge-k6-lb2-kloester",
+  "title": "Klöster: Lebensform und Ausstrahlung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kloster",
+   "Mönche",
+   "Regel"
+  ]
+ },
+ {
+  "id": "ge-k6-lb3-religionen",
+  "title": "Religionen und Kulturen – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Religion",
+   "Kultur",
+   "Begegnung"
+  ]
+ },
+ {
+  "id": "ge-k6-lb3-juden",
+  "title": "Juden als Minderheit und Mitgestalter",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Juden",
+   "Handel",
+   "Bildung",
+   "Medizin"
+  ]
+ },
+ {
+  "id": "ge-k6-lb3-juden-verfolgung",
+  "title": "Duldung, Verfolgung und Pogrome",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Ghetto",
+   "Pogrom",
+   "Schwarzer Tod"
+  ]
+ },
+ {
+  "id": "ge-k6-lb3-islam",
+  "title": "Entstehung und Ausbreitung des Islams",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Mekka",
+   "Medina",
+   "Koran"
+  ]
+ },
+ {
+  "id": "ge-k6-lb3-kreuzzuege",
+  "title": "Kreuzzüge und „Heilige Kriege“",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kreuzzug",
+   "Dschihad",
+   "Jerusalem"
+  ]
+ },
+ {
+  "id": "ge-k6-lb3-al-andalus",
+  "title": "Südspanien: Austausch und Duldung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Al-Andalus",
+   "Córdoba",
+   "Konvivenz"
+  ]
+ },
+ {
+  "id": "ge-k6-lb3-kulturtransfer",
+  "title": "Medizin, Wissenschaft und Handel",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wissenschaft",
+   "Medizin",
+   "Handel"
+  ]
+ },
+ {
+  "id": "ge-k6-lb3-begegnung",
+  "title": "Absolutheitsanspruch, Duldung und Austausch",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Toleranz",
+   "Konflikt",
+   "Austausch"
+  ]
+ },
+ {
+  "id": "ge-k6-lb3-toleranz-heute",
+  "title": "Kulturelle Vielfalt und Toleranz heute",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Vielfalt",
+   "Toleranz",
+   "Religionsfreiheit"
+  ]
+ },
+ {
+  "id": "ge-k6-lb4-buerger",
+  "title": "Durch die Zeiten: Erziehung zum Bürger",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bürger",
+   "Erziehung"
+  ]
+ },
+ {
+  "id": "ge-k6-lbw-besiedlung",
+  "title": "Regionalgeschichte – Besiedlung Sachsens",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Sachsen",
+   "Besiedlung"
+  ]
+ },
+ {
+  "id": "ge-k6-lbw-kurfuerstentum",
+  "title": "Regionalgeschichte – Sachsens Weg zum Kurfürstentum",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Sachsen",
+   "Kurfürstentum"
+  ]
+ },
+ {
+  "id": "ge-k6-lbw-selbstverstaendnis",
+  "title": "Regionalgeschichte – Ausdrucksformen sächsischen Selbstverständnisses",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Sachsen",
+   "Identität"
+  ]
+ }
+]

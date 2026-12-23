@@ -2,6 +2,10 @@ import type { Task, UserInput } from '../curriculum/types'
 import { bcTouched } from '../lib/barChartLogic'
 import { cdTouched } from '../lib/curveDrawLogic'
 import { fwTouched } from '../lib/foodWebLogic'
+import { tlTouched } from '../lib/timelineLogic'
+import { saTouched } from '../lib/sourceAnalysisLogic'
+import { hmTouched } from '../lib/historyMapLogic'
+import { csTouched } from '../lib/constitutionLogic'
 import { ckTouched } from '../lib/clockLogic'
 import { symTouched } from '../lib/symmetryDrawLogic'
 import { pcTouched } from '../lib/pieChartLogic'
@@ -103,6 +107,18 @@ export function examAnswerAttempted(_task: Task, input: UserInput): boolean {
     case 'foodWeb':
       // Untouched = no arrow drawn and no role assigned (the cards and fixed arrows are not an answer).
       return fwTouched(input)
+    case 'timeline':
+      // Untouched = no card placed, no end set, nothing typed.
+      return tlTouched(input)
+    case 'historyMap':
+      // Untouched = nothing marked, coloured or laid.
+      return hmTouched(input)
+    case 'constitution':
+      // Untouched = no box filled, no arrow drawn, nothing assigned or marked.
+      return csTouched(input)
+    case 'sourceAnalysis':
+      // Untouched = nothing marked and no meaning assigned.
+      return saTouched(input)
     case 'curveDraw':
       // Untouched = nothing drawn (an empty curve is not an answer).
       return cdTouched(input.curve)

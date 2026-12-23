@@ -6,6 +6,9 @@
  * Biologie (bi-*) ist seit 17.12.2026 freigegeben und steht hier nicht mehr (Nutzer-Freigabe).
  */
 export const PLACEHOLDER_NEU_TOPIC_IDS: ReadonlySet<string> = new Set([
+  'ge-k9-lb3-krieg-folgen',
+  'ge-k9-lb3-krieg-verlauf',
+  'ge-lk11-lbw-usa',
   'ge-gk-lb1-aufklaerung-staat',
   'ge-gk-lb1-buergertum',
   'ge-gk-lb1-geschlecht-recht',
@@ -27,7 +30,6 @@ export const PLACEHOLDER_NEU_TOPIC_IDS: ReadonlySet<string> = new Set([
   'ge-gk-lb3-opposition-ost',
   'ge-gk-lb3-quellen-diktatur',
   'ge-gk-lb3-sicherheitsorgane',
-  'ge-gk-lb3-sowjet-system',
   'ge-gk-lb3-vergleich-diktaturen',
   'ge-gk-lb3-wirtschaft-plan',
   'ge-gk-lb4-abrüstung',
@@ -35,9 +37,6 @@ export const PLACEHOLDER_NEU_TOPIC_IDS: ReadonlySet<string> = new Set([
   'ge-gk-lb4-friedensordnungen',
   'ge-gk-lb4-kriegsursachen',
   'ge-gk-lb4-uno-system',
-  'ge-gk-lbw-biografie',
-  'ge-gk-lbw-medienprojekt',
-  'ge-gk-lbw-regional-os',
   'ge-k10-lb1-blockbildung',
   'ge-k10-lb1-feindbilder',
   'ge-k10-lb1-potsdam',
@@ -60,7 +59,6 @@ export const PLACEHOLDER_NEU_TOPIC_IDS: ReadonlySet<string> = new Set([
   'ge-k6-lb4-rom',
   'ge-k6-lb4-stadt',
   'ge-k6-lb4-vergleich',
-  'ge-k6-lbw-regional',
   'ge-k7-lb1-amerika-hochkultur',
   'ge-k7-lb1-erfindungen-weltbild',
   'ge-k7-lb1-humanismus',
@@ -143,8 +141,6 @@ export const PLACEHOLDER_NEU_TOPIC_IDS: ReadonlySet<string> = new Set([
   'ge-lk11-lb2-vergleich',
   'ge-lk11-lb2-vorindustriell-merkmale',
   'ge-lk11-lb2-wirtschaft',
-  'ge-lk11-lbw-debatte',
-  'ge-lk11-lbw-projekt-partizipation',
   'ge-lk12-lb1-akteure',
   'ge-lk12-lb1-alltag',
   'ge-lk12-lb1-erinnerung',
@@ -331,7 +327,7 @@ export function isNeuTopic(id: string): boolean {
 /** Counts by subject at generation time (for docs / sanity checks). */
 export const PLACEHOLDER_NEU_COUNTS = {
   "Biologie": 0,
-  "Geschichte": 177,
+  "Geschichte": 180,
   "Physik": 0,
   "Oberschule": 74,
   "Sekundarschule": 28,

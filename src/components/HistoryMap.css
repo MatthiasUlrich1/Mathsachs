@@ -1,0 +1,371 @@
+.hm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0 4px;
+  width: 100%;
+  box-sizing: border-box;
+  color: var(--graphite);
+}
+
+.hm__instruction,
+.hm__hints {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--pencil);
+  text-align: center;
+  max-width: 640px;
+}
+
+.hm__hints {
+  list-style: none;
+  padding: 0;
+  color: var(--graphite);
+}
+
+.hm__maps {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  width: 100%;
+  max-width: 640px;
+}
+
+/* Two states: below each other on phones, side by side when there is room. */
+.hm__maps--two {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr));
+  max-width: 960px;
+}
+
+.hm__figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: center;
+  min-width: 0;
+}
+
+.hm__head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 8px;
+  justify-content: center;
+  align-items: baseline;
+  font-size: 0.85rem;
+}
+
+.hm__note {
+  padding: 0 6px;
+  border: 1px solid var(--pencil);
+  border-radius: var(--radius-chip);
+  font-size: 0.75rem;
+}
+
+/* Tall maps are limited in height on large screens, but never narrower than a phone. */
+.hm__board {
+  width: 100%;
+  max-width: max(343px, calc(70vh * var(--hm-ratio, 1)));
+}
+
+.hm__svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line);
+  touch-action: manipulation;
+}
+
+.hm__svg path:not(.hm__hatch) {
+  vector-effect: non-scaling-stroke;
+  stroke-linejoin: round;
+}
+
+.hm__water {
+  fill: color-mix(in srgb, var(--ink) 26%, var(--surface));
+}
+
+.hm__land {
+  fill: color-mix(in srgb, var(--pencil) 10%, var(--surface));
+}
+
+/* Same colour as the land: the coast sources are country polygons, modern borders must not show. */
+.hm__coast {
+  stroke: color-mix(in srgb, var(--pencil) 10%, var(--surface));
+  stroke-width: 0.8px;
+}
+
+.hm__region {
+  fill: var(--surface);
+  stroke: var(--pencil);
+  stroke-width: 1px;
+}
+
+.hm__svg.is-editable .hm__region.is-open,
+.hm__svg.is-editable .hm__place {
+  cursor: pointer;
+}
+
+.hm__region.is-marked {
+  fill: var(--marker);
+  stroke: var(--graphite);
+  stroke-width: 2.5px;
+}
+
+.hm__region.is-right {
+  stroke: var(--tick);
+  stroke-width: 3px;
+}
+
+.hm__region.is-wrong {
+  stroke: var(--correction);
+  stroke-width: 3px;
+  stroke-dasharray: 5 3;
+}
+
+.hm__region.is-missed {
+  stroke: var(--tick);
+  stroke-width: 3px;
+  stroke-dasharray: 2 3;
+}
+
+.hm__focus {
+  fill: color-mix(in srgb, var(--marker) 14%, var(--surface));
+  stroke: var(--graphite);
+  stroke-width: 1.5px;
+}
+
+.hm__river {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 0.8px;
+  opacity: 0.65;
+}
+
+.hm__line {
+  fill: none;
+  stroke: var(--pencil);
+  stroke-width: 0.6px;
+}
+
+.hm__label,
+.hm__name {
+  fill: var(--graphite);
+  stroke: var(--surface);
+  stroke-width: 0.25em;
+  paint-order: stroke;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.hm__place circle {
+  fill: var(--surface);
+  stroke: var(--graphite);
+  stroke-width: 2px;
+  vector-effect: non-scaling-stroke;
+}
+
+.hm__place > text:not(.hm__name) {
+  fill: var(--graphite);
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.hm__place.is-marked circle {
+  fill: var(--marker);
+  stroke-width: 3.5px;
+}
+
+/* The dot turns yellow in both themes: its number needs a dark colour that exists in both. */
+.hm__place.is-marked > text:not(.hm__name) {
+  fill: var(--surface);
+  stroke: var(--graphite);
+  stroke-width: 0.3em;
+  paint-order: stroke;
+}
+
+.hm__place.is-right circle {
+  stroke: var(--tick);
+}
+
+.hm__place.is-wrong circle {
+  stroke: var(--correction);
+  stroke-dasharray: 4 2;
+}
+
+.hm__place.is-missed circle {
+  stroke: var(--tick);
+  stroke-dasharray: 2 2;
+}
+
+.hm__arrow line {
+  stroke: var(--graphite);
+  stroke-width: 2.5px;
+}
+
+.hm__arrow polygon {
+  fill: var(--graphite);
+}
+
+.hm__arrow.hm-arrow-solution line {
+  stroke: var(--tick);
+  stroke-dasharray: 5 4;
+}
+
+.hm__arrow.hm-arrow-solution polygon {
+  fill: var(--tick);
+}
+
+.hm__fill {
+  fill: color-mix(in srgb, var(--ink) 30%, var(--surface));
+}
+
+.hm__fill--c2 {
+  fill: color-mix(in srgb, var(--correction) 32%, var(--surface));
+}
+
+.hm__fill--c3 {
+  fill: color-mix(in srgb, var(--tick) 32%, var(--surface));
+}
+
+.hm__fill--c4 {
+  fill: color-mix(in srgb, var(--marker) 60%, var(--surface));
+}
+
+.hm__fill--c5 {
+  fill: color-mix(in srgb, var(--pencil) 45%, var(--surface));
+}
+
+.hm__hatch {
+  fill: none;
+  stroke: var(--graphite);
+  stroke-width: 1.2;
+}
+
+.hm__categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.hm__category,
+.hm__item,
+.hm__tool {
+  font: inherit;
+  font-size: 0.9rem;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.35rem 0.6rem;
+  color: var(--graphite);
+  background: var(--surface);
+  border: 2px solid var(--line);
+  border-radius: var(--radius-control);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.hm__category {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.hm__swatch {
+  width: 22px;
+  height: 22px;
+  border: 1px solid var(--graphite);
+}
+
+.hm__category.is-active {
+  border-color: var(--ink);
+  background: color-mix(in srgb, var(--marker) 30%, var(--surface));
+  font-weight: 700;
+}
+
+.hm__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 720px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 6px;
+}
+
+.hm__item {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  /* room for the status line, so the rows do not move when a mark appears */
+  min-height: 56px;
+  text-align: left;
+}
+
+.hm__item.is-marked {
+  border-color: var(--ink);
+  background: color-mix(in srgb, var(--marker) 25%, var(--surface));
+}
+
+.hm__item.is-right {
+  border-color: var(--tick);
+}
+
+.hm__item.is-wrong {
+  border-color: var(--correction);
+}
+
+.hm__item.is-missed {
+  border-color: var(--tick);
+  border-style: dashed;
+}
+
+.hm__item:disabled,
+.hm__category:disabled {
+  cursor: default;
+  color: var(--graphite);
+  opacity: 1;
+}
+
+.hm__tool:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+
+.hm__nr {
+  flex: none;
+  min-width: 1.5em;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.hm__body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.hm__status {
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.hm__status-line {
+  margin: 0;
+  min-height: 1.2em;
+  font-size: 0.85rem;
+  color: var(--pencil);
+}
+
+.hm__credit {
+  margin: 0;
+  max-width: 640px;
+  font-size: 0.72rem;
+  color: var(--pencil);
+  text-align: center;
+}
