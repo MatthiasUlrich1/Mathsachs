@@ -1262,7 +1262,7 @@ const ROM = topic('rom', 'Pater familias', [
   ],
   [
     'quintilian',
-    'Quintilian war ein berühmter Lehrer der Redekunst. Schläge waren im Unterricht seiner Zeit üblich.',
+    'Quintilian war ein berühmter Lehrer der Redekunst. Schläge gehörten damals zum Schulalltag.',
     source({
       mode: 'evidence',
       question: 'Tippe den Teil an, der Quintilians Meinung über Schläge begründet.',

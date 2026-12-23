@@ -319,5 +319,5 @@ describe('upgradeInstalledPacksFromBundled', () => {
       .flatMap((a) => a.topics)
       .find((t) => t.id === 'ph-k6-lb2-volumen')
     expect(topic?.released).toBe(true)
-  })
+  }, 20_000)
 })

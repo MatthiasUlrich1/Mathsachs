@@ -147,3 +147,5 @@ G2 läuft in vier Wellen. Nach jeder Welle wird im Browser geprüft und lokal co
 - `ge-k6-lbw-regional` wird gestrichen.
 - „Wenn du soweit bist starte die einzelnen Wellen“ und „mach weiter wie mit Klasse 5 und 6“: Wellen 1–4 nacheinander ohne Rückfrage.
 - „Ja, überarbeiten“: In den freigegebenen K6-Themen werden die Antwortoptionen ausgeglichen (richtige Antwort nicht an Länge oder albernen Distraktoren erkennbar). Fragen, Inhalte, Titel und Aufgabenarten bleiben gleich.
+
+- 23.12.2026: Welle 1 (Klasse 5 und 6) fertig und lokal committet. Die 9 leeren `lbw`-Themen ohne amtlichen Wahlbereich sind Pflichtstoff und stehen jetzt im passenden Lernbereich (K8 → LB2, K9 → LB3, K10 → LB2). Die IDs bleiben.

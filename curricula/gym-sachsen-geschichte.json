@@ -4,8 +4,8 @@
   "region": "Sachsen",
   "school": "Gymnasium",
   "subject": "Geschichte",
-  "version": "1.14.0",
-  "changelog": "Oberstufe neu gegliedert (81 Leistungskurs-Titel nach Lehrplan, Grundkurs-Umwidmungen), sechs Oberstufen-Themen und ein leeres Klasse-6-Thema gestrichen, neu und gesperrt: Partizipation in den USA und zwei Themen zum Zweiten Weltkrieg; Fakten in den Aufgaben geprüft und korrigiert. Neu und gesperrt: Aufgabenkopien für Klasse 5 und 6 mit Karten, Zeitstrahlen, Quellen, Verfassungsschemata und Bildern. 386 Themen.",
+  "version": "1.15.0",
+  "changelog": "Neu und gesperrt: Aufgabenkopien für Klasse 7 und 8 mit Karten, Zeitstrahlen, Quellen, Verfassungsschemata und Bildern; neun leere Wahlbereich-Themen der Klassen 8 bis 10 ihren Pflicht-Lernbereichen zugeordnet. 419 Themen.",
   "official": [
     {
       "id": "geschichte-klasse-5",
@@ -1814,6 +1814,19 @@
               ]
             },
             {
+              "id": "ge-k7-lb1-neuzeit__neu",
+              "title": "Aufbruch in die Neuzeit – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Neuzeit",
+                "Menschenbild"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k7-lb1-renaissance",
               "title": "Renaissance und Humanismus",
               "pointsPerTask": 10,
@@ -1825,6 +1838,20 @@
                 "Humanismus",
                 "Buchdruck"
               ]
+            },
+            {
+              "id": "ge-k7-lb1-renaissance__neu",
+              "title": "Renaissance und Humanismus · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Renaissance",
+                "Humanismus",
+                "Buchdruck"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k7-lb1-entdeckungen",
@@ -1840,6 +1867,20 @@
               ]
             },
             {
+              "id": "ge-k7-lb1-entdeckungen__neu",
+              "title": "Entdeckungsfahrten und globale Verflechtung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "1492",
+                "Kolumbus",
+                "Kolonialisierung"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k7-lb1-reformation-krieg",
               "title": "Reformation und Dreißigjähriger Krieg",
               "pointsPerTask": 10,
@@ -1851,6 +1892,20 @@
                 "Glaubensspaltung",
                 "Dreißigjähriger Krieg"
               ]
+            },
+            {
+              "id": "ge-k7-lb1-reformation-krieg__neu",
+              "title": "Reformation und Dreißigjähriger Krieg · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Luther",
+                "Glaubensspaltung",
+                "Dreißigjähriger Krieg"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k7-lb1-amerika-hochkultur",
@@ -1865,7 +1920,8 @@
                 "Indigene",
                 "Europäisierung",
                 "Kolonialismus"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k7-lb1-erfindungen-weltbild",
@@ -1880,7 +1936,8 @@
                 "Feuerwaffen",
                 "Weltbild",
                 "Entdeckungen"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k7-lb1-humanismus",
@@ -1892,7 +1949,8 @@
               "keywords": [
                 "humanismus",
                 "lb1"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -1914,6 +1972,19 @@
               ]
             },
             {
+              "id": "ge-k7-lb2-absolutismus__neu",
+              "title": "Absolutismus und Aufklärung – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Absolutismus",
+                "Aufklärung"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k7-lb2-absolutismus-frankreich",
               "title": "Absolutismus in Frankreich (Ludwig XIV.)",
               "pointsPerTask": 10,
@@ -1925,6 +1996,20 @@
                 "Versailles",
                 "Merkantilismus"
               ]
+            },
+            {
+              "id": "ge-k7-lb2-absolutismus-frankreich__neu",
+              "title": "Absolutismus in Frankreich (Ludwig XIV.) · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ludwig XIV.",
+                "Versailles",
+                "Merkantilismus"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k7-lb2-aufklaerung",
@@ -1940,6 +2025,20 @@
               ]
             },
             {
+              "id": "ge-k7-lb2-aufklaerung__neu",
+              "title": "Aufklärung: Vernunft und Kritik · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Vernunft",
+                "Gewaltenteilung",
+                "Toleranz"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k7-lb2-preussen-sachsen",
               "title": "Preußen und Sachsen im Absolutismus",
               "pointsPerTask": 10,
@@ -1951,6 +2050,20 @@
                 "August der Starke",
                 "Barock"
               ]
+            },
+            {
+              "id": "ge-k7-lb2-preussen-sachsen__neu",
+              "title": "Preußen und Sachsen im Absolutismus · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Friedrich II.",
+                "August der Starke",
+                "Barock"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k7-lb2-august-barock",
@@ -1965,7 +2078,8 @@
                 "Dresden",
                 "Repräsentation",
                 "Sachsen"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k7-lb2-machtstuetzzen",
@@ -1977,7 +2091,8 @@
               "keywords": [
                 "machtstuetzzen",
                 "lb2"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -1999,6 +2114,19 @@
               ]
             },
             {
+              "id": "ge-k7-lb3-alleinherrschaft__neu",
+              "title": "Beschränkung der Alleinherrschaft – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Herrschaft",
+                "Verfassung"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k7-lb3-england",
               "title": "England: Parlament und Bill of Rights",
               "pointsPerTask": 10,
@@ -2010,6 +2138,20 @@
                 "Parlament",
                 "Bill of Rights"
               ]
+            },
+            {
+              "id": "ge-k7-lb3-england__neu",
+              "title": "England: Parlament und Bill of Rights · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Magna Carta",
+                "Parlament",
+                "Bill of Rights"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k7-lb3-usa",
@@ -2025,6 +2167,20 @@
               ]
             },
             {
+              "id": "ge-k7-lb3-usa__neu",
+              "title": "USA: Unabhängigkeit und Verfassung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Unabhängigkeitserklärung",
+                "Verfassung",
+                "Zustimmung"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k7-lb3-franzoesische-revolution",
               "title": "Französische Revolution",
               "pointsPerTask": 10,
@@ -2036,6 +2192,20 @@
                 "Volkssouveränität",
                 "Bürgerrechte"
               ]
+            },
+            {
+              "id": "ge-k7-lb3-franzoesische-revolution__neu",
+              "title": "Französische Revolution · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "1789",
+                "Volkssouveränität",
+                "Bürgerrechte"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k7-lb3-napoleon",
@@ -2051,6 +2221,20 @@
               ]
             },
             {
+              "id": "ge-k7-lb3-napoleon__neu",
+              "title": "Napoleon und das Ende der Revolution · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Napoleon",
+                "Kaisertum",
+                "Europa"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k7-lb3-karikatur",
               "title": "Quellenart Karikatur",
               "pointsPerTask": 10,
@@ -2063,7 +2247,8 @@
                 "Quellenkritik",
                 "Bildquelle",
                 "Meinung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k7-lb3-konstitutionelle-monarchie",
@@ -2078,7 +2263,8 @@
                 "Verfassung",
                 "Parlament",
                 "Gewaltenteilung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k7-lb3-usa-mitwirkung",
@@ -2090,7 +2276,8 @@
               "keywords": [
                 "usa mitwirkung",
                 "lb3"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -2112,6 +2299,19 @@
               ]
             },
             {
+              "id": "ge-k7-lb4-legitimation__neu",
+              "title": "Längsschnitt: Legitimation von Herrschaft · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Herrschaft",
+                "Legitimation"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k7-lb4-gottesgnade",
               "title": "Gottesgnadentum und religiöse Begründung",
               "pointsPerTask": 10,
@@ -2121,7 +2321,8 @@
               "keywords": [
                 "Gottesgnadentum",
                 "Absolutismus"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k7-lb4-verfassung",
@@ -2133,7 +2334,8 @@
               "keywords": [
                 "Verfassung",
                 "Volkssouveränität"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -2153,6 +2355,18 @@
               ]
             },
             {
+              "id": "ge-k7-lbw-reformation-gerechtigkeit__neu",
+              "title": "Reformation und Anspruch auf soziale Gerechtigkeit · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reformation"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k7-lbw-reformation-sachsen",
               "title": "Sachsen – ein Kernland der Reformation",
               "pointsPerTask": 10,
@@ -2165,6 +2379,19 @@
               ]
             },
             {
+              "id": "ge-k7-lbw-reformation-sachsen__neu",
+              "title": "Sachsen – ein Kernland der Reformation · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reformation",
+                "Sachsen"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k7-lbw-reformation-katholisch",
               "title": "Reformation und katholische Reform",
               "pointsPerTask": 10,
@@ -2175,6 +2402,19 @@
                 "Reformation",
                 "katholisch"
               ]
+            },
+            {
+              "id": "ge-k7-lbw-reformation-katholisch__neu",
+              "title": "Reformation und katholische Reform · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reformation",
+                "katholisch"
+              ],
+              "neu": true
             }
           ]
         }
@@ -2213,6 +2453,20 @@
               ]
             },
             {
+              "id": "ge-k8-lb1-einheit-freiheit__neu",
+              "title": "Einheit und Freiheit – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bürgertum",
+                "Einheit",
+                "Freiheit"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k8-lb1-napoleon-wiener",
               "title": "Napoleon, Wiener Kongress und Deutscher Bund",
               "pointsPerTask": 10,
@@ -2224,6 +2478,20 @@
                 "Napoleon",
                 "Deutscher Bund"
               ]
+            },
+            {
+              "id": "ge-k8-lb1-napoleon-wiener__neu",
+              "title": "Napoleon, Wiener Kongress und Deutscher Bund · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wiener Kongress",
+                "Napoleon",
+                "Deutscher Bund"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k8-lb1-vormaerz-1848",
@@ -2239,6 +2507,20 @@
               ]
             },
             {
+              "id": "ge-k8-lb1-vormaerz-1848__neu",
+              "title": "Vormärz und Revolution 1848/49 · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Vormärz",
+                "1848",
+                "Paulskirche"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k8-lb1-kaiserreich",
               "title": "Reichsgründung und Kaiserreich",
               "pointsPerTask": 10,
@@ -2250,6 +2532,20 @@
                 "1871",
                 "Verfassung"
               ]
+            },
+            {
+              "id": "ge-k8-lb1-kaiserreich__neu",
+              "title": "Reichsgründung und Kaiserreich · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bismarck",
+                "1871",
+                "Verfassung"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k8-lb1-ideologien",
@@ -2264,7 +2560,8 @@
                 "Konservatismus",
                 "Ideologie",
                 "Vormärz"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k8-lb1-quellen-lied-denkmal",
@@ -2279,7 +2576,8 @@
                 "Denkmal",
                 "Geschichtskultur",
                 "Erinnerung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k8-lb1-reichseinigung",
@@ -2291,7 +2589,8 @@
               "keywords": [
                 "reichseinigung",
                 "lb1"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k8-lb1-reichsfeinde",
@@ -2303,7 +2602,8 @@
               "keywords": [
                 "reichsfeinde",
                 "lb1"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -2325,6 +2625,19 @@
               ]
             },
             {
+              "id": "ge-k8-lb2-industrialisierung__neu",
+              "title": "Industrialisierung – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Industrialisierung",
+                "Fortschritt"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k8-lb2-england",
               "title": "England als Pionier der Industriellen Revolution",
               "pointsPerTask": 10,
@@ -2336,6 +2649,20 @@
                 "Dampfmaschine",
                 "Fabrik"
               ]
+            },
+            {
+              "id": "ge-k8-lb2-england__neu",
+              "title": "England als Pionier der Industriellen Revolution · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "England",
+                "Dampfmaschine",
+                "Fabrik"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k8-lb2-deutschland",
@@ -2351,6 +2678,20 @@
               ]
             },
             {
+              "id": "ge-k8-lb2-deutschland__neu",
+              "title": "Industrialisierung in Deutschland · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zollverein",
+                "Eisenbahn",
+                "Hochindustrialisierung"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k8-lb2-folgen",
               "title": "Soziale Folgen: Stadt, Arbeit, Umwelt",
               "pointsPerTask": 10,
@@ -2362,6 +2703,20 @@
                 "Migration",
                 "Soziale Frage"
               ]
+            },
+            {
+              "id": "ge-k8-lb2-folgen__neu",
+              "title": "Soziale Folgen: Stadt, Arbeit, Umwelt · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verstädterung",
+                "Migration",
+                "Soziale Frage"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k8-lb2-vorindustrie",
@@ -2376,7 +2731,8 @@
                 "Zünfte",
                 "Wirtschaft",
                 "Industrialisierung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k8-lb2-soziale-frage",
@@ -2388,7 +2744,44 @@
               "keywords": [
                 "soziale frage",
                 "lb2"
-              ]
+              ],
+              "neu": true
+            },
+            {
+              "id": "ge-k8-lbw-alltag-industrie",
+              "title": "Alltag in der Industriegesellschaft",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "alltag industrie"
+              ],
+              "neu": true
+            },
+            {
+              "id": "ge-k8-lbw-migration",
+              "title": "Migration im 19. Jahrhundert",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "migration"
+              ],
+              "neu": true
+            },
+            {
+              "id": "ge-k8-lbw-technikfolgen",
+              "title": "Technikfolgen und Fortschrittsdebatte",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "technikfolgen"
+              ],
+              "neu": true
             }
           ]
         },
@@ -2410,6 +2803,19 @@
               ]
             },
             {
+              "id": "ge-k8-lb3-kinderarbeit__neu",
+              "title": "Längsschnitt: Industrialisierung und Kinderarbeit · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kinderarbeit",
+                "Industrialisierung"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k8-lb3-schutzgesetze",
               "title": "Kinderschutz und Fabrikgesetze",
               "pointsPerTask": 10,
@@ -2419,7 +2825,8 @@
               "keywords": [
                 "Fabrikgesetz",
                 "Arbeitsschutz"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k8-lb3-schule",
@@ -2431,7 +2838,8 @@
               "keywords": [
                 "Schulpflicht",
                 "Bildung"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -2453,6 +2861,19 @@
               ]
             },
             {
+              "id": "ge-k8-lb4-nationalismus-wk1__neu",
+              "title": "Nationalismus und Erster Weltkrieg – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nationalismus",
+                "Erster Weltkrieg"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k8-lb4-imperialismus",
               "title": "Imperialismus und Kolonialpolitik",
               "pointsPerTask": 10,
@@ -2464,6 +2885,20 @@
                 "Kolonialismus",
                 "Großmächte"
               ]
+            },
+            {
+              "id": "ge-k8-lb4-imperialismus__neu",
+              "title": "Imperialismus und Kolonialpolitik · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Imperialismus",
+                "Kolonialismus",
+                "Großmächte"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k8-lb4-buendnisse",
@@ -2479,6 +2914,20 @@
               ]
             },
             {
+              "id": "ge-k8-lb4-buendnisse__neu",
+              "title": "Bündnispolitik und Wettrüsten · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bismarck",
+                "Bündnisse",
+                "Militarismus"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k8-lb4-ursachen-wk1",
               "title": "Ursachen und Kriegsschuldfrage 1914",
               "pointsPerTask": 10,
@@ -2490,6 +2939,20 @@
                 "Kriegsschuld",
                 "1914"
               ]
+            },
+            {
+              "id": "ge-k8-lb4-ursachen-wk1__neu",
+              "title": "Ursachen und Kriegsschuldfrage 1914 · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Julikrise",
+                "Kriegsschuld",
+                "1914"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k8-lb4-kriegsverlauf-wk1",
@@ -2504,7 +2967,8 @@
                 "Materialschlacht",
                 "Heimatfront",
                 "1918"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k8-lb4-wettruesten",
@@ -2516,7 +2980,8 @@
               "keywords": [
                 "wettruesten",
                 "lb4"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -2537,6 +3002,19 @@
               ]
             },
             {
+              "id": "ge-k8-lbw-kriegstechnik__neu",
+              "title": "Neue Dimension von Krieg – Kriegsführung und Kriegstechnik im Ersten Weltkrieg · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Erster Weltkrieg",
+                "Kriegstechnik"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k8-lbw-alltag",
               "title": "Neue Dimension von Krieg – Alltag im Ersten Weltkrieg",
               "pointsPerTask": 10,
@@ -2548,6 +3026,20 @@
                 "Feldpost",
                 "Alltag"
               ]
+            },
+            {
+              "id": "ge-k8-lbw-alltag__neu",
+              "title": "Neue Dimension von Krieg – Alltag im Ersten Weltkrieg · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Heimatfront",
+                "Feldpost",
+                "Alltag"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k8-lbw-massenmedien",
@@ -2563,40 +3055,18 @@
               ]
             },
             {
-              "id": "ge-k8-lbw-alltag-industrie",
-              "title": "Alltag in der Industriegesellschaft",
+              "id": "ge-k8-lbw-massenmedien__neu",
+              "title": "Neue Dimension von Krieg – Moderne Massenmedien im Ersten Weltkrieg · Neu (Prüfung)",
               "pointsPerTask": 10,
               "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
               "released": false,
               "tasksPerRound": 10,
               "keywords": [
-                "alltag industrie",
-                "lbw"
-              ]
-            },
-            {
-              "id": "ge-k8-lbw-migration",
-              "title": "Migration im 19. Jahrhundert",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "migration",
-                "lbw"
-              ]
-            },
-            {
-              "id": "ge-k8-lbw-technikfolgen",
-              "title": "Technikfolgen und Fortschrittsdebatte",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "technikfolgen",
-                "lbw"
-              ]
+                "Erster Weltkrieg",
+                "Medien",
+                "Propaganda"
+              ],
+              "neu": true
             }
           ]
         }
@@ -2868,6 +3338,39 @@
               ]
             },
             {
+              "id": "ge-k9-lbw-gedenkstaette",
+              "title": "Gedenkstättenarbeit",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "gedenkstaette"
+              ]
+            },
+            {
+              "id": "ge-k9-lbw-widerstand-formen",
+              "title": "Formen des Widerstands",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "widerstand formen"
+              ]
+            },
+            {
+              "id": "ge-k9-lbw-alltag-ns",
+              "title": "Alltag im Nationalsozialismus",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "alltag ns"
+              ]
+            },
+            {
               "id": "ge-k9-lb3-krieg-verlauf",
               "title": "Zweiter Weltkrieg: Verlauf und Vernichtungskrieg im Osten",
               "pointsPerTask": 10,
@@ -3008,42 +3511,6 @@
                 "Kultur",
                 "Weimar",
                 "NS"
-              ]
-            },
-            {
-              "id": "ge-k9-lbw-gedenkstaette",
-              "title": "Gedenkstättenarbeit",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "gedenkstaette",
-                "lbw"
-              ]
-            },
-            {
-              "id": "ge-k9-lbw-widerstand-formen",
-              "title": "Formen des Widerstands",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "widerstand formen",
-                "lbw"
-              ]
-            },
-            {
-              "id": "ge-k9-lbw-alltag-ns",
-              "title": "Alltag im Nationalsozialismus",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "alltag ns",
-                "lbw"
               ]
             }
           ]
@@ -3212,6 +3679,39 @@
                 "Ostpolitik",
                 "Grundlagenvertrag",
                 "Entspannung"
+              ]
+            },
+            {
+              "id": "ge-k10-lbw-alltag-ddr",
+              "title": "Alltag in der DDR",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "alltag ddr"
+              ]
+            },
+            {
+              "id": "ge-k10-lbw-opposition",
+              "title": "Opposition und Bürgerrecht",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "opposition"
+              ]
+            },
+            {
+              "id": "ge-k10-lbw-erinnerung-teilung",
+              "title": "Erinnerung an die Teilung",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "erinnerung teilung"
               ]
             },
             {
@@ -3404,42 +3904,6 @@
               "keywords": [
                 "Friedliche Revolution",
                 "Wiedervereinigung"
-              ]
-            },
-            {
-              "id": "ge-k10-lbw-alltag-ddr",
-              "title": "Alltag in der DDR",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "alltag ddr",
-                "lbw"
-              ]
-            },
-            {
-              "id": "ge-k10-lbw-opposition",
-              "title": "Opposition und Bürgerrecht",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "opposition",
-                "lbw"
-              ]
-            },
-            {
-              "id": "ge-k10-lbw-erinnerung-teilung",
-              "title": "Erinnerung an die Teilung",
-              "pointsPerTask": 10,
-              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
-              "released": false,
-              "tasksPerRound": 10,
-              "keywords": [
-                "erinnerung teilung",
-                "lbw"
               ]
             }
           ]
@@ -5447,5 +5911,5 @@
     }
   ],
   "extras": [],
-  "contentHash": "eea7ddfb"
+  "contentHash": "ffeec141"
 }

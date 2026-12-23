@@ -59,7 +59,30 @@
 
 .timeline__row {
   position: relative;
-  height: var(--tl-row);
+  display: flow-root;
+  min-height: var(--tl-row);
+}
+
+/* Invisible copy of the card text: every row is as high as its placed card needs, from the start (no jump while dragging). */
+.timeline__sizer {
+  visibility: hidden;
+  box-sizing: border-box;
+  width: var(--tl-card);
+  margin: 3px 0;
+  padding: 2px 4px;
+  border: 2px solid;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: center;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+  pointer-events: none;
+}
+
+.timeline__sizer::before {
+  content: attr(data-text);
 }
 
 .timeline__guide {
@@ -151,6 +174,14 @@
 .timeline__axis {
   position: relative;
   height: 66px;
+}
+
+/* Ends the guide lines of the rows at the axis line. */
+.timeline__axis::before {
+  content: '';
+  position: absolute;
+  inset: var(--tl-axis-line) 0 0;
+  background: var(--surface);
 }
 
 .timeline__line {

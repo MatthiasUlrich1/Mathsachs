@@ -212,6 +212,9 @@ export const Timeline: React.FC<TimelineProps> = ({ mode, axis, cards = [], give
     return solutionYear(id === 'a' ? 'b' : 'a')
   }
 
+  // Room for any date, without telling the right one.
+  const longestYear = [axis.min, axis.max].map(fmt).sort((a, b) => b.length - a.length)[0]!
+
   const bar = (from: number, to: number, kind: string) => {
     const f = tlFraction(axis, from)
     const t = tlFraction(axis, to)
@@ -246,16 +249,17 @@ export const Timeline: React.FC<TimelineProps> = ({ mode, axis, cards = [], give
         onPointerCancel={finish}
         onLostPointerCapture={finish}
       >
-        {rows.map((card, index) => {
+        {rows.map((card) => {
           const year = yearOf(card.id)
           const right = rowSolution(card.id)
           const ok = fb ? rowRight(card.id) : false
           const placed = year !== null
           const fraction = placed ? tlFraction(axis, year) : 0
-          // Guide lines run through the rows below (behind their cards) down to the axis.
-          const below = { bottom: `calc(-1 * (var(--tl-row) * ${rows.length - 1 - index} + var(--tl-axis-line)))` }
+          // Guide lines run through the rows below (behind their cards); the axis block covers what is below its line.
+          const below = { bottom: '-1000px' }
           return (
             <div key={card.id} className="timeline__row">
+              <div className="timeline__sizer" aria-hidden="true" data-text={[card.label, longestYear, ...(fb ? [`richtig: ${longestYear}`] : [])].join('\n')} />
               {placed && <span className="timeline__guide" style={{ left: at(fraction), ...below }} />}
               {fb && right !== null && <span className="timeline__target" data-testid="tl-target" style={{ left: at(tlFraction(axis, tlSnap(axis, right))), ...below }} />}
               <button

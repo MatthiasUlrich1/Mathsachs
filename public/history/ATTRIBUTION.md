@@ -164,3 +164,118 @@ Jede Datei in diesem Ordner braucht hier einen Eintrag (Test `src/lib/sourceAnal
 - **Author:** Brüder von Limburg / Barthélemy d'Eyck
 - **License:** gemeinfrei
 - **Source:** https://commons.wikimedia.org/wiki/File:Les_Tr%C3%A8s_Riches_Heures_du_duc_de_Berry_mars.jpg
+
+- **File:** `ge-k7-boston-tea.jpg`
+- **Title:** The Destruction of Tea at Boston Harbor (Lithografie, 1846), Vorschaugröße 960 px
+- **Author:** Nathaniel Currier
+- **License:** gemeinfrei
+- **Source:** https://commons.wikimedia.org/wiki/File:Boston_Tea_Party_Currier_colored.jpg
+
+- **File:** `ge-k7-drei-staende.jpg`
+- **Title:** Karikatur der drei Stände „A faut espérer …“ (1789), Vorschaugröße 500 px
+- **Author:** Unbekannt (Kürzel M. P.), Digitalisat Gallica
+- **License:** gemeinfrei
+- **Source:** https://commons.wikimedia.org/wiki/File:Troisordres.jpg
+
+- **File:** `ge-k7-gillray-pudding.jpg`
+- **Title:** The Plumb-pudding in danger (1805), Vorschaugröße 960 px
+- **Author:** James Gillray, Digitalisat Library of Congress
+- **License:** gemeinfrei
+- **Source:** https://commons.wikimedia.org/wiki/File:Caricature_gillray_plumpudding.jpg
+
+- **File:** `ge-k7-david-kroenung.jpg`
+- **Title:** Die Krönung Napoleons (1805–1807), Vorschaugröße 960 px
+- **Author:** Jacques-Louis David
+- **License:** gemeinfrei
+- **Source:** https://commons.wikimedia.org/wiki/File:Jacques-Louis_David,_The_Coronation_of_Napoleon_edit.jpg
+
+- **File:** `ge-k8-kaiserproklamation.jpg`
+- **Title:** Die Proklamation des Deutschen Kaiserreiches (3. Fassung), 1885 (960 px Breite)
+- **Author:** Anton von Werner (1843–1915)
+- **License:** gemeinfrei
+- **Source:** https://commons.wikimedia.org/wiki/File:A_v_Werner_-_Kaiserproklamation_am_18_Januar_1871_(3._Fassung_1885).jpg
+
+- **File:** `ge-k8-berlin-rom.jpg`
+- **Title:** „Zwischen Berlin und Rom“, Kladderadatsch 1875 (960 px Breite, als JPEG gespeichert)
+- **Author:** Wilhelm Scholz
+- **License:** gemeinfrei
+- **Source:** https://commons.wikimedia.org/wiki/File:Kladderadatsch_1875_-_Zwischen_Berlin_und_Rom.png
+
+- **File:** `ge-k8-niederwalddenkmal.jpg`
+- **Title:** Niederwalddenkmal bei Rüdesheim, 2018 (960 px Breite)
+- **Author:** Kreuzschnabel (Wikimedia Commons)
+- **License:** CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0
+- **Source:** https://commons.wikimedia.org/wiki/File:2018_Niederwalddenkmal_symmetric_ks01.jpg
+
+- **File:** `ge-k7i-ludwig-rigaud.jpg`
+- **Title:** Ludwig XIV. in Rüstung, 1701 (500 px Breite), Museo del Prado
+- **Author:** Hyacinthe Rigaud
+- **License:** gemeinfrei
+- **Source:** https://commons.wikimedia.org/wiki/File:Rigaud_Hyacinthe_-_Louis_XIV,_roi_de_France.jpg
+
+- **File:** `ge-k7i-bauern-titelblatt.jpg`
+- **Title:** Titelblatt „Handlung, Artikel und Instruktion …“ der Bauern, 1525 (Scan aus einem Buch von 1897)
+- **Author:** unbekannt
+- **License:** gemeinfrei
+- **Source:** https://commons.wikimedia.org/wiki/File:Titelblatt_12_Artikel.jpg
+
+- **File:** `ge-k7h-vitruv.jpg`
+- **Title:** Proportionsstudie nach Vitruv (um 1490), Gallerie dell’Accademia Venedig, Vorschaubild 500 px Breite
+- **Author:** Leonardo da Vinci; Foto: Luc Viatour
+- **License:** gemeinfrei (Public domain laut Commons)
+- **Source:** https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg
+
+- **File:** `ge-k7h-buchdrucker.png`
+- **Title:** Der Buchdrucker, Holzschnitt aus dem Ständebuch (1568), Vorschaubild 500 px Breite
+- **Author:** Jost Amman (1539–1591)
+- **License:** gemeinfrei (PD-Art, PD-old-auto-expired laut Commons)
+- **Source:** https://commons.wikimedia.org/wiki/File:Printer_in_1568-ce.png
+
+- **File:** `ge-k8-menzel-walzwerk.jpg`
+- **Title:** Das Eisenwalzwerk, 1872–1875 (960 px Breite)
+- **Author:** Adolph von Menzel (1815–1905)
+- **License:** gemeinfrei
+- **Source:** https://commons.wikimedia.org/wiki/File:Adolph_Menzel_-_Eisenwalzwerk_-_Google_Art_Project.jpg
+
+- **File:** `ge-k8-hine-spinnerei.jpg`
+- **Title:** Sadie Pfeifer in der Baumwollspinnerei Lancaster Cotton Mills, 30.11.1908 (960 px Breite)
+- **Author:** Lewis Wickes Hine, National Child Labor Committee Collection (Library of Congress)
+- **License:** gemeinfrei
+- **Source:** https://commons.wikimedia.org/wiki/File:Sadie_Pfeifer,_48_inches_high,_has_worked_half_a_year._One_of_the_many_small_children_at_work_in_Lancaster_Cotton_Mills._Nov._30,_1908._LOC_cph.3a13674.jpg
+
+- **File:** `ge-k8-anker-dorfschule.jpg`
+- **Title:** Die Dorfschule von 1848, 1896 (960 px Breite)
+- **Author:** Albert Anker (1831–1910)
+- **License:** gemeinfrei
+- **Source:** https://commons.wikimedia.org/wiki/File:Anker_Die_Dorfschule_von_1848_1896.jpg
+
+- **File:** `ge-k8p3-lotse.jpg`
+- **Title:** „Dropping the Pilot“, Karikatur aus „Punch“, 29.03.1890 (Vorschaubild 500 px Breite)
+- **Author:** John Tenniel (1820–1914), Holzschnitt: Joseph Swain
+- **License:** gemeinfrei (Public domain)
+- **Source:** https://commons.wikimedia.org/wiki/File:Dropping_the_Pilot.jpg
+
+- **File:** `ge-k8p3-rhodes.png`
+- **Title:** „The Rhodes Colossus“, Karikatur aus „Punch“, 1892 (Vorschaubild 500 px Breite)
+- **Author:** Edward Linley Sambourne (1844–1910)
+- **License:** gemeinfrei (Public domain)
+- **Source:** https://commons.wikimedia.org/wiki/File:Punch_Rhodes_Colossus.png
+
+- **File:** `ge-k8p3-kitchener.jpg`
+- **Title:** „Britons – Lord Kitchener wants you“, britisches Werbeplakat, 1914 (verkleinert)
+- **Author:** Alfred Leete (1882–1933)
+- **License:** gemeinfrei (Public domain)
+- **Source:** https://commons.wikimedia.org/wiki/File:Kitchener-Britons.jpg
+
+- **File:** `ge-k8p3-erler.jpg`
+- **Title:** „Helft uns siegen! Zeichnet die Kriegsanleihe“, Plakat, 1917, Hauptstaatsarchiv Stuttgart J 151 Nr. 2190 (verkleinert)
+- **Author:** Fritz Erler (1868–1940)
+- **License:** gemeinfrei (Public domain)
+- **Source:** https://commons.wikimedia.org/wiki/File:%22Helft_uns_siegen!_Zeichnet_die_Kriegsanleihe%22_-_LABW_-_Hauptstaatsarchiv_Stuttgart_J_151_Nr_2190.jpg
+
+- **File:** `ge-k8p3-schlange.jpg`
+- **Title:** „Berlin, Schlangestehen nach Lebensmittel“, 1917, Bundesarchiv Bild 183-N0703-343 (Vorschaubild 500 px Breite)
+- **Author:** Donath; Bundesarchiv, Bild 183-N0703-343
+- **Attribution:** Bundesarchiv, Bild 183-N0703-343 / CC-BY-SA 3.0
+- **License:** [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/)
+- **Source:** https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-N0703-343,_Berlin,_Schlangestehen_nach_Lebensmittel.jpg

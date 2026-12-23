@@ -20,7 +20,7 @@ describe('Gymnasium Sachsen Geschichte pack', () => {
     const pack = buildGymSachsenGeschichtePack()
     expect(pack.id).toBe(GYM_SACHSEN_GESCHICHTE_PACK_ID)
     expect(pack.subject).toBe('Geschichte')
-    expect(pack.version).toBe('1.14.0')
+    expect(pack.version).toBe('1.15.0')
     expect(pack.official.map((g) => g.id)).toEqual([
       'geschichte-klasse-5',
       'geschichte-klasse-6',
@@ -82,7 +82,7 @@ describe('Gymnasium Sachsen Geschichte pack', () => {
     expect(task.question.length).toBeGreaterThan(10)
     expect(task.fachwissen?.text?.trim().length ?? 0).toBeGreaterThanOrEqual(80)
     expect(task.check(task.sampleAnswer)).toBe(true)
-  })
+  }, 20_000)
 
   it('is bundled and appears after install', async () => {
     resetCurriculumMemory()

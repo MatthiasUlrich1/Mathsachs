@@ -19,8 +19,8 @@ export function buildGymSachsenGeschichtePack(): CurriculumPack {
     region: 'Sachsen',
     school: 'Gymnasium',
     subject: 'Geschichte',
-    version: '1.14.0',
-    changelog: `Oberstufe neu gegliedert (81 Leistungskurs-Titel nach Lehrplan, Grundkurs-Umwidmungen), sechs Oberstufen-Themen und ein leeres Klasse-6-Thema gestrichen, neu und gesperrt: Partizipation in den USA und zwei Themen zum Zweiten Weltkrieg; Fakten in den Aufgaben geprüft und korrigiert. Neu und gesperrt: Aufgabenkopien für Klasse 5 und 6 mit Karten, Zeitstrahlen, Quellen, Verfassungsschemata und Bildern. ${topics} Themen.`,
+    version: '1.15.0',
+    changelog: `Neu und gesperrt: Aufgabenkopien für Klasse 7 und 8 mit Karten, Zeitstrahlen, Quellen, Verfassungsschemata und Bildern; neun leere Wahlbereich-Themen der Klassen 8 bis 10 ihren Pflicht-Lernbereichen zugeordnet. ${topics} Themen.`,
     official,
     extras: [],
   }
