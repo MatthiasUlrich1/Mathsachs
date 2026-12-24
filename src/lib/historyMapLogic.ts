@@ -459,3 +459,38 @@ export const hmPrintParts = (view: HmView): { html: string; paperHint: string; a
   const answerBlank = view.ask === 'route' ? 'Reihenfolge: ______ → ______ → ______' : view.ask === 'select' ? 'Nummern: ______________' : ''
   return { html, paperHint, answerBlank }
 }
+
+/** A label to place: its centre and size, all in screen pixels. */
+export interface HmLabelBox {
+  x: number
+  y: number
+  w: number
+  h: number
+}
+
+const hmOverlap = (a: HmLabelBox, b: HmLabelBox): number =>
+  Math.max(0, (a.w + b.w) / 2 - Math.abs(a.x - b.x)) * Math.max(0, (a.h + b.h) / 2 - Math.abs(a.y - b.y))
+
+/**
+ * Moves labels that would cover each other: every label takes the first of its shifts that is free,
+ * else the one with the least overlap. Labels without a conflict stay where they are.
+ */
+export function hmLabelShifts(labels: HmLabelBox[], shifts: (label: HmLabelBox) => [number, number][], fixed: HmLabelBox[] = []): [number, number][] {
+  const at = (l: HmLabelBox, [dx, dy]: [number, number]): HmLabelBox => ({ ...l, x: l.x + dx, y: l.y + dy })
+  const out = labels.map((): [number, number] => [0, 0])
+  labels.forEach((l, i) => {
+    const others = [...fixed, ...labels.flatMap((o, j) => (j === i ? [] : [at(o, out[j]!)]))]
+    const cost = (s: [number, number]) => others.reduce((sum, o) => sum + hmOverlap(at(l, s), o), 0)
+    if (cost([0, 0]) === 0) return
+    let best = cost([0, 0])
+    for (const s of shifts(l)) {
+      const c = cost(s)
+      if (c < best) {
+        best = c
+        out[i] = s
+      }
+      if (c === 0) return
+    }
+  })
+  return out
+}

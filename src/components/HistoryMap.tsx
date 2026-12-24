@@ -11,6 +11,7 @@ import {
   hmEmptyInput,
   hmEvaluate,
   hmFeedback,
+  hmLabelShifts,
   hmMap,
   hmTap,
   hmTouched,
@@ -195,6 +196,33 @@ export const HistoryMap: React.FC<HistoryMapProps> = ({
 
   const itemIds = new Set(items.map((i) => i.id))
 
+  /** Labels give way to each other. The size does not depend on the input, so nothing jumps while tapping. */
+  const textBox = (x: number, y: number, text: string) => ({ x: x / unit, y: y / unit, w: text.length * HM_LABEL_PX * 0.62, h: HM_LABEL_PX * 1.25 })
+  const anchorOf = (x: number) => (x - vx < vw * 0.18 ? 'start' : x - vx > vw * 0.82 ? 'end' : 'middle')
+  const showNames = names || !!fb
+  const shifts: Record<string, [number, number]> = {}
+  if (kind === 'region') {
+    const labels = items.map((i) => textBox(i.x, i.y - HM_LABEL_PX * 0.36 * unit, `${i.nr}${ask === 'color' ? ' A' : ''}`))
+    hmLabelShifts(labels, () => [4, 7, 10, 13].flatMap((d): [number, number][] => [[0, -d], [0, d], [-d, 0], [d, 0], [-d, -d], [d, -d], [-d, d], [d, d]])).forEach((s, k) => (shifts[items[k]!.id] = s))
+  } else if (showNames) {
+    const labels = items.map((i) => {
+      const box = textBox(i.x, i.y + (HM_DOT_PX + HM_LABEL_PX * 0.64) * unit, i.name)
+      const anchor = anchorOf(i.x)
+      return { ...box, x: box.x + (anchor === 'start' ? box.w / 2 : anchor === 'end' ? -box.w / 2 : 0) }
+    })
+    const dots = Object.values(boxes).map((b) => ({ x: b.cx, y: b.cy, w: b.w, h: b.h }))
+    const up = -2 * (HM_DOT_PX + HM_LABEL_PX * 0.64)
+    const inside = (l: { x: number; w: number }, dx: number) => l.x + dx - l.w / 2 >= vx / unit && l.x + dx + l.w / 2 <= (vx + vw) / unit
+    hmLabelShifts(
+      labels,
+      (l) =>
+        ([[0, up], [l.w / 2 + HM_DOT_PX + 3, up / 2], [-l.w / 2 - HM_DOT_PX - 3, up / 2], [l.w / 2, 0], [-l.w / 2, 0], [l.w / 2, up], [-l.w / 2, up]] as [number, number][]).filter(([dx]) => inside(l, dx)),
+      dots,
+    ).forEach((s, k) => (shifts[items[k]!.id] = s))
+  }
+  const shiftX = (id: string) => (shifts[id]?.[0] ?? 0) * unit
+  const shiftY = (id: string) => (shifts[id]?.[1] ?? 0) * unit
+
   const region = (r: HmRegion, interactive: boolean) => {
     const clickable = interactive && kind === 'region' && itemIds.has(r.id)
     const colour = clickable ? input.colors[r.id] : undefined
@@ -249,9 +277,9 @@ export const HistoryMap: React.FC<HistoryMapProps> = ({
                 {(names || fb || mark) && (
                   <text
                     className="hm__name"
-                    x={i.x}
-                    y={i.y + (HM_DOT_PX + HM_LABEL_PX) * unit}
-                    textAnchor={i.x - vx < vw * 0.18 ? 'start' : i.x - vx > vw * 0.82 ? 'end' : 'middle'}
+                    x={i.x + shiftX(i.id)}
+                    y={i.y + (HM_DOT_PX + HM_LABEL_PX) * unit + shiftY(i.id)}
+                    textAnchor={anchorOf(i.x)}
                     fontSize={HM_LABEL_PX * unit}
                   >
                     {`${names || fb ? (station > 0 && !names ? i.nr : i.name) : ''}${mark}`}
@@ -261,7 +289,7 @@ export const HistoryMap: React.FC<HistoryMapProps> = ({
             )
           }
           return (
-            <text key={i.id} className="hm__label" x={i.x} y={i.y} textAnchor="middle" fontSize={HM_LABEL_PX * unit} pointerEvents="none">
+            <text key={i.id} className="hm__label" x={i.x + shiftX(i.id)} y={i.y + shiftY(i.id)} textAnchor="middle" fontSize={HM_LABEL_PX * unit} pointerEvents="none">
               {`${i.nr}${code}${isMarked(i.id) && ask === 'select' && !state ? ' ●' : ''}${mark}`}
             </text>
           )

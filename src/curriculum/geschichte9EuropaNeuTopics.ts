@@ -129,7 +129,7 @@ const VERSAILLES = topic('versailles', 'Friedensvertrag von Versailles', [
     source({
       mode: 'evidence',
       question: 'Artikel 231: Markiere die Stelle, die diese Aussage belegt.',
-      source: original('Alliierte und assoziierte Regierungen', 'Versailler Vertrag, Artikel 231', 1919, '28. Juni 1919, deutsche Fassung'),
+      source: { ...original('Alliierte und assoziierte Regierungen', 'Versailler Vertrag, Artikel 231', 1919, '28. Juni 1919, deutsche Fassung'), kind: 'translation' },
       statement: 'Laut Vertrag haben die Siegermächte den Krieg nicht freiwillig geführt.',
       segments: [
         { text: 'Die alliierten und assoziierten Regierungen erklären, und Deutschland erkennt an,' },
@@ -432,7 +432,7 @@ const NACHKRIEG = topic('nachwk1', 'Zwischenkriegszeit', [
     source({
       mode: 'evidence',
       question: 'Markiere die Stellen, die das Ziel des Friedens benennen.',
-      source: original('Pariser Friedenskonferenz', 'Satzung des Völkerbunds, Einleitung', 1919, 'deutsche Fassung im Versailler Vertrag'),
+      source: { ...original('Pariser Friedenskonferenz', 'Satzung des Völkerbunds, Einleitung', 1919, 'deutsche Fassung im Versailler Vertrag'), kind: 'translation' },
       statement: 'Der Völkerbund soll den Frieden sichern.',
       segments: [
         { text: 'In der Erwägung, daß es zur Förderung der Zusammenarbeit unter den Nationen' },
@@ -1909,7 +1909,7 @@ const AUSGLEICH = topic('ausgleich', 'Gustav Stresemann', [
     source({
       mode: 'evidence',
       question: 'Markiere den Satz, in dem Deutschland und seine Nachbarn auf Krieg gegeneinander verzichten.',
-      source: original('Deutschland, Belgien, Frankreich, Großbritannien, Italien', 'Rheinpakt von Locarno, Artikel 1 und 2', 1925, 'gekürzt'),
+      source: { ...original('Deutschland, Belgien, Frankreich, Großbritannien, Italien', 'Rheinpakt von Locarno, Artikel 1 und 2', 1925, 'gekürzt'), kind: 'translation' },
       statement: 'Deutschland, Belgien und Frankreich verpflichten sich, nicht gegeneinander Krieg zu führen.',
       segments: [
         { text: 'Die Hohen Vertragsschließenden Teile garantieren […] die Unverletzlichkeit dieser Grenzen, […]' },

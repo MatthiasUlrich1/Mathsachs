@@ -44,6 +44,8 @@ import { GESCHICHTE_OS_GK_LB1_GENERATORS } from './geschichteOsGkLb1NeuTopics'
 import { GESCHICHTE_OS_GK_LB2_GENERATORS } from './geschichteOsGkLb2NeuTopics'
 import { GESCHICHTE_OS_GK_LB3_GENERATORS } from './geschichteOsGkLb3NeuTopics'
 import { GESCHICHTE_OS_GK_LB4_GENERATORS } from './geschichteOsGkLb4NeuTopics'
+import { GESCHICHTE_OS_LK11_LB1D_GENERATORS } from './geschichteOsLk11Lb1dNeuTopics'
+import { GESCHICHTE_OS_LK11_LB1C_GENERATORS } from './geschichteOsLk11Lb1cNeuTopics'
 
 export interface GeschichteNeuFile {
   /** Kurzname für Testausgaben, z. B. 'K5 Erg A'. Eindeutig. */
@@ -77,4 +79,6 @@ export const GESCHICHTE_NEU_FILES: readonly GeschichteNeuFile[] = [
   { label: 'OS P5', generators: GESCHICHTE_OS_LK11_LB1A_GENERATORS },
   { label: 'OS P6', generators: GESCHICHTE_OS_LK11_LB1B_GENERATORS },
   { label: 'OS P4', generators: GESCHICHTE_OS_GK_LB4_GENERATORS },
+  { label: 'OS P8', generators: GESCHICHTE_OS_LK11_LB1D_GENERATORS },
+  { label: 'OS P7', generators: GESCHICHTE_OS_LK11_LB1C_GENERATORS },
 ]

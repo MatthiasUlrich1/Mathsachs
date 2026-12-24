@@ -170,7 +170,7 @@ const FRIEDEN = topic('frieden', 'Friedens- und Konfliktforschung', [
     source({
       mode: 'text',
       question: 'Analysiere die Präambel der UN-Charta: Welche Sätze nennen den Schutz vor Krieg, welche nennen Voraussetzungen eines gerechten Friedens wie Rechte, Recht und Wohlstand?',
-      source: original('Gründerstaaten der Vereinten Nationen', 'Charta der Vereinten Nationen, Präambel (Auszüge, amtliche Übersetzung)', 1945, 'BGBl. 1973 II S. 430'),
+      source: { ...original('Gründerstaaten der Vereinten Nationen', 'Charta der Vereinten Nationen, Präambel (Auszüge, amtliche Übersetzung)', 1945, 'BGBl. 1973 II S. 430'), kind: 'translation' },
       categories: ['Schutz vor Krieg', 'Voraussetzungen'],
       segments: [
         { text: '[…] künftige Geschlechter vor der Geißel des Krieges zu bewahren, die zweimal zu unseren Lebzeiten unsagbares Leid über die Menschheit gebracht hat,', category: 'Schutz vor Krieg' },
@@ -628,7 +628,7 @@ const ORDNUNGEN = topic('ordnungen', 'Friedensvertrag', [
     source({
       mode: 'evidence',
       question: 'Leitfrage: Welche Stellen zeigen, dass die Siegermächte Deutschland nicht nur bestrafen, sondern auch auf eine spätere Rückkehr in die Staatengemeinschaft ausrichten wollten?',
-      source: original('Regierungschefs der USA, Großbritanniens und der Sowjetunion', 'Potsdamer Abkommen, politische Grundsätze (Auszüge)', 1945, 'Amtsblatt des Kontrollrats, Ergänzungsblatt Nr. 1'),
+      source: { ...original('Regierungschefs der USA, Großbritanniens und der Sowjetunion', 'Potsdamer Abkommen, politische Grundsätze (Auszüge)', 1945, 'Amtsblatt des Kontrollrats, Ergänzungsblatt Nr. 1'), kind: 'translation' },
       statement: 'Ziel war auch eine demokratische und friedliche Zukunft Deutschlands unter den Völkern.',
       segments: [
         { text: 'Der deutsche Militarismus und Nazismus werden ausgerottet, […].' },
@@ -859,7 +859,7 @@ const KOLLEKTIV = topic('kollektiv', 'Völkerbund', [
     source({
       mode: 'text',
       question: 'Analysiere die Artikel 10, 11 und 16 der Völkerbundssatzung: Welche Sätze verpflichten sofort und unmittelbar, welche überlassen die Entscheidung erst noch Rat oder Regierungen?',
-      source: original('Gründerstaaten des Völkerbunds', 'Völkerbundssatzung, Art. 10, 11 und 16 (Auszüge, amtliche deutsche Fassung)', 1919, 'RGBl. 1919, S. 717 ff.'),
+      source: { ...original('Gründerstaaten des Völkerbunds', 'Völkerbundssatzung, Art. 10, 11 und 16 (Auszüge, amtliche deutsche Fassung)', 1919, 'RGBl. 1919, S. 717 ff.'), kind: 'translation' },
       categories: ['unmittelbare Pflicht', 'weitere Entscheidung nötig'],
       segments: [
         { text: 'Die Bundesmitglieder verpflichten sich, die Unversehrtheit des Gebiets und die bestehende politische Unabhängigkeit aller Bundesmitglieder zu achten und gegen jeden äußeren Angriff zu wahren.', category: 'unmittelbare Pflicht' },
@@ -1110,7 +1110,7 @@ const UNO = topic('uno', 'Vereinte Nationen', [
     source({
       mode: 'evidence',
       question: 'Leitfrage: Welche Sätze aus Artikel 2 der UN-Charta setzen der Gewalt zwischen Staaten Grenzen oder verlangen friedliche Lösungen?',
-      source: original('Gründerstaaten der Vereinten Nationen', 'Charta der Vereinten Nationen, Art. 2 (Auszüge, amtliche Übersetzung)', 1945, 'BGBl. 1973 II S. 430'),
+      source: { ...original('Gründerstaaten der Vereinten Nationen', 'Charta der Vereinten Nationen, Art. 2 (Auszüge, amtliche Übersetzung)', 1945, 'BGBl. 1973 II S. 430'), kind: 'translation' },
       statement: 'Die Mitglieder sollen Streit friedlich beilegen und auf Gewalt gegen andere Staaten verzichten.',
       segments: [
         { text: 'Die Organisation beruht auf dem Grundsatz der souveränen Gleichheit aller ihrer Mitglieder.' },
@@ -1129,7 +1129,7 @@ const UNO = topic('uno', 'Vereinte Nationen', [
     source({
       mode: 'text',
       question: 'Analysiere die Artikel 39, 41, 42 und 51 der UN-Charta: Welche Sätze erlauben Zwang durch den Sicherheitsrat, welcher schützt das Recht der Staaten auf Verteidigung?',
-      source: original('Gründerstaaten der Vereinten Nationen', 'Charta der Vereinten Nationen, Art. 39, 41, 42 und 51 (Auszüge)', 1945, 'BGBl. 1973 II S. 430'),
+      source: { ...original('Gründerstaaten der Vereinten Nationen', 'Charta der Vereinten Nationen, Art. 39, 41, 42 und 51 (Auszüge)', 1945, 'BGBl. 1973 II S. 430'), kind: 'translation' },
       categories: ['Zwang durch den Sicherheitsrat', 'Selbstverteidigung'],
       segments: [
         { text: 'Der Sicherheitsrat stellt fest, ob eine Bedrohung oder ein Bruch des Friedens oder eine Angriffshandlung vorliegt; […].' },

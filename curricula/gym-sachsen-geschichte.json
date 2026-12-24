@@ -4,8 +4,8 @@
   "region": "Sachsen",
   "school": "Gymnasium",
   "subject": "Geschichte",
-  "version": "1.17.0",
-  "changelog": "Neu und gesperrt: Aufgabenkopien für den Grundkurs 11/12 und den Beginn des Leistungskurses 11. 469 Themen.",
+  "version": "1.18.0",
+  "changelog": "Neu und gesperrt: Aufgabenkopien für den ganzen Lernbereich 1 des Leistungskurses 11 und drei Wahlthemen. 471 Themen.",
   "official": [
     {
       "id": "geschichte-klasse-5",
@@ -5565,7 +5565,8 @@
                 "Zustimmung",
                 "NS-Sozialpolitik",
                 "Revisionspolitik"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-gewalt",
@@ -5579,7 +5580,8 @@
                 "Konzentrationslager",
                 "Volksgerichtshof",
                 "Pirna-Sonnenstein"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-migration",
@@ -5592,7 +5594,8 @@
                 "Entrechtung",
                 "Holocaust",
                 "Shoah"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-widerstand",
@@ -5605,7 +5608,8 @@
                 "Widerstand",
                 "Verweigerung",
                 "NS-Staat"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-bildung",
@@ -5618,7 +5622,8 @@
                 "Grundgesetz",
                 "Parlamentarischer Rat",
                 "Legitimation"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-alltag",
@@ -5631,7 +5636,8 @@
                 "Adenauer",
                 "Opposition",
                 "Wiederbewaffnung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-erinnerung",
@@ -5644,7 +5650,8 @@
                 "Spiegel-Affäre",
                 "APO",
                 "1968"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-geschlecht",
@@ -5657,7 +5664,8 @@
                 "RAF",
                 "Rechtsradikalismus",
                 "Die Grünen"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-macht",
@@ -5670,7 +5678,8 @@
                 "DDR-Gründung",
                 "SED",
                 "Verfassung 1949"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-technik",
@@ -5683,7 +5692,8 @@
                 "SED",
                 "Staatssicherheit",
                 "MfS"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-fallstudie-2",
@@ -5696,7 +5706,8 @@
                 "17. Juni 1953",
                 "Mauerbau",
                 "DDR"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-kontinuitaet",
@@ -5709,7 +5720,8 @@
                 "Friedliche Revolution",
                 "Opposition",
                 "1989"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-international",
@@ -5722,7 +5734,8 @@
                 "Diktaturvergleich",
                 "Stalinismus",
                 "Totalitarismus"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -6009,6 +6022,19 @@
               ]
             },
             {
+              "id": "ge-lk11-lbw-frauen__neu",
+              "title": "Politische Partizipation von Frauen · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Frauen",
+                "Partizipation"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-lk11-lbw-juden",
               "title": "Politische Partizipation von Juden zwischen Ausgrenzung und Integration",
               "pointsPerTask": 10,
@@ -6019,6 +6045,19 @@
                 "Juden",
                 "Partizipation"
               ]
+            },
+            {
+              "id": "ge-lk11-lbw-juden__neu",
+              "title": "Politische Partizipation von Juden zwischen Ausgrenzung und Integration · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Juden",
+                "Partizipation"
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lbw-usa",
@@ -6663,5 +6702,5 @@
     }
   ],
   "extras": [],
-  "contentHash": "57f13db4"
+  "contentHash": "ce576952"
 }

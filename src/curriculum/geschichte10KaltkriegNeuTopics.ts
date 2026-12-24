@@ -147,7 +147,7 @@ const FEINDBILDER = topic('feindbild', 'Kalter Krieg', [
     source({
       mode: 'text',
       question: 'Trenne in der Erklärung das Bild vom eigenen System und das Bild vom Gegner.',
-      source: original('Union der Sozialistischen Sowjetrepubliken', 'Erklärung zur Verfassung', 1924, 'Januar 1924, eigene Übersetzung nach englischer Fassung'),
+      source: { ...original('Union der Sozialistischen Sowjetrepubliken', 'Erklärung zur Verfassung', 1924, 'Januar 1924, eigene Übersetzung nach englischer Fassung'), kind: 'translation' },
       categories: ['Selbstbild', 'Gegnerbild'],
       segments: [
         { text: 'Seit der Gründung der Sowjetrepubliken sind die Staaten der Welt in zwei Lager geteilt […].' },
@@ -431,7 +431,7 @@ const POTSDAM = topic('potsdam', 'Potsdamer Abkommen', [
     source({
       mode: 'text',
       question: 'Wirkt die Regel auf Einheit oder auf Trennung der Zonen? Markiere.',
-      source: original('USA, Großbritannien und Sowjetunion', 'Potsdamer Abkommen', 1945, '2. August 1945, deutsche Fassung, gekürzt'),
+      source: { ...original('USA, Großbritannien und Sowjetunion', 'Potsdamer Abkommen', 1945, '2. August 1945, deutsche Fassung, gekürzt'), kind: 'translation' },
       categories: ['Gemeinsam', 'Nach Zonen getrennt'],
       segments: [
         { text: 'Während der Besatzungszeit ist Deutschland als eine wirtschaftliche Einheit zu betrachten.', category: 'Gemeinsam' },
@@ -482,7 +482,7 @@ const POTSDAM = topic('potsdam', 'Potsdamer Abkommen', [
     source({
       mode: 'evidence',
       question: 'Markiere die Stelle, die zeigt, dass die Grenze nur vorläufig sein sollte.',
-      source: original('USA, Großbritannien und Sowjetunion', 'Potsdamer Abkommen, Westgrenze Polens', 1945, '2. August 1945, gekürzt'),
+      source: { ...original('USA, Großbritannien und Sowjetunion', 'Potsdamer Abkommen, Westgrenze Polens', 1945, '2. August 1945, gekürzt'), kind: 'translation' },
       statement: 'Die Westgrenze Polens war 1945 noch nicht endgültig festgelegt.',
       segments: [
         { text: 'Die Häupter der drei Regierungen bekräftigen ihre Auffassung, daß die endgültige Festlegung der Westgrenze Polens bis zu der Friedenskonferenz zurückgestellt werden soll.', evidence: true },
@@ -626,7 +626,7 @@ const BLOCKBILDUNG = topic('block', 'Kalter Krieg', [
     source({
       mode: 'text',
       question: 'Welche Merkmale ordnet Truman welcher Lebensweise zu? Markiere.',
-      source: original('Harry S. Truman', 'Rede vor dem Kongress', 1947, '12. März 1947, eigene Übersetzung aus dem Englischen'),
+      source: { ...original('Harry S. Truman', 'Rede vor dem Kongress', 1947, '12. März 1947, eigene Übersetzung aus dem Englischen'), kind: 'translation' },
       categories: ['Freie Lebensweise', 'Unterdrückung'],
       segments: [
         { text: 'Die eine Lebensweise gründet sich auf den Willen der Mehrheit', category: 'Freie Lebensweise' },
@@ -662,7 +662,7 @@ const BLOCKBILDUNG = topic('block', 'Kalter Krieg', [
     source({
       mode: 'evidence',
       question: 'Markiere die Stelle, mit der Marshall betont, das Programm richte sich gegen keinen Staat.',
-      source: original('George C. Marshall', 'Rede an der Harvard-Universität', 1947, '5. Juni 1947, eigene Übersetzung aus dem Englischen'),
+      source: { ...original('George C. Marshall', 'Rede an der Harvard-Universität', 1947, '5. Juni 1947, eigene Übersetzung aus dem Englischen'), kind: 'translation' },
       statement: 'Die Hilfe soll nicht als Kampf gegen ein bestimmtes Land verstanden werden.',
       segments: [
         { text: 'Es ist folgerichtig, dass die Vereinigten Staaten alles tun […], um die Rückkehr normaler wirtschaftlicher Gesundheit in der Welt zu unterstützen […].' },
@@ -1419,7 +1419,7 @@ const EUROPA = topic('europarat', 'Geschichte der Europäischen Union', [
     source({
       mode: 'evidence',
       question: 'Markiere die Stelle, die das Friedensziel nennt.',
-      source: original('Robert Schuman', 'Erklärung vom 9. Mai 1950', 1950, 'deutsche Fassung der EU, gekürzt'),
+      source: { ...original('Robert Schuman', 'Erklärung vom 9. Mai 1950', 1950, 'deutsche Fassung der EU, gekürzt'), kind: 'translation' },
       statement: 'Ein Krieg zwischen Frankreich und Deutschland soll unmöglich werden.',
       segments: [
         { text: 'Europa lässt sich nicht mit einem Schlage herstellen und auch nicht durch eine einfache Zusammenfassung.' },
@@ -1891,7 +1891,7 @@ const ALLIANZ = topic('allianz', 'Anti-Hitler-Koalition', [
     source({
       mode: 'evidence',
       question: 'Markiere die Stelle, die den Völkern die Wahl ihrer Regierung zusichert.',
-      source: original('Roosevelt und Churchill', 'Atlantik-Charta', 1941, '14. August 1941, deutsche Übersetzung, gekürzt'),
+      source: { ...original('Roosevelt und Churchill', 'Atlantik-Charta', 1941, '14. August 1941, deutsche Übersetzung, gekürzt'), kind: 'translation' },
       statement: 'Jedes Volk soll selbst bestimmen, wie es regiert wird.',
       segments: [
         { text: 'Sie wünschen keinerlei territoriale Veränderungen, die nicht im Einklang mit den in voller Freiheit ausgedrückten Wünschen der betroffenen Völker stehen.' },

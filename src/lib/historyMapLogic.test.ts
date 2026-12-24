@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { HISTORY_MAPS } from '../curriculum/historyMaps'
-import { hmBuild, hmCheckMap, hmEvaluate, hmPrintParts, hmTap, hmEmptyInput, type HmBuildInput } from './historyMapLogic'
+import { hmBuild, hmCheckMap, hmEvaluate, hmPrintParts, hmTap, hmEmptyInput, hmLabelShifts, type HmBuildInput } from './historyMapLogic'
 
 const select: HmBuildInput = {
   mode: 'select',
@@ -125,5 +125,20 @@ describe('print', () => {
       expect(paperHint.length).toBeGreaterThan(10)
     }
     expect(hmPrintParts(hmBuild(color).view).html).not.toContain('Frankreich')
+  })
+})
+
+describe('hmLabelShifts', () => {
+  const box = (x: number, y: number) => ({ x, y, w: 14, h: 11 })
+  const steps = (): [number, number][] => [[0, -12], [0, 12]]
+
+  it('leaves free labels alone and separates covering ones', () => {
+    expect(hmLabelShifts([box(0, 0), box(50, 0)], steps)).toEqual([[0, 0], [0, 0]])
+    expect(hmLabelShifts([box(0, 0), box(4, 0)], steps)).toEqual([[0, -12], [0, 0]])
+  })
+
+  it('avoids fixed boxes and keeps the least bad spot', () => {
+    expect(hmLabelShifts([box(0, 0)], steps, [box(0, 0), box(0, -12)])).toEqual([[0, 12]])
+    expect(hmLabelShifts([box(0, 0)], () => [[1, 0]], [box(0, 0)])).toEqual([[1, 0]])
   })
 })
