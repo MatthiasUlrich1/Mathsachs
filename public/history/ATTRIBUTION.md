@@ -389,3 +389,27 @@ Jede Datei in diesem Ordner braucht hier einen Eintrag (Test `src/lib/sourceAnal
 - **Attribution:** Kaikanne / Wikimedia Commons / CC BY-SA 3.0
 - **License:** CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
 - **Source:** https://commons.wikimedia.org/wiki/File:Hermannsdenkmal.jpg
+
+## ge-os6-kyffhaeuser.jpg
+
+- **Title:** Kyffhäuser-Denkmal (verkleinert)
+- **Author:** PantheraLeo1359531
+- **Attribution:** PantheraLeo1359531 / Wikimedia Commons / CC BY 4.0
+- **License:** CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+- **Source:** https://commons.wikimedia.org/wiki/File:Kyffh%C3%A4userdenkmal_20210914_HOF05972_RAW-Export_20220415002107corr_Kopie.jpg
+
+## ge-os6-scheidemann-1918.jpg
+
+- **Title:** Ausrufung der Republik durch Philipp Scheidemann, 9. November 1918 (verkleinert)
+- **Author:** Erich Greiser (1883–1939)
+- **Attribution:** Erich Greiser / Wikimedia Commons / gemeinfrei
+- **License:** Public Domain
+- **Source:** https://commons.wikimedia.org/wiki/File:Ausrufung_Republik_Scheidemann.jpg
+
+## ge-os6-freiberg-1923.jpg
+
+- **Title:** Sachsen, Vorgehen der Reichswehr gegen Kommunisten (Freiberg, Oktober 1923)
+- **Author:** unbekannt
+- **Attribution:** Bundesarchiv, Bild 102-00189 / CC-BY-SA 3.0
+- **License:** CC BY-SA 3.0 de, https://creativecommons.org/licenses/by-sa/3.0/de/deed.de
+- **Source:** https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-00189,_Sachsen,_Vorgehen_der_Reichswehr_gegen_Kommunisten.jpg

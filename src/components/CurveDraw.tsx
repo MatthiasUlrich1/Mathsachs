@@ -77,6 +77,8 @@ export interface CurveDrawProps {
   evalSpec?: CdSpec
 }
 
+/** Margin around the plot (viewBox units) in which a stroke may start. */
+const CD_GRAB_PAD = 14
 const MAX_HISTORY = 30
 
 /**
@@ -398,14 +400,15 @@ export const CurveDraw: React.FC<CurveDrawProps> = ({
             )}
           </g>
         ))}
-        {/* The drawing area: only here the page does not scroll. */}
+        {/* The drawing area: only here the page does not scroll. A little larger than the plot, so that a stroke
+            may start on (or just beside) an axis; the values are clamped to the axes. */}
         <rect
           className="curve-draw__plot"
           data-testid="cd-plot"
-          x={CD_X0}
-          y={CD_Y_TOP}
-          width={CD_X1 - CD_X0}
-          height={CD_Y_BASE - CD_Y_TOP}
+          x={CD_X0 - CD_GRAB_PAD}
+          y={CD_Y_TOP - CD_GRAB_PAD}
+          width={CD_X1 - CD_X0 + 2 * CD_GRAB_PAD}
+          height={CD_Y_BASE - CD_Y_TOP + 2 * CD_GRAB_PAD}
           onPointerDown={onPlotDown}
         />
         {gaps.map(([a, b]) => (

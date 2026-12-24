@@ -10,7 +10,7 @@ der [Semantischen Versionierung](https://semver.org/lang/de/).
 ## [Unreleased]
 
 ### Hinzugefügt
-- Geschichte Gymnasium Sachsen: neue, noch gesperrte Aufgaben für Klasse 5 bis 10 mit Karten, Zeitstrahlen, Quellenarbeit, Verfassungsschemata und frei lizenzierten Bildern (Paket 1.16.0).
+- Geschichte Gymnasium Sachsen: neue, noch gesperrte Aufgaben für Klasse 5 bis 10, den Grundkurs 11/12 und den Beginn des Leistungskurses 11 mit Karten, Zeitstrahlen, Quellenarbeit, Verfassungsschemata und frei lizenzierten Bildern (Paket 1.17.0).
 - Vier neue Interaktionen: Zeitstrahl, Quellenwerkstatt, Geschichtskarte, Verfassungsschema.
 
 ### Geändert
@@ -24,6 +24,7 @@ der [Semantischen Versionierung](https://semver.org/lang/de/).
 - Zeitstrahl: Karten mit langem Text überdecken auf schmalen Bildschirmen nichts mehr.
 - Zeitstrahl: Der Hinweis „Ein Jahr 0 gibt es nicht“ erscheint nur noch, wenn der Strahl vor Christus beginnt.
 - Geschichtskarte: Der Ausschnitt Berlin trägt die passende Überschrift.
+- Kurvenzeichnen: Eine Linie lässt sich jetzt auch direkt auf oder knapp neben der Achse beginnen (betrifft auch Physik und Biologie).
 
 ## [0.32.1] – 2026-12-19
 

@@ -159,6 +159,13 @@ describe('CurveDraw interaction', () => {
     expect(sw.mode).toBe('points')
     expect(sw.curve).toEqual(v.curve)
   })
+  it('the grab area reaches beyond the axes, so a stroke can start at the origin', () => {
+    const p = plot(tree()).props as { x: number; y: number; width: number; height: number }
+    expect(p.x).toBeLessThan(CD_X0)
+    expect(p.y + p.height).toBeGreaterThan(CD_Y_BASE)
+    expect(p.x).toBeGreaterThan(0)
+  })
+
   it('the frame geometry sits inside the viewBox', () => {
     expect(CD_X0).toBeGreaterThan(0)
     expect(CD_Y_BASE + 42).toBeLessThan(CD_VIEWBOX_H)

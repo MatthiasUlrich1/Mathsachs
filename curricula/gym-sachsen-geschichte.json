@@ -4,8 +4,8 @@
   "region": "Sachsen",
   "school": "Gymnasium",
   "subject": "Geschichte",
-  "version": "1.16.0",
-  "changelog": "Neu und gesperrt: Aufgabenkopien für Klasse 9 und 10 mit Karten, Zeitstrahlen, Quellen, Verfassungsschemata und Bildern. 448 Themen.",
+  "version": "1.17.0",
+  "changelog": "Neu und gesperrt: Aufgabenkopien für den Grundkurs 11/12 und den Beginn des Leistungskurses 11. 469 Themen.",
   "official": [
     {
       "id": "geschichte-klasse-5",
@@ -4368,6 +4368,20 @@
               ]
             },
             {
+              "id": "ge-gk-lb1-moderne-gesellschaft__neu",
+              "title": "Moderne Gesellschaft – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gesellschaft",
+                "Wirtschaft",
+                "Politik"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-gk-lb1-wirtschaft",
               "title": "Wirtschaftlicher Wandel und soziale Frage",
               "pointsPerTask": 10,
@@ -4379,6 +4393,20 @@
                 "Soziale Frage",
                 "Kapitalismus"
               ]
+            },
+            {
+              "id": "ge-gk-lb1-wirtschaft__neu",
+              "title": "Wirtschaftlicher Wandel und soziale Frage · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Industrialisierung",
+                "Soziale Frage",
+                "Kapitalismus"
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb1-politik-partizipation",
@@ -4394,6 +4422,20 @@
               ]
             },
             {
+              "id": "ge-gk-lb1-politik-partizipation__neu",
+              "title": "Politische Partizipation und Verfassung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verfassung",
+                "Partizipation",
+                "Rechtsstaat"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-gk-lb1-aufklaerung-staat",
               "title": "England als Vorreiter der Industrialisierung",
               "pointsPerTask": 10,
@@ -4404,7 +4446,8 @@
                 "England",
                 "Industrialisierung",
                 "Vorreiter"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb1-revolutionen",
@@ -4417,7 +4460,8 @@
                 "Revolution 1848",
                 "Liberale",
                 "Konservative"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb1-buergertum",
@@ -4431,7 +4475,8 @@
                 "Militarismus",
                 "Denkmal",
                 "Verein"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb1-verfassungsstaat",
@@ -4443,7 +4488,8 @@
               "keywords": [
                 "verfassungsstaat",
                 "lb1"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb1-wirtschaft-wandel",
@@ -4455,7 +4501,8 @@
               "keywords": [
                 "wirtschaft wandel",
                 "lb1"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb1-sozialstruktur",
@@ -4469,7 +4516,8 @@
                 "Staat",
                 "Kirchen",
                 "Unternehmer"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb1-geschlecht-recht",
@@ -4481,7 +4529,8 @@
               "keywords": [
                 "Sachsen",
                 "Industrialisierung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb1-quellen-aufklaerung",
@@ -4494,7 +4543,8 @@
                 "Arbeiterbewegung",
                 "Parteien",
                 "Gewerkschaften"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -4516,6 +4566,19 @@
               ]
             },
             {
+              "id": "ge-gk-lb2-demokratie-diktatur-1__neu",
+              "title": "Demokratie und Diktatur I – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Demokratie",
+                "Diktatur"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-gk-lb2-weimar-versagen",
               "title": "Weimar: Chancen, Krisen, Scheitern",
               "pointsPerTask": 10,
@@ -4527,6 +4590,20 @@
                 "Krise",
                 "Machtübertragung"
               ]
+            },
+            {
+              "id": "ge-gk-lb2-weimar-versagen__neu",
+              "title": "Weimar: Chancen, Krisen, Scheitern · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Weimar",
+                "Krise",
+                "Machtübertragung"
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb2-ns-herrschaft",
@@ -4542,6 +4619,20 @@
               ]
             },
             {
+              "id": "ge-gk-lb2-ns-herrschaft__neu",
+              "title": "NS-Herrschaft: Ideologie und Praxis · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nationalsozialismus",
+                "Ideologie",
+                "Terror"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-gk-lb2-parteien-weimar",
               "title": "Weimar: Parteien, Wählerschaft und antidemokratische Gesinnung",
               "pointsPerTask": 10,
@@ -4554,7 +4645,8 @@
                 "Antidemokratisch",
                 "Weimar",
                 "Polarisierung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb2-demokratie-modelle",
@@ -4566,7 +4658,8 @@
               "keywords": [
                 "demokratie modelle",
                 "lb2"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb2-diktatur-merkmale",
@@ -4578,7 +4671,8 @@
               "keywords": [
                 "diktatur merkmale",
                 "lb2"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb2-weimar-krisen",
@@ -4590,7 +4684,8 @@
               "keywords": [
                 "weimar krisen",
                 "lb2"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb2-widerstand-ethik",
@@ -4602,7 +4697,8 @@
               "keywords": [
                 "widerstand ethik",
                 "lb2"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb2-propaganda-medien",
@@ -4614,7 +4710,8 @@
               "keywords": [
                 "propaganda medien",
                 "lb2"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb2-opfergruppen",
@@ -4626,7 +4723,8 @@
               "keywords": [
                 "opfergruppen",
                 "lb2"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb2-justiz-unrecht",
@@ -4639,7 +4737,8 @@
                 "Justiz",
                 "Unrecht",
                 "Diktatur"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -4661,6 +4760,19 @@
               ]
             },
             {
+              "id": "ge-gk-lb3-demokratie-diktatur-2__neu",
+              "title": "Demokratie und Diktatur II – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Demokratie",
+                "Diktatur"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-gk-lb3-brd-demokratie",
               "title": "Demokratieaufbau in der Bundesrepublik",
               "pointsPerTask": 10,
@@ -4672,6 +4784,20 @@
                 "Parlamentarismus",
                 "Rechtsstaat"
               ]
+            },
+            {
+              "id": "ge-gk-lb3-brd-demokratie__neu",
+              "title": "Demokratieaufbau in der Bundesrepublik · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Grundgesetz",
+                "Parlamentarismus",
+                "Rechtsstaat"
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb3-ddr-diktatur",
@@ -4687,6 +4813,20 @@
               ]
             },
             {
+              "id": "ge-gk-lb3-ddr-diktatur__neu",
+              "title": "SED-Diktatur und deutsche Teilung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "DDR",
+                "SED",
+                "Stasi"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-gk-lb3-ddr-staat",
               "title": "Herrschaft in der DDR: Krisen 1953 und 1961",
               "pointsPerTask": 10,
@@ -4697,7 +4837,8 @@
                 "17. Juni 1953",
                 "Mauerbau",
                 "DDR"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb3-vergleich-diktaturen",
@@ -4709,7 +4850,8 @@
               "keywords": [
                 "vergleich diktaturen",
                 "lb3"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb3-alltag-unfreiheit",
@@ -4721,7 +4863,8 @@
               "keywords": [
                 "alltag unfreiheit",
                 "lb3"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb3-sicherheitsorgane",
@@ -4733,7 +4876,8 @@
               "keywords": [
                 "sicherheitsorgane",
                 "lb3"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb3-wirtschaft-plan",
@@ -4745,7 +4889,8 @@
               "keywords": [
                 "wirtschaft plan",
                 "lb3"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb3-opposition-ost",
@@ -4757,7 +4902,8 @@
               "keywords": [
                 "opposition ost",
                 "lb3"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb3-quellen-diktatur",
@@ -4771,7 +4917,8 @@
                 "APO",
                 "RAF",
                 "Kritik"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -4792,6 +4939,18 @@
               ]
             },
             {
+              "id": "ge-gk-lb4-frieden__neu",
+              "title": "Herausforderung Frieden – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Frieden"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-gk-lb4-kollektive-sicherheit",
               "title": "Kollektive Sicherheit und Institutionen",
               "pointsPerTask": 10,
@@ -4803,6 +4962,20 @@
                 "Völkerbund",
                 "Sicherheitsarchitektur"
               ]
+            },
+            {
+              "id": "ge-gk-lb4-kollektive-sicherheit__neu",
+              "title": "Kollektive Sicherheit und Institutionen · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "UNO",
+                "Völkerbund",
+                "Sicherheitsarchitektur"
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb4-kaltkrieg-frieden",
@@ -4818,6 +4991,20 @@
               ]
             },
             {
+              "id": "ge-gk-lb4-kaltkrieg-frieden__neu",
+              "title": "Friedenssicherung im Kalten Krieg · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Abschreckung",
+                "Entspannung",
+                "Abrüstung"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-gk-lb4-kriegsursachen",
               "title": "Kriegsursachen analysieren",
               "pointsPerTask": 10,
@@ -4827,7 +5014,8 @@
               "keywords": [
                 "kriegsursachen",
                 "lb4"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb4-friedensordnungen",
@@ -4839,7 +5027,8 @@
               "keywords": [
                 "friedensordnungen",
                 "lb4"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb4-uno-system",
@@ -4851,7 +5040,8 @@
               "keywords": [
                 "uno system",
                 "lb4"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb4-abrüstung",
@@ -4863,7 +5053,8 @@
               "keywords": [
                 "abrüstung",
                 "lb4"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lb4-aktuelle-konflikte",
@@ -4876,7 +5067,8 @@
                 "Westintegration",
                 "EGKS",
                 "Europäische Union"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -4897,6 +5089,19 @@
               ]
             },
             {
+              "id": "ge-gk-lbw-rezeptions-person__neu",
+              "title": "Geschichtskultur – Rezeptionsgeschichte einer Person oder eines Ereignisses · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Geschichtskultur",
+                "Rezeption"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-gk-lbw-rezeptions-wk1",
               "title": "Geschichtskultur – Rezeptionsgeschichte am Beispiel des Ersten Weltkrieges",
               "pointsPerTask": 10,
@@ -4907,6 +5112,19 @@
                 "Geschichtskultur",
                 "Erster Weltkrieg"
               ]
+            },
+            {
+              "id": "ge-gk-lbw-rezeptions-wk1__neu",
+              "title": "Geschichtskultur – Rezeptionsgeschichte am Beispiel des Ersten Weltkrieges · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Geschichtskultur",
+                "Erster Weltkrieg"
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lbw-rezeptions-wk2",
@@ -4921,6 +5139,19 @@
               ]
             },
             {
+              "id": "ge-gk-lbw-rezeptions-wk2__neu",
+              "title": "Geschichtskultur – Rezeptionsgeschichte am Beispiel des Zweiten Weltkrieges · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Geschichtskultur",
+                "Zweiter Weltkrieg"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-gk-lbw-nation",
               "title": "Nationales Selbstverständnis – Die Frage nach der Nation",
               "pointsPerTask": 10,
@@ -4931,6 +5162,19 @@
                 "Nation",
                 "Identität"
               ]
+            },
+            {
+              "id": "ge-gk-lbw-nation__neu",
+              "title": "Nationales Selbstverständnis – Die Frage nach der Nation · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nation",
+                "Identität"
+              ],
+              "neu": true
             },
             {
               "id": "ge-gk-lbw-mythen",
@@ -4945,6 +5189,19 @@
               ]
             },
             {
+              "id": "ge-gk-lbw-mythen__neu",
+              "title": "Nationales Selbstverständnis – Die Wirkung von Mythen · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mythos",
+                "Nation"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-gk-lbw-feindbilder",
               "title": "Nationales Selbstverständnis – Die Bedeutung von Feindbildern",
               "pointsPerTask": 10,
@@ -4955,6 +5212,19 @@
                 "Feindbild",
                 "Nation"
               ]
+            },
+            {
+              "id": "ge-gk-lbw-feindbilder__neu",
+              "title": "Nationales Selbstverständnis – Die Bedeutung von Feindbildern · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Feindbild",
+                "Nation"
+              ],
+              "neu": true
             }
           ]
         }
@@ -4991,6 +5261,19 @@
               ]
             },
             {
+              "id": "ge-lk11-lb1-ordnung-partizipation__neu",
+              "title": "Ordnung und Partizipation – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Partizipation",
+                "Ordnung"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-lk11-lb1-ordnungen",
               "title": "Politische Ordnungsmodelle im Vergleich",
               "pointsPerTask": 10,
@@ -5002,6 +5285,20 @@
                 "Republik",
                 "Diktatur"
               ]
+            },
+            {
+              "id": "ge-lk11-lb1-ordnungen__neu",
+              "title": "Politische Ordnungsmodelle im Vergleich · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Monarchie",
+                "Republik",
+                "Diktatur"
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-partizipation",
@@ -5017,6 +5314,20 @@
               ]
             },
             {
+              "id": "ge-lk11-lb1-partizipation__neu",
+              "title": "Wege und Grenzen politischer Teilhabe · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wahlrecht",
+                "Protest",
+                "Zivilgesellschaft"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-lk11-lb1-aufklaerung-ideen",
               "title": "Aufklärungsphilosophie: Staatsideen und Revolution",
               "pointsPerTask": 10,
@@ -5029,7 +5340,8 @@
                 "Menschenrechte",
                 "Gewaltenteilung",
                 "Aufklärung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-theorie",
@@ -5042,7 +5354,8 @@
                 "Französische Revolution",
                 "Menschenrechte",
                 "konstitutionelle Monarchie"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-fallstudie-1",
@@ -5055,7 +5368,8 @@
                 "Terreur",
                 "Republik",
                 "Direktorium"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-ideen",
@@ -5069,7 +5383,8 @@
                 "Nationalismus",
                 "Konservatismus",
                 "Vormärz"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-akteure",
@@ -5082,7 +5397,8 @@
                 "Revolution 1848",
                 "Bürgertum",
                 "Fürsten"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-recht",
@@ -5095,7 +5411,8 @@
                 "Paulskirche",
                 "Verfassung 1849",
                 "Grundrechte"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-vergleich",
@@ -5108,7 +5425,8 @@
                 "Verfassungskonflikt",
                 "Reichseinigung",
                 "Indemnität"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-strukturen",
@@ -5121,7 +5439,8 @@
                 "Reichsverfassung 1871",
                 "Bundesrat",
                 "Reichstag"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-religion",
@@ -5134,7 +5453,8 @@
                 "Kulturkampf",
                 "Sozialistengesetz",
                 "Bismarck"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-kultur",
@@ -5147,7 +5467,8 @@
                 "Nation",
                 "Militarismus",
                 "Kaiserreich"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-zaesur",
@@ -5160,7 +5481,8 @@
                 "Novemberrevolution",
                 "Räte",
                 "Parlament"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-urteil",
@@ -5172,7 +5494,8 @@
               "keywords": [
                 "Weimarer Reichsverfassung",
                 "Artikel 48"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-regional",
@@ -5185,7 +5508,8 @@
                 "Hitlerputsch",
                 "Reichsexekution",
                 "Sachsen 1923"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-methoden",
@@ -5198,7 +5522,8 @@
                 "Ende der Weimarer Republik",
                 "Präsidialkabinette",
                 "Forschungsansätze"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-quellen",
@@ -5212,7 +5537,8 @@
                 "Führerstaat",
                 "Polykratie",
                 "Doppelstaat"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-medien",
@@ -5225,7 +5551,8 @@
                 "NS-Propaganda",
                 "Plakat",
                 "Film"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb1-wirtschaft",
@@ -6336,5 +6663,5 @@
     }
   ],
   "extras": [],
-  "contentHash": "d8814717"
+  "contentHash": "57f13db4"
 }

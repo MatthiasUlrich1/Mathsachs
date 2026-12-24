@@ -26,6 +26,8 @@ import { GESCHICHTE_6_NEU_E_GENERATORS } from './geschichte6NeuETopics'
 import { GESCHICHTE_6_NEU_D_GENERATORS } from './geschichte6NeuDTopics'
 import { GESCHICHTE_7_NEU_J_GENERATORS } from './geschichte7NeuJTopics'
 import { GESCHICHTE_7_NEU_H_GENERATORS } from './geschichte7NeuHTopics'
+import { GESCHICHTE_OS_LK11_LB1A_GENERATORS } from './geschichteOsLk11Lb1aNeuTopics'
+import { GESCHICHTE_OS_LK11_LB1B_GENERATORS } from './geschichteOsLk11Lb1bNeuTopics'
 import type { Topic } from './types'
 import { GESCHICHTE_K9_P6_GENERATORS } from './geschichte9DiktaturNeuTopics'
 import { GESCHICHTE_K9_P4_GENERATORS } from './geschichte9EuropaNeuTopics'
@@ -38,6 +40,10 @@ import { GESCHICHTE_K8_P3_GENERATORS } from './geschichte8KriegNeuTopics'
 import { GESCHICHTE_K10_P7_GENERATORS } from './geschichte10KaltkriegNeuTopics'
 import { GESCHICHTE_K10_P9_GENERATORS } from './geschichte10WendeNeuTopics'
 import { GESCHICHTE_K10_P8_GENERATORS } from './geschichte10TeilungNeuTopics'
+import { GESCHICHTE_OS_GK_LB1_GENERATORS } from './geschichteOsGkLb1NeuTopics'
+import { GESCHICHTE_OS_GK_LB2_GENERATORS } from './geschichteOsGkLb2NeuTopics'
+import { GESCHICHTE_OS_GK_LB3_GENERATORS } from './geschichteOsGkLb3NeuTopics'
+import { GESCHICHTE_OS_GK_LB4_GENERATORS } from './geschichteOsGkLb4NeuTopics'
 
 export interface GeschichteNeuFile {
   /** Kurzname für Testausgaben, z. B. 'K5 Erg A'. Eindeutig. */
@@ -65,4 +71,10 @@ export const GESCHICHTE_NEU_FILES: readonly GeschichteNeuFile[] = [
   { label: 'K10 P7', generators: GESCHICHTE_K10_P7_GENERATORS },
   { label: 'K10 P9', generators: GESCHICHTE_K10_P9_GENERATORS },
   { label: 'K10 P8', generators: GESCHICHTE_K10_P8_GENERATORS },
+  { label: 'OS P1', generators: GESCHICHTE_OS_GK_LB1_GENERATORS },
+  { label: 'OS P2', generators: GESCHICHTE_OS_GK_LB2_GENERATORS },
+  { label: 'OS P3', generators: GESCHICHTE_OS_GK_LB3_GENERATORS },
+  { label: 'OS P5', generators: GESCHICHTE_OS_LK11_LB1A_GENERATORS },
+  { label: 'OS P6', generators: GESCHICHTE_OS_LK11_LB1B_GENERATORS },
+  { label: 'OS P4', generators: GESCHICHTE_OS_GK_LB4_GENERATORS },
 ]
