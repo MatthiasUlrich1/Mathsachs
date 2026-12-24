@@ -246,7 +246,7 @@ const MITTELALTER = topic('mittelalter', 'Mittelalter', [
     'epochenbegriff',
     'Der Name „Mittelalter“ stammt nicht von den Menschen dieser Zeit. Er wurde erst später von Gelehrten geprägt, die auf diese Jahrhunderte zurückblickten und sie wenig schätzten.',
     mc(
-      'Warum nannten spätere Gelehrte diese Zeit „mittleres“ Zeitalter?',
+      'Warum nannten spätere Gelehrte die Zeit zwischen Antike und Neuzeit das „mittlere“ Zeitalter?',
       'Sie lag für sie zwischen der Antike und ihrer Zeit',
       ['Die Menschen damals nannten sich selbst so', 'Damals lag die größte Macht in der Mitte Europas', 'Diese Zeit war weder besonders kurz noch lang'],
       'Die Gelehrten bewunderten die Antike. Die Zeit zwischen ihr und der eigenen Gegenwart nannten sie die mittlere.',

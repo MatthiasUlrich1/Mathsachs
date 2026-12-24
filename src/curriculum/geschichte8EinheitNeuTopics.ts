@@ -1515,7 +1515,7 @@ const KAISERREICH = topic('kaiserreich', 'Deutsches Kaiserreich', [
     'proklamation-abweichungen',
     'Werners Fassung von 1885 war ein Geschenk der Familie Hohenzollern an Bismarck zu seinem 70. Geburtstag. Ein solcher Anlass beeinflusst, was ein Bild betont.',
     multi(
-      'Worin weicht diese Fassung von der Feier 1871 ab? Wähle alle aus.',
+      'Anton von Werner malte die Kaiserproklamation 1885 neu. Worin weicht diese Fassung von der Feier 1871 ab? Wähle alle aus.',
       ['Bismarck trug damals eine blaue Uniform, keine weiße', 'Kriegsminister Roon war in Wahrheit nicht dabei', 'Die Personen sehen so alt aus wie 1885'],
       ['Die Feier fand in Wahrheit in Berlin statt', 'Wilhelm I. war selbst nicht anwesend'],
       'Der Maler setzte Bismarck in Weiß in den Blick und fügte Roon ein. Ort und Anwesenheit des Kaisers stimmen.',

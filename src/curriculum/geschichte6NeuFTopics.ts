@@ -1673,7 +1673,7 @@ const SELBSTVERSTAENDNIS = topic('selbstverstaendnis', 'Sachsen', [
     'bautradition',
     'August der Starke ließ Dresden prächtig ausbauen. Der Zwinger ist ein bekanntes Beispiel.',
     multi(
-      'Wozu diente der Zwinger damals? Wähle zwei.',
+      'Wozu diente der Dresdner Zwinger zur Zeit Augusts des Starken? Wähle zwei.',
       ['Für Feste und Spiele des Hofes', 'Um die Macht des Herrn zu zeigen'],
       ['Als Kontor der Kaufleute aus Lübeck', 'Als Kloster der Zisterzienser', 'Als Silberbergwerk'],
       '1719 feierte man dort die Hochzeit des Kurprinzen.',

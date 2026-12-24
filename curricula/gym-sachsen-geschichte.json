@@ -4,8 +4,8 @@
   "region": "Sachsen",
   "school": "Gymnasium",
   "subject": "Geschichte",
-  "version": "1.15.0",
-  "changelog": "Neu und gesperrt: Aufgabenkopien für Klasse 7 und 8 mit Karten, Zeitstrahlen, Quellen, Verfassungsschemata und Bildern; neun leere Wahlbereich-Themen der Klassen 8 bis 10 ihren Pflicht-Lernbereichen zugeordnet. 419 Themen.",
+  "version": "1.16.0",
+  "changelog": "Neu und gesperrt: Aufgabenkopien für Klasse 9 und 10 mit Karten, Zeitstrahlen, Quellen, Verfassungsschemata und Bildern. 448 Themen.",
   "official": [
     {
       "id": "geschichte-klasse-5",
@@ -3104,6 +3104,19 @@
               ]
             },
             {
+              "id": "ge-k9-lb1-nach-wk1__neu",
+              "title": "Nach dem Ersten Weltkrieg – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Versailles",
+                "Zwischenkriegszeit"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k9-lb1-versailles",
               "title": "Versailler Vertrag und Nachkriegsordnung",
               "pointsPerTask": 10,
@@ -3115,6 +3128,20 @@
                 "Reparationen",
                 "Völkerbund"
               ]
+            },
+            {
+              "id": "ge-k9-lb1-versailles__neu",
+              "title": "Versailler Vertrag und Nachkriegsordnung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Versailles",
+                "Reparationen",
+                "Völkerbund"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k9-lb1-europa-ordnung",
@@ -3130,6 +3157,20 @@
               ]
             },
             {
+              "id": "ge-k9-lb1-europa-ordnung__neu",
+              "title": "Neue Staaten und gesellschaftliche Umbrüche · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Selbstbestimmung",
+                "Sowjetrussland",
+                "Nachkriegsordnung"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k9-lb1-oktober-stalin",
               "title": "Oktoberrevolution und Stalinismus",
               "pointsPerTask": 10,
@@ -3142,7 +3183,8 @@
                 "Stalinismus",
                 "Sowjetunion",
                 "Diktatur"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k9-lb1-novemberrevolution",
@@ -3157,7 +3199,8 @@
                 "Republik",
                 "1918",
                 "Räte"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -3179,6 +3222,19 @@
               ]
             },
             {
+              "id": "ge-k9-lb2-demokratie-diktatur__neu",
+              "title": "Von der Demokratie zur Diktatur – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Weimar",
+                "Diktatur"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k9-lb2-weimar",
               "title": "Weimarer Republik: Chancen und Krisen",
               "pointsPerTask": 10,
@@ -3190,6 +3246,20 @@
                 "Verfassung",
                 "Inflation"
               ]
+            },
+            {
+              "id": "ge-k9-lb2-weimar__neu",
+              "title": "Weimarer Republik: Chancen und Krisen · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Weimar",
+                "Verfassung",
+                "Inflation"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k9-lb2-aufstieg-ns",
@@ -3205,6 +3275,20 @@
               ]
             },
             {
+              "id": "ge-k9-lb2-aufstieg-ns__neu",
+              "title": "Aufstieg der Nationalsozialisten · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "NSDAP",
+                "Weltwirtschaftskrise",
+                "Machtübertragung"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k9-lb2-putsche-krisen",
               "title": "Weimar: Putschversuche und Selbstbehauptung",
               "pointsPerTask": 10,
@@ -3217,7 +3301,8 @@
                 "Krise",
                 "Republikschutz",
                 "Weimar"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k9-lb2-wahlverhalten",
@@ -3229,7 +3314,8 @@
               "keywords": [
                 "wahlverhalten",
                 "lb2"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k9-lb2-praesidial",
@@ -3241,7 +3327,8 @@
               "keywords": [
                 "praesidial",
                 "lb2"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k9-lb2-ernennung",
@@ -3253,7 +3340,8 @@
               "keywords": [
                 "ernennung",
                 "lb2"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k9-lb2-gleichschaltung",
@@ -3265,7 +3353,8 @@
               "keywords": [
                 "gleichschaltung",
                 "lb2"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k9-lb2-terror-beginn",
@@ -3277,7 +3366,8 @@
               "keywords": [
                 "terror beginn",
                 "lb2"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -3299,6 +3389,19 @@
               ]
             },
             {
+              "id": "ge-k9-lb3-ns-diktatur__neu",
+              "title": "NS-Diktatur – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nationalsozialismus",
+                "Terror"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k9-lb3-terror",
               "title": "Gleichschaltung, Terror und Verfolgung",
               "pointsPerTask": 10,
@@ -3310,6 +3413,20 @@
                 "Gestapo",
                 "Konzentrationslager"
               ]
+            },
+            {
+              "id": "ge-k9-lb3-terror__neu",
+              "title": "Gleichschaltung, Terror und Verfolgung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gleichschaltung",
+                "Gestapo",
+                "Konzentrationslager"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k9-lb3-holocaust",
@@ -3325,6 +3442,20 @@
               ]
             },
             {
+              "id": "ge-k9-lb3-holocaust__neu",
+              "title": "Holocaust und Völkermord · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Holocaust",
+                "Shoah",
+                "Erinnerung"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k9-lb3-widerstand",
               "title": "Widerstand in der Diktatur",
               "pointsPerTask": 10,
@@ -3338,6 +3469,20 @@
               ]
             },
             {
+              "id": "ge-k9-lb3-widerstand__neu",
+              "title": "Widerstand in der Diktatur · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Widerstand",
+                "Opposition",
+                "Zivilcourage"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k9-lbw-gedenkstaette",
               "title": "Gedenkstättenarbeit",
               "pointsPerTask": 10,
@@ -3346,7 +3491,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "gedenkstaette"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k9-lbw-widerstand-formen",
@@ -3357,7 +3503,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "widerstand formen"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k9-lbw-alltag-ns",
@@ -3368,7 +3515,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "alltag ns"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k9-lb3-krieg-verlauf",
@@ -3409,7 +3557,8 @@
               "keywords": [
                 "volksgemeinschaft",
                 "lb3"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -3431,6 +3580,19 @@
               ]
             },
             {
+              "id": "ge-k9-lb4-aussenpolitik__neu",
+              "title": "Deutsche Außenpolitik – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Außenpolitik",
+                "Längsschnitt"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k9-lb4-ausgleich",
               "title": "Ausgleichspolitik und Revision",
               "pointsPerTask": 10,
@@ -3442,6 +3604,20 @@
                 "Rapallo",
                 "Revision"
               ]
+            },
+            {
+              "id": "ge-k9-lb4-ausgleich__neu",
+              "title": "Ausgleichspolitik und Revision · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Locarno",
+                "Rapallo",
+                "Revision"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k9-lb4-aggression",
@@ -3457,6 +3633,20 @@
               ]
             },
             {
+              "id": "ge-k9-lb4-aggression__neu",
+              "title": "Aggressive Expansion der NS-Zeit · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Appeasement",
+                "Expansion",
+                "Kriegsbeginn"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k9-lb4-aussen-phasen",
               "title": "Phasen deutscher Außenpolitik",
               "pointsPerTask": 10,
@@ -3466,7 +3656,8 @@
               "keywords": [
                 "aussen phasen",
                 "lb4"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -3488,6 +3679,20 @@
               ]
             },
             {
+              "id": "ge-k9-lbw-justiz__neu",
+              "title": "Justiz und Rechtsprechung in der Weimarer Republik und im Nationalsozialismus · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Justiz",
+                "Weimar",
+                "NS"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k9-lbw-frauen",
               "title": "Gesellschaftliche Situation von Frauen in der Weimarer Republik und im Nationalsozialismus",
               "pointsPerTask": 10,
@@ -3501,6 +3706,20 @@
               ]
             },
             {
+              "id": "ge-k9-lbw-frauen__neu",
+              "title": "Gesellschaftliche Situation von Frauen in der Weimarer Republik und im Nationalsozialismus · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Frauen",
+                "Weimar",
+                "NS"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k9-lbw-kultur",
               "title": "Kunst und Kultur in der Weimarer Republik und im Nationalsozialismus",
               "pointsPerTask": 10,
@@ -3512,6 +3731,20 @@
                 "Weimar",
                 "NS"
               ]
+            },
+            {
+              "id": "ge-k9-lbw-kultur__neu",
+              "title": "Kunst und Kultur in der Weimarer Republik und im Nationalsozialismus · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kultur",
+                "Weimar",
+                "NS"
+              ],
+              "neu": true
             }
           ]
         }
@@ -3550,6 +3783,20 @@
               ]
             },
             {
+              "id": "ge-k10-lb1-usa-udssr__neu",
+              "title": "USA und UdSSR – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "USA",
+                "UdSSR",
+                "Kalter Krieg"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k10-lb1-allianz-bruch",
               "title": "Kriegsallianz und Bruch der Sieger",
               "pointsPerTask": 10,
@@ -3561,6 +3808,20 @@
                 "Jalta",
                 "Potsdam"
               ]
+            },
+            {
+              "id": "ge-k10-lb1-allianz-bruch__neu",
+              "title": "Kriegsallianz und Bruch der Sieger · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Allianz",
+                "Jalta",
+                "Potsdam"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k10-lb1-kaltkrieg-phasen",
@@ -3576,6 +3837,20 @@
               ]
             },
             {
+              "id": "ge-k10-lb1-kaltkrieg-phasen__neu",
+              "title": "Phasen des Kalten Krieges · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Eindämmung",
+                "Kubakrise",
+                "Entspannung"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k10-lb1-feindbilder",
               "title": "Ideologische Feindbilder USA–UdSSR",
               "pointsPerTask": 10,
@@ -3585,7 +3860,8 @@
               "keywords": [
                 "feindbilder",
                 "lb1"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k10-lb1-potsdam",
@@ -3597,7 +3873,8 @@
               "keywords": [
                 "potsdam",
                 "lb1"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k10-lb1-blockbildung",
@@ -3609,7 +3886,8 @@
               "keywords": [
                 "blockbildung",
                 "lb1"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k10-lb1-stellvertreter",
@@ -3621,7 +3899,8 @@
               "keywords": [
                 "stellvertreter",
                 "lb1"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -3643,6 +3922,19 @@
               ]
             },
             {
+              "id": "ge-k10-lb2-ost-west__neu",
+              "title": "Ost-West-Konflikt und Deutschland – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ost-West-Konflikt",
+                "Teilung"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k10-lb2-teilung",
               "title": "Teilung Deutschlands und Berlins",
               "pointsPerTask": 10,
@@ -3654,6 +3946,20 @@
                 "Berlin-Blockade",
                 "Mauerbau"
               ]
+            },
+            {
+              "id": "ge-k10-lb2-teilung__neu",
+              "title": "Teilung Deutschlands und Berlins · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Besatzungszonen",
+                "Berlin-Blockade",
+                "Mauerbau"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k10-lb2-zwei-staaten",
@@ -3669,6 +3975,20 @@
               ]
             },
             {
+              "id": "ge-k10-lb2-zwei-staaten__neu",
+              "title": "Zwei deutsche Staaten im Systemkonflikt · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "BRD",
+                "DDR",
+                "Hallstein-Doktrin"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k10-lb2-deutsche-frage",
               "title": "Deutsche Frage und Ostpolitik",
               "pointsPerTask": 10,
@@ -3682,6 +4002,20 @@
               ]
             },
             {
+              "id": "ge-k10-lb2-deutsche-frage__neu",
+              "title": "Deutsche Frage und Ostpolitik · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ostpolitik",
+                "Grundlagenvertrag",
+                "Entspannung"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k10-lbw-alltag-ddr",
               "title": "Alltag in der DDR",
               "pointsPerTask": 10,
@@ -3690,7 +4024,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "alltag ddr"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k10-lbw-opposition",
@@ -3701,7 +4036,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "opposition"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k10-lbw-erinnerung-teilung",
@@ -3712,7 +4048,8 @@
               "tasksPerRound": 10,
               "keywords": [
                 "erinnerung teilung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k10-lb2-nachkriegs-1945",
@@ -3727,7 +4064,8 @@
                 "Speziallager",
                 "Besatzung",
                 "Neubeginn"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k10-lb2-sachsen-sbz",
@@ -3739,7 +4077,8 @@
               "keywords": [
                 "sachsen sbz",
                 "lb2"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k10-lb2-doppelstaat",
@@ -3751,7 +4090,8 @@
               "keywords": [
                 "doppelstaat",
                 "lb2"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k10-lb2-integration-west-ost",
@@ -3763,7 +4103,8 @@
               "keywords": [
                 "integration west ost",
                 "lb2"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k10-lb2-mauer",
@@ -3775,7 +4116,8 @@
               "keywords": [
                 "mauer",
                 "lb2"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -3797,6 +4139,19 @@
               ]
             },
             {
+              "id": "ge-k10-lb3-wandel-europa__neu",
+              "title": "Wandlungsprozesse in Europa – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Europa",
+                "Revolution"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k10-lb3-osteuropa-1989",
               "title": "Umwälzungen in Mittel- und Osteuropa 1989/90",
               "pointsPerTask": 10,
@@ -3808,6 +4163,20 @@
                 "Systemwechsel",
                 "Sowjetunion"
               ]
+            },
+            {
+              "id": "ge-k10-lb3-osteuropa-1989__neu",
+              "title": "Umwälzungen in Mittel- und Osteuropa 1989/90 · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "1989",
+                "Systemwechsel",
+                "Sowjetunion"
+              ],
+              "neu": true
             },
             {
               "id": "ge-k10-lb3-einigung",
@@ -3823,6 +4192,20 @@
               ]
             },
             {
+              "id": "ge-k10-lb3-einigung__neu",
+              "title": "Deutsche Einheit und europäische Integration · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wiedervereinigung",
+                "EU",
+                "Zwei-plus-Vier"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k10-lb3-glasnost-perestroika",
               "title": "Glasnost und Perestroika",
               "pointsPerTask": 10,
@@ -3835,7 +4218,8 @@
                 "Gorbatschow",
                 "Reform",
                 "1989"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k10-lb3-europarat-einigung",
@@ -3850,7 +4234,8 @@
                 "EU",
                 "Einigung",
                 "Integration"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-k10-lb3-transformation",
@@ -3862,7 +4247,8 @@
               "keywords": [
                 "transformation",
                 "lb3"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -3883,6 +4269,19 @@
               ]
             },
             {
+              "id": "ge-k10-lbw-50er__neu",
+              "title": "Alltagserfahrungen und Mentalitäten in beiden deutschen Staaten in den 50er Jahren · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Alltag",
+                "50er"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k10-lbw-70er",
               "title": "Alltagserfahrungen und Mentalitäten in beiden deutschen Staaten in den 70er Jahren",
               "pointsPerTask": 10,
@@ -3895,6 +4294,19 @@
               ]
             },
             {
+              "id": "ge-k10-lbw-70er__neu",
+              "title": "Alltagserfahrungen und Mentalitäten in beiden deutschen Staaten in den 70er Jahren · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Alltag",
+                "70er"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-k10-lbw-friedliche-revolution",
               "title": "Alltagserfahrungen zur Zeit der Friedlichen Revolution und im geeinten Deutschland",
               "pointsPerTask": 10,
@@ -3905,6 +4317,19 @@
                 "Friedliche Revolution",
                 "Wiedervereinigung"
               ]
+            },
+            {
+              "id": "ge-k10-lbw-friedliche-revolution__neu",
+              "title": "Alltagserfahrungen zur Zeit der Friedlichen Revolution und im geeinten Deutschland · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Friedliche Revolution",
+                "Wiedervereinigung"
+              ],
+              "neu": true
             }
           ]
         }
@@ -5911,5 +6336,5 @@
     }
   ],
   "extras": [],
-  "contentHash": "ffeec141"
+  "contentHash": "d8814717"
 }

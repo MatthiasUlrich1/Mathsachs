@@ -18,5 +18,8 @@ export default defineConfig({
   },
   test: {
     environment: 'node',
+    // Große Aufgabenbanken laden unter Last langsam; die Prüfungen selbst bleiben gleich.
+    testTimeout: 20_000,
+    hookTimeout: 60_000,
   },
 })

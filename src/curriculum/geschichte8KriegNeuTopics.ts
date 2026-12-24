@@ -1285,7 +1285,7 @@ const VERLAUF = topic('verlauf', 'Erster Weltkrieg', [
     'brest',
     'Im März 1918 schloss Sowjetrussland in Brest-Litowsk Frieden mit den Mittelmächten. Russland musste dabei große Gebiete aufgeben.',
     mc(
-      'Welchen militärischen Vorteil brachte dieser Friede der deutschen Führung?',
+      'Welchen militärischen Vorteil brachte der Friede von Brest-Litowsk 1918 der deutschen Führung?',
       'Truppen aus dem Osten wurden für den Westen frei',
       [
         'Russische Armeen kämpften nun auf deutscher Seite',

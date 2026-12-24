@@ -27,11 +27,17 @@ import { GESCHICHTE_6_NEU_D_GENERATORS } from './geschichte6NeuDTopics'
 import { GESCHICHTE_7_NEU_J_GENERATORS } from './geschichte7NeuJTopics'
 import { GESCHICHTE_7_NEU_H_GENERATORS } from './geschichte7NeuHTopics'
 import type { Topic } from './types'
+import { GESCHICHTE_K9_P6_GENERATORS } from './geschichte9DiktaturNeuTopics'
+import { GESCHICHTE_K9_P4_GENERATORS } from './geschichte9EuropaNeuTopics'
+import { GESCHICHTE_K9_P5_GENERATORS } from './geschichte9WeimarNeuTopics'
 import { GESCHICHTE_7_NEU_I_GENERATORS } from './geschichte7NeuITopics'
 import { GESCHICHTE_K8_P2_GENERATORS } from './geschichte8IndustrieNeuTopics'
 import { GESCHICHTE_K8_P1_GENERATORS } from './geschichte8EinheitNeuTopics'
 import { GESCHICHTE_6_NEU_G_GENERATORS } from './geschichte6NeuGTopics'
 import { GESCHICHTE_K8_P3_GENERATORS } from './geschichte8KriegNeuTopics'
+import { GESCHICHTE_K10_P7_GENERATORS } from './geschichte10KaltkriegNeuTopics'
+import { GESCHICHTE_K10_P9_GENERATORS } from './geschichte10WendeNeuTopics'
+import { GESCHICHTE_K10_P8_GENERATORS } from './geschichte10TeilungNeuTopics'
 
 export interface GeschichteNeuFile {
   /** Kurzname für Testausgaben, z. B. 'K5 Erg A'. Eindeutig. */
@@ -53,4 +59,10 @@ export const GESCHICHTE_NEU_FILES: readonly GeschichteNeuFile[] = [
   { label: 'K8 P2', generators: GESCHICHTE_K8_P2_GENERATORS },
   { label: 'K7 I', generators: GESCHICHTE_7_NEU_I_GENERATORS },
   { label: 'K8 P3', generators: GESCHICHTE_K8_P3_GENERATORS },
+  { label: 'K9 P5', generators: GESCHICHTE_K9_P5_GENERATORS },
+  { label: 'K9 P4', generators: GESCHICHTE_K9_P4_GENERATORS },
+  { label: 'K9 P6', generators: GESCHICHTE_K9_P6_GENERATORS },
+  { label: 'K10 P7', generators: GESCHICHTE_K10_P7_GENERATORS },
+  { label: 'K10 P9', generators: GESCHICHTE_K10_P9_GENERATORS },
+  { label: 'K10 P8', generators: GESCHICHTE_K10_P8_GENERATORS },
 ]

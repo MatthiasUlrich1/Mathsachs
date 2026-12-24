@@ -1704,7 +1704,7 @@ const revolution = pool('rev', [
     'class-staende',
     REV.krise,
     classify(
-      'Zu welchem Stand gehörten diese Menschen?',
+      'Frankreich vor der Revolution: Zu welchem Stand gehörten diese Menschen?',
       ['1. Stand', '2. Stand', '3. Stand'],
       [
         ['Bischof', 0],
@@ -1787,7 +1787,7 @@ const revolution = pool('rev', [
     'mc-sklaverei',
     REV.erklaerung,
     mc(
-      'Was geschah in dieser Zeit mit der Sklaverei in den französischen Kolonien?',
+      'Was geschah während der Französischen Revolution und unter Napoleon mit der Sklaverei in den französischen Kolonien?',
       '1794 wurde sie abgeschafft, 1802 wieder eingeführt',
       [
         'Sie wurde 1789 sofort und für immer beendet',

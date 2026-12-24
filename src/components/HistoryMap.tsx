@@ -272,10 +272,13 @@ export const HistoryMap: React.FC<HistoryMapProps> = ({
     </svg>
   )
 
+  /** A crop that only shows the sectors of Berlin gets its own title. */
+  const titleOf = (m: HmMapData) => (items.length > 0 && items.every((i) => i.id.startsWith('berlin-')) ? 'Berlin in vier Sektoren' : m.title)
+
   const figure = (m: HmMapData, interactive: boolean, label?: string) => (
     <figure className="hm__figure">
       <figcaption className="hm__head">
-        <strong>{label ? `${label}: ${m.title}` : m.title}</strong>
+        <strong>{label ? `${label}: ${titleOf(m)}` : titleOf(m)}</strong>
         <span>Stand: {m.stand}</span>
         <span className="hm__note">vereinfachte Karte</span>
       </figcaption>

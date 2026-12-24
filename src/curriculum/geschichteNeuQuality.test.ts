@@ -11,7 +11,7 @@ import { resolveGeschichteGenerate } from './geschichteGenerators'
 import { buildGymSachsenGeschichtePack } from './geschichteGymPack'
 import { buildGeschichteGymOfficialGrades } from './geschichteGymTopics'
 import { GESCHICHTE_NEU_FILES } from './geschichteNeuFiles'
-import { geschichteNeuQualityIssues } from './geschichteNeuQualityCheck'
+import { geschichteNeuQualityIssues, isDanglingQuestion } from './geschichteNeuQualityCheck'
 import {
   GESCHICHTE_NEU_GENERATORS,
   geschichteNeuParentId,
@@ -129,6 +129,13 @@ describe('Geschichte Neu-Qualität: Prüfer-Negativkontrolle', () => {
       })
     }
     expect(geschichteNeuQualityIssues('fix-mc', mc).some((m) => m.includes('Auswahl-Anteil'))).toBe(true)
+  })
+
+  it('Frage ohne Bezug wird erkannt, Bezug in der Frage ist in Ordnung', () => {
+    expect(isDanglingQuestion('Wie heißt diese Glaubensgemeinschaft?')).toBe(true)
+    expect(isDanglingQuestion('In welcher Berliner Straße fand dieser Protest statt?')).toBe(true)
+    expect(isDanglingQuestion('Der Staat verlieh Müttern ein Abzeichen. Wie nannte man diese Auszeichnung?')).toBe(false)
+    expect(isDanglingQuestion('Wie hieß dieses Gesetz, mit dem die USA Kriegsmaterial verliehen?')).toBe(false)
   })
 
   it('falsches Präfix, Füllsatz, fachfremder Satz und kaputte sampleAnswer schlagen an', () => {

@@ -50,7 +50,7 @@ const defaultInstruction = (spec: TlSpec): string => {
     return 'Ziehe auf dem Zeitstrahl vom Anfang bis zum Ende des Zeitraums, oder tippe erst den Anfang und dann das Ende an. Feinjustieren: „früher“ / „später“ oder die Pfeiltasten (mit Umschalt in großen Schritten).'
   }
   return (spec.axis.unit ?? 'year') === 'year'
-    ? 'Bestimme, wie viele Jahre der markierte Zeitraum dauert. Denke daran: Ein Jahr 0 gibt es nicht.'
+    ? `Bestimme, wie viele Jahre der markierte Zeitraum dauert.${spec.axis.min < 0 ? ' Denke daran: Ein Jahr 0 gibt es nicht.' : ''}`
     : `Bestimme, wie viele ${tlUnitWord(spec.axis)} zwischen Anfang und Ende liegen (Ende minus Anfang).`
 }
 

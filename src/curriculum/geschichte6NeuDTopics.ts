@@ -1807,7 +1807,7 @@ const VERGLEICH = topic('vergleich', 'Erziehung', [
     'heute',
     'Heute haben alle Kinder in Deutschland ein Recht auf Bildung und müssen zur Schule gehen. Das war in früheren Zeiten nicht selbstverständlich.',
     classify(
-      'Damals oder heute?',
+      'Erziehung: Gehört das zu einem der alten Beispiele oder zum heutigen Deutschland?',
       ['in einem der alten Beispiele', 'in Deutschland heute'],
       [
         ['Nur wer zahlen kann, lernt länger beim Lehrer', 0],
@@ -2083,7 +2083,7 @@ const BUERGER_NEU = topic('buerger', 'Erziehung', [
     'sachsen',
     'Die Sächsische Verfassung nennt in Artikel 101 Ziele für die Erziehung der Jugend. Die Verfassung des Freistaates wurde 1992 beschlossen.',
     multi(
-      'Welche Ziele stehen dort? Wähle drei.',
+      'Welche Erziehungsziele nennt die Sächsische Verfassung? Wähle drei.',
       ['Nächstenliebe', 'Frieden', 'Erhaltung der Umwelt'],
       ['Reichtum', 'Gehorsam gegenüber einem König', 'Kriegstüchtigkeit'],
       'Die Verfassung verbindet Rücksicht auf Menschen mit Verantwortung für die Umwelt.',

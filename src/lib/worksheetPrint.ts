@@ -760,7 +760,7 @@ export function worksheetPrintExtras(task: Task): WorksheetPrintExtras {
               ? 'Markiere den Zeitraum farbig am Zeitstrahl und beschrifte Anfang und Ende mit der Zeitangabe.'
               : axis && (axis.unit ?? 'year') !== 'year'
                 ? `Berechne, wie viele ${tlUnitWord(axis)} zwischen Anfang und Ende liegen.`
-                : 'Berechne, wie viele Jahre der markierte Zeitraum dauert. Ein Jahr 0 gibt es nicht.',
+                : `Berechne, wie viele Jahre der markierte Zeitraum dauert.${axis && axis.min < 0 ? ' Ein Jahr 0 gibt es nicht.' : ''}`,
         answerBlank: mode === 'duration' ? `Dauer: ______ ${tlUnitWord(axis)}` : '',
       }
     }

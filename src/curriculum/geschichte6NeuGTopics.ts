@@ -715,7 +715,7 @@ const verfolgung = pool('ver', [
     'mc-beweis',
     VER_FW.pest,
     mc(
-      'Welche Beobachtung sprach schon damals gegen den Vorwurf der Brunnenvergiftung?',
+      'Zur Zeit der Pest wurde Juden vorgeworfen, Brunnen vergiftet zu haben. Welche Beobachtung sprach schon damals dagegen?',
       'Auch Juden erkrankten und starben an der Pest',
       ['Die Pest trat nur in einer einzigen Stadt auf', 'Nur Christen wurden von der Pest getroffen', 'Die Pest begann erst hundert Jahre später'],
       'Papst Clemens VI. wies 1348 darauf hin, dass die Pest auch Juden traf und auch Gegenden, in denen keine Juden lebten.',
@@ -991,7 +991,7 @@ const islam = pool('isl', [
     'class-saeulen',
     ISL_FW.glaube,
     classify(
-      'Wie oft ist diese Pflicht vorgesehen?',
+      'Pflichten im Islam: Wie oft ist diese Pflicht vorgesehen?',
       ['jeden Tag', 'jedes Jahr im Ramadan', 'einmal im Leben'],
       [
         ['die Gebete Richtung Mekka', 0],

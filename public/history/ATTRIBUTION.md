@@ -279,3 +279,113 @@ Jede Datei in diesem Ordner braucht hier einen Eintrag (Test `src/lib/sourceAnal
 - **Attribution:** Bundesarchiv, Bild 183-N0703-343 / CC-BY-SA 3.0
 - **License:** [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/)
 - **Source:** https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-N0703-343,_Berlin,_Schlangestehen_nach_Lebensmittel.jpg
+
+- **File:** `ge-k9p4-kampfbund-1897.jpg`
+- **Title:** Petersburger Kampfbund zur Befreiung der Arbeiterklasse, Gruppenfoto, Februar 1897 (verkleinert)
+- **Author:** unbekannt (Commons nennt N. K. Krupskaja, 1869–1939)
+- **License:** gemeinfrei (Public domain; PD-old, Urheberin bzw. Urheber seit über 70 Jahren tot)
+- **Source:** https://commons.wikimedia.org/wiki/File:St_Petersburg_Union_of_Struggle_for_the_Liberation_of_the_Working_Class_-_Feb_1897.jpg
+
+- **File:** `ge-k9p4-kampfbund-retusche.jpg`
+- **Title:** Retuschierte Fassung desselben Fotos ohne Alexander Maltschenko
+- **Author:** unbekannt (Commons nennt N. K. Krupskaja, 1869–1939)
+- **License:** gemeinfrei (Public domain; PD-old, Urheberin bzw. Urheber seit über 70 Jahren tot)
+- **Source:** https://commons.wikimedia.org/wiki/File:St_Petersburg_Union_of_Struggle_for_the_Liberation_of_the_Working_Class_-_Feb_1897_-_Altered.jpg
+
+- **File:** `ge-k9p4-frauenwahl-plakat.jpg`
+- **Title:** „Frauen! Gleiche Rechte – Gleiche Pflichten“, SPD-Wahlplakat, 1919 (verkleinert)
+- **Author:** Gottfried Kirchbach (gest. 1942)
+- **License:** gemeinfrei (Public domain)
+- **Source:** https://commons.wikimedia.org/wiki/File:SPD-Plakat_1919.jpg
+
+- **File:** `ge-k9p4-locarno.jpg`
+- **Title:** Konferenz von Locarno: Stresemann, Chamberlain, Briand, 1925 (verkleinert)
+- **Author:** Bundesarchiv, Bild 183-R03618
+- **Attribution:** Bundesarchiv, Bild 183-R03618 / CC-BY-SA 3.0
+- **License:** [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/)
+- **Source:** https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R03618,_Locarno,_Gustav_Stresemann,_Chamberlain,_Briand.jpg
+
+- **File:** `ge-k9p4-chamberlain.jpg`
+- **Title:** Chamberlain bei der Rückkehr aus München in Heston, 30. September 1938, Imperial War Museum D 2239 (verkleinert)
+- **Author:** Fotograf des britischen Ministry of Information
+- **License:** gemeinfrei (Public domain)
+- **Source:** https://commons.wikimedia.org/wiki/File:MunichAgreement.jpg
+
+- **File:** `ge-k9p4-kirby.jpg`
+- **Title:** „The Accuser“, Karikatur, 22. März 1920 (verkleinert)
+- **Author:** Rollin Kirby (1875–1952)
+- **License:** gemeinfrei (Public domain)
+- **Source:** https://commons.wikimedia.org/wiki/File:Rollin_Kirby_-_The_Accuser.jpg
+
+- **File:** `ge-k9p5-tapezieren-1923.jpg`
+- **Title:** Inflation, Tapezieren mit Geldscheinen, 1923
+- **Author:** Georg Pahl (1900–1963)
+- **Attribution:** Bundesarchiv, Bild 102-00104 / Pahl, Georg / CC-BY-SA 3.0
+- **License:** [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/)
+- **Source:** https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-00104,_Inflation,_Tapezieren_mit_Geldscheinen.jpg
+
+- **File:** `ge-k10p7-jalta.jpg`
+- **Title:** Konferenz von Jalta: Churchill, Roosevelt, Stalin, Februar 1945 (verkleinert)
+- **Author:** US Army Signal Corps (U.S. National Archives)
+- **License:** gemeinfrei (Public domain)
+- **Source:** https://commons.wikimedia.org/wiki/File:Yalta_summit_1945_with_Churchill,_Roosevelt,_Stalin.jpg
+
+- **File:** `ge-k10p8-luftbruecke-c47.jpg`
+- **Title:** C-47- und R4D-Flugzeuge beim Entladen in Tempelhof während der Berliner Luftbrücke, 1948/49 (verkleinert)
+- **Author:** U.S. Air Force (National Museum of the U.S. Air Force, 050426-F-1234P-008)
+- **License:** gemeinfrei (Werk einer US-Bundesbehörde, PD-USGov-Military-Air_Force)
+- **Source:** https://commons.wikimedia.org/wiki/File:C-47s_at_Tempelhof_Airport_Berlin_1948.jpg
+
+- **File:** `ge-k10p8-mauerbau.jpg`
+- **Title:** Berlin, Mauerbau 1961 (Bundesarchiv, Bild 173-1321)
+- **Author:** Helmut J. Wolf
+- **License:** CC BY-SA 3.0 de, https://creativecommons.org/licenses/by-sa/3.0/de/deed.de
+- **Source:** https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_173-1321,_Berlin,_Mauerbau.jpg
+
+- **File:** `ge-k10p8-panzer-1953.jpg`
+- **Title:** Berlin, Aufstand, sowjetischer Panzer, Juni 1953 (Bundesarchiv, B 145 Bild-F005191-0040)
+- **Author:** unbekannt
+- **License:** CC BY-SA 3.0 de, https://creativecommons.org/licenses/by-sa/3.0/de/deed.de
+- **Source:** https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F005191-0040,_Berlin,_Aufstand,_sowjetischer_Panzer.jpg
+
+- **File:** `ge-k9p6-stolpersteine-dresden.jpg`
+- **Title:** Stolpersteine für Familie Steinhart und Jenny Goldschmidt, Bernhardstraße 39, Dresden, 2024 (Ausschnitt, verkleinert)
+- **Author:** Dr. Bernd Gross
+- **License:** CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/deed.de
+- **Source:** https://commons.wikimedia.org/wiki/File:Stolpersteine_f%C3%BCr_Familie_Steinhart_und_Jenny_Goldschmidt,_Bernhardstra%C3%9Fe_39,_Dresden.jpg
+
+- **File:** `ge-k9p6-dresden-1945.jpg`
+- **Title:** Dresden, zerstörtes Stadtzentrum, 1945 (verkleinert)
+- **Author:** unbekannt
+- **Attribution:** Bundesarchiv, Bild 146-1994-041-07 / CC-BY-SA 3.0
+- **License:** CC BY-SA 3.0 de, https://creativecommons.org/licenses/by-sa/3.0/de/deed.de
+- **Source:** https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1994-041-07,_Dresden,_zerst%C3%B6rtes_Stadtzentrum.jpg
+
+- **File:** `ge-k10p9-alexanderplatz-1989.jpg`
+- **Title:** Berlin, Demonstration am 4. November 1989 (Ausschnitt)
+- **Author:** Bernd Settnik
+- **Attribution:** Bundesarchiv, Bild 183-1989-1104-437 / Bernd Settnik / CC-BY-SA 3.0
+- **License:** CC BY-SA 3.0 de, https://creativecommons.org/licenses/by-sa/3.0/de/deed.de
+- **Source:** https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1104-437,_Berlin,_Demonstration_am_4._November.jpg
+
+- **File:** `ge-k10p9-reiseformulare-1989.jpg`
+- **Title:** Leipzig, Reiseregelung, 10. November 1989 (verkleinert)
+- **Author:** Wolfgang Kluge
+- **Attribution:** Bundesarchiv, Bild 183-1989-1110-039 / Wolfgang Kluge / CC-BY-SA 3.0
+- **License:** CC BY-SA 3.0 de, https://creativecommons.org/licenses/by-sa/3.0/de/deed.de
+- **Source:** https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1110-039,_Leipzig,_Reiseregelung.jpg
+
+- **File:** `ge-k10p9-leipzig-1989-11-06.jpg`
+- **Title:** Leipzig, Montagsdemonstration, 6. November 1989 (verkleinert)
+- **Author:** Friedrich Gahlbeck
+- **Attribution:** Bundesarchiv, Bild 183-1989-1106-023 / Friedrich Gahlbeck / CC-BY-SA 3.0
+- **License:** CC BY-SA 3.0 de, https://creativecommons.org/licenses/by-sa/3.0/de/deed.de
+- **Source:** https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1989-1106-023,_Leipzig,_Montagsdemonstration.jpg
+
+## ge-os1-hermannsdenkmal.jpg
+
+- **Title:** Hermannsdenkmal bei Detmold (verkleinert)
+- **Author:** Kaikanne
+- **Attribution:** Kaikanne / Wikimedia Commons / CC BY-SA 3.0
+- **License:** CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
+- **Source:** https://commons.wikimedia.org/wiki/File:Hermannsdenkmal.jpg

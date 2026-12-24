@@ -9,6 +9,7 @@
  *  - dedupeKey beginnt mit `ge:` (bzw. `pair:ge:` / `cause:ge:` aus den Banken)
  *  - jede sampleAnswer besteht den eigenen check
  *  - Fachwissen: >= 2 Sätze, kein Lehrplan-Meta, keine Füll- oder fachfremden Sätze
+ *  - Begriffsfragen sind ohne Fachwissen verständlich (kein „Wie heißt diese …?“ ohne Bezug)
  *  - Lückentexte bestehen gapQualityIssues
  */
 import { createRng } from '../lib/rng'
@@ -24,6 +25,13 @@ export const GESCHICHTE_FILLER =
 /** Fachfremde Sätze (Auffüller und Ersatz-Distraktor der Biologie-Banken). */
 export const GESCHICHTE_FOREIGN =
   /Biologische Merkmale|am Bau und an der Lebensweise|Photosynthese|Mitochondri/
+
+/**
+ * „Wie heißt diese Glaubensgemeinschaft?“: das Fachwissen ist beim Üben eingeklappt, die Frage muss den Bezug selbst
+ * nennen (vorangehender Satz oder Relativsatz). Nur Eingabefragen; bei Karten, Bildern und Quellen zeigt das Material ihn.
+ */
+export const isDanglingQuestion = (question: string): boolean =>
+  /^(?:Wie|Unter welche[mnr]|In welche[mnr]|Welche[nrs]?) [^.!?,:]*\bdies(?:e|er|es|en|em)\b[^.!?,:]*\?/.test(question.trim())
 
 export function geschichteSentences(text: string): string[] {
   const protectedText = text
@@ -130,6 +138,8 @@ export function geschichteNeuQualityIssues(
     else if (geschichteSentences(fw).length < 2) issues.push(`${id}: Fachwissen < 2 Sätze bei "${t.question}"`)
     else if (isLehrplanMetaWissen(fw)) issues.push(`${id}: Fachwissen mit Lehrplan-Meta bei "${t.question}"`)
     if (duplicatedSentences(fw).length) issues.push(`${id}: doppelter Satz im Fachwissen bei "${t.question}"`)
+
+    if (!t.interactive && isDanglingQuestion(t.question)) issues.push(`${id}: Frage ohne Bezug (nur mit Fachwissen verständlich): "${t.question}"`)
 
     const all = JSON.stringify([t.question, t.explanation, fw, t.solution, t.interactive])
     if (GESCHICHTE_FILLER.test(all)) issues.push(`${id}: Füllsatz bei "${t.question}"`)
