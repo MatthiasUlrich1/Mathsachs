@@ -1,0 +1,2506 @@
+{
+  "id": "gym-sachsen-anhalt-geschichte",
+  "title": "Gymnasium Sachsen-Anhalt · Geschichte",
+  "region": "Sachsen-Anhalt",
+  "school": "Gymnasium",
+  "subject": "Geschichte",
+  "version": "1.0.0",
+  "changelog": "Klassen 5/6, 7/8, 9, Jahrgang 10 (Einführungsphase) und Qualifikationsphase (gA/eA). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben (noch nicht freigegeben).",
+  "contentHash": "58afe08d",
+  "official": [
+    {
+      "id": "st-geschichte-klasse-5-6",
+      "title": "Klasse 5/6 (Schuljahrgänge 5/6, Doppeljahrgang) · Gymnasium",
+      "subjectTitle": "Geschichte",
+      "gradeTitle": "Klasse 5/6 (Schuljahrgänge 5/6, Doppeljahrgang)",
+      "description": "Geschichte Gymnasium (Fachlehrplan Gymnasium Geschichte): Erstes Fachpraktikum: Gegenständliche Quellen aus der eigenen Lebenswelt untersuchen; Das Leben von Menschen in der Frühgeschichte – zeitliche Verläufe darstellen; Das Leben in der ägyptischen Hochkultur – einfache Darstellungen schreiben; Zusammenleben in der Polis Athen und im Römischen Weltreich untersuchen; Die Dreiteilung der Mittelmeerwelt nach dem Römischen Weltreich beschreiben; Werte und Normen der Machtausübung im Mittelalter erklären; Abhängigkeiten in der Grundherrschaft und im Lehnswesen untersuchen; Die Anziehungskraft urbanen Lebens in mittelalterlichen Städten erklären; Zweites Fachpraktikum: Mittelalterliche Geschichte Sachsen-Anhalts anschaulich darstellen.",
+      "searchHints": [
+        "Geschichte",
+        "Klasse 5/6 (Schuljahrgänge 5/6, Doppeljahrgang)",
+        "Erstes Fachpraktikum: Gegenständliche Quellen aus der eigenen Lebenswelt untersuchen",
+        "Das Leben von Menschen in der Frühgeschichte – zeitliche Verläufe darstellen",
+        "Das Leben in der ägyptischen Hochkultur – einfache Darstellungen schreiben",
+        "Zusammenleben in der Polis Athen und im Römischen Weltreich untersuchen",
+        "Die Dreiteilung der Mittelmeerwelt nach dem Römischen Weltreich beschreiben",
+        "Werte und Normen der Machtausübung im Mittelalter erklären",
+        "Abhängigkeiten in der Grundherrschaft und im Lehnswesen untersuchen",
+        "Die Anziehungskraft urbanen Lebens in mittelalterlichen Städten erklären",
+        "Zweites Fachpraktikum: Mittelalterliche Geschichte Sachsen-Anhalts anschaulich darstellen"
+      ],
+      "areas": [
+        {
+          "id": "gym-st-ge-k56-quellen",
+          "title": "Erstes Fachpraktikum: Gegenständliche Quellen aus der eigenen Lebenswelt untersuchen",
+          "topics": [
+            {
+              "id": "gym-st-ge-k56-quellen-quellenarbeit",
+              "title": "Gegenständliche Quellen untersuchen, Quelle und Darstellung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sachquelle",
+                "Quelle",
+                "Darstellung",
+                "Aussagekraft"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-quellen-zeitrechnung",
+              "title": "Zeitrechnung und Zeitstrahl",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zeitrechnung",
+                "Zeitstrahl",
+                "v. Chr.",
+                "Chronologie"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-quellen-archaeologie",
+              "title": "Archäologie und Museen: Bedeutung und Methoden",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Archäologie",
+                "Museum",
+                "Ausgrabung",
+                "Fundstück"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k56-fruehgeschichte",
+          "title": "Das Leben von Menschen in der Frühgeschichte – zeitliche Verläufe darstellen",
+          "topics": [
+            {
+              "id": "gym-st-ge-k56-fruehgeschichte-mensch",
+              "title": "Ausbreitung des modernen Menschen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Homo sapiens",
+                "Entwicklung",
+                "Ausbreitung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-fruehgeschichte-altsteinzeit",
+              "title": "Leben in der Altsteinzeit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Werkzeuge",
+                "Jagd",
+                "Höhlenmalerei",
+                "Glaube"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-fruehgeschichte-jungsteinzeit",
+              "title": "Jungsteinzeit: neolithische Revolution",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sesshaftigkeit",
+                "Ackerbau",
+                "Viehzucht",
+                "Lebensraum"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-fruehgeschichte-metallzeit",
+              "title": "Metallzeit: Werkzeuge und Handel",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kupfer",
+                "Bronze",
+                "Eisen",
+                "Handelswege"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-fruehgeschichte-himmelsscheibe",
+              "title": "Die Himmelsscheibe von Nebra",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nebra",
+                "Fundumstände",
+                "Welterbe",
+                "Vermarktung"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k56-aegypten",
+          "title": "Das Leben in der ägyptischen Hochkultur – einfache Darstellungen schreiben",
+          "topics": [
+            {
+              "id": "gym-st-ge-k56-aegypten-hochkultur",
+              "title": "Hochkultur am Nil: Lebensraum, Vorratswirtschaft, Religion",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nil",
+                "Flusstalkultur",
+                "Pharao",
+                "Totenkult"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-aegypten-gesellschaft",
+              "title": "Gesellschaft, Schrift und Verwaltung in Ägypten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schichtung",
+                "Arbeitsteilung",
+                "Hieroglyphen",
+                "Beamte"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k56-antike",
+          "title": "Zusammenleben in der Polis Athen und im Römischen Weltreich untersuchen",
+          "topics": [
+            {
+              "id": "gym-st-ge-k56-antike-polis",
+              "title": "Die griechische Polis und die Stadtgründungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Polis",
+                "Kolonisation",
+                "Agora",
+                "Handel"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-antike-athen",
+              "title": "Athen: Anfänge demokratischer Ideen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Volksversammlung",
+                "Mehrheitsprinzip",
+                "Ämter"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-antike-ausschluss",
+              "title": "Wer in Athen nicht mitbestimmen durfte",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Frauen",
+                "Sklaven",
+                "Metöken"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-antike-goetter",
+              "title": "Götter, Mythen, Spiele und Theater",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Polytheismus",
+                "Orakel",
+                "Olympia",
+                "Theater"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-antike-weltreich",
+              "title": "Rom wird Weltreich: Karten und Quellen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Expansion",
+                "Provinzen",
+                "Geschichtskarte",
+                "Mittelmeer"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-antike-alltag-rom",
+              "title": "Alltag im Römischen Reich",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Familie",
+                "Spiele",
+                "Handel",
+                "Stadtleben"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-antike-germanen",
+              "title": "Römer und Germanen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Varus-Schlacht",
+                "Limes",
+                "Handel",
+                "Söldner"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-antike-nachwirkung",
+              "title": "Antike Kultur in unserem Leben",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lehnwörter",
+                "Recht",
+                "Bauwerke",
+                "Gegenwart"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k56-dreiteilung",
+          "title": "Die Dreiteilung der Mittelmeerwelt nach dem Römischen Weltreich beschreiben",
+          "topics": [
+            {
+              "id": "gym-st-ge-k56-dreiteilung-byzanz",
+              "title": "Teilung des Römischen Reiches und Byzanz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "395",
+                "Byzanz",
+                "Konstantinopel",
+                "Ostkirche"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "gym-st-ge-k56-dreiteilung-franken",
+              "title": "Ende Westroms und Frankenreich",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Völkerwanderung",
+                "Chlodwig",
+                "Karl der Große"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-dreiteilung-islam",
+              "title": "Mohammed und die Ausbreitung des Islam",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hedschra",
+                "Kalifen",
+                "Mittelmeerraum"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-dreiteilung-islam-kultur",
+              "title": "Islamische Kultur und Austausch mit Europa",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wissenschaft",
+                "Zahlen",
+                "Medizin",
+                "al-Andalus"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k56-macht",
+          "title": "Werte und Normen der Machtausübung im Mittelalter erklären",
+          "topics": [
+            {
+              "id": "gym-st-ge-k56-macht-ottonen",
+              "title": "Ottonen: Herrschaftsbegründung und Otto „der Große“",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Otto I.",
+                "Gottesgnadentum",
+                "Kaisertum",
+                "Magdeburg"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "gym-st-ge-k56-macht-zeichen",
+              "title": "Krönung, Salbung und Herrschaftszeichen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Krone",
+                "Zepter",
+                "Heilige Lanze",
+                "Ritual"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "gym-st-ge-k56-macht-reisekoenig",
+              "title": "Reisekönigtum, Pfalzen und Burgen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Pfalz",
+                "Burg",
+                "Reisekönig",
+                "Königswahl"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-macht-ausweitung",
+              "title": "Herrschaftsausweitung und Christianisierung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mission",
+                "Konflikte",
+                "Expansion"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k56-grundherrschaft",
+          "title": "Abhängigkeiten in der Grundherrschaft und im Lehnswesen untersuchen",
+          "topics": [
+            {
+              "id": "gym-st-ge-k56-grundherrschaft-grundherr",
+              "title": "Grundherrschaft: Abgaben und Dienste",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Grundherr",
+                "Hörige",
+                "Frondienst",
+                "Leibeigenschaft"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-grundherrschaft-lehen",
+              "title": "Das Lehnswesen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lehen",
+                "Vasall",
+                "Treueeid",
+                "Feudalismus"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-grundherrschaft-staende",
+              "title": "Ungleichheit in der Ständegesellschaft",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stände",
+                "soziale Schichtung",
+                "Bauern"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-grundherrschaft-landausbau",
+              "title": "Landwirtschaft und Kulturlandschaft",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Dreifelderwirtschaft",
+                "Rodung",
+                "Siedlung",
+                "Technik"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-grundherrschaft-kloester",
+              "title": "Klöster und Glaubensvorstellungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kloster",
+                "Mönche",
+                "Frömmigkeit",
+                "Kirche"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-grundherrschaft-bildquellen",
+              "title": "Miniaturen als Bildquellen deuten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Monatsbilder",
+                "Sachsenspiegel",
+                "Bildanalyse"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k56-staedte",
+          "title": "Die Anziehungskraft urbanen Lebens in mittelalterlichen Städten erklären",
+          "topics": [
+            {
+              "id": "gym-st-ge-k56-staedte-stadt",
+              "title": "Stadtgründung, Stadtrecht und städtische Wirtschaft",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Markt",
+                "Stadtrecht",
+                "Zunft",
+                "Hanse"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-staedte-freiheit",
+              "title": "Freiheit und Ungleichheit der Stadtbewohner",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Christen",
+                "Juden",
+                "Arme",
+                "Rechtsstellung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k56-staedte-regionalstadt",
+              "title": "Mittelalterliche Städte in Sachsen-Anhalt",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Rathaus",
+                "Roland",
+                "Hansestadt",
+                "Stadttor"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k56-praktikum2",
+          "title": "Zweites Fachpraktikum: Mittelalterliche Geschichte Sachsen-Anhalts anschaulich darstellen",
+          "topics": [
+            {
+              "id": "gym-st-ge-k56-praktikum2-darstellen",
+              "title": "Mittelalter in Sachsen-Anhalt darstellen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Region",
+                "Quelle und Darstellung",
+                "Geschichtserzählung"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-geschichte-klasse-7-8",
+      "title": "Klasse 7/8 (Schuljahrgänge 7/8, Doppeljahrgang) · Gymnasium",
+      "subjectTitle": "Geschichte",
+      "gradeTitle": "Klasse 7/8 (Schuljahrgänge 7/8, Doppeljahrgang)",
+      "description": "Geschichte Gymnasium (Fachlehrplan Gymnasium Geschichte): Die europäische Entdeckung der Welt – Darstellungen sinnbildend schreiben; Das Handeln unterschiedlicher Akteure in der Reformation analysieren; Herrschaftspraxis und -präsentation in der absoluten Monarchie beurteilen; Den Bruch mit der Ständegesellschaft in der Französischen Revolution erklären; Drittes Fachpraktikum: Mit Geschichte für Sachsen-Anhalt werben; Die Anziehungskraft der Ideen von Freiheit und nationaler Einheit bewerten; Das Entstehen der deutschen Industriegesellschaft erklären; Die Ausprägung der deutschen Nation im Nationalstaat beurteilen; Nationale Interessen und internationale Interessenkonflikte im Imperialismus und Kolonialismus bewerten; Viertes Fachpraktikum: Spuren des 19. Jahrhunderts in der Gegenwart digital ausstellen.",
+      "searchHints": [
+        "Geschichte",
+        "Klasse 7/8 (Schuljahrgänge 7/8, Doppeljahrgang)",
+        "Die europäische Entdeckung der Welt – Darstellungen sinnbildend schreiben",
+        "Das Handeln unterschiedlicher Akteure in der Reformation analysieren",
+        "Herrschaftspraxis und -präsentation in der absoluten Monarchie beurteilen",
+        "Den Bruch mit der Ständegesellschaft in der Französischen Revolution erklären",
+        "Drittes Fachpraktikum: Mit Geschichte für Sachsen-Anhalt werben",
+        "Die Anziehungskraft der Ideen von Freiheit und nationaler Einheit bewerten",
+        "Das Entstehen der deutschen Industriegesellschaft erklären",
+        "Die Ausprägung der deutschen Nation im Nationalstaat beurteilen",
+        "Nationale Interessen und internationale Interessenkonflikte im Imperialismus und Kolonialismus bewerten",
+        "Viertes Fachpraktikum: Spuren des 19. Jahrhunderts in der Gegenwart digital ausstellen"
+      ],
+      "areas": [
+        {
+          "id": "gym-st-ge-k78-entdeckung",
+          "title": "Die europäische Entdeckung der Welt – Darstellungen sinnbildend schreiben",
+          "topics": [
+            {
+              "id": "gym-st-ge-k78-entdeckung-fahrten",
+              "title": "Entdeckungsfahrten: Ursachen, Verlauf, Folgen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kolumbus",
+                "Seewege",
+                "Austausch von Waren"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-entdeckung-voraussetzungen",
+              "title": "Voraussetzungen: Technik und neues Weltbild",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kompass",
+                "Buchdruck",
+                "Weltbild"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-entdeckung-hochkultur",
+              "title": "Altamerikanische Hochkultur und ihre Zerstörung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Azteken",
+                "Konquista",
+                "Legitimation",
+                "Perspektiven"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-entdeckung-handel",
+              "title": "Transatlantischer Handel, Sklaverei und ökologische Folgen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Dreieckshandel",
+                "Sklavenhandel",
+                "Pflanzen",
+                "Tiere"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k78-reformation",
+          "title": "Das Handeln unterschiedlicher Akteure in der Reformation analysieren",
+          "topics": [
+            {
+              "id": "gym-st-ge-k78-reformation-luther",
+              "title": "Kirche, Frömmigkeit und reformatorische Kerngedanken",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Luther",
+                "Ablass",
+                "Gnade",
+                "Bibel"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-reformation-akteure",
+              "title": "Akteure der Reformationszeit: Bauern und Obrigkeit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bauernkrieg",
+                "Zwölf Artikel",
+                "Fürsten"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-reformation-konfession",
+              "title": "Konfessionalisierung in Deutschland",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Konfessionen",
+                "Konzil von Trient",
+                "Bildung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-reformation-medien",
+              "title": "Buchdruck und Spottbilder der Reformation",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Medienrevolution",
+                "Flugschrift",
+                "Spottbild"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "gym-st-ge-k78-reformation-gedenken",
+              "title": "Reformationsgedenken in Sachsen-Anhalt",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wittenberg",
+                "Eisleben",
+                "Inszenierung"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k78-absolutismus",
+          "title": "Herrschaftspraxis und -präsentation in der absoluten Monarchie beurteilen",
+          "topics": [
+            {
+              "id": "gym-st-ge-k78-absolutismus-macht",
+              "title": "Machtsicherung in der absoluten Monarchie",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Heer",
+                "Beamte",
+                "Adel",
+                "Dynastie"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-absolutismus-praesentation",
+              "title": "Präsentation der Herrschaft: Ludwig XIV. und Versailles",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Versailles",
+                "Hofzeremoniell",
+                "Herrscherporträt"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-absolutismus-merkantil",
+              "title": "Merkantilismus und Manufakturen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Merkantilismus",
+                "Manufaktur",
+                "Handel"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-absolutismus-schloss",
+              "title": "Barocke Schloss- und Gartenanlage der Region",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Barock",
+                "Schloss",
+                "Park",
+                "digitale Präsentation"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k78-revolution",
+          "title": "Den Bruch mit der Ständegesellschaft in der Französischen Revolution erklären",
+          "topics": [
+            {
+              "id": "gym-st-ge-k78-revolution-aufklaerung",
+              "title": "Aufklärung: Kerngedanken",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Vernunft",
+                "Gewaltenteilung",
+                "Toleranz"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-revolution-bruch",
+              "title": "Vom Ballhausschwur zur Schreckensherrschaft",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "1789",
+                "Generalstände",
+                "Nationalversammlung",
+                "Jakobiner"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-revolution-verfassung",
+              "title": "Verfassung statt Gottesgnadentum",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Konstitutionelle Monarchie",
+                "Gewaltenteilung",
+                "Wahlrecht"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-revolution-menschenrechte",
+              "title": "Menschen- und Bürgerrechte bis heute",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Menschenrechte",
+                "Volkssouveränität",
+                "Vereinte Nationen"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k78-praktikum3",
+          "title": "Drittes Fachpraktikum: Mit Geschichte für Sachsen-Anhalt werben",
+          "topics": [
+            {
+              "id": "gym-st-ge-k78-praktikum3-werben",
+              "title": "Neuzeitliche Geschichte Sachsen-Anhalts präsentieren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Region",
+                "Präsentation",
+                "Bildnachweis",
+                "Recherche"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k78-einheit",
+          "title": "Die Anziehungskraft der Ideen von Freiheit und nationaler Einheit bewerten",
+          "topics": [
+            {
+              "id": "gym-st-ge-k78-einheit-napoleon",
+              "title": "Napoleons Vorherrschaft",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Napoleon",
+                "Hegemonie",
+                "Fremdherrschaft"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-einheit-bewegung",
+              "title": "Anfänge der deutschen Nationalbewegung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nationalbewusstsein",
+                "Feste",
+                "Fremdbilder",
+                "Ideen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-einheit-lieder",
+              "title": "Politische Lieder der Nationalbewegung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lied der Deutschen",
+                "Liedtext",
+                "Wirkungsabsicht"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-einheit-1848",
+              "title": "Revolution von 1848/49",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Paulskirche",
+                "Freiheit",
+                "Einheit",
+                "Scheitern"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-einheit-einigung",
+              "title": "Einigungskriege und kleindeutscher Nationalstaat",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bismarck",
+                "Kriege",
+                "1871"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k78-industrie",
+          "title": "Das Entstehen der deutschen Industriegesellschaft erklären",
+          "topics": [
+            {
+              "id": "gym-st-ge-k78-industrie-merkmale",
+              "title": "Merkmale der Industrialisierung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Technik",
+                "Fabrik",
+                "Kohle",
+                "Wachstum"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-industrie-deutschland",
+              "title": "Industrialisierung in Deutschland",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zollverein",
+                "Eisenbahn",
+                "Leitsektoren"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-industrie-arbeit",
+              "title": "Kinderarbeit und Schutzgesetze",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kinderarbeit",
+                "Fabrik",
+                "Arbeitsschutz"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-industrie-frage",
+              "title": "Soziale Frage und Lösungsansätze",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Staat",
+                "Arbeiterbewegung",
+                "Kirchen",
+                "Unternehmer"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-industrie-migration",
+              "title": "Aus- und Binnenwanderung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Migration",
+                "Ruhrgebiet",
+                "Akzeptanz",
+                "Gegenwart"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-industrie-stadt",
+              "title": "Urbanisierung und Umwelt",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verstädterung",
+                "Rauchplage",
+                "Flüsse"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-industrie-freizeit",
+              "title": "Neuer Alltag und Freizeitkultur",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Vereine",
+                "Tourismus",
+                "Warenhaus",
+                "Uhrzeit"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-industrie-unternehmen",
+              "title": "Ein Unternehmen der Region",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Firma",
+                "Industriekultur",
+                "Region"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k78-nation",
+          "title": "Die Ausprägung der deutschen Nation im Nationalstaat beurteilen",
+          "topics": [
+            {
+              "id": "gym-st-ge-k78-nation-kaiserreich",
+              "title": "Das Kaiserreich: Verfassung und Neuerungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verfassung",
+                "Zivilehe",
+                "Schulaufsicht",
+                "Sozialversicherung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-nation-ausgrenzung",
+              "title": "Integration und Ausgrenzung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kulturkampf",
+                "Sozialistengesetz",
+                "Minderheiten"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-nation-historienbild",
+              "title": "Historienbilder und Nationaldenkmäler",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Historienbild",
+                "Mythen",
+                "Kyffhäuser",
+                "Siegessäule"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k78-imperialismus",
+          "title": "Nationale Interessen und internationale Interessenkonflikte im Imperialismus und Kolonialismus bewerten",
+          "topics": [
+            {
+              "id": "gym-st-ge-k78-imperialismus-motive",
+              "title": "Ziele, Methoden und Rechtfertigungen des Imperialismus",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kolonialismus",
+                "Rassismus",
+                "Sozialdarwinismus",
+                "Mission"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k78-imperialismus-deutsche-kolonien",
+              "title": "Deutsche Kolonien, Widerstand und heutiger Umgang",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schutzgebiete",
+                "Herero und Nama",
+                "Boxer",
+                "Verantwortung"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k78-praktikum4",
+          "title": "Viertes Fachpraktikum: Spuren des 19. Jahrhunderts in der Gegenwart digital ausstellen",
+          "topics": [
+            {
+              "id": "gym-st-ge-k78-praktikum4-spuren",
+              "title": "Spuren des 19. Jahrhunderts heute",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Vereine",
+                "Mode",
+                "Firmen",
+                "Symbole",
+                "Urheberrecht"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-geschichte-klasse-9",
+      "title": "Klasse 9 (Schuljahrgang 9) · Gymnasium",
+      "subjectTitle": "Geschichte",
+      "gradeTitle": "Klasse 9 (Schuljahrgang 9)",
+      "description": "Geschichte Gymnasium (Fachlehrplan Gymnasium Geschichte): Auswirkungen des Ersten Weltkrieges auf die deutsche Zivilgesellschaft bewerten; Gefährdungen für eine Demokratie aufzeigen; Grundlagen und Folgen der nationalsozialistischen Diktatur bewerten; Fünftes Fachpraktikum: Eine Geschichtsdokumentation prüfen.",
+      "searchHints": [
+        "Geschichte",
+        "Klasse 9 (Schuljahrgang 9)",
+        "Auswirkungen des Ersten Weltkrieges auf die deutsche Zivilgesellschaft bewerten",
+        "Gefährdungen für eine Demokratie aufzeigen",
+        "Grundlagen und Folgen der nationalsozialistischen Diktatur bewerten",
+        "Fünftes Fachpraktikum: Eine Geschichtsdokumentation prüfen"
+      ],
+      "areas": [
+        {
+          "id": "gym-st-ge-k9-weltkrieg1",
+          "title": "Auswirkungen des Ersten Weltkrieges auf die deutsche Zivilgesellschaft bewerten",
+          "topics": [
+            {
+              "id": "gym-st-ge-k9-weltkrieg1-ursachen",
+              "title": "Erklärungen für die Kriegsursachen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bündnisse",
+                "Julikrise",
+                "Kriegsschuld"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k9-weltkrieg1-propaganda",
+              "title": "Kriegspropaganda und Massenkultur",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Propaganda",
+                "Plakat",
+                "Zensur",
+                "Mobilisierung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k9-weltkrieg1-heimat",
+              "title": "Kriegsalltag von Frauen und Kindern, Feldpost",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Heimatfront",
+                "Feldpost",
+                "Rollenbilder"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k9-weltkrieg1-front",
+              "title": "Soldatische Kriegserfahrungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stellungskrieg",
+                "Materialschlacht",
+                "Waffen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k9-weltkrieg1-versailles",
+              "title": "Die Versailler Friedensordnung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Versailles",
+                "Reparationen",
+                "Völkerbund"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k9-weltkrieg1-denkmal",
+              "title": "Kriegerdenkmäler der Region",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gedenken",
+                "Denkmalanalyse",
+                "Frieden"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k9-demokratie",
+          "title": "Gefährdungen für eine Demokratie aufzeigen",
+          "topics": [
+            {
+              "id": "gym-st-ge-k9-demokratie-verfassung",
+              "title": "Demokratischer Charakter der Weimarer Republik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verfassung",
+                "Frauenwahlrecht",
+                "Parlament",
+                "Föderalismus"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k9-demokratie-belastungen",
+              "title": "Belastungen der Republik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Dolchstoßlegende",
+                "Versailles",
+                "Inflation"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k9-demokratie-zwanziger",
+              "title": "„Goldene Zwanziger“: Kultur und modernes Bauen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bauhaus",
+                "Film",
+                "Kultur",
+                "Wohnen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k9-demokratie-nsdap",
+              "title": "Aufstieg der NSDAP zur Massenpartei",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "NSDAP",
+                "Wahlen",
+                "Propaganda",
+                "Ursachen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k9-demokratie-angriffe",
+              "title": "Angriffe von rechts und links",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kapp-Putsch",
+                "Hitler-Putsch",
+                "Republikschutz"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k9-demokratie-zerstoerung",
+              "title": "Weltwirtschaftskrise und Präsidialkabinette",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Notverordnung",
+                "Reichstag",
+                "Krise"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k9-ns",
+          "title": "Grundlagen und Folgen der nationalsozialistischen Diktatur bewerten",
+          "topics": [
+            {
+              "id": "gym-st-ge-k9-ns-errichtung",
+              "title": "Errichtung der Diktatur",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Machtübergabe",
+                "Ermächtigungsgesetz",
+                "Gleichschaltung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k9-ns-terror",
+              "title": "Terror und Verfolgung Andersdenkender",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gestapo",
+                "Konzentrationslager",
+                "Schutzhaft"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k9-ns-volksgemeinschaft",
+              "title": "Wirtschafts- und Sozialpolitik, „Volksgemeinschaft“",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Volksgemeinschaft",
+                "Arbeit",
+                "Alltag",
+                "Ausgrenzung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k9-ns-holocaust",
+              "title": "Rassismus, Antisemitismus, Holocaust",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verfolgung der Juden",
+                "Auschwitz",
+                "Shoah"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k9-ns-widerstand",
+              "title": "Opposition und Widerstand",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Widerstand",
+                "Formen",
+                "Bewertung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k9-ns-vorbereitung",
+              "title": "Vorbereitung des Zweiten Weltkrieges",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Expansion",
+                "Aufrüstung",
+                "Appeasement",
+                "1939"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k9-ns-krieg",
+              "title": "Eroberungs- und Vernichtungskrieg",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kriegsverlauf",
+                "Osten",
+                "Besatzung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k9-ns-zivil",
+              "title": "Leiden der Zivilbevölkerung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Besatzung",
+                "Bombenkrieg",
+                "Flucht"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k9-ns-mythen",
+              "title": "Mythen und Lügen über den Nationalsozialismus widerlegen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Autobahn",
+                "Arbeitslosigkeit",
+                "Rechtsextremismus"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "gym-st-ge-k9-ns-gedenken",
+              "title": "Gedenken an die Opfer in Sachsen-Anhalt",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gedenkstätte",
+                "Erinnerung",
+                "Region"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k9-praktikum5",
+          "title": "Fünftes Fachpraktikum: Eine Geschichtsdokumentation prüfen",
+          "topics": [
+            {
+              "id": "gym-st-ge-k9-praktikum5-doku",
+              "title": "Geschichtsdokumentationen prüfen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zeitzeugen",
+                "Spielszenen",
+                "Kommentar",
+                "Musik"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-geschichte-klasse-10",
+      "title": "Klasse 10 (Schuljahrgang 10, Einführungsphase) · Gymnasium",
+      "subjectTitle": "Geschichte",
+      "gradeTitle": "Klasse 10 (Schuljahrgang 10, Einführungsphase)",
+      "description": "Geschichte Gymnasium (Fachlehrplan Gymnasium Geschichte): Die Spaltung der deutschen Nation untersuchen; Systeme im geteilten Deutschland vergleichen; Deutschlands Vereinigung und die Perspektive von Zeitzeuginnen und Zeitzeugen untersuchen; Historische Wurzeln eines Konfliktes des 21. Jahrhunderts benennen und analysieren; Sechstes Fachpraktikum: Geschichtskultur zur Zeitgeschichte untersuchen und eigene Vorschläge entwickeln.",
+      "searchHints": [
+        "Geschichte",
+        "Klasse 10 (Schuljahrgang 10, Einführungsphase)",
+        "Die Spaltung der deutschen Nation untersuchen",
+        "Systeme im geteilten Deutschland vergleichen",
+        "Deutschlands Vereinigung und die Perspektive von Zeitzeuginnen und Zeitzeugen untersuchen",
+        "Historische Wurzeln eines Konfliktes des 21. Jahrhunderts benennen und analysieren",
+        "Sechstes Fachpraktikum: Geschichtskultur zur Zeitgeschichte untersuchen und eigene Vorschläge entwickeln"
+      ],
+      "areas": [
+        {
+          "id": "gym-st-ge-k10-spaltung",
+          "title": "Die Spaltung der deutschen Nation untersuchen",
+          "topics": [
+            {
+              "id": "gym-st-ge-k10-spaltung-potsdam",
+              "title": "Grundsätze der Besatzungspolitik: Potsdam",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Demilitarisierung",
+                "Denazifizierung",
+                "Demontage",
+                "Demokratisierung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k10-spaltung-besatzung",
+              "title": "Unterschiedliche Besatzungspolitik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Entnazifizierung",
+                "Bodenreform",
+                "Speziallager"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k10-spaltung-gruendung",
+              "title": "Die doppelte Staatsgründung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Grundgesetz",
+                "DDR-Gründung",
+                "Berlin-Blockade"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k10-spaltung-gesellschaft",
+              "title": "Nachkriegsgesellschaft und Flüchtlinge",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wiederaufbau",
+                "Schwarzmarkt",
+                "Vertriebene",
+                "Heimkehrer"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "gym-st-ge-k10-spaltung-juni53",
+              "title": "Der 17. Juni 1953",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Aufstand",
+                "Vorgeschichte",
+                "Deutung"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "gym-st-ge-k10-spaltung-mauer",
+              "title": "Der 13. August 1961",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mauerbau",
+                "Grenze",
+                "Flucht"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k10-systeme",
+          "title": "Systeme im geteilten Deutschland vergleichen",
+          "topics": [
+            {
+              "id": "gym-st-ge-k10-systeme-wirtschaft",
+              "title": "Soziale Marktwirtschaft und Planwirtschaft",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Marktwirtschaft",
+                "Planwirtschaft",
+                "Alltag"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k10-systeme-alltag50",
+              "title": "Alltag in den 1950er Jahren in Ost und West",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Konsum",
+                "Jugend",
+                "Familie"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k10-systeme-alltag70",
+              "title": "Alltag in den 1970er Jahren in Ost und West",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Alltag",
+                "Kultur",
+                "Sport"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k10-systeme-ddr",
+              "title": "Leben in der DDR",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schule",
+                "Betrieb",
+                "Versorgung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k10-systeme-kalterkrieg",
+              "title": "Kalter Krieg als Rahmen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Phasen",
+                "Kubakrise",
+                "Entspannung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k10-systeme-integration",
+              "title": "Westbindung und Ostintegration",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "NATO",
+                "Warschauer Pakt",
+                "Bündnisse"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k10-systeme-beziehungen",
+              "title": "Deutsche Frage und Ostpolitik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hallstein-Doktrin",
+                "Grundlagenvertrag",
+                "Entspannung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k10-systeme-gedenktage",
+              "title": "Gedenktage und Gedenkorte zur deutschen Teilung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gedenktag",
+                "Gedenkstätte",
+                "Museum"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k10-vereinigung",
+          "title": "Deutschlands Vereinigung und die Perspektive von Zeitzeuginnen und Zeitzeugen untersuchen",
+          "topics": [
+            {
+              "id": "gym-st-ge-k10-vereinigung-opposition",
+              "title": "Repression und Opposition in der DDR",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Krisen",
+                "Überwachung",
+                "Bürgerrechtler"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k10-vereinigung-herbst89",
+              "title": "Massenflucht, Friedliche Revolution, Mauerfall",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Demonstrationen",
+                "1989",
+                "Mauerfall"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k10-vereinigung-reformen",
+              "title": "Gorbatschow und der Umbruch in Osteuropa",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Glasnost",
+                "Perestroika",
+                "1989"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k10-vereinigung-einheit",
+              "title": "Der Weg zur staatlichen Einheit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zwei-plus-Vier",
+                "Einigung",
+                "Länder"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k10-vereinigung-gestaltung",
+              "title": "Die Gestaltung der Einheit: Fortschritte und Probleme",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Treuhand",
+                "Abwanderung",
+                "Deutungen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-k10-vereinigung-zeitzeugen",
+              "title": "Zeitzeugenaussagen auswerten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zeitzeuge",
+                "Perspektive",
+                "Interview"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "gym-st-ge-k10-vereinigung-aufarbeitung",
+              "title": "Aufarbeitung der DDR-Diktatur in Sachsen-Anhalt",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gedenkstätten",
+                "Land Sachsen-Anhalt",
+                "Opfer"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k10-konflikt",
+          "title": "Historische Wurzeln eines Konfliktes des 21. Jahrhunderts benennen und analysieren",
+          "topics": [
+            {
+              "id": "gym-st-ge-k10-konflikt-genese",
+              "title": "Konflikt des 21. Jahrhunderts: Ursachen und Akteure",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Klima",
+                "Terrorismus",
+                "Ressourcen",
+                "Migration"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-k10-praktikum6",
+          "title": "Sechstes Fachpraktikum: Geschichtskultur zur Zeitgeschichte untersuchen und eigene Vorschläge entwickeln",
+          "topics": [
+            {
+              "id": "gym-st-ge-k10-praktikum6-kultur",
+              "title": "Geschichtskultur zur Zeitgeschichte",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gedenktag",
+                "Denkmal",
+                "Spielfilm",
+                "Geschichtspolitik"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "st-geschichte-qp",
+      "title": "Qualifikationsphase 11/12 · Gymnasium",
+      "subjectTitle": "Geschichte",
+      "gradeTitle": "Qualifikationsphase 11/12",
+      "description": "Geschichte Gymnasium (Fachlehrplan Gymnasium Geschichte): Kurs 1: Den Übergang zur Moderne am Ende des Alten Reiches beurteilen; Kurs 1: Die europäische Friedensordnung des Wiener Systems prüfen; Kurs 1: Das Scheitern der Nationalstaatsbildung von 1848/49 diskutieren; Kurs 2: Wandlungsprozesse beim Entstehen der deutschen Industriegesellschaft diskutieren; Kurs 2: Deutschlands Entwicklung zur europäischen Industrienation nachweisen und bewerten; Kurs 2: Die Entwicklung der USA zur außereuropäischen Industrienation nachweisen und vergleichen; Kurs 3: Strukturen und Auswirkungen des Stalinismus bewerten; Kurs 3: Grundlagen und Merkmale des Nationalsozialismus sowie Umsetzung und Folgen bewerten; Kurs 3: Die Entgrenzung von Gewalt im Zweiten Weltkrieg beurteilen; Kurs 4: Ursachen und Folgen systembedingter Konfrontationen im Kalten Krieg prüfen; Kurs 4: Wege zur Überwindung des Kalten Krieges und zur internationalen Kooperation diskutieren.",
+      "searchHints": [
+        "Geschichte",
+        "Qualifikationsphase 11/12",
+        "Kurs 1: Den Übergang zur Moderne am Ende des Alten Reiches beurteilen",
+        "Kurs 1: Die europäische Friedensordnung des Wiener Systems prüfen",
+        "Kurs 1: Das Scheitern der Nationalstaatsbildung von 1848/49 diskutieren",
+        "Kurs 2: Wandlungsprozesse beim Entstehen der deutschen Industriegesellschaft diskutieren",
+        "Kurs 2: Deutschlands Entwicklung zur europäischen Industrienation nachweisen und bewerten",
+        "Kurs 2: Die Entwicklung der USA zur außereuropäischen Industrienation nachweisen und vergleichen",
+        "Kurs 3: Strukturen und Auswirkungen des Stalinismus bewerten",
+        "Kurs 3: Grundlagen und Merkmale des Nationalsozialismus sowie Umsetzung und Folgen bewerten",
+        "Kurs 3: Die Entgrenzung von Gewalt im Zweiten Weltkrieg beurteilen",
+        "Kurs 4: Ursachen und Folgen systembedingter Konfrontationen im Kalten Krieg prüfen",
+        "Kurs 4: Wege zur Überwindung des Kalten Krieges und zur internationalen Kooperation diskutieren"
+      ],
+      "areas": [
+        {
+          "id": "gym-st-ge-qp-k1-uebergang",
+          "title": "Kurs 1: Den Übergang zur Moderne am Ende des Alten Reiches beurteilen",
+          "topics": [
+            {
+              "id": "gym-st-ge-qp-k1-uebergang-reich",
+              "title": "Das Alte Reich um 1800",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reichsverfassung",
+                "Stände",
+                "Säkularisation",
+                "Mediatisierung"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "gym-st-ge-qp-k1-uebergang-aufklaerung",
+              "title": "Aufklärung und ihre Staatsideen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Montesquieu",
+                "Rousseau",
+                "Menschenrechte"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k1-uebergang-frankreich",
+              "title": "Krieg gegen Frankreich und Zusammenbruch Preußens",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Revolutionskriege",
+                "Napoleon",
+                "1806"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k1-uebergang-reformen",
+              "title": "Reformen: Überwindung der Ständeordnung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Agrarreform",
+                "Gewerbefreiheit",
+                "Bildung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k1-uebergang-nationalismus",
+              "title": "Anfänge des deutschen Nationalismus",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kulturnation",
+                "Staatsnation",
+                "Akteure",
+                "Motive"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-qp-k1-wien",
+          "title": "Kurs 1: Die europäische Friedensordnung des Wiener Systems prüfen",
+          "topics": [
+            {
+              "id": "gym-st-ge-qp-k1-wien-kongress",
+              "title": "Das Wiener System",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wiener Kongress",
+                "Pentarchie",
+                "Sicherheit"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k1-wien-bund",
+              "title": "Der Deutsche Bund",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bundesakte",
+                "Karlsbader Beschlüsse",
+                "Österreich",
+                "Preußen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k1-wien-vormaerz",
+              "title": "Vormärz und nationale Bestrebungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Liberalismus",
+                "Nationalismus",
+                "Konservatismus"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-qp-k1-1848",
+          "title": "Kurs 1: Das Scheitern der Nationalstaatsbildung von 1848/49 diskutieren",
+          "topics": [
+            {
+              "id": "gym-st-ge-qp-k1-1848-gruppen",
+              "title": "Demokraten, Liberale, Konservative 1848/49",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Paulskirche",
+                "Akteure",
+                "Ziele"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k1-1848-nationalfrage",
+              "title": "Verfassung und nationale Frage",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Staatsgebiet",
+                "Staatsform",
+                "Minderheiten"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k1-1848-folgen",
+              "title": "Folgen: Reaktion und Dualismus",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Reaktionszeit",
+                "Preußen",
+                "Österreich",
+                "1866"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-qp-k2-wandel",
+          "title": "Kurs 2: Wandlungsprozesse beim Entstehen der deutschen Industriegesellschaft diskutieren",
+          "topics": [
+            {
+              "id": "gym-st-ge-qp-k2-wandel-rahmen",
+              "title": "Rahmenbedingungen: Zollverein und Reformen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zollverein",
+                "Deutscher Bund",
+                "Konkurrenz"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k2-wandel-takeoff",
+              "title": "Industrielle Revolution und Führungssektoren",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Take-off",
+                "Eisenbahn",
+                "Kohle",
+                "Stahl"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k2-wandel-reich",
+              "title": "Reichsgründung und Industriegesellschaft",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Einigungskriege",
+                "Reichsgründung",
+                "Wirtschaft"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k2-wandel-gesellschaft",
+              "title": "Sozialer Strukturwandel",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bürgertum",
+                "Proletariat",
+                "Auf- und Abstieg"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k2-wandel-gruenderkrise",
+              "title": "Hochkonjunktur und Gründerkrise",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gründerboom",
+                "1873",
+                "Krise"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-qp-k2-nation",
+          "title": "Kurs 2: Deutschlands Entwicklung zur europäischen Industrienation nachweisen und bewerten",
+          "topics": [
+            {
+              "id": "gym-st-ge-qp-k2-nation-leitbranchen",
+              "title": "Neue Leitbranchen, Großunternehmen, Ressourcen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Chemie",
+                "Elektrotechnik",
+                "Banken",
+                "Imperialismus"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k2-nation-wandel",
+              "title": "Urbanisierung, Mobilität und Umwelt",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stadt",
+                "Verkehr",
+                "Umwelt",
+                "Bevölkerung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k2-nation-parteien",
+              "title": "Arbeiterbewegung: Parteien und Gewerkschaften",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gewerkschaften",
+                "SPD",
+                "Forderungen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k2-nation-marx",
+              "title": "Marx und die Arbeiterbewegung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Klassenkampf",
+                "Kapitalismus",
+                "Kritik"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k2-nation-fuersorge",
+              "title": "Soziale Frage: Kirchen und Unternehmer",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "patriarchalische Fürsorge",
+                "Kirche",
+                "Stiftung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k2-nation-staat",
+              "title": "Soziale Frage: staatliche Sozialpolitik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sozialversicherung",
+                "Bismarck"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-qp-k2-usa",
+          "title": "Kurs 2: Die Entwicklung der USA zur außereuropäischen Industrienation nachweisen und vergleichen",
+          "topics": [
+            {
+              "id": "gym-st-ge-qp-k2-usa-frontier",
+              "title": "„Manifest Destiny“, „Frontier“ und Aufstieg der USA",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Frontier",
+                "Westen",
+                "Ureinwohner",
+                "Massenproduktion"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k2-usa-industrie",
+              "title": "Industrialisierung nach dem Bürgerkrieg",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Manufacturing Belt",
+                "Einwanderung",
+                "Eisenbahn",
+                "Südstaaten"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "gym-st-ge-qp-k2-usa-vergleich",
+              "title": "USA und Deutschland im Vergleich",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Vergleich",
+                "Industrienation",
+                "Deutung"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-qp-k3-stalin",
+          "title": "Kurs 3: Strukturen und Auswirkungen des Stalinismus bewerten",
+          "topics": [
+            {
+              "id": "gym-st-ge-qp-k3-stalin-weg",
+              "title": "Weg zur stalinistischen Diktatur und Ideologie",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bolschewiki",
+                "Machtkampf",
+                "Sozialismus in einem Land"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k3-stalin-kollektiv",
+              "title": "Industrialisierung und Zwangskollektivierung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fünfjahrplan",
+                "Kollektivierung",
+                "Hungersnot"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k3-stalin-terror",
+              "title": "Säuberungen und Stalinkult",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Großer Terror",
+                "Gulag",
+                "Personenkult"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-qp-k3-ns",
+          "title": "Kurs 3: Grundlagen und Merkmale des Nationalsozialismus sowie Umsetzung und Folgen bewerten",
+          "topics": [
+            {
+              "id": "gym-st-ge-qp-k3-ns-krise",
+              "title": "Krise und Ende der Weimarer Demokratie",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Präsidialregime",
+                "Weltwirtschaftskrise",
+                "Mentalitäten"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k3-ns-formierung",
+              "title": "Formierung der Diktatur 1933/34",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gleichschaltung",
+                "Ermächtigung",
+                "Führerstaat"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k3-ns-ideologie",
+              "title": "Merkmale und Ideologie",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Führerprinzip",
+                "Rassismus",
+                "Lebensraum",
+                "Volksgemeinschaft"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k3-ns-zustimmung",
+              "title": "Konsolidierung: Erfolge, Anpassung, Zustimmung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wirtschaft",
+                "Außenpolitik",
+                "Gehorsam"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k3-ns-propaganda",
+              "title": "Propaganda und Medien",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Propaganda",
+                "Film",
+                "Rundfunk",
+                "Lenkung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k3-ns-terror",
+              "title": "Einschüchterung und Terror",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gestapo",
+                "Lager",
+                "Justiz"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k3-ns-opfer",
+              "title": "Täter und Opfer",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verfolgte Gruppen",
+                "Täterschaft",
+                "Beteiligung"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-qp-k3-krieg",
+          "title": "Kurs 3: Die Entgrenzung von Gewalt im Zweiten Weltkrieg beurteilen",
+          "topics": [
+            {
+              "id": "gym-st-ge-qp-k3-krieg-vernichtung",
+              "title": "Vernichtungs- und Weltanschauungskrieg",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sowjetunion",
+                "Polen",
+                "Besatzung",
+                "Kriegsverbrechen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k3-krieg-zivil",
+              "title": "Gewalt gegen die Zivilbevölkerung in Deutschland",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bombenkrieg",
+                "Heimatfront",
+                "totaler Krieg"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k3-krieg-holocaust",
+              "title": "Holocaust als Zivilisationsbruch",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Shoah",
+                "Entrechtung",
+                "Massenmord"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k3-krieg-weitere-opfer",
+              "title": "Sinti und Roma, „Aktion T4“ und weitere Verfolgte",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sinti und Roma",
+                "Homosexuelle",
+                "Kranke"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "gym-st-ge-qp-k3-krieg-widerstand",
+              "title": "Widerstand in Deutschland und besetzten Gebieten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Formen",
+                "Motive",
+                "Ethik"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k3-krieg-rechtfertigung",
+              "title": "Schuld, Befehlsnotstand, Rechtfertigungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nürnberg",
+                "Verantwortung",
+                "Befehlsnotstand"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k3-krieg-erinnern",
+              "title": "Geschichtskultur zur Gewalt im Krieg",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Erinnerung",
+                "Deutung",
+                "Wehrmachtsausstellung"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-qp-k4-konfrontation",
+          "title": "Kurs 4: Ursachen und Folgen systembedingter Konfrontationen im Kalten Krieg prüfen",
+          "topics": [
+            {
+              "id": "gym-st-ge-qp-k4-konfrontation-rechtfertigung",
+              "title": "Zeitgenössische Rechtfertigungen des Kalten Krieges",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Eiserner Vorhang",
+                "Zwei-Lager",
+                "Truman-Doktrin"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k4-konfrontation-potsdam",
+              "title": "Vom Kriegsbündnis zur Konfrontation",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Potsdam",
+                "Nachkriegsordnung",
+                "Deutungen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k4-konfrontation-bloecke",
+              "title": "Blockbildungen und Eindämmung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "NATO",
+                "Warschauer Pakt",
+                "RGW",
+                "EWG"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k4-konfrontation-teilung",
+              "title": "Deutsche Teilung als Kern der Spaltung Europas",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "BRD",
+                "DDR",
+                "Systemkonflikt"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k4-konfrontation-krisen",
+              "title": "Berlin-Krisen und Kubakrise",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Berlin",
+                "Kuba",
+                "Abschreckung",
+                "heißer Krieg"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "gym-st-ge-qp-k4-ueberwindung",
+          "title": "Kurs 4: Wege zur Überwindung des Kalten Krieges und zur internationalen Kooperation diskutieren",
+          "topics": [
+            {
+              "id": "gym-st-ge-qp-k4-ueberwindung-ostpolitik",
+              "title": "Neue Ostpolitik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Moskauer Vertrag",
+                "Viermächteabkommen",
+                "Grundlagenvertrag"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k4-ueberwindung-ksze",
+              "title": "KSZE-Schlussakte von Helsinki",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "KSZE",
+                "Menschenrechte",
+                "Folgen"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k4-ueberwindung-ruestung",
+              "title": "Hochrüstung und Friedensbewegung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nachrüstung",
+                "Abrüstung",
+                "Protest"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k4-ueberwindung-ende",
+              "title": "Zusammenbruch des sozialistischen Staatensystems",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "1989",
+                "Zwei-plus-Vier",
+                "Nachkriegsordnung"
+              ],
+              "released": true
+            },
+            {
+              "id": "gym-st-ge-qp-k4-ueberwindung-europa",
+              "title": "Überwindung nationaler Rivalitäten in Europa",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Aussöhnung",
+                "EGKS",
+                "EU"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": []
+}

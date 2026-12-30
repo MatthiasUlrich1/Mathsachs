@@ -108,7 +108,7 @@ describe('CurriculumSetup Entfernen', () => {
     expect(removed).not.toContain('Entfernen')
     expect(removed).not.toContain('Aktualisiert am')
     expect(removed).toContain('Installieren')
-    expect(count(removed, 'Installieren')).toBe(19)
+    expect(count(removed, 'Installieren')).toBe(24)
   })
 
   it('shows Entfernen for every installed pack, including Oberschule RS', () => {

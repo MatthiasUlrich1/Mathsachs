@@ -27,7 +27,7 @@ Jede Datei in diesem Ordner braucht hier einen Eintrag (Test `src/lib/sourceAnal
 
 - **File:** `ge-k6f-kriebstein.jpg`
 - **Title:** Burg Kriebstein, 2023 (verkleinert auf 960 px Breite)
-- **Author:** Code (Wikimedia Commons)
+- **Author:** Ansgar Koreng (Wikimedia Commons: Code)
 - **License:** CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
 - **Source:** https://commons.wikimedia.org/wiki/File:20230917_2_Burg_Kriebstein.jpg
 
@@ -45,23 +45,11 @@ Jede Datei in diesem Ordner braucht hier einen Eintrag (Test `src/lib/sourceAnal
 
 ## Klasse 5
 
-- **File:** `himmelsscheibe-nebra.jpg`
-- **Title:** Himmelsscheibe von Nebra (Bronzezeit), Foto 2012, Vorschaugröße 960 px
-- **Author:** Anagoria
-- **License:** CC BY 3.0 (Objekt gemeinfrei)
-- **Source:** https://commons.wikimedia.org/wiki/File:1600_Himmelsscheibe_von_Nebra_sky_disk_anagoria.jpg
-
 - **File:** `venus-willendorf.jpg`
 - **Title:** Venus von Willendorf, Vorschaugröße 500 px
 - **Author:** MatthiasKabel
 - **License:** CC BY 2.5
 - **Source:** https://commons.wikimedia.org/wiki/File:Venus_von_Willendorf_01.jpg
-
-- **File:** `lascaux-malerei.jpg`
-- **Title:** Malerei in Lascaux (Auerochsen, Pferde, Hirsche), Foto 2006
-- **Author:** Prof saxx (Uploader, „own work“ laut Dateiseite; Feld „Artist“: „EU“). Aufnahme vermutlich aus der Nachbildung Lascaux II, auf der Dateiseite nicht angegeben
-- **License:** CC BY-SA 3.0 (Dateiseite: GFDL / CC BY-SA 3.0; Malerei gemeinfrei)
-- **Source:** https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg
 
 - **File:** `hunefer-totengericht.jpg`
 - **Title:** Totengericht aus dem Totenbuch des Hunefer (19. Dynastie)
@@ -80,12 +68,6 @@ Jede Datei in diesem Ordner braucht hier einen Eintrag (Test `src/lib/sourceAnal
 - **Author:** Foto: Marsyas; Objekt: unbekannt (gemeinfrei)
 - **License:** CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5/)
 - **Source:** https://commons.wikimedia.org/wiki/File:AGMA_Ostrakon_Th%C3%A9mistocle_1.jpg
-
-- **File:** `ge-k5b-alexandermosaik.jpg`
-- **Title:** Alexandermosaik aus Pompeji, Ausschnitt (um 100 v. Chr.), Vorschaugröße 960 px
-- **Author:** unbekannt
-- **License:** gemeinfrei
-- **Source:** https://commons.wikimedia.org/wiki/File:Alexander_the_Great_mosaic.jpg
 
 - **File:** `ge-k6-augustus-primaporta.jpg`
 - **Title:** Augustus von Prima Porta, antike Marmorstatue (Foto)
@@ -110,12 +92,6 @@ Jede Datei in diesem Ordner braucht hier einen Eintrag (Test `src/lib/sourceAnal
 - **Author:** Pottery Fan (Foto)
 - **License:** CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
 - **Source:** https://commons.wikimedia.org/wiki/File:Douris_Man_with_wax_tablet.jpg
-
-- **File:** `ge-k6-schulrelief-neumagen.jpg`
-- **Title:** Schulrelief aus Neumagen, um 180 n. Chr. (Foto)
-- **Author:** Th. Zühmer (Rheinisches Landesmuseum Trier)
-- **License:** CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
-- **Source:** https://commons.wikimedia.org/wiki/File:Schulrelief.jpg
 
 - **File:** `ge-k6-wachstafel-nachbau.jpg`
 - **Title:** Nachbau einer römischen Wachstafel mit Griffel (Foto)
@@ -280,18 +256,6 @@ Jede Datei in diesem Ordner braucht hier einen Eintrag (Test `src/lib/sourceAnal
 - **License:** [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/)
 - **Source:** https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-N0703-343,_Berlin,_Schlangestehen_nach_Lebensmittel.jpg
 
-- **File:** `ge-k9p4-kampfbund-1897.jpg`
-- **Title:** Petersburger Kampfbund zur Befreiung der Arbeiterklasse, Gruppenfoto, Februar 1897 (verkleinert)
-- **Author:** unbekannt (Commons nennt N. K. Krupskaja, 1869–1939)
-- **License:** gemeinfrei (Public domain; PD-old, Urheberin bzw. Urheber seit über 70 Jahren tot)
-- **Source:** https://commons.wikimedia.org/wiki/File:St_Petersburg_Union_of_Struggle_for_the_Liberation_of_the_Working_Class_-_Feb_1897.jpg
-
-- **File:** `ge-k9p4-kampfbund-retusche.jpg`
-- **Title:** Retuschierte Fassung desselben Fotos ohne Alexander Maltschenko
-- **Author:** unbekannt (Commons nennt N. K. Krupskaja, 1869–1939)
-- **License:** gemeinfrei (Public domain; PD-old, Urheberin bzw. Urheber seit über 70 Jahren tot)
-- **Source:** https://commons.wikimedia.org/wiki/File:St_Petersburg_Union_of_Struggle_for_the_Liberation_of_the_Working_Class_-_Feb_1897_-_Altered.jpg
-
 - **File:** `ge-k9p4-frauenwahl-plakat.jpg`
 - **Title:** „Frauen! Gleiche Rechte – Gleiche Pflichten“, SPD-Wahlplakat, 1919 (verkleinert)
 - **Author:** Gottfried Kirchbach (gest. 1942)
@@ -304,12 +268,6 @@ Jede Datei in diesem Ordner braucht hier einen Eintrag (Test `src/lib/sourceAnal
 - **Attribution:** Bundesarchiv, Bild 183-R03618 / CC-BY-SA 3.0
 - **License:** [CC BY-SA 3.0 de](https://creativecommons.org/licenses/by-sa/3.0/de/)
 - **Source:** https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R03618,_Locarno,_Gustav_Stresemann,_Chamberlain,_Briand.jpg
-
-- **File:** `ge-k9p4-chamberlain.jpg`
-- **Title:** Chamberlain bei der Rückkehr aus München in Heston, 30. September 1938, Imperial War Museum D 2239 (verkleinert)
-- **Author:** Fotograf des britischen Ministry of Information
-- **License:** gemeinfrei (Public domain)
-- **Source:** https://commons.wikimedia.org/wiki/File:MunichAgreement.jpg
 
 - **File:** `ge-k9p4-kirby.jpg`
 - **Title:** „The Accuser“, Karikatur, 22. März 1920 (verkleinert)
@@ -453,3 +411,15 @@ Jede Datei in diesem Ordner braucht hier einen Eintrag (Test `src/lib/sourceAnal
 - **Attribution:** US Army Signal Corps, gemeinfrei, via Wikimedia Commons
 - **License:** Gemeinfrei (Public domain)
 - **Source:** https://commons.wikimedia.org/wiki/File:Nuremberg_Trials_defendants_in_the_dock_1945.jpeg
+
+- **File:** `ge-erg-nebamun-jagd.jpg`
+- **Title:** Jagd im Papyrusdickicht, Wandmalerei aus dem Grab des Nebamun (um 1350 v. Chr.), Britisches Museum, Vorschaugröße 960 px
+- **Author:** unbekannter altägyptischer Maler
+- **License:** gemeinfrei
+- **Source:** https://commons.wikimedia.org/wiki/File:Tomb_of_Nebamun.jpg
+
+- **File:** `ge-erg-otto3-evangeliar.jpg`
+- **Title:** Herrscherbild aus dem Evangeliar Ottos III. (Reichenauer Schule, um 1000), Vorschaugröße 500 px
+- **Author:** Meister der Reichenauer Schule (unbekannt)
+- **License:** gemeinfrei
+- **Source:** https://commons.wikimedia.org/wiki/File:Meister_der_Reichenauer_Schule_002.jpg

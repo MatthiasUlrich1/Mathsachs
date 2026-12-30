@@ -1145,34 +1145,19 @@ const POLIS = topic('polis', 'Sparta', [
 // ---------------------------------------------------------------------------
 const ROM = topic('rom', 'Pater familias', [
   [
-    'relief',
-    'Auf einem Grabdenkmal aus Neumagen an der Mosel ist eine Unterrichtsszene zu sehen (um 180 n. Chr.). Heute steht es im Rheinischen Landesmuseum Trier.',
-    source({
-      mode: 'image',
-      question: 'Unterricht im römischen Trierer Land: Ordne den Figuren die Erklärung zu.',
-      source: {
-        author: 'Unbekannter Bildhauer',
-        title: 'Schulrelief aus Neumagen (Ausschnitt)',
-        year: 'um 180 n. Chr.',
-        reference: 'Rheinisches Landesmuseum Trier, Foto: Th. Zühmer (Wikimedia Commons)',
-        kind: 'original',
-      },
-      image: {
-        src: '/history/ge-k6-schulrelief-neumagen.jpg',
-        alt: 'Steinrelief: ein bärtiger Mann im Sessel, daneben eine sitzende und eine stehende junge Figur mit Gegenständen in den Händen',
-        attribution: 'Foto: Th. Zühmer, CC BY-SA 3.0 (Wikimedia Commons)',
-        width: 500,
-        height: 643,
-      },
-      points: [
-        { x: 23, y: 31, meaning: 'Der Lehrer' },
-        { x: 58, y: 33, meaning: 'Schüler beim Lernen im Sitzen' },
-        { x: 76, y: 42, meaning: 'Junge bringt sein Schreibzeug mit' },
+    'relief-deutung',
+    'Um 180 n. Chr. entstand das Grabdenkmal aus Neumagen an der Mosel. Heute steht es im Rheinischen Landesmuseum Trier.',
+    classify(
+      'Ein römisches Steinrelief aus Neumagen zeigt eine Szene mit einem Mann und Jungen. Was sieht man direkt, was ist eine Deutung?',
+      ['Das sieht man', 'Das ist eine Deutung'],
+      [
+        ['Ein bärtiger Mann sitzt in einem Sessel', 0],
+        ['Ein Junge steht und trägt etwas in der Hand', 0],
+        ['Der bärtige Mann ist der Lehrer', 1],
+        ['Der stehende Junge kommt zu spät zum Unterricht', 1],
       ],
-      distractors: ['Priester beim Opfern'],
-      solution: 'bärtiger Mann: Lehrer; sitzende Figur: lernender Schüler; stehender Junge: mit Schreibzeug',
-      explanation: 'Das Relief zeigt Unterricht in kleiner Runde.',
-    }),
+      'Eine Beschriftung fehlt. Dass hier unterrichtet wird, erschließt man aus Haltung und Gegenständen.',
+    ),
   ],
   [
     'wachstafel',

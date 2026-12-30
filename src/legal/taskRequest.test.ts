@@ -19,6 +19,11 @@ import {
   GYM_SACHSEN_ANHALT_BIOLOGIE_PACK_ID,
   SKS_SACHSEN_ANHALT_HS_BIOLOGIE_PACK_ID,
   SKS_SACHSEN_ANHALT_RS_BIOLOGIE_PACK_ID,
+  OS_HS_GESCHICHTE_PACK_ID,
+  OS_RS_GESCHICHTE_PACK_ID,
+  GYM_SACHSEN_ANHALT_GESCHICHTE_PACK_ID,
+  SKS_SACHSEN_ANHALT_HS_GESCHICHTE_PACK_ID,
+  SKS_SACHSEN_ANHALT_RS_GESCHICHTE_PACK_ID,
 } from '../curriculum/pack'
 import { CONTACT_EMAIL } from './content'
 import {
@@ -64,6 +69,11 @@ describe('task request Vorgaben', () => {
       GYM_SACHSEN_ANHALT_BIOLOGIE_PACK_ID,
       SKS_SACHSEN_ANHALT_HS_BIOLOGIE_PACK_ID,
       SKS_SACHSEN_ANHALT_RS_BIOLOGIE_PACK_ID,
+      OS_HS_GESCHICHTE_PACK_ID,
+      OS_RS_GESCHICHTE_PACK_ID,
+      GYM_SACHSEN_ANHALT_GESCHICHTE_PACK_ID,
+      SKS_SACHSEN_ANHALT_HS_GESCHICHTE_PACK_ID,
+      SKS_SACHSEN_ANHALT_RS_GESCHICHTE_PACK_ID,
     ])
     const packs = await loadTaskRequestPacks()
     expect(packs.map((p) => p.id)).toEqual([...TASK_REQUEST_PACK_IDS])
@@ -85,6 +95,11 @@ describe('task request Vorgaben', () => {
       'Gymnasium Sachsen-Anhalt · Biologie',
       'Sekundarschule Sachsen-Anhalt · Biologie · Hauptschulabschluss',
       'Sekundarschule Sachsen-Anhalt · Biologie · Realschulabschluss',
+      'Oberschule Sachsen · Geschichte · Hauptschulbildungsgang',
+      'Oberschule Sachsen · Geschichte · Realschulbildungsgang',
+      'Gymnasium Sachsen-Anhalt · Geschichte',
+      'Sekundarschule Sachsen-Anhalt · Geschichte · Hauptschulabschluss',
+      'Sekundarschule Sachsen-Anhalt · Geschichte · Realschulabschluss',
     ])
     const math = packs.find((p) => p.id === GYM_SACHSEN_PACK_ID)!
     expect(math.grades.some((g) => g.gradeTitle === 'Klasse 6')).toBe(true)

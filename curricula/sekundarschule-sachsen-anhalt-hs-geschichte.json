@@ -1,0 +1,1262 @@
+{
+  "id": "sekundarschule-sachsen-anhalt-hs-geschichte",
+  "title": "Sekundarschule Sachsen-Anhalt · Geschichte · Hauptschulabschluss",
+  "region": "Sachsen-Anhalt",
+  "school": "Sekundarschule",
+  "subject": "Geschichte",
+  "version": "1.0.0",
+  "changelog": "Klassen 5–9 (HSA). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben (noch nicht freigegeben).",
+  "contentHash": "597c913e",
+  "official": [
+    {
+      "id": "sks-hs-geschichte-klasse-5",
+      "title": "Klasse 5 · Hauptschulabschluss",
+      "subjectTitle": "Geschichte",
+      "gradeTitle": "Klasse 5",
+      "description": "Geschichte Hauptschulabschluss (Fachlehrplan Sekundarschule Geschichte): Methodenpraktikum: Geschichte in digital vorliegenden Quellen; Frühe Lebensformen von Menschen; Das Alte Ägypten als Beispiel einer Hochkultur; Kulturelle Leistungen im klassischen Griechenland.",
+      "searchHints": [
+        "Geschichte",
+        "Klasse 5",
+        "Methodenpraktikum: Geschichte in digital vorliegenden Quellen",
+        "Frühe Lebensformen von Menschen",
+        "Das Alte Ägypten als Beispiel einer Hochkultur",
+        "Kulturelle Leistungen im klassischen Griechenland"
+      ],
+      "areas": [
+        {
+          "id": "sks-ge-k5-methoden-digital",
+          "title": "Methodenpraktikum: Geschichte in digital vorliegenden Quellen",
+          "topics": [
+            {
+              "id": "sks-ge-hs-k5-methoden-digital-quellen-darstellungen",
+              "title": "Quellen, Darstellungen und wie sicher etwas ist",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Quelle",
+                "Darstellung",
+                "Triftigkeit"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k5-methoden-digital-zeitstrahl",
+              "title": "Zeitstrahl und Zeitrechnung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zeitstrahl",
+                "Chronologie",
+                "Jahrhundert"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k5-methoden-digital-recherche-datenschutz",
+              "title": "Digital recherchieren und sicher mit Daten umgehen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Recherche",
+                "Datenschutz",
+                "digitaler Zeitstrahl"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "sks-ge-k5-fruehe-lebensformen",
+          "title": "Frühe Lebensformen von Menschen",
+          "topics": [
+            {
+              "id": "sks-ge-hs-k5-fruehe-lebensformen-altsteinzeit-jungsteinzeit",
+              "title": "Altsteinzeit, Jungsteinzeit und Sesshaftigkeit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Altsteinzeit",
+                "Jungsteinzeit",
+                "Sesshaftigkeit",
+                "Ackerbau"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k5-fruehe-lebensformen-bronzezeit",
+              "title": "Bronzezeit und Metallverarbeitung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bronze",
+                "Metallzeit",
+                "Arbeitsteilung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k5-fruehe-lebensformen-archaeologie-nebra",
+              "title": "Archäologie und die Himmelsscheibe von Nebra",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Archäologie",
+                "Nebra",
+                "Ausgrabung",
+                "Museum"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "sks-ge-k5-aegypten",
+          "title": "Das Alte Ägypten als Beispiel einer Hochkultur",
+          "topics": [
+            {
+              "id": "sks-ge-hs-k5-aegypten-nil-pharao-pyramiden",
+              "title": "Flusstalkultur am Nil, Pharao und Totengericht",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nil",
+                "Pharao",
+                "Pyramiden",
+                "Hochkultur"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k5-aegypten-gesellschaft-schrift",
+              "title": "Leben in Ägypten: Gesellschaft und Schrift",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gesellschaftspyramide",
+                "Schreiber",
+                "Bauern",
+                "Hieroglyphen"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k5-aegypten-wandmalerei-rezeption",
+              "title": "Ägyptische Wandbilder und Ägypten heute",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wandmalerei",
+                "Bildquelle",
+                "Film",
+                "Comic"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "sks-ge-k5-griechenland",
+          "title": "Kulturelle Leistungen im klassischen Griechenland",
+          "topics": [
+            {
+              "id": "sks-ge-hs-k5-griechenland-polis-bevoelkerung",
+              "title": "Die Polis und ihre Bevölkerungsgruppen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Polis",
+                "Bürger",
+                "Sklaven",
+                "Frauen",
+                "Metöken"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k5-griechenland-athen-sparta",
+              "title": "Aufstieg und Ordnung: Athen und Sparta",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Athen",
+                "Sparta",
+                "Demokratie"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k5-griechenland-goetter-olympia-baukunst",
+              "title": "Götter, Olympische Spiele und Baukunst",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Götter",
+                "Mythen",
+                "Olympia",
+                "Tempel"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sks-hs-geschichte-klasse-6",
+      "title": "Klasse 6 · Hauptschulabschluss",
+      "subjectTitle": "Geschichte",
+      "gradeTitle": "Klasse 6",
+      "description": "Geschichte Hauptschulabschluss (Fachlehrplan Sekundarschule Geschichte): Die Kaiserzeit als Höhepunkt der römischen Antike; Das ottonische Reich als Beispiel eines mittelalterlichen Reiches; Lebenswelten des Spätmittelalters; Methodenpraktikum: Geschichte in Sachzeugnissen.",
+      "searchHints": [
+        "Geschichte",
+        "Klasse 6",
+        "Die Kaiserzeit als Höhepunkt der römischen Antike",
+        "Das ottonische Reich als Beispiel eines mittelalterlichen Reiches",
+        "Lebenswelten des Spätmittelalters",
+        "Methodenpraktikum: Geschichte in Sachzeugnissen"
+      ],
+      "areas": [
+        {
+          "id": "sks-ge-k6-rom-kaiserzeit",
+          "title": "Die Kaiserzeit als Höhepunkt der römischen Antike",
+          "topics": [
+            {
+              "id": "sks-ge-hs-k6-rom-kaiserzeit-weltreich-organisation",
+              "title": "Vom Stadtstaat zum Weltreich unter Kaisern",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Weltreich",
+                "Augustus",
+                "Provinzen",
+                "Kaiser"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k6-rom-kaiserzeit-gesellschaft-kaiserzeit",
+              "title": "Leben in der Kaiserzeit: Schichten und Bürgerrecht",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Alltag",
+                "Sklaven",
+                "Bürgerrecht",
+                "Mietshaus"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k6-rom-kaiserzeit-germanen",
+              "title": "Römer und Germanen, Sicherung der Grenzen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Germanen",
+                "Limes",
+                "Varusschlacht"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k6-rom-kaiserzeit-kulturelle-leistungen",
+              "title": "Kulturelle Leistungen Roms und ihr Nachwirken",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Latein",
+                "Recht",
+                "Aquädukt",
+                "Straßen"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "sks-ge-k6-ottonen",
+          "title": "Das ottonische Reich als Beispiel eines mittelalterlichen Reiches",
+          "topics": [
+            {
+              "id": "sks-ge-hs-k6-ottonen-vom-frankenreich",
+              "title": "Vom Frankenreich zum Reich der Ottonen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verdun",
+                "Heinrich I.",
+                "Otto I.",
+                "Lechfeld"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k6-ottonen-otto-herrschaft-magdeburg",
+              "title": "Otto I.: Herrschaft, Kirche und das Machtzentrum Magdeburg",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Otto der Große",
+                "Magdeburg",
+                "Kaisertum",
+                "Reichskirche"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "sks-ge-hs-k6-ottonen-mission",
+              "title": "Christianisierung: Mission mit Wort und Zwang",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mission",
+                "Taufe",
+                "Bistum",
+                "Widukind"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k6-ottonen-ottonen-erbe",
+              "title": "Landesausbau, Slawenmission und das ottonische Erbe heute",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Elbslawen",
+                "Landesausbau",
+                "Ottostadt"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "sks-ge-k6-spaetmittelalter",
+          "title": "Lebenswelten des Spätmittelalters",
+          "topics": [
+            {
+              "id": "sks-ge-hs-k6-spaetmittelalter-kloster",
+              "title": "Lebenswelt Kloster",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kloster",
+                "Mönche",
+                "Nonnen",
+                "Regel"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k6-spaetmittelalter-burg-ritter",
+              "title": "Lebenswelt Burg und Rittertum",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Burg",
+                "Ritter",
+                "höfische Kultur"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k6-spaetmittelalter-kreuzzuege",
+              "title": "Ritter in den Kreuzzügen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kreuzzug",
+                "Jerusalem",
+                "Ritter"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k6-spaetmittelalter-dorf-grundherrschaft",
+              "title": "Lebenswelt Dorf: Grundherrschaft und Dreifelderwirtschaft",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Grundherrschaft",
+                "Frondienst",
+                "Abgaben",
+                "Dreifelderwirtschaft"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k6-spaetmittelalter-lehnswesen-staende",
+              "title": "Lehnswesen, Freie und Unfreie",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lehen",
+                "Vasall",
+                "Stände"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k6-spaetmittelalter-stadt-zuenfte",
+              "title": "Lebenswelt Stadt: Zünfte und Gilden",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stadt",
+                "Zunft",
+                "Gilde",
+                "Markt"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k6-spaetmittelalter-juden",
+              "title": "Die Stellung der Juden",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Juden",
+                "Schutzbrief",
+                "Pogrom"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k6-spaetmittelalter-frauen",
+              "title": "Frauen in Kloster, Burg, Stadt und Land",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Frauen",
+                "Lebenswelt"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "sks-ge-hs-k6-spaetmittelalter-sachsenspiegel",
+              "title": "Sachsenspiegel und Eike von Repgow",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sachsenspiegel",
+                "Eike von Repgow",
+                "Bildquelle"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "sks-ge-hs-k6-spaetmittelalter-region-romanik",
+              "title": "Spuren des Mittelalters in Sachsen-Anhalt",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Straße der Romanik",
+                "Denkmalschutz",
+                "Regionalgeschichte"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "sks-ge-k6-methoden-sachzeugnisse",
+          "title": "Methodenpraktikum: Geschichte in Sachzeugnissen",
+          "topics": [
+            {
+              "id": "sks-ge-hs-k6-methoden-sachzeugnisse-sachzeugnisse",
+              "title": "Sachquellen untersuchen und ausstellen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sachquelle",
+                "Museum",
+                "Rekonstruktion"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sks-hs-geschichte-klasse-7",
+      "title": "Klasse 7 · Hauptschulabschluss",
+      "subjectTitle": "Geschichte",
+      "gradeTitle": "Klasse 7",
+      "description": "Geschichte Hauptschulabschluss (Fachlehrplan Sekundarschule Geschichte): Entdeckungsfahrten und der Beginn des europäischen Zeitalters; Reformation als Beginn der Konfessionalisierung; Entstehen des modernen Staatswesens (Falluntersuchung); Aufklärung und Absolutismus am sachsen-anhaltischen Beispiel (Falluntersuchung).",
+      "searchHints": [
+        "Geschichte",
+        "Klasse 7",
+        "Entdeckungsfahrten und der Beginn des europäischen Zeitalters",
+        "Reformation als Beginn der Konfessionalisierung",
+        "Entstehen des modernen Staatswesens (Falluntersuchung)",
+        "Aufklärung und Absolutismus am sachsen-anhaltischen Beispiel (Falluntersuchung)"
+      ],
+      "areas": [
+        {
+          "id": "sks-ge-k7-entdeckungen",
+          "title": "Entdeckungsfahrten und der Beginn des europäischen Zeitalters",
+          "topics": [
+            {
+              "id": "sks-ge-hs-k7-entdeckungen-weltbild-voraussetzungen",
+              "title": "Neues Weltbild und Voraussetzungen der Entdeckungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Weltbild",
+                "Buchdruck",
+                "Kompass",
+                "Renaissance"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k7-entdeckungen-entdeckungsfahrten",
+              "title": "Motive und Verlauf der Entdeckungsfahrten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kolumbus",
+                "Seeweg",
+                "Gewürze"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k7-entdeckungen-indianische-hochkulturen",
+              "title": "Indianische Hochkulturen und ihre Eroberung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Azteken",
+                "Konquista",
+                "Kolonialisierung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k7-entdeckungen-folgen-karten",
+              "title": "Folgen für Natur und Mensch, Geschichtskarten und Kolumbus-Bild",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "ökologischer Austausch",
+                "Geschichtskarte",
+                "Medien"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "sks-ge-k7-reformation",
+          "title": "Reformation als Beginn der Konfessionalisierung",
+          "topics": [
+            {
+              "id": "sks-ge-hs-k7-reformation-kirche-vor-reformation",
+              "title": "Kirche vor der Reformation: Frömmigkeit und Missstände",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Volksfrömmigkeit",
+                "Ablass",
+                "Pfarrkirche"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k7-reformation-luther-lehre",
+              "title": "Luther, Kerngedanken und Folgen der Reformation",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Luther",
+                "Thesen",
+                "Ablass",
+                "Glaubensspaltung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k7-reformation-bauernkrieg",
+              "title": "Der Bauernkrieg",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bauernkrieg",
+                "Zwölf Artikel"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k7-reformation-konfessionen",
+              "title": "Anhänger und Gegner: Religionsfrieden und Konfessionalisierung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Augsburg 1555",
+                "Trient",
+                "Jesuiten",
+                "Konfession"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k7-reformation-reformation-region",
+              "title": "Reformation in Sachsen-Anhalt und Luther heute",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wittenberg",
+                "Eisleben",
+                "Gedenkstätten",
+                "Flugschrift"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "sks-ge-k7-moderner-staat",
+          "title": "Entstehen des modernen Staatswesens (Falluntersuchung)",
+          "topics": [
+            {
+              "id": "sks-ge-hs-k7-moderner-staat-ludwig-absolutismus",
+              "title": "Ludwig XIV. und die Herrschaft in Versailles",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ludwig XIV.",
+                "Versailles",
+                "Absolutismus"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k7-moderner-staat-machtstuetzen-merkantilismus",
+              "title": "Stützen der Macht, Merkantilismus und Manufakturen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Heer",
+                "Beamte",
+                "Merkantilismus",
+                "Manufaktur"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k7-moderner-staat-barockschloss-region",
+              "title": "Barockschlösser in der Region und Denkmalpflege",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Barock",
+                "Schloss",
+                "Denkmalschutz"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "sks-ge-k7-aufklaerung",
+          "title": "Aufklärung und Absolutismus am sachsen-anhaltischen Beispiel (Falluntersuchung)",
+          "topics": [
+            {
+              "id": "sks-ge-hs-k7-aufklaerung-kerngedanken",
+              "title": "Kerngedanken der Aufklärung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Vernunft",
+                "Religionskritik",
+                "Toleranz"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k7-aufklaerung-anhalt-dessau",
+              "title": "Anhalt-Dessau unter Fürst Franz und das Gartenreich",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Anhalt-Dessau",
+                "Wörlitz",
+                "Reformen",
+                "UNESCO"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "sks-ge-hs-k7-aufklaerung-personen",
+              "title": "Menschen der Aufklärung aus der Region",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Basedow",
+                "Mendelssohn",
+                "Gleim",
+                "Erxleben"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sks-hs-geschichte-klasse-8",
+      "title": "Klasse 8 · Hauptschulabschluss",
+      "subjectTitle": "Geschichte",
+      "gradeTitle": "Klasse 8",
+      "description": "Geschichte Hauptschulabschluss (Fachlehrplan Sekundarschule Geschichte): Die Französische Revolution als Aufbruch in die bürgerliche Gesellschaft; Nationalbewegung und Nationalstaatsbildung in Deutschland; Die Entstehung der Industriegesellschaft; Methodenpraktikum: Geschichte in Sachtexten.",
+      "searchHints": [
+        "Geschichte",
+        "Klasse 8",
+        "Die Französische Revolution als Aufbruch in die bürgerliche Gesellschaft",
+        "Nationalbewegung und Nationalstaatsbildung in Deutschland",
+        "Die Entstehung der Industriegesellschaft",
+        "Methodenpraktikum: Geschichte in Sachtexten"
+      ],
+      "areas": [
+        {
+          "id": "sks-ge-k8-franzoesische-revolution",
+          "title": "Die Französische Revolution als Aufbruch in die bürgerliche Gesellschaft",
+          "topics": [
+            {
+              "id": "sks-ge-hs-k8-franzoesische-revolution-verlauf-terror",
+              "title": "Von der Ständegesellschaft bis zur Jakobinerherrschaft",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "1789",
+                "Stände",
+                "Menschenrechte",
+                "Terror"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k8-franzoesische-revolution-verfassung-rechte",
+              "title": "Menschenrechte und konstitutionelle Monarchie",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verfassung 1791",
+                "Gewaltenteilung",
+                "Wahlrecht"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k8-franzoesische-revolution-frauenrechte-terror",
+              "title": "Frauenrechte und die Rechtfertigung des Terrors",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Olympe de Gouges",
+                "Robespierre",
+                "Terror"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "sks-ge-hs-k8-franzoesische-revolution-napoleon",
+              "title": "Napoleon und das Ende der Revolution",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Napoleon",
+                "Staatsstreich 1799",
+                "Kaiser"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "sks-ge-k8-nationalbewegung",
+          "title": "Nationalbewegung und Nationalstaatsbildung in Deutschland",
+          "topics": [
+            {
+              "id": "sks-ge-hs-k8-nationalbewegung-anfaenge",
+              "title": "Anfänge der deutschen Nationalbewegung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wiener Kongress",
+                "Deutscher Bund",
+                "Burschenschaft",
+                "Hambacher Fest"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k8-nationalbewegung-revolution-1848",
+              "title": "Vormärz und Revolution 1848/49",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "1848",
+                "Paulskirche",
+                "Verfassung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k8-nationalbewegung-reichsgruendung",
+              "title": "Reichsgründung unter Bismarck",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bismarck",
+                "1871",
+                "Kriege",
+                "Kaiserreich"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k8-nationalbewegung-nationalismus",
+              "title": "Nationalismus im Kaiserreich und seine Gegner",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nationalismus",
+                "Reichsfeinde",
+                "Kulturkampf"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k8-nationalbewegung-lieder-symbole",
+              "title": "Lieder, Denkmäler und nationale Symbole",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Deutschlandlied",
+                "Denkmal",
+                "Symbole"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "sks-ge-k8-industriegesellschaft",
+          "title": "Die Entstehung der Industriegesellschaft",
+          "topics": [
+            {
+              "id": "sks-ge-hs-k8-industriegesellschaft-bedingungen-phasen",
+              "title": "Bedingungen und Verlauf der Industrialisierung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "England",
+                "Dampfmaschine",
+                "Zollverein",
+                "Eisenbahn"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k8-industriegesellschaft-folgen",
+              "title": "Folgen für Umwelt und Gesellschaft",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verstädterung",
+                "Umwelt",
+                "Alltag",
+                "Migration"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k8-industriegesellschaft-soziale-frage",
+              "title": "Soziale Frage und Arbeiterbewegung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Soziale Frage",
+                "Arbeiterbewegung",
+                "Kinderarbeit"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k8-industriegesellschaft-industrie-sachsen-anhalt",
+              "title": "Industrialisierung im heutigen Sachsen-Anhalt und industrielles Erbe",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Magdeburg",
+                "Halle",
+                "Braunkohle",
+                "Industriedenkmal"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "sks-ge-k8-methoden-sachtexte",
+          "title": "Methodenpraktikum: Geschichte in Sachtexten",
+          "topics": [
+            {
+              "id": "sks-ge-hs-k8-methoden-sachtexte-sachtexte",
+              "title": "Sachtexte prüfen, zitieren und selbst schreiben",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sachtext",
+                "Argument",
+                "Zitieren",
+                "Urheberrecht"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sks-hs-geschichte-klasse-9",
+      "title": "Klasse 9 · Hauptschulabschluss",
+      "subjectTitle": "Geschichte",
+      "gradeTitle": "Klasse 9",
+      "description": "Geschichte Hauptschulabschluss (Fachlehrplan Sekundarschule Geschichte): Charakter und Folgen des Ersten Weltkrieges; Herrschaft und Alltag in der nationalsozialistischen Diktatur; Verflechtungen der deutsch-deutschen Geschichte im geteilten Land; Methodenpraktikum: Geschichte im digitalen Medium.",
+      "searchHints": [
+        "Geschichte",
+        "Klasse 9",
+        "Charakter und Folgen des Ersten Weltkrieges",
+        "Herrschaft und Alltag in der nationalsozialistischen Diktatur",
+        "Verflechtungen der deutsch-deutschen Geschichte im geteilten Land",
+        "Methodenpraktikum: Geschichte im digitalen Medium"
+      ],
+      "areas": [
+        {
+          "id": "sks-ge-k9-erster-weltkrieg",
+          "title": "Charakter und Folgen des Ersten Weltkrieges",
+          "topics": [
+            {
+              "id": "sks-ge-hs-k9-erster-weltkrieg-ursachen",
+              "title": "Ursachen und Anlass des Krieges",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Julikrise",
+                "Bündnisse",
+                "Sarajevo"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k9-erster-weltkrieg-neue-qualitaet",
+              "title": "Verlauf und neue Qualität des Krieges",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stellungskrieg",
+                "Materialschlacht",
+                "Front"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k9-erster-weltkrieg-alltag-frauen",
+              "title": "Frauen und Alltag an der Heimatfront",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Heimatfront",
+                "Frauen",
+                "Feldpost"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k9-erster-weltkrieg-propaganda-militarismus",
+              "title": "Kriegspropaganda und Militarismus",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Propaganda",
+                "Plakat",
+                "Militarismus"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k9-erster-weltkrieg-versailles",
+              "title": "Kriegsende, Versailler Vertrag und Neuordnung Europas",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Versailles",
+                "Reparationen",
+                "neue Staaten"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k9-erster-weltkrieg-weimar-gruendung",
+              "title": "Die Gründung der Weimarer Republik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Novemberrevolution",
+                "Weimarer Verfassung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k9-erster-weltkrieg-kriegerdenkmale",
+              "title": "Kriegerdenkmale und Kriegsgedenken in der Region",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kriegerdenkmal",
+                "Gedenken",
+                "Online-Quelle"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "sks-ge-k9-nationalsozialismus",
+          "title": "Herrschaft und Alltag in der nationalsozialistischen Diktatur",
+          "topics": [
+            {
+              "id": "sks-ge-hs-k9-nationalsozialismus-zerstoerung-weimar",
+              "title": "Die Zerstörung der Weimarer Republik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Weltwirtschaftskrise",
+                "NSDAP",
+                "Krise"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k9-nationalsozialismus-errichtung-diktatur",
+              "title": "Die Errichtung der Diktatur 1933/34",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ermächtigungsgesetz",
+                "Gleichschaltung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k9-nationalsozialismus-volksgemeinschaft",
+              "title": "Ideologie und Leben in der „Volksgemeinschaft“",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Rassismus",
+                "Antisemitismus",
+                "Alltag",
+                "Jugend"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k9-nationalsozialismus-holocaust",
+              "title": "Holocaust als Zivilisationsbruch",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Holocaust",
+                "Verfolgung",
+                "Vernichtungslager"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k9-nationalsozialismus-terror-widerstand",
+              "title": "Terror und Widerstand",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gestapo",
+                "Konzentrationslager",
+                "Widerstand"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k9-nationalsozialismus-zweiter-weltkrieg",
+              "title": "Der Zweite Weltkrieg",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Vernichtungskrieg",
+                "Kriegsverlauf"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k9-nationalsozialismus-region-erinnerung",
+              "title": "Lager in der Region, Erinnerung und Rechtsextremismus heute",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gedenkstätte",
+                "Region",
+                "Rechtsextremismus"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "sks-ge-k9-deutsch-deutsch",
+          "title": "Verflechtungen der deutsch-deutschen Geschichte im geteilten Land",
+          "topics": [
+            {
+              "id": "sks-ge-hs-k9-deutsch-deutsch-teilung",
+              "title": "Die staatliche Teilung Deutschlands",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Besatzungszonen",
+                "Blockade",
+                "Staatsgründung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k9-deutsch-deutsch-wirtschaft-50er",
+              "title": "Marktwirtschaft und Planwirtschaft bis Mitte der 1950er",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "soziale Marktwirtschaft",
+                "Planwirtschaft",
+                "Westbindung"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k9-deutsch-deutsch-systeme-17juni",
+              "title": "Zwei Staaten und der 17. Juni 1953",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "17. Juni",
+                "DDR",
+                "Bundesrepublik"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k9-deutsch-deutsch-mauerbau",
+              "title": "Der 13. August 1961",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Mauerbau",
+                "Flucht",
+                "Grenze"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k9-deutsch-deutsch-alltag",
+              "title": "Westliche Lebensweise und sozialistischer Alltag",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Alltag",
+                "Jugend",
+                "Frauen",
+                "Konsum"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k9-deutsch-deutsch-opposition",
+              "title": "Repression, Nischengesellschaft und Opposition",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stasi",
+                "Opposition",
+                "Ausreise"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k9-deutsch-deutsch-mauerfall",
+              "title": "Mauerfall und deutsche Einheit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "9. November 1989",
+                "3. Oktober 1990",
+                "Montagsdemonstration"
+              ],
+              "released": true
+            },
+            {
+              "id": "sks-ge-hs-k9-deutsch-deutsch-zeitzeugen-gedenktage",
+              "title": "Zeitzeugen befragen und an die Teilung erinnern",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zeitzeuge",
+                "Gedenktag",
+                "Persönlichkeitsrechte"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "sks-ge-k9-methoden-digital-medium",
+          "title": "Methodenpraktikum: Geschichte im digitalen Medium",
+          "topics": [
+            {
+              "id": "sks-ge-hs-k9-methoden-digital-medium-dokumentation",
+              "title": "Dokumentationen und Podcasts zur Zeitgeschichte prüfen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Dokumentation",
+                "Podcast",
+                "Rezension"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": []
+}

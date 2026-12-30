@@ -274,6 +274,11 @@ describe('Oberschule Sachsen Lehrplan packs', () => {
       'gym-sachsen-anhalt-biologie',
       'sekundarschule-sachsen-anhalt-hs-biologie',
       'sekundarschule-sachsen-anhalt-rs-biologie',
+      'oberschule-sachsen-hs-geschichte',
+      'oberschule-sachsen-rs-geschichte',
+      'gym-sachsen-anhalt-geschichte',
+      'sekundarschule-sachsen-anhalt-hs-geschichte',
+      'sekundarschule-sachsen-anhalt-rs-geschichte',
     ])
     expect(hsFile?.extras).toEqual([])
     expect(rsFile?.extras).toEqual([])

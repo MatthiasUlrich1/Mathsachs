@@ -3,6 +3,7 @@ import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { anatomySrcCandidates } from '../lib/resolveAnatomySrc'
 import { createRng } from '../lib/rng'
+import { GESCHICHTE_ERG_TOPICS } from './geschichteErgaenzung'
 import { GESCHICHTE_NEU_FILES } from './geschichteNeuFiles'
 
 const PUBLIC = path.resolve(__dirname, '../../public')
@@ -22,12 +23,14 @@ describe('Geschichtsbilder unter public/history', () => {
 
   it('jedes in neuen Aufgaben verwendete Bild existiert, jedes Geschichtsbild wird benutzt', () => {
     const used = new Set<string>()
-    for (const { generators } of GESCHICHTE_NEU_FILES) {
-      for (const generate of Object.values(generators)) {
-        for (let seed = 1; seed <= 150; seed++) {
-          const props = JSON.stringify(generate(createRng(seed)).interactive?.props ?? {})
-          for (const m of props.matchAll(/"[^"]*?\/?(history|anatomy|maps)\/([^"/]+\.(?:jpe?g|png|svg|webp))"/gi)) used.add(`${m[1]}/${m[2]}`)
-        }
+    const generators = [
+      ...GESCHICHTE_NEU_FILES.flatMap((f) => Object.values(f.generators)),
+      ...GESCHICHTE_ERG_TOPICS.map((t) => t.generate),
+    ]
+    for (const generate of generators) {
+      for (let seed = 1; seed <= 150; seed++) {
+        const props = JSON.stringify(generate(createRng(seed)).interactive?.props ?? {})
+        for (const m of props.matchAll(/"[^"]*?\/?(history|anatomy|maps)\/([^"/]+\.(?:jpe?g|png|svg|webp))"/gi)) used.add(`${m[1]}/${m[2]}`)
       }
     }
     expect([...used].filter((f) => !fs.existsSync(path.join(PUBLIC, f)))).toEqual([])

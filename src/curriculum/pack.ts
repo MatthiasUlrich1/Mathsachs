@@ -21,6 +21,11 @@ export const OS_RS_BIOLOGIE_PACK_ID = 'oberschule-sachsen-rs-biologie'
 export const GYM_SACHSEN_ANHALT_BIOLOGIE_PACK_ID = 'gym-sachsen-anhalt-biologie'
 export const SKS_SACHSEN_ANHALT_HS_BIOLOGIE_PACK_ID = 'sekundarschule-sachsen-anhalt-hs-biologie'
 export const SKS_SACHSEN_ANHALT_RS_BIOLOGIE_PACK_ID = 'sekundarschule-sachsen-anhalt-rs-biologie'
+export const OS_HS_GESCHICHTE_PACK_ID = 'oberschule-sachsen-hs-geschichte'
+export const OS_RS_GESCHICHTE_PACK_ID = 'oberschule-sachsen-rs-geschichte'
+export const GYM_SACHSEN_ANHALT_GESCHICHTE_PACK_ID = 'gym-sachsen-anhalt-geschichte'
+export const SKS_SACHSEN_ANHALT_HS_GESCHICHTE_PACK_ID = 'sekundarschule-sachsen-anhalt-hs-geschichte'
+export const SKS_SACHSEN_ANHALT_RS_GESCHICHTE_PACK_ID = 'sekundarschule-sachsen-anhalt-rs-geschichte'
 export type ExtraSource = 'lehrer'
 
 export interface PackTask {

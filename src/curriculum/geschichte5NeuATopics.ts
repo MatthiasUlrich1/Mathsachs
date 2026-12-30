@@ -426,11 +426,9 @@ const STEINZEIT = bank('steinzeit', 'Steinzeit', [
       'Die Menschen folgten den Herden, sie waren also abhängig von ihnen.')],
   ['rad', 'Mahlsteine, Tongefäße und geschliffene Beile sind typische Funde der Jungsteinzeit. Sie zeigen, wie die ersten Bauern arbeiteten und wirtschafteten.',
     bars({ question: 'In einer erfundenen Siedlung wurden 6 Mahlsteine, 9 Tongefäße und 4 Steinbeile gefunden. Stelle sie als Säulendiagramm dar.', categories: ['Mahlsteine', 'Gefäße', 'Beile'], data: [6, 9, 4], yMax: 10, step: 1, yLabel: 'Anzahl', solution: 'Mahlsteine 6, Gefäße 9, Beile 4', explanation: 'Jede Säule zeigt die Anzahl eines Fundes.' })],
-  ['lascaux-bild', 'Die Wandbilder der Höhle von Lascaux zeigen Tiere in kräftigen Farben. Die Originalhöhle ist seit 1963 für Besucher geschlossen, um die Bilder zu schützen.',
-    source({ mode: 'image', question: 'Höhlenmalerei von Lascaux (das Foto zeigt vielleicht eine Nachbildung): Welche Tiere sind an den markierten Stellen gemalt?', source: { author: 'Unbekannte Menschen der Altsteinzeit', title: 'Wandmalerei in Lascaux', year: 'vor mindestens rund 17 000 Jahren', reference: 'Frankreich, Foto von 2006, vielleicht aus einer Nachbildung', kind: 'original' },
-      image: { src: '/history/lascaux-malerei.jpg', alt: 'Gemalte Tiere in Schwarz, Braun und Rot auf heller Felswand', attribution: 'Prof saxx, CC BY-SA 3.0, Wikimedia Commons', width: 720, height: 472 },
-      points: [{ x: 21, y: 40, meaning: 'Auerochse (wildes Rind)' }, { x: 53, y: 17, meaning: 'Pferd' }, { x: 45, y: 72, meaning: 'Hirsch' }], distractors: ['Mammut', 'Haushund'],
-      solution: 'Auerochse, Pferd, Hirsch', explanation: 'Hörner, Mähne und Geweih helfen beim Erkennen.' })],
+  ['lascaux-deutung', 'Die Höhle von Lascaux in Frankreich wurde 1940 entdeckt. Seit 1963 ist sie für Besucher geschlossen, damit die empfindlichen Bilder erhalten bleiben.',
+    classify('Höhlenmalerei von Lascaux: Was kann man an den Bildern sehen, was ist nur eine Vermutung?', ['Man kann es sehen', 'Es ist eine Vermutung'], [['An den Wänden sind Pferde und Hirsche gemalt', 0], ['Die Farben sind Schwarz, Braun und Rot', 0], ['Die Bilder sollten Glück bei der Jagd bringen', 1], ['In der Höhle wurden heilige Feste gefeiert', 1]],
+      'Tiere und Farben sind sichtbar. Warum die Menschen malten, hat niemand aufgeschrieben.')],
 ])
 
 // ───────────────────────── LB2: Ägypten als Hochkultur ─────────────────────────
@@ -523,11 +521,9 @@ const METALL = bank('metall', 'Bronzezeit', [
     bars({ question: 'Für 10 kg Bronze nimmt man als Beispiel 9 kg Kupfer und 1 kg Zinn. Stelle die Anteile als Säulendiagramm dar.', categories: ['Kupfer', 'Zinn'], data: [9, 1], yMax: 10, step: 1, yLabel: 'kg', solution: 'Kupfer 9 kg, Zinn 1 kg', explanation: 'Bronze besteht zum größten Teil aus Kupfer.' })],
   ['mesop-vergleich', 'Frühe Hochkulturen entstanden häufig an großen Flüssen. Dort brauchte man Bewässerung, Planung und Aufzeichnungen.',
     classify('Ägypten oder Mesopotamien?', ['Ägypten', 'Mesopotamien'], [['Der Nil bringt jährlich Schlamm', 0], ['Hieroglyphen', 0], ['Euphrat und Tigris', 1], ['Keilschrift auf Tontafeln', 1]], 'Beide Kulturen hatten eigene Flüsse und Schriften.')],
-  ['nebra-bild', 'Die goldenen Zeichen der Himmelsscheibe werden als Bilder vom Himmel gelesen. Nicht jede Lesart ist unter Forschenden unumstritten.',
-    source({ mode: 'image', question: 'Himmelsscheibe von Nebra: Wie werden die markierten Goldzeichen meist gedeutet?', source: { author: 'Unbekannte Handwerker der Bronzezeit', title: 'Himmelsscheibe von Nebra', year: 'vor rund 3600 bis 4100 Jahren', reference: 'Foto: Anagoria', kind: 'original' },
-      image: { src: '/history/himmelsscheibe-nebra.jpg', alt: 'Runde grüne Metallscheibe mit goldenen Flächen, Punkten und Bögen', attribution: 'Foto: Anagoria, CC BY 3.0, Wikimedia Commons', width: 960, height: 960 },
-      points: [{ x: 36, y: 49, meaning: 'Sonne oder Vollmond' }, { x: 80, y: 52, meaning: 'Mondsichel' }, { x: 46, y: 27, meaning: 'Sterngruppe, oft „Siebengestirn“ genannt' }, { x: 50, y: 93, meaning: 'Schiff' }, { x: 92, y: 33, meaning: 'Bogen am Horizont' }], distractors: ['Fluss mit Brücke'],
-      solution: 'Sonne oder Vollmond, Mondsichel, Siebengestirn, Schiff, Horizontbogen', explanation: 'Das sind verbreitete Deutungen. Beschriftet ist die Scheibe nicht.' })],
+  ['nebra-zeichen', 'Die goldenen Zeichen der Himmelsscheibe werden als Bilder vom Himmel gelesen. Nicht jede Lesart ist unter Forschenden unumstritten.',
+    match('Himmelsscheibe von Nebra: Wie werden die goldenen Zeichen meist gedeutet?', [['Große runde Goldscheibe', 'Sonne oder Vollmond'], ['Schmale Sichel', 'Zunehmender Mond'], ['Gruppe aus sieben Punkten', 'Sternhaufen der Plejaden'], ['Stark gebogenes Band am unteren Rand', 'Schiff am Himmel']], 'Fluss mit einer Brücke',
+      'Das sind verbreitete Deutungen. Beschriftet ist die Scheibe nicht.')],
 ])
 
 // ───────────────────────── LB2: Entwicklungsstufen zum Jetztmenschen ─────────────────────────

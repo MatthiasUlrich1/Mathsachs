@@ -19,8 +19,8 @@ export function buildGymSachsenGeschichtePack(): CurriculumPack {
     region: 'Sachsen',
     school: 'Gymnasium',
     subject: 'Geschichte',
-    version: '2.0.0',
-    changelog: `Alle Themen der Klassen 5 bis 12 freigegeben, neue Aufgaben in die Themen eingefügt. ${topics} Themen.`,
+    version: '2.0.1',
+    changelog: `Alle Themen der Klassen 5 bis 12 freigegeben, neue Aufgaben in die Themen eingefügt. Bilder ohne eindeutige Rechte durch Textaufgaben ersetzt. ${topics} Themen.`,
     official,
     extras: [],
   }

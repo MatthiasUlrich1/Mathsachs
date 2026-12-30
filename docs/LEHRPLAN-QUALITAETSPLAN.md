@@ -9,6 +9,11 @@ laufende Prüfung der Vollständigkeit (alle Lernbereiche/Themen des Lehrplans a
 | Pack | Fächer | Klassen | Themen | freigegeben | neu/gesperrt |
 |---|---|---|---|---|---|
 | gym-sachsen-geschichte | Geschichte | K5–K12 (9 Stufen) | 328 | 328 (alle, 30.12.2026) | 0 |
+| oberschule-sachsen-hs-geschichte | Geschichte | K5–K9 | 91 | 76 | 15 |
+| oberschule-sachsen-rs-geschichte | Geschichte | K5–K10 | 102 | 80 | 22 |
+| gym-sachsen-anhalt-geschichte | Geschichte | K5–K12 | 171 | 138 | 33 |
+| sekundarschule-sachsen-anhalt-hs-geschichte | Geschichte | K5–K9 | 83 | 63 | 20 |
+| sekundarschule-sachsen-anhalt-rs-geschichte | Geschichte | K5–K10 | 95 | 71 | 24 |
 | gym-sachsen-biologie | Biologie | K5–K12 (10 Stufen) | 340 | 54 | 0 |
 | gym-sachsen-physik | Physik | K6–K12 (9 Stufen) | 399 | 63 | 0 |
 | gym-sachsen (Mathe) | Mathematik | K5–K12 (7 Stufen) | 166 | 10 | 0 |
@@ -17,7 +22,7 @@ laufende Prüfung der Vollständigkeit (alle Lernbereiche/Themen des Lehrplans a
 | oberschule-sachsen-rs | Mathematik | K5–K10 | 247 | 0 | 0 |
 | sekundarschule-sachsen-anhalt-hs | Mathematik | K5–K9 | 134 | 0 | 0 |
 | sekundarschule-sachsen-anhalt-rs | Mathematik | K5–K10 | 154 | 0 | 0 |
-| **Summe** | | | **2149** | 455 | 0 |
+| **Summe** | | | **2691** | 883 | 114 |
 
 ## 2) Reihenfolge (Abarbeitung)
 
@@ -80,6 +85,10 @@ g) Weiter:  Zum nächsten Thema / zur nächsten Klasse.
 
 **Geschichte Gym Sachsen (30.12.2026):** Alle 328 Themen K5–LK12 durch den Nutzer freigegeben (Paket 2.0.0);
 155 `__neu`-Banken in die Hauptthemen gemischt, 173 gefüllte Themen. Die Zeilen 1–9 oben zeigen den Stand davor.
+
+**Geschichte weitere Schularten (30.12.2026):** Fünf Pakete (Version 1.0.0) übernehmen die freigegebenen Themen des Gymnasiums Sachsen.
+Für Inhalte ohne Gegenstück gibt es 65 Ergänzungsthemen (114 Plätze in den Paketen); sie bleiben gesperrt, bis der Nutzer sie freigibt.
+Für den Hauptschulbildungsgang fallen 245 zu schwere Aufgaben weg, in Sachsen-Anhalt Aufgaben mit sächsischem Ortswissen (`geschichteAusschluss.ts`).
 
 ## 6) Bekannte Muster aus dem K5-Audit (Transfer-Checkliste)
 

@@ -22,6 +22,7 @@ import { ReportFaultyTask } from './ReportFaultyTask'
 import { initTaskInput, TaskInteractive, TaskVisual } from './TaskMedia'
 import { CheckAnnouncement, CorrectionMark } from './CorrectionMark'
 import { announcementForPhase, markStateForPhase } from '../lib/correctionMarkState'
+import { isGeschichtePackTopic } from '../curriculum/geschichteLehrplanPacks'
 
 export type PracticeMode = 'practice' | 'berichtigung' | 'replay'
 
@@ -468,7 +469,7 @@ export function PracticeSession({
         subject={
           activeTopic.id.startsWith('bi-')
             ? 'Biologie'
-            : activeTopic.id.startsWith('ge-')
+            : activeTopic.id.startsWith('ge-') || isGeschichtePackTopic(activeTopic.id)
               ? 'Geschichte'
               : activeTopic.id.startsWith('ph-')
                 ? 'Physik'

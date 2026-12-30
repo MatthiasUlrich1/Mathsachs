@@ -539,8 +539,8 @@ const BURG = topic('burg-ritter', 'Burg', [
     source({
       mode: 'image',
       question: 'Burg Kriebstein: Ordne den Stellen im Bild die passende Beschreibung zu.',
-      source: { author: 'Code (Wikimedia Commons)', title: 'Burg Kriebstein', year: 2023, reference: 'Foto, CC BY 4.0', kind: 'original' },
-      image: { src: '/history/ge-k6f-kriebstein.jpg', alt: 'Eine Burg mit hohem Turm und Mauern mitten im Wald', attribution: 'Foto: Code, CC BY 4.0, Wikimedia Commons', width: 960, height: 640 },
+      source: { author: 'Ansgar Koreng', title: 'Burg Kriebstein', year: 2023, reference: 'Foto, CC BY 4.0', kind: 'original' },
+      image: { src: '/history/ge-k6f-kriebstein.jpg', alt: 'Eine Burg mit hohem Turm und Mauern mitten im Wald', attribution: 'Foto: Ansgar Koreng, CC BY 4.0, Wikimedia Commons', width: 960, height: 640 },
       points: [
         { x: 54, y: 38, meaning: 'Hoher Wohnturm mit dicken Mauern' },
         { x: 68, y: 73, meaning: 'Äußere Mauern mit Rundturm' },

@@ -24,6 +24,13 @@ import {
   buildSekundarschuleSachsenAnhaltHsBiologiePack,
   buildSekundarschuleSachsenAnhaltRsBiologiePack,
 } from '../src/curriculum/biologieLehrplanPacks'
+import {
+  buildOberschuleHsGeschichtePack,
+  buildOberschuleRsGeschichtePack,
+  buildGymSachsenAnhaltGeschichtePack,
+  buildSekundarschuleSachsenAnhaltHsGeschichtePack,
+  buildSekundarschuleSachsenAnhaltRsGeschichtePack,
+} from '../src/curriculum/geschichteLehrplanPacks'
 import { buildGymSachsenSeed } from '../src/curriculum/seed'
 import type { CurriculumPack } from '../src/curriculum/pack'
 
@@ -60,6 +67,11 @@ const packs: Array<{ file: string; pack: CurriculumPack }> = [
   { file: 'gym-sachsen-anhalt-biologie.json', pack: buildGymSachsenAnhaltBiologiePack() },
   { file: 'sekundarschule-sachsen-anhalt-hs-biologie.json', pack: buildSekundarschuleSachsenAnhaltHsBiologiePack() },
   { file: 'sekundarschule-sachsen-anhalt-rs-biologie.json', pack: buildSekundarschuleSachsenAnhaltRsBiologiePack() },
+  { file: 'oberschule-sachsen-hs-geschichte.json', pack: buildOberschuleHsGeschichtePack() },
+  { file: 'oberschule-sachsen-rs-geschichte.json', pack: buildOberschuleRsGeschichtePack() },
+  { file: 'gym-sachsen-anhalt-geschichte.json', pack: buildGymSachsenAnhaltGeschichtePack() },
+  { file: 'sekundarschule-sachsen-anhalt-hs-geschichte.json', pack: buildSekundarschuleSachsenAnhaltHsGeschichtePack() },
+  { file: 'sekundarschule-sachsen-anhalt-rs-geschichte.json', pack: buildSekundarschuleSachsenAnhaltRsGeschichtePack() },
 ]
 
 const manifest = {

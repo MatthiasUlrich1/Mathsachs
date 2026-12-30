@@ -1,0 +1,1587 @@
+{
+  "id": "oberschule-sachsen-rs-geschichte",
+  "title": "Oberschule Sachsen · Geschichte · Realschulbildungsgang",
+  "region": "Sachsen",
+  "school": "Oberschule",
+  "subject": "Geschichte",
+  "version": "1.0.0",
+  "changelog": "Klassen 5–10 (Realschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben (noch nicht freigegeben).",
+  "contentHash": "8755ca22",
+  "official": [
+    {
+      "id": "os-rs-geschichte-klasse-5",
+      "title": "Klasse 5 · Realschulbildungsgang",
+      "subjectTitle": "Geschichte",
+      "gradeTitle": "Klasse 5",
+      "description": "Geschichte Realschulbildungsgang (Lehrplan Oberschule Geschichte): Alltägliche Begegnungen mit Geschichte; Längsschnitt: Auf den Spuren der frühen Menschen; Griechenland als Wurzel der europäischen Kultur; Wahlbereich: Regional- bzw. Heimatgeschichte.",
+      "searchHints": [
+        "Geschichte",
+        "Klasse 5",
+        "Alltägliche Begegnungen mit Geschichte",
+        "Längsschnitt: Auf den Spuren der frühen Menschen",
+        "Griechenland als Wurzel der europäischen Kultur",
+        "Wahlbereich: Regional- bzw. Heimatgeschichte"
+      ],
+      "areas": [
+        {
+          "id": "lb1",
+          "title": "Alltägliche Begegnungen mit Geschichte",
+          "ustd": 4,
+          "topics": [
+            {
+              "id": "os-ge-rs-k5-lb1-begegnungen-medien",
+              "title": "Geschichte im Alltag begegnen und sich informieren (Fernsehen, Printmedien, Internet)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Medien",
+                "Spuren",
+                "Information"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k5-lb1-quellen",
+              "title": "Quellenbegriff und Vielfalt historischer Quellen (Gegenstände, Bilder, Schriften, mündliche Berichte)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Quellen",
+                "Sachquelle",
+                "Zeitzeugen"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb2",
+          "title": "Längsschnitt: Auf den Spuren der frühen Menschen",
+          "ustd": 14,
+          "topics": [
+            {
+              "id": "os-ge-rs-k5-lb2-lebensweise",
+              "title": "Nomaden und Sesshafte: Wohnen und Nahrungserwerb in der Alt- und Jungsteinzeit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Steinzeit",
+                "Nomaden",
+                "Sesshaftigkeit"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k5-lb2-vergleich-epochen",
+              "title": "Lebensweise von der Altsteinzeit bis zur Eisenzeit vergleichen (Kleidung, Totenkult, Höhlenmalerei)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Vergleich",
+                "Höhlenmalerei",
+                "Eisenzeit"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k5-lb2-arbeitsteilung",
+              "title": "Entstehung der Arbeitsteilung: Ackerbauern, Viehzüchter, Handwerker, Händler",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Arbeitsteilung",
+                "Metall",
+                "Handel"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k5-lb2-aegypten",
+              "title": "Hochkultur Ägypten: Nil, Pharao, Religion, Bauwerke",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ägypten",
+                "Pharao",
+                "Pyramiden"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k5-lb2-aegypten-gesellschaft",
+              "title": "Ägypten: Staatswesen, Gesellschaft, Schrift und Verwaltung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gesellschaft",
+                "Hieroglyphen",
+                "Beamte"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k5-lb2-zeit-einordnen",
+              "title": "Ereignisse zeitlich einordnen (Zeitleiste, Bilder ordnen)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Zeitleiste",
+                "Zeitrechnung",
+                "Chronologie"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb3",
+          "title": "Griechenland als Wurzel der europäischen Kultur",
+          "ustd": 7,
+          "topics": [
+            {
+              "id": "os-ge-rs-k5-lb3-kultur",
+              "title": "Gemeinsamkeiten mit heute: Kunst, Kultur, Religion, Wortschatz",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Olympia",
+                "Theater",
+                "Götter"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k5-lb3-demokratie",
+              "title": "Die Demokratie in Athen um 500 v. Chr. (Volksversammlung, Scherbengericht)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Demokratie",
+                "Volksversammlung",
+                "Scherbengericht"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k5-lb3-mitbestimmung",
+              "title": "Wer durfte nicht mitbestimmen? Frauen, Sklaven und Zugezogene",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Frauen",
+                "Sklaven",
+                "Bürgerrecht"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k5-lb3-archaeologie",
+              "title": "Arbeit der Archäologen und gegenständliche Quellen (Schliemann, Troja)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Archäologie",
+                "Troja",
+                "Sachquelle"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "lbw1",
+          "title": "Wahlbereich: Regional- bzw. Heimatgeschichte",
+          "topics": [
+            {
+              "id": "os-ge-rs-k5-lbw1-besiedlung-heimat",
+              "title": "Frühe Besiedlung des Heimatraumes und Sachsens (Funde, Museen, Exkursion)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sachsen",
+                "Funde",
+                "Heimat"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "os-rs-geschichte-klasse-6",
+      "title": "Klasse 6 · Realschulbildungsgang",
+      "subjectTitle": "Geschichte",
+      "gradeTitle": "Klasse 6",
+      "description": "Geschichte Realschulbildungsgang (Lehrplan Oberschule Geschichte): Rom auf dem Weg zur Weltmacht; Die römische Zivilisation und ihre prägenden Wirkungen für Europa; Fallbeispiel: Die Stadt im europäischen Mittelalter; Querschnitt: Zusammentreffen der Religionen im europäischen Mittelalter; Längsschnitt: Freiheit und Unfreiheit in der Geschichte; Wahlbereich: Regional- bzw. Heimatgeschichte.",
+      "searchHints": [
+        "Geschichte",
+        "Klasse 6",
+        "Rom auf dem Weg zur Weltmacht",
+        "Die römische Zivilisation und ihre prägenden Wirkungen für Europa",
+        "Fallbeispiel: Die Stadt im europäischen Mittelalter",
+        "Querschnitt: Zusammentreffen der Religionen im europäischen Mittelalter",
+        "Längsschnitt: Freiheit und Unfreiheit in der Geschichte",
+        "Wahlbereich: Regional- bzw. Heimatgeschichte"
+      ],
+      "areas": [
+        {
+          "id": "lb1",
+          "title": "Rom auf dem Weg zur Weltmacht",
+          "ustd": 11,
+          "topics": [
+            {
+              "id": "os-ge-rs-k6-lb1-anfaenge-republik",
+              "title": "Sagenhafte Gründung Roms und frühe Republik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Romulus",
+                "Republik",
+                "Patrizier"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k6-lb1-weltmacht-kriege",
+              "title": "Aufstieg zur Großmacht: die Punischen Kriege",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Karthago",
+                "Hannibal",
+                "Expansion"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k6-lb1-karten",
+              "title": "Das Römische Reich auf Geschichtskarten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Karte",
+                "Provinzen",
+                "Weltreich"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k6-lb1-caesar-augustus",
+              "title": "Von der Republik zur Alleinherrschaft: Caesar und Augustus",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Caesar",
+                "Augustus",
+                "Alleinherrschaft"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k6-lb1-alltag-kaiserzeit",
+              "title": "Alltag im Kaiserreich unter Augustus: Wohnen, Straßenbau, Brot und Spiele, Legionäre",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Alltag",
+                "Insula",
+                "Spiele"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb2",
+          "title": "Die römische Zivilisation und ihre prägenden Wirkungen für Europa",
+          "ustd": 12,
+          "topics": [
+            {
+              "id": "os-ge-rs-k6-lb2-nachwirkungen",
+              "title": "Was von Rom blieb: Recht, Sprache, Handel, Lehnwörter, Ortsnamen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Latein",
+                "Recht",
+                "Lehnwörter"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k6-lb2-germanien",
+              "title": "Römer und Germanen: Limes und Kulturaustausch",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Germanen",
+                "Limes",
+                "Austausch"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k6-lb2-frankenreich",
+              "title": "Von der Antike zum Mittelalter: Völkerwanderung, Frankenreich und Karl der Große",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Völkerwanderung",
+                "Franken",
+                "Karl der Große"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k6-lb2-staatenbildung",
+              "title": "Reichsteilung und Staatenbildung auf dem Boden des Frankenreichs",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verdun",
+                "Reichsteilung",
+                "Karten"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb3",
+          "title": "Fallbeispiel: Die Stadt im europäischen Mittelalter",
+          "ustd": 10,
+          "topics": [
+            {
+              "id": "os-ge-rs-k6-lb3-stadtleben",
+              "title": "Leben in der mittelalterlichen Stadt: Stadtbild, Bevölkerung, Zünfte, Alltag",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stadt",
+                "Markt",
+                "Zunft"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k6-lb3-stadtrechte",
+              "title": "Stadtrechte, Kampf um die Stadtherrschaft und Städtebünde",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stadtluft",
+                "Stadtherr",
+                "Hanse"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "os-ge-rs-k6-lb3-minderheiten",
+              "title": "Minderheiten in der Stadt: jüdisches Leben, Duldung und Verfolgung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Juden",
+                "Minderheit",
+                "Pogrom"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb4",
+          "title": "Querschnitt: Zusammentreffen der Religionen im europäischen Mittelalter",
+          "ustd": 7,
+          "topics": [
+            {
+              "id": "os-ge-rs-k6-lb4-religioeses-leben",
+              "title": "Formen religiösen Lebens: Frömmigkeit im Alltag und im Kloster",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Frömmigkeit",
+                "Kirche",
+                "Kloster"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k6-lb4-religionen",
+              "title": "Judentum, Christentum und Islam: Entstehung und Verbreitung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Religionen",
+                "Islam",
+                "Christentum"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k6-lb4-kreuzzuege",
+              "title": "Kreuzzüge als Zusammenstoß von Kulturen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kreuzzug",
+                "Jerusalem",
+                "Saladin"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k6-lb4-suedspanien",
+              "title": "Zusammenleben in Südspanien und Einflüsse auf die europäische Kultur",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Al-Andalus",
+                "Córdoba",
+                "Austausch"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb5",
+          "title": "Längsschnitt: Freiheit und Unfreiheit in der Geschichte",
+          "ustd": 10,
+          "topics": [
+            {
+              "id": "os-ge-rs-k6-lb5-antike-sklaven",
+              "title": "Freie und Sklaven in der Antike",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sklaverei",
+                "Freie",
+                "Antike"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "os-ge-rs-k6-lb5-bauern-mittelalter",
+              "title": "Freie und abhängige Bauern: Grundherrschaft und Lehnswesen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Grundherrschaft",
+                "Frondienst",
+                "Lehen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k6-lb5-gegenwart",
+              "title": "Unfreiheit in der Zeitgeschichte: Diskriminierung, Verfolgung, Vertreibung, Kinderarbeit",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Diskriminierung",
+                "Verfolgung",
+                "Kinderarbeit"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "os-ge-rs-k6-lb5-aufbegehren",
+              "title": "Aufbegehren gegen Unfreiheit: Sklavenaufstände und Bauernaufstände",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Spartacus",
+                "Bauernkrieg",
+                "Aufstand"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "lbw1",
+          "title": "Wahlbereich: Regional- bzw. Heimatgeschichte",
+          "topics": [
+            {
+              "id": "os-ge-rs-k6-lbw1-ostsiedlung",
+              "title": "Ostkolonisation und der Heimatort im Mittelalter",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ostsiedlung",
+                "Sachsen",
+                "Dorf"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k6-lbw1-ritterburgen",
+              "title": "Ritterburgen in Sachsen und Mittelalter erleben",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Burg",
+                "Ritter",
+                "Sachsen"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "os-rs-geschichte-klasse-7",
+      "title": "Klasse 7 · Realschulbildungsgang",
+      "subjectTitle": "Geschichte",
+      "gradeTitle": "Klasse 7",
+      "description": "Geschichte Realschulbildungsgang (Lehrplan Oberschule Geschichte): Entdeckung und Eroberung der Welt für Europa; Das Europa der Reformationszeit; Revolution und Reform im Europa der Neuzeit; Deutsche Staaten und Europa im 19. Jahrhundert; Längsschnitt: Fortschritt und Stagnation in Wirtschaft und Gesellschaft; Wahlbereich: Regional- bzw. Heimatgeschichte.",
+      "searchHints": [
+        "Geschichte",
+        "Klasse 7",
+        "Entdeckung und Eroberung der Welt für Europa",
+        "Das Europa der Reformationszeit",
+        "Revolution und Reform im Europa der Neuzeit",
+        "Deutsche Staaten und Europa im 19. Jahrhundert",
+        "Längsschnitt: Fortschritt und Stagnation in Wirtschaft und Gesellschaft",
+        "Wahlbereich: Regional- bzw. Heimatgeschichte"
+      ],
+      "areas": [
+        {
+          "id": "lb1",
+          "title": "Entdeckung und Eroberung der Welt für Europa",
+          "ustd": 10,
+          "topics": [
+            {
+              "id": "os-ge-rs-k7-lb1-entdeckungsfahrten",
+              "title": "Entdeckungsfahrten: Kolumbus, Magellan, Voraussetzungen und Weltbild",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kolumbus",
+                "Magellan",
+                "Seewege"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k7-lb1-eroberung",
+              "title": "Eroberer und Ureinwohner: Zerstörung einer indianischen Hochkultur",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Azteken",
+                "Inka",
+                "Eroberung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k7-lb1-sklaverei-kolonien",
+              "title": "Sklaverei, Dreieckshandel und Rechtfertigung der Kolonialherrschaft",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sklaverei",
+                "Dreieckshandel",
+                "Kolonien"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "os-ge-rs-k7-lb1-oekologie",
+              "title": "Ökologische Folgen in der Alten und Neuen Welt (Pflanzen, Tiere, Krankheiten)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kartoffel",
+                "Seuchen",
+                "Austausch"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "lb2",
+          "title": "Das Europa der Reformationszeit",
+          "ustd": 10,
+          "topics": [
+            {
+              "id": "os-ge-rs-k7-lb2-neues-denken",
+              "title": "Neues Denken zu Beginn der Neuzeit: Renaissance, Humanismus, Kopernikus, Leonardo",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Renaissance",
+                "Humanismus",
+                "Kopernikus"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k7-lb2-buchdruck",
+              "title": "Gutenbergs Buchdruck und Medienentwicklung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gutenberg",
+                "Buchdruck",
+                "Medien"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k7-lb2-luther-sachsen",
+              "title": "Martin Luther und Sachsen als Kernland der Reformation",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Luther",
+                "Wittenberg",
+                "Sachsen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k7-lb2-folgen",
+              "title": "Folgen der Reformation: Glaubensspaltung, Bauernkrieg, Gegenreformation, Kriege",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Konfession",
+                "Gegenreformation",
+                "Krieg"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb3",
+          "title": "Revolution und Reform im Europa der Neuzeit",
+          "ustd": 10,
+          "topics": [
+            {
+              "id": "os-ge-rs-k7-lb3-absolutismus",
+              "title": "Absolutismus in Frankreich unter Ludwig XIV. und seine Machtstützen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ludwig XIV.",
+                "Versailles",
+                "Merkantilismus"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k7-lb3-aufklaerung",
+              "title": "Reformideen der Aufklärung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Aufklärung",
+                "Vernunft",
+                "Gewaltenteilung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k7-lb3-franzoesische-revolution",
+              "title": "Französische Revolution 1789 bis 1794",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "1789",
+                "Bastille",
+                "Menschenrechte"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k7-lb3-herrscherportraets",
+              "title": "Herrscher und ihre Porträts: August der Starke, Friedrich II. und andere",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Herrscherporträt",
+                "August der Starke",
+                "Friedrich II."
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb4",
+          "title": "Deutsche Staaten und Europa im 19. Jahrhundert",
+          "ustd": 10,
+          "topics": [
+            {
+              "id": "os-ge-rs-k7-lb4-napoleon-wien",
+              "title": "Neuordnung durch Napoleon und den Wiener Kongress (mit Karikaturen)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Napoleon",
+                "Wiener Kongress",
+                "Deutscher Bund"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k7-lb4-revolution-1848",
+              "title": "Europäische Revolution 1848/49: Wartburgfest, Hambacher Fest, Paulskirche",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "1848",
+                "Paulskirche",
+                "Liberalismus"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k7-lb4-reichsgruendung",
+              "title": "Aspekte der deutschen Reichsgründung 1871",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Bismarck",
+                "1871",
+                "Reichsgründung"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb5",
+          "title": "Längsschnitt: Fortschritt und Stagnation in Wirtschaft und Gesellschaft",
+          "ustd": 10,
+          "topics": [
+            {
+              "id": "os-ge-rs-k7-lb5-seuchen-medizin",
+              "title": "Krankheiten und Seuchen vom Mittelalter bis zur Neuzeit, medizinische Entdeckungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Pest",
+                "Cholera",
+                "Robert Koch"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "os-ge-rs-k7-lb5-industrialisierung",
+              "title": "Zeit der Industrialisierung in England und Deutschland",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Dampfmaschine",
+                "Eisenbahn",
+                "Fabrik"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k7-lb5-soziale-frage",
+              "title": "Die soziale Frage und Lösungsversuche",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "soziale Frage",
+                "Gewerkschaften",
+                "Marx"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lbw1",
+          "title": "Wahlbereich: Regional- bzw. Heimatgeschichte",
+          "topics": [
+            {
+              "id": "os-ge-rs-k7-lbw1-erfindungen-alltag",
+              "title": "Industrialisierung in Sachsen und Erfindungen, die den Alltag verändern",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Erfindungen",
+                "Alltag",
+                "Sachsen"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "os-rs-geschichte-klasse-8",
+      "title": "Klasse 8 · Realschulbildungsgang",
+      "subjectTitle": "Geschichte",
+      "gradeTitle": "Klasse 8",
+      "description": "Geschichte Realschulbildungsgang (Lehrplan Oberschule Geschichte): Krieg und Kriegserfahrung der Völker Europas; Wege aus dem Krieg – Europa im Umbruch; Querschnitt: Demokratie und Diktatur in Europa; Herrschaft und Alltag im Nationalsozialismus; Völkermord und Kriegsverbrechen; Wahlbereich: Regional- bzw. Heimatgeschichte.",
+      "searchHints": [
+        "Geschichte",
+        "Klasse 8",
+        "Krieg und Kriegserfahrung der Völker Europas",
+        "Wege aus dem Krieg – Europa im Umbruch",
+        "Querschnitt: Demokratie und Diktatur in Europa",
+        "Herrschaft und Alltag im Nationalsozialismus",
+        "Völkermord und Kriegsverbrechen",
+        "Wahlbereich: Regional- bzw. Heimatgeschichte"
+      ],
+      "areas": [
+        {
+          "id": "lb1",
+          "title": "Krieg und Kriegserfahrung der Völker Europas",
+          "ustd": 8,
+          "topics": [
+            {
+              "id": "os-ge-rs-k8-lb1-ursachen",
+              "title": "Ursachen des Ersten Weltkrieges: Imperialismus, Militarismus, Nationalismus",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Imperialismus",
+                "Militarismus",
+                "Nationalismus"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k8-lb1-anlass",
+              "title": "Anlass, Bündnisse und Kriegsausbruch 1914",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Attentat",
+                "Bündnisse",
+                "Julikrise"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k8-lb1-kriegserfahrung",
+              "title": "Kriegserfahrung an der Front und in der Heimat 1914 bis 1918",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stellungskrieg",
+                "Materialschlacht",
+                "Heimatfront"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k8-lb1-bildquellen-propaganda",
+              "title": "Geschichte aus Bildquellen rekonstruieren: Plakate, Postkarten, Propaganda",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Plakat",
+                "Propaganda",
+                "Bildquelle"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k8-lb1-expressionismus",
+              "title": "Reaktionen der Menschen am Beispiel des Expressionismus",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Expressionismus",
+                "Kunst",
+                "Antikriegsbewegung"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "lb2",
+          "title": "Wege aus dem Krieg – Europa im Umbruch",
+          "ustd": 8,
+          "topics": [
+            {
+              "id": "os-ge-rs-k8-lb2-russland-1917",
+              "title": "Revolution 1917 in Russland und Gründung der Sowjetunion",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Lenin",
+                "Oktoberrevolution",
+                "Sowjetunion"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k8-lb2-revolution-1918",
+              "title": "Revolution 1918 in Deutschland: Ende der Monarchie, Ausrufung der Republik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Novemberrevolution",
+                "Republik",
+                "1918"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k8-lb2-versailles",
+              "title": "Versailler Vertrag und neue Nationalstaaten",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Versailles",
+                "Völkerbund",
+                "Nationalstaaten"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb3",
+          "title": "Querschnitt: Demokratie und Diktatur in Europa",
+          "ustd": 10,
+          "topics": [
+            {
+              "id": "os-ge-rs-k8-lb3-weimar-etappen",
+              "title": "Etappen der Weimarer Republik: Krisenjahre, „Goldene Zwanziger“, Weltwirtschaftskrise",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Weimar",
+                "Inflation",
+                "Weltwirtschaftskrise"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k8-lb3-sowjetunion",
+              "title": "Die Sowjetunion zwischen den Weltkriegen und Grenzen der Quellenkritik (Schauprozesse, Gulag)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Stalin",
+                "Kollektivierung",
+                "Gulag"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "os-ge-rs-k8-lb3-mitbestimmung",
+              "title": "Demokratie oder Diktatur: Mitbestimmung des Volkes",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wahlen",
+                "Verfassung",
+                "Mitbestimmung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k8-lb3-politische-gegner",
+              "title": "Umgang mit politischen Gegnern: Putschversuche, Hitlerprozess, politische Morde",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Putsch",
+                "Justiz",
+                "politische Morde"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb4",
+          "title": "Herrschaft und Alltag im Nationalsozialismus",
+          "ustd": 14,
+          "topics": [
+            {
+              "id": "os-ge-rs-k8-lb4-ideologie-machtuebernahme",
+              "title": "NS-Ideologie, Aufstieg und Machtübernahme",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "NSDAP",
+                "Ideologie",
+                "1933"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k8-lb4-fuehrerstaat",
+              "title": "Führerstaat: Gleichschaltung und Herrschaftsapparat",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gleichschaltung",
+                "Führerstaat",
+                "Gestapo"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k8-lb4-ausgrenzung",
+              "title": "Ausgrenzung, Entrechtung und Verfolgung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Verfolgung",
+                "Nürnberger Gesetze",
+                "Konzentrationslager"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k8-lb4-zweiter-weltkrieg",
+              "title": "Verlauf des Zweiten Weltkrieges und Expansionspolitik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Weltkrieg",
+                "Expansion",
+                "Kapitulation"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k8-lb4-widerstand",
+              "title": "Formen des Widerstandes",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Weiße Rose",
+                "20. Juli",
+                "Zivilcourage"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k8-lb4-kinder-jugend",
+              "title": "Alltag von Kindern und Jugendlichen im NS-Staat",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Hitlerjugend",
+                "BDM",
+                "Alltag"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k8-lb4-propaganda",
+              "title": "Formen der NS-Propaganda (Olympische Spiele, Plakate, Film)",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Propaganda",
+                "Olympia 1936",
+                "Film"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "lb5",
+          "title": "Völkermord und Kriegsverbrechen",
+          "ustd": 10,
+          "topics": [
+            {
+              "id": "os-ge-rs-k8-lb5-holocaust",
+              "title": "Die Shoah: Ausgrenzung, Wannsee-Konferenz, Vernichtungslager",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Shoah",
+                "Wannsee-Konferenz",
+                "Auschwitz"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k8-lb5-kriegsverbrechen",
+              "title": "Kriegsverbrechen im Zweiten Weltkrieg: Kommissarbefehl, Zwangsarbeit, Kriegsgefangene, Städtebombardierungen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kriegsverbrechen",
+                "Zwangsarbeit",
+                "Bombenkrieg"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "os-ge-rs-k8-lb5-aufarbeitung",
+              "title": "Juristische Aufarbeitung: Nürnberger Prozesse und Internationaler Strafgerichtshof",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Nürnberger Prozesse",
+                "Den Haag",
+                "Menschenrechte"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "lbw1",
+          "title": "Wahlbereich: Regional- bzw. Heimatgeschichte",
+          "topics": [
+            {
+              "id": "os-ge-rs-k8-lbw1-spurensuche",
+              "title": "Spuren der Weltkriege und der NS-Zeit in Sachsen: Gedenkstätten und Archive",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gedenkstätte",
+                "Spurensuche",
+                "Sachsen"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "os-rs-geschichte-klasse-9",
+      "title": "Klasse 9 · Realschulbildungsgang",
+      "subjectTitle": "Geschichte",
+      "gradeTitle": "Klasse 9",
+      "description": "Geschichte Realschulbildungsgang (Lehrplan Oberschule Geschichte): Die Mauer – ein Symbol für die Teilung Deutschlands, Europas und der Welt; Längsschnitt: Europa im Aufbruch; USA und Europa; Fallbeispiel: Historische Wurzeln eines aktuellen Konflikts; Wahlbereich: Regional- bzw. Heimatgeschichte.",
+      "searchHints": [
+        "Geschichte",
+        "Klasse 9",
+        "Die Mauer – ein Symbol für die Teilung Deutschlands, Europas und der Welt",
+        "Längsschnitt: Europa im Aufbruch",
+        "USA und Europa",
+        "Fallbeispiel: Historische Wurzeln eines aktuellen Konflikts",
+        "Wahlbereich: Regional- bzw. Heimatgeschichte"
+      ],
+      "areas": [
+        {
+          "id": "lb1",
+          "title": "Die Mauer – ein Symbol für die Teilung Deutschlands, Europas und der Welt",
+          "ustd": 17,
+          "topics": [
+            {
+              "id": "os-ge-rs-k9-lb1-kriegsende-potsdam",
+              "title": "Nach 1945: Potsdamer Konferenz, Besatzungszonen, Speziallager",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Potsdam",
+                "Besatzungszonen",
+                "Speziallager"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k9-lb1-zwei-staaten-gruendung",
+              "title": "Gründung der beiden deutschen Staaten 1949",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Adenauer",
+                "Ulbricht",
+                "Verfassungen"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k9-lb1-17-juni-mauerbau",
+              "title": "17. Juni 1953, Mauerbau 1961 und deutsch-deutsche Grenze",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "17. Juni",
+                "Mauerbau",
+                "Grenze"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k9-lb1-alltag-ost-west",
+              "title": "Alltag in Ost und West: SED-Herrschaft, MfS, Marktwirtschaft und Planwirtschaft",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wirtschaftswunder",
+                "Planwirtschaft",
+                "MfS"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k9-lb1-kalter-krieg",
+              "title": "Teilung in Europa und der Welt: Blockbildung, Korea, Kuba, Vietnam",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "NATO",
+                "Warschauer Vertrag",
+                "Kubakrise"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb2",
+          "title": "Längsschnitt: Europa im Aufbruch",
+          "ustd": 13,
+          "topics": [
+            {
+              "id": "os-ge-rs-k9-lb2-integration",
+              "title": "Aussöhnung und europäische Integration bis zur Europäischen Union",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Élysée-Vertrag",
+                "EU",
+                "Maastricht"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k9-lb2-ostpolitik",
+              "title": "Annäherung zwischen Ost und West: Neue Ostpolitik",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Ostpolitik",
+                "Brandt",
+                "Entspannung"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k9-lb2-ostblock",
+              "title": "Reformversuche und Zusammenbruch des Ostblocks",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Prager Frühling",
+                "Solidarność",
+                "Gorbatschow"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k9-lb2-friedliche-revolution",
+              "title": "Friedliche Revolution in der DDR 1989",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Montagsdemonstrationen",
+                "Mauerfall",
+                "Opposition"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k9-lb2-wiedervereinigung",
+              "title": "Deutsche Einheit 1990 und Stellung dazu",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Einigungsvertrag",
+                "Zwei-plus-Vier",
+                "3. Oktober"
+              ],
+              "released": true
+            }
+          ]
+        },
+        {
+          "id": "lb3",
+          "title": "USA und Europa",
+          "ustd": 10,
+          "topics": [
+            {
+              "id": "os-ge-rs-k9-lb3-aufstieg-weltmacht",
+              "title": "Aufstieg der USA zur Weltmacht im 20. Jahrhundert",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Weltkriege",
+                "Marshallplan",
+                "NATO"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k9-lb3-verhaeltnis-werte",
+              "title": "Europa und die USA heute: Werte, 11. September, „American Way of Life“",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Wertegemeinschaft",
+                "Terror",
+                "American Way of Life"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "lb4",
+          "title": "Fallbeispiel: Historische Wurzeln eines aktuellen Konflikts",
+          "ustd": 10,
+          "topics": [
+            {
+              "id": "os-ge-rs-k9-lb4-konflikt",
+              "title": "Ein aktueller Konflikt: historische Wurzeln, Lösungsversuche, Rolle Europas und der Vereinten Nationen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Konflikt",
+                "Vereinte Nationen",
+                "Friedensmission"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "lbw1",
+          "title": "Wahlbereich: Regional- bzw. Heimatgeschichte",
+          "topics": [
+            {
+              "id": "os-ge-rs-k9-lbw1-sachsen-nach-1945",
+              "title": "Nachkriegszeit in Sachsen und Alltag in der DDR vor Ort",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Sachsen",
+                "SBZ",
+                "Nachkriegszeit"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "os-rs-geschichte-klasse-10",
+      "title": "Klasse 10 · Realschulbildungsgang",
+      "subjectTitle": "Geschichte",
+      "gradeTitle": "Klasse 10",
+      "description": "Geschichte Realschulbildungsgang (Lehrplan Oberschule Geschichte): Querschnitt: Ost und West – Jugend im geteilten Deutschland; Längsschnitt: Migration und Integration – Flucht und Vertreibung in der Geschichte; Fallbeispiel: Held oder Tyrann – Die Rolle der Persönlichkeit in der Geschichte; Fallbeispiel: „Wahrheit“ und „Manipulation“ – Instrumentalisierung der Vergangenheit; Wahlbereich: Regional- bzw. Heimatgeschichte.",
+      "searchHints": [
+        "Geschichte",
+        "Klasse 10",
+        "Querschnitt: Ost und West – Jugend im geteilten Deutschland",
+        "Längsschnitt: Migration und Integration – Flucht und Vertreibung in der Geschichte",
+        "Fallbeispiel: Held oder Tyrann – Die Rolle der Persönlichkeit in der Geschichte",
+        "Fallbeispiel: „Wahrheit“ und „Manipulation“ – Instrumentalisierung der Vergangenheit",
+        "Wahlbereich: Regional- bzw. Heimatgeschichte"
+      ],
+      "areas": [
+        {
+          "id": "lb1",
+          "title": "Querschnitt: Ost und West – Jugend im geteilten Deutschland",
+          "ustd": 10,
+          "topics": [
+            {
+              "id": "os-ge-rs-k10-lb1-jugend-50er",
+              "title": "Jung sein in den 1950er Jahren in Ost und West",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Jugend",
+                "1950er",
+                "Popkultur"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k10-lb1-schule-rollen",
+              "title": "Schulalltag, Bildungswege und Rolle von Jungen und Mädchen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Schule",
+                "Geschlechterrollen",
+                "Bildungswege"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "os-ge-rs-k10-lb1-identitaet",
+              "title": "Identitätsfindung: FDJ, kirchliche Jugendgruppen, Popkultur, Medien; Zeitzeugenbefragung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "FDJ",
+                "Junge Gemeinde",
+                "Zeitzeugen"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "lb2",
+          "title": "Längsschnitt: Migration und Integration – Flucht und Vertreibung in der Geschichte",
+          "ustd": 10,
+          "topics": [
+            {
+              "id": "os-ge-rs-k10-lb2-auswanderung-19jh",
+              "title": "Auswanderung von Deutschen und Sorben nach Amerika im 19. Jahrhundert",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Auswanderung",
+                "Amerika",
+                "Sorben"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k10-lb2-flucht-vertreibung",
+              "title": "Flucht und Vertreibung im Gefolge des Zweiten Weltkrieges",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Flucht",
+                "Vertreibung",
+                "Aufnahme"
+              ],
+              "released": true
+            },
+            {
+              "id": "os-ge-rs-k10-lb2-migration-heute",
+              "title": "Ein aktuelles Beispiel: Gastarbeiter, Asylrecht, Integration",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Gastarbeiter",
+                "Asyl",
+                "Integration"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "lb3",
+          "title": "Fallbeispiel: Held oder Tyrann – Die Rolle der Persönlichkeit in der Geschichte",
+          "ustd": 10,
+          "topics": [
+            {
+              "id": "os-ge-rs-k10-lb3-persoenlichkeit",
+              "title": "Eine Persönlichkeit beurteilen: Einfluss, Rollenverständnis, Bewertungsmaßstäbe",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Persönlichkeit",
+                "Urteil",
+                "Perspektiven"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "os-ge-rs-k10-lb3-film-darstellung",
+              "title": "Darstellung von Persönlichkeiten in Dokumentar- und Spielfilmen beurteilen",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Spielfilm",
+                "Dokumentarfilm",
+                "Dekonstruktion"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "lb4",
+          "title": "Fallbeispiel: „Wahrheit“ und „Manipulation“ – Instrumentalisierung der Vergangenheit",
+          "ustd": 10,
+          "topics": [
+            {
+              "id": "os-ge-rs-k10-lb4-manipulation",
+              "title": "Manipulation von Geschichte: Dolchstoßlegende und ein weiteres Beispiel",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Dolchstoßlegende",
+                "Fälschung",
+                "Fake News"
+              ],
+              "neu": true,
+              "released": false
+            },
+            {
+              "id": "os-ge-rs-k10-lb4-konstrukt",
+              "title": "Geschichte als Konstrukt: Quellenlage, Perspektiven, Grenzen der Forschung",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Quellenkritik",
+                "Deutung",
+                "Perspektive"
+              ],
+              "neu": true,
+              "released": false
+            }
+          ]
+        },
+        {
+          "id": "lbw1",
+          "title": "Wahlbereich: Regional- bzw. Heimatgeschichte",
+          "topics": [
+            {
+              "id": "os-ge-rs-k10-lbw1-erinnerungsorte",
+              "title": "Erinnern in der Region: Straßennamen, Gedenkstätten, Umgang mit der DDR-Geschichte",
+              "pointsPerTask": 10,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Erinnerung",
+                "Gedenkstätte",
+                "DDR-Geschichte"
+              ],
+              "released": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "extras": []
+}

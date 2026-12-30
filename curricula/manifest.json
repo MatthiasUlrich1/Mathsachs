@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:36:18.242Z",
+  "updatedAt": "2026-12-30T22:31:43.363Z",
   "packs": [
     {
       "id": "gym-sachsen",
@@ -29,10 +29,10 @@
       "region": "Sachsen",
       "school": "Gymnasium",
       "subject": "Geschichte",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/gym-sachsen-geschichte.json",
-      "size": 164547,
-      "changelog": "Alle Themen der Klassen 5 bis 12 freigegeben, neue Aufgaben in die Themen eingefügt. 328 Themen."
+      "size": 164605,
+      "changelog": "Alle Themen der Klassen 5 bis 12 freigegeben, neue Aufgaben in die Themen eingefügt. Bilder ohne eindeutige Rechte durch Textaufgaben ersetzt. 328 Themen."
     },
     {
       "id": "gym-sachsen-biologie",
@@ -209,6 +209,61 @@
       "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/sekundarschule-sachsen-anhalt-rs-biologie.json",
       "size": 41337,
       "changelog": "Klassen 5–10 (RSA). Aufgaben aus dem Pool Gymnasium Sachsen · Biologie; Lehrplaninhalte ohne Gym-Gegenstück sind mit eigenen Ergänzungsthemen belegt. 1.2.0: Ergänzungspool freigegeben."
+    },
+    {
+      "id": "oberschule-sachsen-hs-geschichte",
+      "title": "Oberschule Sachsen · Geschichte · Hauptschulbildungsgang",
+      "region": "Sachsen",
+      "school": "Oberschule",
+      "subject": "Geschichte",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/oberschule-sachsen-hs-geschichte.json",
+      "size": 47040,
+      "changelog": "Klassen 5–9 (Hauptschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben (noch nicht freigegeben)."
+    },
+    {
+      "id": "oberschule-sachsen-rs-geschichte",
+      "title": "Oberschule Sachsen · Geschichte · Realschulbildungsgang",
+      "region": "Sachsen",
+      "school": "Oberschule",
+      "subject": "Geschichte",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/oberschule-sachsen-rs-geschichte.json",
+      "size": 53925,
+      "changelog": "Klassen 5–10 (Realschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben (noch nicht freigegeben)."
+    },
+    {
+      "id": "gym-sachsen-anhalt-geschichte",
+      "title": "Gymnasium Sachsen-Anhalt · Geschichte",
+      "region": "Sachsen-Anhalt",
+      "school": "Gymnasium",
+      "subject": "Geschichte",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/gym-sachsen-anhalt-geschichte.json",
+      "size": 85366,
+      "changelog": "Klassen 5/6, 7/8, 9, Jahrgang 10 (Einführungsphase) und Qualifikationsphase (gA/eA). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben (noch nicht freigegeben)."
+    },
+    {
+      "id": "sekundarschule-sachsen-anhalt-hs-geschichte",
+      "title": "Sekundarschule Sachsen-Anhalt · Geschichte · Hauptschulabschluss",
+      "region": "Sachsen-Anhalt",
+      "school": "Sekundarschule",
+      "subject": "Geschichte",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/sekundarschule-sachsen-anhalt-hs-geschichte.json",
+      "size": 42872,
+      "changelog": "Klassen 5–9 (HSA). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben (noch nicht freigegeben)."
+    },
+    {
+      "id": "sekundarschule-sachsen-anhalt-rs-geschichte",
+      "title": "Sekundarschule Sachsen-Anhalt · Geschichte · Realschulabschluss",
+      "region": "Sachsen-Anhalt",
+      "school": "Sekundarschule",
+      "subject": "Geschichte",
+      "version": "1.0.0",
+      "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/sekundarschule-sachsen-anhalt-rs-geschichte.json",
+      "size": 49121,
+      "changelog": "Klassen 5–10 (RSA). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben (noch nicht freigegeben)."
     }
   ]
 }

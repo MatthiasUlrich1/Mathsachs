@@ -3181,17 +3181,17 @@
    "rest": "9697b85087a5"
   },
   {
-   "question": "Ein Ausschnitt aus dem Alexandermosaik. Ordne den Bildstellen ihre Deutung zu.",
-   "solution": "Kopf: furchtlos; Brust: Schutzzeichen; rechts: Pferd; links oben: Mitkämpfer",
+   "question": "Das Alexandermosaik aus Pompeji zeigt Alexander im Kampf gegen den Perserkönig. Wie wirken diese Einzelheiten des Bildes?",
+   "solution": "Alexander trägt keinen Helm → Er erscheint furchtlos; Ein Schreckgesicht ziert seinen Panzer → Feinde sollen sich fürchten; Er reitet mitten im Getümmel → Er führt den Angriff selbst an; Der Wagen des Perserkönigs dreht um → Der Gegner ist schon geschlagen",
    "answerKind": "text",
    "unit": null,
-   "kind": "sourceAnalysis",
+   "kind": "pairMatch",
    "choices": null,
-   "dedupeKey": "ge:k5b:geschichten:mosaik-bild",
+   "dedupeKey": "ge:k5b:geschichten:mosaik-wirkung",
    "contentIds": [
-    "ge:k5b:geschichten:mosaik-bild"
+    "ge:k5b:geschichten:mosaik-wirkung"
    ],
-   "rest": "ab4dae52527b"
+   "rest": "e78f1f06a794"
   },
   {
    "question": "Ordne die Erzählung vom Pferd, wie Plutarch sie berichtet.",
@@ -3207,17 +3207,17 @@
    "rest": "a97c306ec541"
   },
   {
-   "question": "Ein Ausschnitt aus dem Alexandermosaik. Ordne den Bildstellen ihre Deutung zu.",
-   "solution": "Kopf: furchtlos; Brust: Schutzzeichen; rechts: Pferd; links oben: Mitkämpfer",
+   "question": "Das Alexandermosaik aus Pompeji zeigt Alexander im Kampf gegen den Perserkönig. Wie wirken diese Einzelheiten des Bildes?",
+   "solution": "Alexander trägt keinen Helm → Er erscheint furchtlos; Ein Schreckgesicht ziert seinen Panzer → Feinde sollen sich fürchten; Er reitet mitten im Getümmel → Er führt den Angriff selbst an; Der Wagen des Perserkönigs dreht um → Der Gegner ist schon geschlagen",
    "answerKind": "text",
    "unit": null,
-   "kind": "sourceAnalysis",
+   "kind": "pairMatch",
    "choices": null,
-   "dedupeKey": "ge:k5b:geschichten:mosaik-bild",
+   "dedupeKey": "ge:k5b:geschichten:mosaik-wirkung",
    "contentIds": [
-    "ge:k5b:geschichten:mosaik-bild"
+    "ge:k5b:geschichten:mosaik-wirkung"
    ],
-   "rest": "ab4dae52527b"
+   "rest": "b37b4068e4eb"
   },
   {
    "question": "Wie nennt man eine Erzählung, die eine wirkliche Person mit erfundenen Wundern verbindet? (ein Wort, es beginnt mit L)",
@@ -6711,7 +6711,7 @@
    "contentIds": [
     "ge:k6f:burg-ritter:kriebstein-bild"
    ],
-   "rest": "e3bf2f70e495"
+   "rest": "626dde857968"
   },
   {
    "question": "Erfundenes Beispiel: Ein Junge wird im Jahr 1200 mit 14 Jahren Knappe und im Jahr 1207 zum Ritter erhoben. Wie viele Jahre war er Knappe?",
@@ -6737,7 +6737,7 @@
    "contentIds": [
     "ge:k6f:burg-ritter:kriebstein-bild"
    ],
-   "rest": "e3bf2f70e495"
+   "rest": "626dde857968"
   },
   {
    "question": "Erfundenes Beispiel: Ein Junge wird im Jahr 1200 mit 14 Jahren Knappe und im Jahr 1207 zum Ritter erhoben. Wie viele Jahre war er Knappe?",
@@ -6776,7 +6776,7 @@
    "contentIds": [
     "ge:k6f:burg-ritter:kriebstein-bild"
    ],
-   "rest": "e3bf2f70e495"
+   "rest": "626dde857968"
   },
   {
    "question": "Was meint Minne im Mittelalter?",
@@ -8839,17 +8839,17 @@
    "rest": "a320bdeb88d2"
   },
   {
-   "question": "Unterricht im römischen Trierer Land: Ordne den Figuren die Erklärung zu.",
-   "solution": "bärtiger Mann: Lehrer; sitzende Figur: lernender Schüler; stehender Junge: mit Schreibzeug",
+   "question": "Ein römisches Steinrelief aus Neumagen zeigt eine Szene mit einem Mann und Jungen. Was sieht man direkt, was ist eine Deutung?",
+   "solution": "Das sieht man: Ein bärtiger Mann sitzt in einem Sessel, Ein Junge steht und trägt etwas in der Hand; Das ist eine Deutung: Der bärtige Mann ist der Lehrer, Der stehende Junge kommt zu spät zum Unterricht",
    "answerKind": "text",
    "unit": null,
-   "kind": "sourceAnalysis",
+   "kind": "dragDropSlots",
    "choices": null,
-   "dedupeKey": "ge:k6d:rom:relief",
+   "dedupeKey": "ge:k6d:rom:relief-deutung",
    "contentIds": [
-    "ge:k6d:rom:relief"
+    "ge:k6d:rom:relief-deutung"
    ],
-   "rest": "b5b45f3aaf22"
+   "rest": "1488a086582a"
   },
   {
    "question": "Ordne die Stufen der Erziehung eines Jungen aus reicher Familie.",
@@ -18594,23 +18594,17 @@
  ],
  "ge-k9-lb1-oktober-stalin": [
   {
-   "question": "Was kennzeichnet die Herrschaft Stalins? Wähle alle zutreffenden Merkmale.",
-   "solution": "Verfolgung vermeintlicher Gegner durch die Geheimpolizei; Kult um die Person an der Spitze; Zentrale Pläne für die Wirtschaft",
+   "question": "Sowjetunion um 1937: Gehört der Kasten zur Partei, zum Staat oder zu keinem von beiden?",
+   "solution": "Partei: Generalsekretär, Politbüro; Staat: Regierung, NKWD, Oberster Sowjet; keines: Bevölkerung",
    "answerKind": "text",
    "unit": null,
-   "kind": "multiSelect",
-   "choices": [
-    "Zentrale Pläne für die Wirtschaft",
-    "Verfolgung vermeintlicher Gegner durch die Geheimpolizei",
-    "Kult um die Person an der Spitze",
-    "Freier Wettbewerb mehrerer Parteien",
-    "Unabhängige Gerichte gegen die Parteiführung"
-   ],
-   "dedupeKey": "ge:k9p4:oktober:stalinismus",
+   "kind": "constitution",
+   "choices": null,
+   "dedupeKey": "ge:k9p4:oktober:macht",
    "contentIds": [
-    "ge:k9p4:oktober:stalinismus"
+    "ge:k9p4:oktober:macht"
    ],
-   "rest": "41f45d566cd7"
+   "rest": "613013a59405"
   },
   {
    "question": "Unter welcher russischen Abkürzung ist das sowjetische System der Straflager bekannt?",
@@ -18655,31 +18649,32 @@
    "rest": "999bbf6c0c24"
   },
   {
-   "question": "Sowjetunion um 1937: Gehört der Kasten zur Partei, zum Staat oder zu keinem von beiden?",
-   "solution": "Partei: Generalsekretär, Politbüro; Staat: Regierung, NKWD, Oberster Sowjet; keines: Bevölkerung",
+   "question": "Unter welcher russischen Abkürzung ist das sowjetische System der Straflager bekannt?",
+   "solution": "Gulag",
    "answerKind": "text",
    "unit": null,
-   "kind": "constitution",
+   "kind": null,
    "choices": null,
-   "dedupeKey": "ge:k9p4:oktober:macht",
+   "dedupeKey": "ge:k9p4:oktober:lager",
    "contentIds": [
-    "ge:k9p4:oktober:macht"
+    "ge:k9p4:oktober:lager",
+    "ge:k9p4:fakt:begriffe"
    ],
-   "rest": "613013a59405"
+   "rest": "85c302f193c9"
   },
   {
-   "question": "Nutze die Bildunterschrift: Ordne jedem Punkt auf diesem Foto von 1897 die Person zu.",
-   "solution": "Maltschenko (stehend links), Lenin (sitzend, zweiter von rechts), Martow (sitzend rechts)",
+   "question": "Ein Gruppenfoto von 1897 zeigt Lenin und Alexander Maltschenko, der 1930 unter Stalin erschossen wurde. In einer später verbreiteten Fassung fehlt Maltschenko. Was belegt der Vergleich beider Fotos, was nicht?",
+   "solution": "Das belegt der Vergleich: Das Bild wurde nachträglich verändert, Eine Person ist aus dem Bild verschwunden; Das belegt er nicht: Wer die Veränderung angeordnet hat, Dass Maltschenko 1897 gar nicht dabei war",
    "answerKind": "text",
    "unit": null,
-   "kind": "sourceAnalysis",
+   "kind": "dragDropSlots",
    "choices": null,
-   "dedupeKey": "ge:k9p4:oktober:foto-original",
+   "dedupeKey": "ge:k9p4:oktober:foto-vergleich",
    "contentIds": [
-    "ge:k9p4:oktober:foto-original",
+    "ge:k9p4:oktober:foto-vergleich",
     "ge:k9p4:fakt:foto1897"
    ],
-   "rest": "492489b8f57c"
+   "rest": "17c530468e5f"
   },
   {
    "question": "Warum heißt ein Umsturz, der nach unserem Kalender im November 1917 stattfand, Oktoberrevolution?",
@@ -18728,18 +18723,18 @@
    "rest": "6f9ccbed9710"
   },
   {
-   "question": "Nutze die Bildunterschrift: Ordne jedem Punkt auf diesem Foto von 1897 die Person zu.",
-   "solution": "Maltschenko (stehend links), Lenin (sitzend, zweiter von rechts), Martow (sitzend rechts)",
+   "question": "Ein Gruppenfoto von 1897 zeigt Lenin und Alexander Maltschenko, der 1930 unter Stalin erschossen wurde. In einer später verbreiteten Fassung fehlt Maltschenko. Was belegt der Vergleich beider Fotos, was nicht?",
+   "solution": "Das belegt der Vergleich: Das Bild wurde nachträglich verändert, Eine Person ist aus dem Bild verschwunden; Das belegt er nicht: Wer die Veränderung angeordnet hat, Dass Maltschenko 1897 gar nicht dabei war",
    "answerKind": "text",
    "unit": null,
-   "kind": "sourceAnalysis",
+   "kind": "dragDropSlots",
    "choices": null,
-   "dedupeKey": "ge:k9p4:oktober:foto-original",
+   "dedupeKey": "ge:k9p4:oktober:foto-vergleich",
    "contentIds": [
-    "ge:k9p4:oktober:foto-original",
+    "ge:k9p4:oktober:foto-vergleich",
     "ge:k9p4:fakt:foto1897"
    ],
-   "rest": "492489b8f57c"
+   "rest": "93744235e5a6"
   }
  ],
  "ge-k9-lb1-novemberrevolution": [
@@ -22121,18 +22116,18 @@
    "rest": "442ec9043c27"
   },
   {
-   "question": "Deute das Foto vom 30. September 1938: Ordne jedem Punkt die passende Deutung zu.",
-   "solution": "Erklärung, Verbreitung, Hoffnung der Menschen, Flugreise",
+   "question": "Großbritannien nach dem Münchner Abkommen 1938: Was drückt Hoffnung auf Frieden aus, was Kritik?",
+   "solution": "Hoffnung auf Frieden: Eine große Menge bejubelt Chamberlain bei seiner Rückkehr, Chamberlain verspricht „Frieden für unsere Zeit“; Kritik am Abkommen: Churchill spricht im Parlament von einer völligen Niederlage, Gegner werfen der Regierung vor, die Tschechoslowakei zu opfern",
    "answerKind": "text",
    "unit": null,
-   "kind": "sourceAnalysis",
+   "kind": "dragDropSlots",
    "choices": null,
-   "dedupeKey": "ge:k9p4:aggression:foto-heston",
+   "dedupeKey": "ge:k9p4:aggression:rueckkehr-heston",
    "contentIds": [
-    "ge:k9p4:aggression:foto-heston",
+    "ge:k9p4:aggression:rueckkehr-heston",
     "ge:k9p4:fakt:muenchen"
    ],
-   "rest": "3a832e4fc6a6"
+   "rest": "0f7c1f108ca7"
   },
   {
    "question": "In diese Städte rückten deutsche Truppen zwischen 1936 und 1939 ein. Verbinde sie in zeitlicher Reihenfolge.",
@@ -22149,18 +22144,18 @@
    "rest": "442ec9043c27"
   },
   {
-   "question": "Deute das Foto vom 30. September 1938: Ordne jedem Punkt die passende Deutung zu.",
-   "solution": "Erklärung, Verbreitung, Hoffnung der Menschen, Flugreise",
+   "question": "Großbritannien nach dem Münchner Abkommen 1938: Was drückt Hoffnung auf Frieden aus, was Kritik?",
+   "solution": "Hoffnung auf Frieden: Eine große Menge bejubelt Chamberlain bei seiner Rückkehr, Chamberlain verspricht „Frieden für unsere Zeit“; Kritik am Abkommen: Churchill spricht im Parlament von einer völligen Niederlage, Gegner werfen der Regierung vor, die Tschechoslowakei zu opfern",
    "answerKind": "text",
    "unit": null,
-   "kind": "sourceAnalysis",
+   "kind": "dragDropSlots",
    "choices": null,
-   "dedupeKey": "ge:k9p4:aggression:foto-heston",
+   "dedupeKey": "ge:k9p4:aggression:rueckkehr-heston",
    "contentIds": [
-    "ge:k9p4:aggression:foto-heston",
+    "ge:k9p4:aggression:rueckkehr-heston",
     "ge:k9p4:fakt:muenchen"
    ],
-   "rest": "3a832e4fc6a6"
+   "rest": "7fa9fa18c267"
   },
   {
    "question": "Welches Gebiet musste die Tschechoslowakei nach dem Münchner Abkommen abtreten?",
