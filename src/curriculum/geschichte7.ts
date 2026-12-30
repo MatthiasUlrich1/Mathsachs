@@ -67,7 +67,7 @@ const neuzeit: BioBank = {
       'Weil Texte rascher und billiger verbreitet wurden',
       ['Weil erstmals überhaupt Texte aufgeschrieben wurden', 'Weil nun jeder Mensch sofort lesen lernen konnte', 'Weil die Kirche allein alle Bücher drucken durfte'],
       'Der Buchdruck beschleunigte Wissensverbreitung.',
-      'Johannes Gutenberg entwickelte im 15. Jahrhundert den Buchdruck mit beweglichen Metalllettern. Dadurch konnten Texte viel schneller vervielfältigt werden als durch Abschreiben. Das förderte Bildung, religiöse Debatten und die Ausbreitung neuer Ideen.',
+      'Johannes Gutenberg entwickelte um 1450 in Europa den Buchdruck mit beweglichen Metalllettern; in Korea war schon vorher mit Metalllettern gedruckt worden. Dadurch konnten Texte viel schneller vervielfältigt werden als durch Abschreiben. Das förderte Bildung, religiöse Debatten und die Ausbreitung neuer Ideen.',
       'Der Buchdruck machte die Verbreitung von ___ deutlich schneller.',
       ['Texten', 'Wissen'],
     ),
@@ -141,6 +141,7 @@ const neuzeit: BioBank = {
       'Schnelle Vervielfältigung von Texten mit Lettern',
       'Der Buchdruck beschleunigte die Verbreitung von Wissen. Dadurch konnten neue Ideen viel rascher diskutiert werden.',
     ),
+    pair('p4', 'Karavelle', 'Wendiges Segelschiff für weite Entdeckungsfahrten', 'Portugiesen und Spanier setzten diesen Schiffstyp ein. Mit seinen Segeln konnte er auch gegen den Wind kreuzen.'),
   ],
   trueFalse: [
     tf(
@@ -154,10 +155,10 @@ const neuzeit: BioBank = {
   sorts: [
     sort(
       's1',
-      'Ordne grob chronologisch:',
-      ['Renaissance und Humanismus', 'Buchdruck', 'Entdeckungsfahrten über den Atlantik'],
-      'Alle drei Entwicklungen gehören in die frühe Neuzeit und verstärken sich gegenseitig.',
-      'Renaissance, Humanismus, Buchdruck und Entdeckungsfahrten liegen eng beieinander und prägen die frühe Neuzeit. Neue Ideen, neue Medien und neue Räume greifen ineinander.',
+      'Ordne chronologisch (ältestes zuerst):',
+      ['Beginn der Renaissance in Italien', 'Gutenbergs Buchdruck in Mainz', 'Fahrt des Kolumbus über den Atlantik'],
+      'Die Renaissance beginnt im 14. Jahrhundert, Gutenberg druckt um 1450, Kolumbus segelt 1492.',
+      'Renaissance, Buchdruck und Entdeckungsfahrten prägen den Übergang vom Mittelalter zur Neuzeit. Neue Ideen, neue Medien und neue Räume greifen ineinander.',
     ),
   ],
 }
@@ -267,6 +268,7 @@ const absolutismus: BioBank = {
       'Geistige Bewegung von Vernunft und Kritik',
       'Die Aufklärung prüfte Traditionen und Herrschaft mit dem Verstand. Daraus entstanden neue politische Ideen wie Gewaltenteilung und Menschenrechte.',
     ),
+    pair('p4', 'Merkantilismus', 'Wirtschaftspolitik, die Geld ins Land holen sollte', 'Der Staat förderte Manufakturen und die Ausfuhr fertiger Waren. Einfuhren wurden durch Zölle verteuert.'),
   ],
   trueFalse: [
     tf(
@@ -384,6 +386,7 @@ const alleinherrschaft: BioBank = {
       'Idee, dass politische Macht vom Volk ausgeht',
       'Volkssouveränität wurde besonders seit den Revolutionen der Neuzeit wichtig. Sie widerspricht dem Gedanken reiner Alleinherrschaft.',
     ),
+    pair('p4', 'Gewaltenteilung', 'Verteilung der Staatsmacht auf getrennte Organe', 'Montesquieu beschrieb diesen Gedanken im 18. Jahrhundert. Gesetzgebung, Regierung und Gerichte sollen sich kontrollieren.'),
   ],
   trueFalse: [
     tf(
@@ -456,7 +459,7 @@ const alleinherrschaft: BioBank = {
     },
     {
       concept: 'ce-usa',
-      cause: 'USA erklären Unabhängigkeit und Verfassung',
+      cause: 'Die USA werden unabhängig und geben sich eine Verfassung',
       effect: 'Herrschaft wird an Rechte und Zustimmung gebunden',
       wissen:
         'Verfassung und Gewaltenteilung begrenzten Macht. Das Vorbild wirkte über Amerika hinaus. Alleinherrschaft erhielt ein republikanisches Gegenbild.',
@@ -532,8 +535,8 @@ const legitimation: BioBank = {
     fact(
       'zustimmung',
       'Warum ist die Zustimmung der Regierten in Vertragstheorien so wichtig?',
-      'Weil Herrschaft dort erst durch Menschen Recht erhält',
-      ['Weil Herrschaft dort allein durch Gott Recht erhält', 'Weil Herrschaft dort durch Erbfolge Recht erhält', 'Weil Herrschaft dort durch Eroberung Recht erhält'],
+      'Weil Herrschaft dort erst durch die Menschen rechtmäßig wird',
+      ['Weil Herrschaft dort allein durch Gott rechtmäßig wird', 'Weil Herrschaft dort durch Erbfolge rechtmäßig wird', 'Weil Herrschaft dort durch Eroberung rechtmäßig wird'],
       'Vertragstheorien machen Menschen zu politischen Trägern.',
       'In Vertragstheorien ist Herrschaft nicht einfach naturgegeben. Sie entsteht, weil Menschen Ordnung und Sicherheit wollen und einer politischen Form zustimmen. Darum rückt die Frage nach Rechten, Pflichten und Grenzen der Macht in den Mittelpunkt.',
       'In Vertragstheorien wird Herrschaft durch ___ der Regierten begründet.',
@@ -569,6 +572,7 @@ const legitimation: BioBank = {
       'Vertragstheorie mit Rechten und Widerstandsrecht',
       'Locke verbindet Regierung mit Schutz individueller Rechte. Macht bleibt dadurch stärker begrenzt als bei Hobbes.',
     ),
+    pair('p4', 'Rousseau', 'Lehre vom Gemeinwillen als Grundlage der Gesetze', 'Jean-Jacques Rousseau veröffentlichte 1762 sein Werk über den Gesellschaftsvertrag. Die Bürger sollten sich ihre Gesetze selbst geben.'),
   ],
   trueFalse: [
     tf(
@@ -602,7 +606,7 @@ const reformGerechtigkeit: BioBank = {
       'Gegen den Handel mit Ablassbriefen',
       ['Gegen die Übersetzung der Bibel', 'Gegen die Macht der Landesfürsten', 'Gegen die Abgaben der Bauern'],
       'Die Thesen griffen kirchliche Praxis und Theologie an.',
-      'Die 95 Thesen von 1517 richteten sich besonders gegen den Ablasshandel. Luther kritisierte, dass Vergebung nicht gekauft werden könne. Damit stellte er Autorität und Praxis der Kirche öffentlich in Frage.',
+      'Die 95 Thesen von 1517 richteten sich besonders gegen den Ablasshandel. Luther betonte, dass Vergebung nicht gekauft werden kann. Damit stellte er Autorität und Praxis der Kirche öffentlich in Frage.',
       'Die 95 Thesen richteten sich besonders gegen den ___.',
       ['Ablasshandel'],
     ),
@@ -630,7 +634,7 @@ const reformGerechtigkeit: BioBank = {
       'luther-bauern',
       'Wie reagierte Luther auf den Bauernkrieg?',
       'Er stellte sich gegen den gewaltsamen Aufstand',
-      ['Er führte die Bauernheere selbst in die Schlacht', 'Er rief die Fürsten zur Unterwerfung auf', 'Er schwieg dazu bis zum Ende seines Lebens'],
+      ['Er führte die Bauernheere selbst in die Schlacht', 'Er forderte die Fürsten auf, sich den Bauern zu fügen', 'Er schwieg dazu bis zum Ende seines Lebens'],
       'Luthers Haltung enttäuschte viele Hoffnungen auf soziale Reform.',
       'Luther hatte zunächst Verständnis für manche Beschwerden, lehnte aber den gewaltsamen Aufstand ab. In seiner Schrift gegen die Bauern stellte er sich deutlich gegen deren Kriegführung. Das zeigt die Spannungen zwischen religiöser Reform und sozialer Revolte.',
       'Luther wandte sich gegen den ___ Aufstand der Bauern.',
@@ -686,6 +690,7 @@ const reformGerechtigkeit: BioBank = {
       'Großer Aufstand von 1524/25 im Zeichen sozialer und religiöser Konflikte',
       'Im Bauernkrieg trafen Erwartungen an Reformation und soziale Wirklichkeit hart aufeinander. Das macht ihn zu einem Schlüsselthema der Epoche.',
     ),
+    pair('p4', 'Ablasshandel', 'Verkauf von Briefen, die Sündenstrafen erlassen sollten', 'Die Kirche finanzierte damit unter anderem den Bau des Petersdoms in Rom. Luther wandte sich gegen diese Praxis.'),
   ],
   trueFalse: [
     tf(
@@ -779,7 +784,7 @@ const reformSachsen: BioBank = {
       'Von dort gingen wichtige Impulse und Schutz aus',
       ['Die Reformation fand allein innerhalb Sachsens statt', 'Sachsen blieb als einziges Land ganz katholisch', 'Alle Reformatoren stammten selbst aus Sachsen'],
       'Ein Kernland ist wichtig, aber nicht alleiniger Schauplatz.',
-      'Sachsen war für die Reformation besonders bedeutend, weil dort wichtige Personen wirkten und politische Schutzräume entstanden. Das heißt aber nicht, dass nur dort reformiert wurde. Vielmehr verband Sachsen lokale Ereignisse mit europäischer Wirkung.',
+      'Sachsen war für die Reformation besonders bedeutend, weil dort wichtige Personen wirkten und politische Schutzräume entstanden. Das heißt aber nicht, dass nur dort reformiert wurde. Gemeint ist vor allem das damalige Kursachsen; Wittenberg liegt heute in Sachsen-Anhalt.',
       'Ein Kernland liefert wichtige Impulse und ___ für eine Bewegung.',
       ['Schutzräume', 'Rückhalt'],
     ),
@@ -803,6 +808,7 @@ const reformSachsen: BioBank = {
       'Luthers Übertragung des Neuen Testaments ins Deutsche',
       'Die Übersetzung machte biblische Texte zugänglicher und wirkte sprachprägend. Sie gehört zu den bekanntesten Leistungen der Reformation.',
     ),
+    pair('p4', 'Philipp Melanchthon', 'Gelehrter und enger Mitstreiter Luthers in Wittenberg', 'Er lehrte seit 1518 an der Universität. Er verfasste 1530 das Augsburger Bekenntnis.'),
   ],
   trueFalse: [
     tf(
@@ -920,6 +926,7 @@ const reformKatholisch: BioBank = {
       'Erneuerung der katholischen Kirche im 16. Jahrhundert',
       'Katholische Reform umfasste Disziplin, Ausbildung und Lehre. Sie war also mehr als nur Abwehr gegen Protestanten.',
     ),
+    pair('p4', 'Barock', 'Prachtvoller Kunststil, der den Glauben erlebbar machen sollte', 'Kirchen wurden reich mit Bildern, Gold und Figuren geschmückt. Auch Musik sollte die Gläubigen ansprechen.'),
   ],
   trueFalse: [
     tf(
@@ -941,15 +948,16 @@ const englandParlament: BioBank = {
     fact('parlament', 'Welche Rolle gewann das englische Parlament langfristig?', 'Es konnte mitentscheiden und die Krone begrenzen', ['Es beriet den König, ohne je etwas abzulehnen', 'Es wurde vom König ernannt und führte sein Heer', 'Es vertrat ausschließlich die Zünfte der Städte'], 'Parlamentarische Mitwirkung entwickelte sich schrittweise.', 'Das englische Parlament entstand nicht auf einmal in moderner Form. Über lange Zeit gewann es Mitspracherechte, besonders bei Steuern und Gesetzen. Gerade dadurch wurde die königliche Alleinherrschaft schrittweise eingeschränkt.', 'Das englische Parlament begrenzte langfristig die ___ des Königs.', ['Macht', 'Alleinherrschaft']),
     fact('glorious', 'Was zeigte die Glorious Revolution von 1688/89?', 'Die Krone konnte nicht ohne das Parlament regieren', ['Die Krone erhielt nun eine unbeschränkte Macht', 'Die Monarchie wurde für immer ganz abgeschafft', 'Die Macht ging an das gesamte Volk in Wahlen über'], 'Die Glorious Revolution stärkte die parlamentarische Ordnung.', 'Die Glorious Revolution führte zu einer stärkeren Bindung der Krone an Recht und Parlament. Die Bill of Rights von 1689 machte deutlich, dass Herrschaft nicht beliebig sein durfte. Damit entstand ein Gegenmodell zum Absolutismus.', 'Die Glorious Revolution stärkte Recht und ___.', ['Parlament']),
     fact('bill', 'Wofür steht die englische Bill of Rights von 1689?', 'Für die Bindung der Krone an Recht und Parlament', ['Für das Recht der Krone, Gesetze allein aufzuheben', 'Für die Abschaffung der Krone und eine Republik', 'Für das Wahlrecht aller Männer und Frauen Englands'], 'Die Bill of Rights ordnete Macht verfassungsrechtlich ein.', 'Die Bill of Rights von 1689 legte fest, dass der englische König nicht ohne Parlament herrschen sollte. Sie stärkte Rechte des Parlaments und begrenzte königliche Eingriffe. Damit wurde Rechtsbindung der Herrschaft deutlich ausgebaut.', 'Die Bill of Rights band die Krone an Recht und ___.', ['Parlament']),
-    fact('konstitutionell', 'Was meint konstitutionelle Monarchie grob?', 'Ein Königtum, das an Recht und Mitwirkung gebunden ist', ['Ein Königtum, in dem der Herrscher allein entscheidet', 'Ein Staat, in dem das Volk den König ganz ersetzt hat', 'Ein Staat, in dem die Kirche dem König Befehle gibt'], 'Konstitutionelle Monarchie bindet den Herrscher an Regeln. Parlament und Rechte begrenzen Willkür. England wurde dafür zum europäischen Beispiel.', 'Konstitutionelle Monarchie bindet den Herrscher an Regeln. Parlament und Rechte begrenzen Willkür. England wurde dafür zum europäischen Beispiel.', 'In der konstitutionellen Monarchie begrenzt ___ die königliche Macht.', ['Recht', 'Parlament']),
+    fact('konstitutionell', 'Was meint konstitutionelle Monarchie?', 'Ein Königtum, das an Recht und Mitwirkung gebunden ist', ['Ein Königtum, in dem der Herrscher allein entscheidet', 'Ein Staat, in dem das Volk den König ganz ersetzt hat', 'Ein Staat, in dem die Kirche dem König Befehle gibt'], 'Konstitutionelle Monarchie bindet den Herrscher an Regeln. Parlament und Rechte begrenzen Willkür. England wurde dafür zum europäischen Beispiel.', 'Konstitutionelle Monarchie bindet den Herrscher an Regeln. Parlament und Rechte begrenzen Willkür. England wurde dafür zum europäischen Beispiel.', 'In der konstitutionellen Monarchie begrenzt ___ die königliche Macht.', ['Recht', 'Parlament', 'Verfassung']),
     fact('steuern', 'Warum war die Steuerfrage für das Parlament so zentral?', 'Weil Zustimmung zu Abgaben Macht über den König gab', ['Weil der König ohnehin keine Einnahmen benötigte', 'Weil das Parlament die Steuern selbst behalten durfte', 'Weil Steuern allein von den Bauern gezahlt wurden'], 'Wer Steuern bewilligt, kann Herrschaft mitsteuern.', 'Könige brauchten Geld für Krieg und Hof. Das Parlament nutzte die Bewilligung als Hebel. So wuchs politische Mitwirkung.', 'Zustimmung zu ___ stärkte das Parlament.', ['Steuern', 'Abgaben']),
     fact('vergleich', 'Warum ist England ein Gegenmodell zum Absolutismus?', 'Weil dort Krone und Parlament die Macht teilten', ['Weil dort der König ganz ohne Parlament regierte', 'Weil dort das Volk den König jedes Jahr wählte', 'Weil dort die Kirche allein die Gesetze erließ'], 'Geteilte und gebundene Macht widerspricht Alleinherrschaft.', 'Während Ludwig XIV. verdichtete Herrschaft verkörperte, entwickelte England parlamentarische Begrenzung. Die Bill of Rights von 1689 band die Krone an Zustimmungsrechte des Parlaments. Beide Modelle prägten Europa.', 'England begrenzte königliche Macht durch ___.', ['Parlament', 'Recht']),
     fact('symbol', 'Warum wirken Magna Carta und Bill of Rights bis heute als Symbole?', 'Weil sie für eine an Recht gebundene Herrschaft stehen', ['Weil sie allen Menschen schon damals Gleichheit gaben', 'Weil sie die unbeschränkte Macht der Könige feierten', 'Weil sie die erste Republik der Welt gegründet haben'], 'Symbole verdichten lange Entwicklungen.', 'Nicht jeder Artikel war modern demokratisch. Dennoch markieren die Texte Stationen der Machtbegrenzung. Spätere Generationen beriefen sich darauf.', 'Beide Texte symbolisieren ___ Herrschaft.', ['rechtsgebundene', 'begrenzte']),
   ],
   pairs: [
-    pair('p1', 'Magna Carta', 'Frühe Begrenzung königlicher Willkür', '1215 durchgesetzt, später Symbol.'),
-    pair('p2', 'Bill of Rights', 'Stärkte 1689 das Parlament', 'Band die Krone an Recht.'),
-    pair('p3', 'Parlament', 'Organ der Mitbestimmung und Kontrolle', 'Begrenzte königliche Macht.'),
+    pair('p1', 'Magna Carta', 'Frühe Begrenzung königlicher Willkür', 'Sie wurde 1215 gegen König Johann durchgesetzt. Später galt sie als Zeichen dafür, dass auch Herrscher an Recht gebunden sind.'),
+    pair('p2', 'Bill of Rights', 'Stärkte 1689 das Parlament', 'Das Gesetz von 1689 band die Krone an das Recht. Steuern durften nur mit Zustimmung der Abgeordneten erhoben werden.'),
+    pair('p3', 'Parlament', 'Organ der Mitbestimmung und Kontrolle', 'Die Versammlung wirkte bei Gesetzen und Abgaben mit. So begrenzte sie die Macht des Königs.'),
+    pair('p4', 'Glorious Revolution', 'Herrscherwechsel von 1688/89 ohne großen Bürgerkrieg in England', 'Wilhelm von Oranien und Maria übernahmen den Thron. Sie erkannten die Rechte des Parlaments an.'),
   ],
   trueFalse: [
     tf('t1', 'Die Bill of Rights von 1689 stärkte die absolute Willkür des Königs.', false, 'Sie band die Krone an Recht und Parlament.', '1689 wurde königliche Macht begrenzt, nicht ausgeweitet. Parlament und Recht gewannen an Gewicht. Das ist das Gegenteil von Absolutismus.'),
@@ -966,7 +974,7 @@ const usaVerfassung: BioBank = {
   conceptPrefix: 'ge:k7:usa',
   facts: [
     fact('usa', 'Warum war die Unabhängigkeit der USA für die Frage nach Herrschaft wichtig?', 'Weil sie Macht auf Zustimmung und Rechte stützte', ['Weil sie einen König mit Gottes Auftrag einsetzte', 'Weil sie die Macht allein den Heerführern übergab', 'Weil sie ein neues Lehnswesen in Amerika errichtete'], 'Die USA verbanden Unabhängigkeit mit Verfassungsideen.', 'Die Unabhängigkeitserklärung von 1776 begründete Herrschaft mit Rechten und Zustimmung. In der Verfassung wurden Gewaltenteilung und republikanische Ordnung wichtig. Damit entstand ein neues politisches Vorbild.', 'Die USA stützten Herrschaft auf Rechte, Verfassung und die ___ der Regierten.', ['Zustimmung']),
-    fact('1776', 'Was geschah 1776 in Nordamerika?', 'Die Kolonien erklärten ihre Unabhängigkeit', ['Die Verfassung der USA trat in Kraft', 'George Washington wurde erster Präsident', 'Kolumbus erreichte erstmals Amerika'], '1776 markiert den Bruch mit der britischen Krone.', 'Die Kolonien erklärten sich unabhängig. Der Text formulierte Rechte und Zustimmung der Regierten. Das wirkte als politisches Signal weit über Amerika hinaus.', '1776 verkündeten die USA die ___.', ['Unabhängigkeitserklärung']),
+    fact('1776', 'Was geschah 1776 in Nordamerika?', 'Die Kolonien erklärten ihre Unabhängigkeit', ['Die Verfassung der USA trat in Kraft', 'George Washington wurde erster Präsident', 'Kolumbus erreichte erstmals Amerika'], '1776 markiert den Bruch mit der britischen Krone.', 'Die Kolonien erklärten sich unabhängig. Der Text formulierte Rechte und Zustimmung der Regierten. Das wirkte als politisches Signal weit über Amerika hinaus.', '1776 verkündeten die 13 Kolonien ihre ___.', ['Unabhängigkeit', 'Unabhängigkeitserklärung']),
     fact('verfassung', 'Was leisten Verfassungen im Kampf gegen Alleinherrschaft?', 'Sie binden die Macht an Regeln und Recht', ['Sie geben dem Herrscher das letzte Wort', 'Sie sorgen von selbst für gleichen Besitz', 'Sie gelten allein für die Untertanen'], 'Verfassungen ordnen Herrschaft und setzen Grenzen.', 'Verfassungen sind grundlegende Regeln eines Staates. Sie legen fest, wer Macht ausübt und wie diese kontrolliert wird. Gerade dadurch können sie Alleinherrschaft einschränken.', 'Verfassungen begrenzen Macht durch ___.', ['Recht']),
     fact('gewalt', 'Warum ist Gewaltenteilung wichtig?', 'Weil sich die Organe gegenseitig kontrollieren', ['Weil so ein Herrscher rascher entscheiden kann', 'Weil so die Gerichte dem König dienen können', 'Weil so keine Gesetze mehr nötig sind'], 'Geteilte Macht soll Missbrauch erschweren.', 'Legislative, Exekutive und Judikative kontrollieren einander. Das war ein Kern der US-Verfassungsideen. Alleinherrschaft widerspricht diesem Prinzip.', 'Gewaltenteilung verteilt ___ auf Organe.', ['Macht']),
     fact('rechte', 'Welche Idee wurde in den USA besonders betont?', 'Dass Menschen unveräußerliche Rechte haben', ['Dass Rechte vom König als Gnade vergeben werden', 'Dass Rechte nur Besitzern von Adelstiteln zustehen', 'Dass Rechte hinter dem Gehorsam zurückstehen'], 'Rechte begrenzen, was Herrschaft darf.', 'Freiheit und Rechte wurden als Begründung gegen Willkür genutzt. Nicht alle Menschen waren faktisch gleichberechtigt. Dennoch wurde die Idee politisch wirkmächtig.', 'Die USA betonten unveräußerliche ___.', ['Rechte']),
@@ -975,9 +983,10 @@ const usaVerfassung: BioBank = {
     fact('zustimmung', 'Was meint Zustimmung der Regierten?', 'Legitime Macht geht von den Regierten aus', ['Legitime Macht geht allein von Gott aus', 'Legitime Macht geht vom Erbe des Königs aus', 'Legitime Macht geht von der Stärke des Heeres aus'], 'Zustimmung widerspricht reiner Alleinherrschaft.', 'Herrschaft braucht Rechtfertigung durch die Regierten. Wahlen und Verfassung sollen das absichern. Das ist ein Kern moderner Politikideen.', 'Legitime Macht soll von den ___ ausgehen.', ['Regierten', 'Beherrschten']),
   ],
   pairs: [
-    pair('p1', 'Unabhängigkeit 1776', 'Bruch mit der britischen Krone', 'Rechte und Zustimmung als Begründung.'),
-    pair('p2', 'Gewaltenteilung', 'Machtverteilung auf Organe', 'Soll Missbrauch erschweren.'),
-    pair('p3', 'Verfassung', 'Grundregeln des Staates', 'Begrenzt Herrschaft durch Recht.'),
+    pair('p1', 'Unabhängigkeit 1776', 'Bruch mit der britischen Krone', 'Die Kolonien lösten sich von Großbritannien. Sie begründeten dies mit Rechten und der Zustimmung der Regierten.'),
+    pair('p2', 'Gewaltenteilung', 'Machtverteilung auf Organe', 'Gesetzgebung, Regierung und Rechtsprechung sind getrennt. Das soll den Missbrauch von Macht erschweren.'),
+    pair('p3', 'Verfassung', 'Grundregeln des Staates', 'Sie legt fest, wie die Staatsorgane arbeiten. Herrschaft wird so an das Recht gebunden.'),
+    pair('p4', 'Kongress', 'Parlament aus Senat und Repräsentantenhaus', 'Er beschließt die Gesetze der Vereinigten Staaten. Der Präsident und die Gerichte bilden eigene Gewalten.'),
   ],
   trueFalse: [
     tf('t1', 'Die frühen USA stützten Herrschaft auf Zustimmung der Regierten und eine Verfassung.', true, 'Unabhängigkeit und Verfassungsideen gehörten zusammen.', '1776 und die spätere Verfassung verbanden Rechte mit institutioneller Ordnung. Das wurde zum Gegenbild reiner Alleinherrschaft. Grenzen der Praxis bleiben zu bedenken.'),
@@ -1001,9 +1010,10 @@ const franzoesischeRevolution: BioBank = {
     fact('erbe', 'Welches Erbe hinterließ die Revolution langfristig?', 'Ideen von Menschenrechten, Nation und Teilhabe', ['Ideen von Gottesgnadentum und Ständeordnung', 'Ideen von Lehnstreue und erblichen Vorrechten', 'Ideen von Königsmacht ohne jede Verfassung'], 'Trotz Widersprüchen wirkten die Ideen weiter.', 'Menschenrechte und Nation wurden Leitbegriffe. Europa und die Welt reagierten unterschiedlich. Das Erbe bleibt umkämpft und zentral.', 'Die Revolution hinterließ Ideen von Rechten und ___.', ['Teilhabe', 'Nation']),
   ],
   pairs: [
-    pair('p1', 'Volkssouveränität', 'Macht soll vom Volk ausgehen', 'Kernidee gegen Alleinherrschaft.'),
-    pair('p2', '1789', 'Beginn der Französischen Revolution', 'Schlüsseljahr der Neuzeit.'),
-    pair('p3', 'Menschen- und Bürgerrechte', 'Erklärung von Freiheit und Gleichheit', 'Sollte Herrschaft begrenzen.'),
+    pair('p1', 'Volkssouveränität', 'Macht soll vom Volk ausgehen', 'Dieser Gedanke richtete sich gegen die Alleinherrschaft des Königs. Gewählte Vertreter sollten für das Volk entscheiden.'),
+    pair('p2', '1789', 'Beginn der Französischen Revolution', 'In diesem Jahr traten die Generalstände zusammen. Wenige Wochen später wurde die Bastille gestürmt.'),
+    pair('p3', 'Menschen- und Bürgerrechte', 'Erklärung von Freiheit und Gleichheit', 'Die Nationalversammlung beschloss sie im August 1789. Freiheit und Rechtsgleichheit sollten die Herrschaft begrenzen.'),
+    pair('p4', 'Sturm auf die Bastille', 'Erstürmung eines Pariser Staatsgefängnisses', 'Am 14. Juli 1789 griff die Bevölkerung die Festung an. Der Tag ist heute französischer Nationalfeiertag.'),
   ],
   trueFalse: [
     tf('t1', 'Die Französische Revolution griff Privilegien und unkontrollierte Monarchie an.', true, 'Ständegesellschaft und Alleinherrschaft standen infrage.', '1789 begann ein Umbruch, der Rechte und Volkssouveränität in den Mittelpunkt rückte. Gewalt und Widersprüche gehören zur Bewertung. Die Erklärung der Menschen- und Bürgerrechte wurde im August 1789 beschlossen.'),
@@ -1018,7 +1028,7 @@ const napoleonBank: BioBank = {
   facts: [
     fact('kaisertum', 'Was kennzeichnete Napoleons Kaisertum?', 'Herrschaft eines Einzelnen, gestützt auf das Heer', ['Herrschaft des Parlaments über einen Kaiser', 'Herrschaft des Volkes in eigenen Versammlungen', 'Herrschaft der alten Königsfamilie wie zuvor'], 'Napoleon beendete und formte die Revolutionszeit neu.', 'Aus der Revolution ging eine starke Führungsfigur hervor. Napoleon krönte sich zum Kaiser und führte Kriege in Europa. Freiheitspathos und Herrschaftsanspruch traten in Spannung.', 'Napoleon errichtete ein ___ nach der Revolution.', ['Kaisertum']),
     fact('ende', 'Warum gehört Napoleon zum Thema Beschränkung der Alleinherrschaft?', 'Weil er nach der Revolution wieder allein herrschte', ['Weil er als Erster die Königsmacht beschränkte', 'Weil er seine Macht dem Parlament übergab', 'Weil er die alte Königsfamilie zurückholte'], 'Die Revolution begrenzte Macht, Napoleon verdichtete sie neu.', 'Das zeigt, dass Alleinherrschaft in neuer Form zurückkehren kann. Bewertung muss Revolution und Kaiserreich zusammensehen. Herrschaftsformen sind wandelbar.', 'Nach der Revolution entstand unter Napoleon wieder persönliche ___.', ['Herrschaft']),
-    fact('code', 'Wofür steht der Code civil grob?', 'Für eine einheitliche Rechtsordnung unter Napoleon', ['Für eine Verfassung mit starkem Parlament', 'Für die Rückkehr zu den alten Standesrechten', 'Für ein Verbot des Handels mit England'], 'Recht wurde vereinheitlicht und exportiert.', 'Der Code civil ordnete Zivilrecht neu. Er wirkte in besetzten und verbündeten Gebieten. Rechtsgleichheit und patriarchale Grenzen gehörten dazu.', 'Der Code civil war eine einheitliche ___.', ['Rechtsordnung']),
+    fact('code', 'Wofür steht der Code civil?', 'Für eine einheitliche Rechtsordnung unter Napoleon', ['Für eine Verfassung mit starkem Parlament', 'Für die Rückkehr zu den alten Standesrechten', 'Für ein Verbot des Handels mit England'], 'Recht wurde vereinheitlicht und exportiert.', 'Der Code civil ordnete Zivilrecht neu. Er wirkte in besetzten und verbündeten Gebieten. Rechtsgleichheit und patriarchale Grenzen gehörten dazu.', 'Der Code civil war eine einheitliche ___.', ['Rechtsordnung']),
     fact('europa', 'Wie veränderte Napoleon Europa?', 'Durch Kriege, neue Staaten und Reformen', ['Durch Frieden und die alten Staatsgrenzen', 'Durch die Stärkung des alten Lehnswesens', 'Durch den Rückzug Frankreichs auf sich selbst'], 'Militärische Expansion und Reformen gingen zusammen.', 'Viele Territorien wurden umgeordnet. Manche Reformen blieben, andere stießen auf Widerstand. Europa nach 1815 reagierte darauf.', 'Napoleon veränderte Europa durch Kriege und ___.', ['Neuordnung', 'Reformen']),
     fact('widerstand', 'Warum entstand Widerstand gegen Napoleon?', 'Weil Besatzung und Kriegslasten Unmut erzeugten', ['Weil er die alte Ständeordnung überall erneuerte', 'Weil er besetzte Länder ganz sich selbst überließ', 'Weil er Europa lange Jahrzehnte Frieden brachte'], 'Herrschaft nach außen erzeugte Gegner.', 'Nationale und dynastische Kräfte formierten sich. Die späteren Koalitionskriege beendeten seine Herrschaft. Folgen wirkten im 19. Jahrhundert nach.', 'Kriegslasten und Besatzung erzeugten ___.', ['Widerstand', 'Ablehnung']),
     fact('karikatur', 'Warum wurden Karikaturen über Napoleon verbreitet?', 'Um Macht und Selbstdarstellung zu verspotten', ['Um seine Erlasse sachlich bekannt zu geben', 'Um seine Siege amtlich und neutral zu melden', 'Um den Bürgern neue Gesetze zu erklären'], 'Karikaturen überzeichnen, um Kritik sichtbar zu machen.', 'Bilder transportierten politische Botschaften. Historiker lesen Absicht und Publikum mit. Kritik an Alleinherrschaft erscheint oft satirisch.', 'Karikaturen überzeichneten Napoleons ___ und Krieg.', ['Macht', 'Herrschaft']),
@@ -1026,9 +1036,10 @@ const napoleonBank: BioBank = {
     fact('lehrplan', 'Warum ist Napoleons Kaisertum für die Geschichte der Alleinherrschaft bedeutsam?', 'Weil nach der Revolution neue Alleinherrschaft entstand', ['Weil danach nie wieder ein Einzelner regieren konnte', 'Weil er zeigte, dass Revolutionen folgenlos bleiben', 'Weil er die Macht sofort an gewählte Räte abgab'], 'Revolution und Kaisertum gehören zusammen betrachtet.', 'Napoleon krönte sich 1804 in Paris zum Kaiser der Franzosen. Zugleich sicherte sein Gesetzbuch von 1804 die Gleichheit der Männer vor dem Recht. Er verband also Gesetze, die an die Revolution anknüpften, mit persönlicher Herrschaft.', 'Napoleon zeigt erneute ___ von Herrschaft nach der Revolution.', ['Verdichtung', 'Personalisierung']),
   ],
   pairs: [
-    pair('p1', 'Kaisertum', 'Persönliche Herrschaft Napoleons', 'Nach der Revolution neu verdichtet.'),
-    pair('p2', 'Code civil', 'Zivilrechtskodifikation', 'Vereinheitlichte Recht unter Napoleon.'),
-    pair('p3', 'Koalitionskriege', 'Kriege gegen und um Napoleon', 'Beendeten seine Vorherrschaft.'),
+    pair('p1', 'Kaisertum', 'Persönliche Herrschaft Napoleons', 'Napoleon krönte sich 1804 selbst. Damit lag die Macht wieder weitgehend bei einer Person.'),
+    pair('p2', 'Code civil', 'Zivilrechtskodifikation', 'Das Gesetzbuch von 1804 ordnete das bürgerliche Recht neu. Es wirkte auch in deutschen Gebieten nach.'),
+    pair('p3', 'Koalitionskriege', 'Kriege gegen und um Napoleon', 'Verschiedene Bündnisse europäischer Mächte kämpften gegen Frankreich. Am Ende brachten sie Napoleons Herrschaft zu Fall.'),
+    pair('p4', 'Völkerschlacht bei Leipzig', 'Entscheidende Niederlage Napoleons in Deutschland 1813', 'Österreich, Preußen, Russland und Schweden kämpften gemeinsam gegen ihn. Danach musste er sich hinter den Rhein zurückziehen.'),
   ],
   trueFalse: [
     tf('t1', 'Unter Napoleon entstand nach der Revolution erneut eine starke persönliche Herrschaft.', true, 'Das Kaisertum verdichtete Macht in einer Person.', 'Die Revolution hatte Alleinherrschaft infrage gestellt. Napoleon formte daraus ein neues Herrschaftsmodell. Als Kaiser bewahrte er dennoch mehrere Errungenschaften von 1789 in seinen Gesetzen.'),

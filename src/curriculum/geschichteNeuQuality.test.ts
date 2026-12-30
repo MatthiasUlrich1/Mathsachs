@@ -7,22 +7,51 @@
  */
 import { beforeAll, describe, expect, it } from 'vitest'
 import { createRng } from '../lib/rng'
-import { resolveGeschichteGenerate } from './geschichteGenerators'
+import { geschichteBlendSourcesOf, resolveGeschichteGenerate } from './geschichteGenerators'
 import { buildGymSachsenGeschichtePack } from './geschichteGymPack'
 import { buildGeschichteGymOfficialGrades } from './geschichteGymTopics'
 import { GESCHICHTE_NEU_FILES } from './geschichteNeuFiles'
+import { GESCHICHTE_K5_GENERATORS } from './geschichte5'
+import { GESCHICHTE_K5_NEU_TOPIC_GENERATORS } from './geschichteK5NeuTopics'
+import { GESCHICHTE_K6_GENERATORS } from './geschichte6'
+import { GESCHICHTE_K6_REST_GENERATORS } from './geschichte6Rest'
+import { GESCHICHTE_K7_GENERATORS } from './geschichte7'
+import { GESCHICHTE_K8_GENERATORS } from './geschichte8'
+import { GESCHICHTE_K9_GENERATORS } from './geschichte9'
+import { GESCHICHTE_K10_GENERATORS } from './geschichte10'
+import { GESCHICHTE_OBERSTUFE_GENERATORS } from './geschichteOberstufe'
+import { GESCHICHTE_DENSE_GENERATORS } from './geschichteDense'
+import { GESCHICHTE_DENSE_K6_LB23_GENERATORS } from './geschichteDenseK6Lb23'
+import { GESCHICHTE_DENSE_UPPER_GENERATORS } from './geschichteDenseUpper'
 import { geschichteNeuQualityIssues, isDanglingQuestion } from './geschichteNeuQualityCheck'
 import {
   GESCHICHTE_NEU_GENERATORS,
   geschichteNeuParentId,
   isGeschichteNeuCopy,
-  withGeschichteNeuTopics,
+  isGeschichteNeuFill,
 } from './geschichteNeuTopics'
 import { hydratePackGrades } from './hydrate'
 import { sample } from './physikQualityHelpers'
-import { isPlaceholderNeuTopic } from './placeholderNeuIds'
 import { choicePickTask, textTask } from './taskHelpers'
 import type { Task, Topic } from './types'
+
+/** Alle handgeschriebenen Alt-Generatoren (Füllungen dürfen keinen davon überschreiben). */
+const OLD_GENERATOR_IDS = new Set(
+  [
+    GESCHICHTE_K5_GENERATORS,
+    GESCHICHTE_K5_NEU_TOPIC_GENERATORS,
+    GESCHICHTE_K6_GENERATORS,
+    GESCHICHTE_K6_REST_GENERATORS,
+    GESCHICHTE_K7_GENERATORS,
+    GESCHICHTE_K8_GENERATORS,
+    GESCHICHTE_K9_GENERATORS,
+    GESCHICHTE_K10_GENERATORS,
+    GESCHICHTE_OBERSTUFE_GENERATORS,
+    GESCHICHTE_DENSE_GENERATORS,
+    GESCHICHTE_DENSE_K6_LB23_GENERATORS,
+    GESCHICHTE_DENSE_UPPER_GENERATORS,
+  ].flatMap((record) => Object.keys(record)),
+)
 
 const basePackTopics = () =>
   buildGeschichteGymOfficialGrades().flatMap((g) => g.areas.flatMap((a) => a.topics))
@@ -49,35 +78,23 @@ describe('Geschichte Neu-Registry (global)', () => {
       if (isGeschichteNeuCopy(id)) {
         const parent = geschichteNeuParentId(id)
         expect(byId.has(parent), `${id}: Parent ${parent} fehlt im Outline`).toBe(true)
-        expect(isPlaceholderNeuTopic(parent), `${id}: Parent ist leer, unter eigener ID füllen`).toBe(false)
+        expect(isGeschichteNeuFill(parent), `${id}: Parent ist leer, unter eigener ID füllen`).toBe(false)
       } else {
         expect(byId.has(id), `${id}: Thema fehlt im Outline`).toBe(true)
-        expect(isPlaceholderNeuTopic(id), `${id}: Thema mit eigener Bank darf nicht überschrieben werden`).toBe(true)
-        expect(byId.get(id)!.released, id).toBe(false)
+        expect(OLD_GENERATOR_IDS.has(id), `${id}: Thema mit eigener Bank darf nicht überschrieben werden`).toBe(false)
+        expect(byId.get(id)!.released, id).toBe(true)
       }
     }
   })
 
-  it('Anbindung: Kopie direkt hinter dem Parent, Kopie und Füllung gesperrt mit Neu-Kennzeichen', () => {
-    const gen: Topic['generate'] = () => textTask({ question: 'x', accepted: ['x'], solution: 'x', explanation: 'x' })
-    const grades = buildGeschichteGymOfficialGrades()
-    expect(withGeschichteNeuTopics(grades, {})).toEqual(grades)
-    const fill = basePackTopics().find((t) => isPlaceholderNeuTopic(t.id))!.id
-    const parent = 'ge-k6-lb2-mittelalter'
-    const topics = withGeschichteNeuTopics(grades, { [`${parent}__neu`]: gen, [fill]: gen }).flatMap((g) =>
-      g.areas.flatMap((a) => a.topics),
-    )
-    const at = topics.findIndex((t) => t.id === parent)
-    expect(topics[at]!.released).toBe(true)
-    expect(topics[at + 1]).toMatchObject({ id: `${parent}__neu`, neu: true, released: false })
-    expect(topics.find((t) => t.id === fill)).toMatchObject({ neu: true, released: false })
-    expect(topics.length).toBe(basePackTopics().length + 1)
-  })
-
-  it('Pack: jede Neu-Bank ist als gesperrtes Neu-Thema vorhanden', () => {
+  it('Pack: Füllungen und gemischte Parents sind freigegeben, keine __neu-Themen', () => {
     const all = buildGymSachsenGeschichtePack().official.flatMap((g) => g.areas.flatMap((a) => a.topics))
+    const byId = new Map(all.map((t) => [t.id, t]))
     for (const id of Object.keys(GESCHICHTE_NEU_GENERATORS)) {
-      expect(all.find((t) => t.id === id), `${id} fehlt im Pack`).toMatchObject({ neu: true, released: false })
+      const topicId = geschichteNeuParentId(id)
+      expect(byId.get(topicId), `${topicId} fehlt im Pack`).toMatchObject({ released: true })
+      expect(byId.get(topicId)!.neu, topicId).toBeFalsy()
+      if (isGeschichteNeuCopy(id)) expect(byId.has(id), id).toBe(false)
     }
   })
 })
@@ -171,7 +188,11 @@ describe.each(GESCHICHTE_NEU_FILES.map((f) => [f.label, f] as const))('Geschicht
 
   it('Generator aufgelöst (kein Stub), qualitativ in Ordnung', () => {
     for (const id of ids) {
-      expect(resolveGeschichteGenerate(id), id).toBe(file.generators[id])
+      // Füllung: direkt aufgelöst; Kopie: als Neu-Seite der Mischung im Parent.
+      const wired = isGeschichteNeuCopy(id)
+        ? geschichteBlendSourcesOf(geschichteNeuParentId(id))?.neu
+        : resolveGeschichteGenerate(id)
+      expect(wired, id).toBe(file.generators[id])
       expect(geschichteNeuQualityIssues(id, file.generators[id]!)).toEqual([])
     }
   })
@@ -181,17 +202,17 @@ describe.each(GESCHICHTE_NEU_FILES.map((f) => [f.label, f] as const))('Geschicht
       const parentId = geschichteNeuParentId(id)
       const pair = (t: Task) => `${t.question}|${t.solution}`
       const mine = new Set(sample(`${id}#neu`, file.generators[id]!, 400).map(pair))
-      const theirs = new Set(sample(`${parentId}#parent`, resolveGeschichteGenerate(parentId)!, 400).map(pair))
+      const theirs = new Set(sample(`${parentId}#parent`, geschichteBlendSourcesOf(parentId)!.old, 400).map(pair))
       expect([...mine].filter((x) => theirs.has(x)).slice(0, 5), `${id} wiederholt Aufgaben`).toEqual([])
     }
   })
 
-  it('nach Hydration: gesperrt, mit Neu-Kennzeichen, spielbar', () => {
+  it('nach Hydration: freigegeben, ohne Neu-Kennzeichen, spielbar', () => {
     for (const id of ids) {
-      const t = hydrated.get(id)
+      const t = hydrated.get(geschichteNeuParentId(id))
       expect(t, `${id} fehlt in der Hydration`).toBeTruthy()
-      expect(t!.released, id).toBe(false)
-      expect(t!.neu, id).toBe(true)
+      expect(t!.released, id).toBe(true)
+      expect(t!.neu, id).toBeFalsy()
       expect(t!.outlineOnly, id).toBeFalsy()
     }
   })

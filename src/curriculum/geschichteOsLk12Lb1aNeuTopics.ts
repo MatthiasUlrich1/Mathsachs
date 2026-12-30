@@ -1297,7 +1297,7 @@ const AKTEURE = topic('akteure', 'Kissinger Diktat', [
   ],
   [
     'vertraege-inhalt',
-    'Die Verträge hatten verschiedene Bedingungen. Manche waren geheim.',
+    'Die Verträge hatten verschiedene Bedingungen. Manche waren geheim. Bismarck wollte damit Frankreich isolieren und einen Zweifrontenkrieg vermeiden.',
     match(
       'Ordne jedem Vertrag der Bismarckzeit seinen Kern zu.',
       [
@@ -2280,7 +2280,7 @@ const FRIEDEN = topic('frieden', 'Friedensordnung', [
   ],
   [
     'ursache-wirkung',
-    'Regelungen haben erwartete und unerwartete Folgen. Ein Vergleich zeigt Muster.',
+    'Regelungen haben erwartete und unerwartete Folgen. Ein Vergleich zeigt Muster. Er darf die Besonderheiten der einzelnen Zeit aber nicht verdecken.',
     cause(
       'Verbinde jede Friedensregelung mit ihrer Folge.',
       [
@@ -2345,7 +2345,7 @@ const FRIEDEN = topic('frieden', 'Friedensordnung', [
   ],
   [
     'vergleich-fragen',
-    'Ein Vergleich braucht Kriterien. Sie machen Urteile überprüfbar.',
+    'Ein Vergleich braucht Kriterien. Sie machen Urteile überprüfbar. Dieselbe Frage muss an alle verglichenen Fälle gestellt werden.',
     mc(
       'Die Friedensordnungen von 1815, 1919 und 1990 sollen darauf verglichen werden, welche Aussicht auf Anerkennung sie hatten. Welche Leitfrage eignet sich?',
       'Waren die Besiegten oder Betroffenen an der Ordnung beteiligt?',
@@ -2437,7 +2437,7 @@ const URSACHEN = topic('kriegsursachen', 'Kriegsursache', [
   ],
   [
     'ebenen',
-    'Ursachen wirken auf verschiedenen Ebenen. Eine Erklärung verbindet sie.',
+    'Ursachen wirken auf verschiedenen Ebenen. Eine Erklärung verbindet sie. Der Politikwissenschaftler Kenneth Waltz unterschied dafür Mensch, Staat und Staatensystem.',
     classify(
       'Ursachenebenen: Ordne jeden Befund der Ebene zu.',
       ['Anlass', 'Entscheidung', 'Struktur'],
@@ -2487,7 +2487,7 @@ const URSACHEN = topic('kriegsursachen', 'Kriegsursache', [
   ],
   [
     'ursache-wirkung',
-    'Manche Bedingungen erhöhen das Kriegsrisiko. Andere senken es.',
+    'Manche Bedingungen erhöhen das Kriegsrisiko. Andere senken es. Keine von ihnen führt zwangsläufig zum Krieg.',
     cause(
       'Verbinde jede Bedingung mit ihrer typischen Wirkung.',
       [

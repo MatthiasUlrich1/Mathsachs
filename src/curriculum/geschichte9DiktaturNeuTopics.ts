@@ -1316,7 +1316,7 @@ const KRIEG_VERLAUF = topic('krieg-verlauf', 'Zweiter Weltkrieg', [
   ],
   [
     'dauer-europa',
-    'Der Krieg in Europa dauerte mehrere Jahre. In Asien endete er erst später.',
+    'Der Krieg in Europa dauerte mehrere Jahre. In Asien endete er erst später. Japan unterzeichnete die Kapitulation erst im September.',
     timeline({
       mode: 'span',
       question: 'Ziehe auf dem Zeitstrahl die Zeit auf, in der in Europa Krieg herrschte (vom Überfall auf Polen bis zur Kapitulation).',
@@ -2765,7 +2765,7 @@ const FRAUEN = topic('frauen', 'Frauenpolitik in der Zeit des Nationalsozialismu
   ],
   [
     'auswahl',
-    'Die Familienpolitik galt nicht für alle. Sie war Teil der Rassenpolitik.',
+    'Die Familienpolitik galt nicht für alle. Sie war Teil der Rassenpolitik. Über den angeblichen „Wert“ von Menschen entschieden Behörden und Ärzte.',
     mc(
       'Wie ging das NS-Regime mit Frauen um, deren Nachwuchs es nicht wollte?',
       'Viele wurden verfolgt, manche zwangsweise sterilisiert',
@@ -2986,7 +2986,7 @@ const KULTUR = topic('kultur', 'Reichskulturkammer', [
   ],
   [
     'menschen',
-    'Verbote trafen Menschen mit Namen und Werk. Ihre Wege waren sehr verschieden.',
+    'Verbote trafen Menschen mit Namen und Werk. Ihre Wege waren sehr verschieden. Manche gingen ins Exil, andere blieben unter schwierigen Bedingungen im Land.',
     match(
       'Ordne jeder Person ihr Schicksal in der NS-Zeit zu.',
       [

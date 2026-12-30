@@ -2017,7 +2017,7 @@ const THEORIE = topic('theorie', ['US Department of State: Cuban Missile Crisis'
   ],
   [
     'reihenfolge',
-    'Die Krise dauerte knapp zwei Wochen. Vieles geschah in wenigen Stunden.',
+    'Die Krise dauerte knapp zwei Wochen. Vieles geschah in wenigen Stunden. Heute wird sie anhand freigegebener Akten beider Seiten erforscht.',
     sort(
       'Ordne die Ereignisse der Kubakrise 1962.',
       ['U-2 fotografiert Raketenstellungen', 'Kennedys Fernsehansprache', 'Quarantäne tritt in Kraft', 'Chruschtschows langer Brief', 'Ein US-Aufklärer wird über Kuba abgeschossen', 'Moskau kündigt den Abzug an'],

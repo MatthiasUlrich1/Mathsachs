@@ -952,7 +952,7 @@ const AEMTER = topic('aemter', 'Cursus honorum', [
   ],
   [
     'schema-pfeile',
-    'Ein Schema zeigt Beziehungen mit Pfeilen. Die Richtung sagt, wer auf wen wirkt.',
+    'Ein Schema zeigt Beziehungen mit Pfeilen. Die Richtung sagt, wer auf wen wirkt. So lässt sich eine Verfassung auf einen Blick lesen.',
     scheme({
       mode: 'arrows',
       scheme: {
@@ -1359,7 +1359,7 @@ const WELTREICH = topic('weltreich', 'Römisches Reich', [
   ],
   [
     'karte-erdteile',
-    'Das Reich umfasste Länder auf drei Erdteilen. Das Mittelmeer lag mitten darin.',
+    'Das Reich umfasste Länder auf drei Erdteilen. Das Mittelmeer lag mitten darin. Die Römer nannten es deshalb „unser Meer“.',
     map({
       mode: 'color',
       map: 'roemisches-reich-117',
@@ -1442,7 +1442,7 @@ const WELTREICH = topic('weltreich', 'Römisches Reich', [
   ],
   [
     'mittel',
-    'Eroberte Gebiete mussten auch gehalten werden. Dafür nutzte Rom mehrere Mittel.',
+    'Eroberte Gebiete mussten auch gehalten werden. Dafür nutzte Rom mehrere Mittel. Reine Gewalt hätte auf Dauer nicht ausgereicht.',
     cause(
       'Ordne jedem Mittel seinen Zweck zu.',
       [

@@ -1028,7 +1028,7 @@ const AUFKLAERUNG = topic('aufklaerung', 'Aufklärung', [
   ],
   [
     'grenzen',
-    'Die Aufklärung erreichte nicht alle Menschen gleich. Viele konnten nicht lesen.',
+    'Die Aufklärung erreichte nicht alle Menschen gleich. Viele konnten nicht lesen. Vorleser, Kalender und Schulen trugen neue Gedanken erst nach und nach weiter.',
     mc(
       'Warum erreichten die Schriften der Aufklärer zunächst vor allem Gebildete und Wohlhabende?',
       'Viele Menschen konnten nicht lesen oder keine Bücher kaufen',

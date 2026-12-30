@@ -582,7 +582,7 @@ const OSTEUROPA = topic('europa89', 'Revolutionen im Jahr 1989', [
   ],
   [
     'faktoren',
-    'Historiker nennen für 1989 mehrere Ursachen. Keine allein erklärt den Umbruch.',
+    'Historiker nennen für 1989 mehrere Ursachen. Keine allein erklärt den Umbruch. In den einzelnen Ländern wirkten sie unterschiedlich stark.',
     cause(
       'Verbinde jede Ursache mit ihrem Beitrag zum Umbruch.',
       [

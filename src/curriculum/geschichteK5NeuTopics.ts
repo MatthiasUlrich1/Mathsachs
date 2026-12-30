@@ -70,7 +70,7 @@ const TOPIC_FW = {
 /**
  * Polis-Ansicht: Leo von Klenze, Ideale Ansicht der Akropolis (1846), Public Domain.
  * Gemälde ohne Textbeschriftung — keine Spoiler-Abdeckung nötig.
- * 1 Akropolis · 2 Parthenon · 3 Propyläen · 4 Unterstadt
+ * 1 Unterstadt · 2 Propyläen · 3 Parthenon · 4 Akropolis (Burgberg)
  */
 const POLIS_DIAGRAM = {
   imageSrc: '/anatomy/polis-athen-uebersicht.jpg',
@@ -81,11 +81,11 @@ const POLIS_DIAGRAM = {
     'https://commons.wikimedia.org/wiki/File:Klenze,_Leo_von_-_Ideale_Ansicht_der_Akropolis_und_des_Areopag_in_Athen,_1846.jpg ' +
     '(Drop-Felder/Leader nur UI-Overlay; Bild unverändert).',
   slots: [
-    { id: 'akropolis', x: 8, y: 18, targetX: 62.0, targetY: 42.0, label: 'Akropolis' },
-    { id: 'parthenon', x: 8, y: 36, targetX: 67.0, targetY: 34.0, label: 'Parthenon' },
-    { id: 'propylaen', x: 8, y: 54, targetX: 52.0, targetY: 44.0, label: 'Propyläen' },
-    // Tip must not sit on the Propyläen leader (old 16/52 lay on that segment).
-    { id: 'unterstadt', x: 8, y: 72, targetX: 22.0, targetY: 70.0, label: 'Unterstadt' },
+    // Felder liegen im freien Himmel, damit sie auf 375 px keinen Zielpunkt verdecken.
+    { id: 'unterstadt', x: 15, y: 34, targetX: 10.0, targetY: 57.0, label: 'Unterstadt' },
+    { id: 'propylaen', x: 30, y: 10, targetX: 44.0, targetY: 39.0, label: 'Propyläen' },
+    { id: 'parthenon', x: 63, y: 9, targetX: 63.0, targetY: 33.0, label: 'Parthenon' },
+    { id: 'akropolis', x: 83, y: 31, targetX: 74.0, targetY: 48.0, label: 'Akropolis' },
   ],
 } as const
 
@@ -191,11 +191,11 @@ function archaeoMc(rng: Rng) {
 }
 
 function archaeoMatch(rng: Rng) {
-  const terms = ['Grabung', 'Fundkontext', 'Steinzeitfund']
+  const terms = ['Grabung', 'Fundkontext', 'Faustkeil']
   const meanings = [
     'Systematisches Freilegen von Schichten',
     'Lage und Begleitfunde eines Objekts',
-    'Werkzeug aus vorgeschichtlicher Zeit',
+    'Steinwerkzeug aus der Altsteinzeit',
   ]
   return matchTermsTask(rng, {
     question: 'Was gehört zusammen?',
@@ -296,7 +296,7 @@ function archaeoMc2(rng: Rng) {
     },
     {
       q: 'Was verrät die Fundschicht (Stratigraphie)?',
-      correct: 'Relative Zeitfolge: tiefer = älter',
+      correct: 'Relative Zeitfolge: tiefer ist meist älter',
       wrong: ['Das genaue Todesjahr: auf den Tag bestimmbar', 'Die Fundtiefe: ohne Bedeutung für das Alter', 'Die Zeitfolge: höher liegend = stets älter'],
     },
   ]
@@ -318,7 +318,7 @@ function archaeoMatch2(rng: Rng) {
   const meanings = [
     'Schichtenfolge lesen',
     'Formvergleich von Artefakten',
-    'Absolutes Alter organischer Reste messen',
+    'Alter von Holz, Knochen und Kohle messen',
   ]
   return matchTermsTask(rng, {
     question: 'Methode und Bedeutung.',
@@ -464,7 +464,7 @@ function jetztCause(rng: Rng) {
     pairs: [
       { cause: 'Ackerbau und Viehzucht', effect: 'Festere Siedlungen werden möglich' },
       { cause: 'Vorratshaltung von Getreide', effect: 'Größere Gruppen können sich ernähren' },
-      { cause: 'Polierte Steinbeile', effect: 'Rodung und Holzbearbeitung erleichtern' },
+      { cause: 'Polierte Steinbeile', effect: 'Rodung und Holzarbeit werden leichter' },
     ],
     distractorEffects: ['Aufgabe aller festen Wohnplätze'],
     explanation: 'Jungsteinzeitliche Veränderungen greifen ineinander.',
@@ -490,14 +490,15 @@ function jetztMulti(rng: Rng) {
 function jetztMc2(rng: Rng) {
   const items = [
     {
-      q: 'Wie nennt man die frühe Menschenform mit aufrechtem Gang und einfachen Steinwerkzeugen?',
+      key: 'Wie nennt man die frühe Menschenform mit auf',
+      q: 'Welche frühe Menschenform stellte Faustkeile her und zog weit über Afrika hinaus?',
       correct: 'Homo erectus / Frühmensch',
       wrong: ['Homo sapiens / Jetztmensch', 'Schimpanse / Menschenaffe', 'Australopithecus / Vormensch'],
     },
     {
       q: 'Was unterscheidet Altsteinzeit und Jungsteinzeit grundlegend?',
-      correct: 'Jagen und Sammeln oder Ackerbau und Viehzucht',
-      wrong: ['Eisenwerkzeuge vs. Werkzeuge nur aus Holz', 'Städte mit Königen vs. Städte ohne Könige', 'Leben mit Schrift vs. Leben ohne Feuer'],
+      correct: 'Jagen und Sammeln statt Ackerbau und Viehzucht',
+      wrong: ['Eisenwerkzeuge statt Werkzeuge nur aus Holz', 'Städte mit Königen statt Städte ohne Könige', 'Leben mit Schrift statt Leben ohne Feuer'],
     },
     {
       q: 'Welche Bedeutung hatte die Kontrolle über Feuer?',
@@ -513,8 +514,8 @@ function jetztMc2(rng: Rng) {
     solution: it.correct,
     explanation: 'Menschenformen, Epochen und Feuer sind zentrale Orientierungspunkte.',
     fachwissen: TOPIC_FW.jetztmensch,
-    dedupeKey: `ge:k5:jetzt:mc2:${it.q.slice(0, 40)}`,
-    contentIds: [`ge:k5:jetzt:mc2:${it.q.slice(0, 40)}`],
+    dedupeKey: `ge:k5:jetzt:mc2:${it.key ?? it.q.slice(0, 40)}`,
+    contentIds: [`ge:k5:jetzt:mc2:${it.key ?? it.q.slice(0, 40)}`],
   })
 }
 
@@ -540,7 +541,7 @@ function jetztMatch2(rng: Rng) {
 
 function jetztClassify(rng: Rng) {
   const pairs = [
-    { a: 'Jäger und Sammler (Altsteinzeit)', b: 'Mobile Gruppen, keine Vorräte' },
+    { a: 'Jäger und Sammler (Altsteinzeit)', b: 'Mobile Gruppen, kaum Vorräte' },
     { a: 'Bauern und Viehzüchter (Jungsteinzeit)', b: 'Sesshaft, Vorräte, Spezialisierung' },
     { a: 'Homo sapiens (heute)', b: 'Symbolisches Denken, komplexe Sprache, Technik' },
   ]
@@ -562,7 +563,7 @@ function jetztCause2(rng: Rng) {
     pairs: [
       { cause: 'Aufrechter Gang', effect: 'Hände frei für Werkzeug und Tragen' },
       { cause: 'Größeres Gehirn / Sprache', effect: 'Planung, Zusammenarbeit, Wissensweitergabe' },
-      { cause: 'Feuer und Kochen', effect: 'Mehr Energie, kleinere Zähne/Darm, größere Gruppen' },
+      { cause: 'Feuer und Kochen', effect: 'Nahrung wird leichter verdaulich und liefert mehr Kraft' },
     ],
     distractorEffects: ['Verlust der aufrechten Haltung'],
     explanation: 'Körper, Kultur und Umwelt bedingen sich wechselseitig.',
@@ -711,7 +712,7 @@ function pyramideSort(rng: Rng) {
 }
 
 function pyramideMatch2(rng: Rng) {
-  const terms = ['Vizier', 'Priester', 'Handwerker']
+  const terms = ['Wesir', 'Priester', 'Handwerker']
   const meanings = [
     'Höchster Beamter unter dem Pharao',
     'Tempelkult und Rituale',
@@ -734,7 +735,7 @@ function pyramideMc2(rng: Rng) {
   const items = [
     {
       q: 'Was sicherte dem Pharao seine Macht?',
-      correct: 'Kontrolle über Nil, Getreide und Armee',
+      correct: 'Götterglaube, Beamte, Vorräte und Heer',
       wrong: [
         'Die Wahl durch das Volk für jeweils ein Jahr',
         'Der Besitz aller Schulen und Schreibstuben',
@@ -802,7 +803,7 @@ function polisLabel(rng: Rng) {
   const distractors = shuffle(rng, ['Agora', 'Areopag', 'Pnyx']).slice(0, 2)
   return imageLabelSlotsTask({
     question:
-      'Ansicht von Athen: Ziehe zu den Feldern 1–4 die passenden Orte der Polis.',
+      'Gemälde des antiken Athen (19. Jahrhundert): Ziehe zu den Feldern 1–4 die passenden Orte der Polis.',
     imageSrc: POLIS_DIAGRAM.imageSrc,
     imageAlt: POLIS_DIAGRAM.imageAlt,
     attribution: POLIS_DIAGRAM.attribution,
@@ -951,11 +952,11 @@ function polisMulti(rng: Rng) {
 }
 
 function polisMatch2(rng: Rng) {
-  const terms = ['Pnyx', 'Areopag', 'Astynomen']
+  const terms = ['Pnyx', 'Areopag', 'Agoranomen']
   const meanings = [
     'Versammlungsort des Volkes auf dem Hügel',
     'Gerichtshof für Mord und religiöse Delikte',
-    'Marktaufseher für Preise und Maße',
+    'Beamte, die den Markt beaufsichtigten',
   ]
   return matchTermsTask(rng, {
     question: 'Weitere Orte und Ämter der Polis.',
@@ -1144,7 +1145,8 @@ function ohneMc2(rng: Rng) {
       ],
     },
     {
-      q: 'Warum wurden Heloten in Sparta nicht wie attische Sklaven behandelt?',
+      key: 'Warum wurden Heloten in Sparta nicht wie ',
+      q: 'Was unterschied die Heloten Spartas von den Sklaven in Athen?',
       correct: 'Sie waren an den Boden gebundene Bauern, keine gekauften Sklaven',
       wrong: [
         'Sie waren freie Zugezogene, die nur kein Stimmrecht besaßen',
@@ -1153,12 +1155,13 @@ function ohneMc2(rng: Rng) {
       ],
     },
     {
-      q: 'Wie konnte man in Athen gegen einen gesetzwidrigen Antrag vorgehen?',
-      correct: 'Mit der Graphḗ paranómōn, einer Klage gegen den Antragsteller',
+      key: 'Wie konnte man in Athen gegen einen geset',
+      q: 'Wie wurden in Athen die meisten Ämter vergeben?',
+      correct: 'Durch das Los unter den Bürgern',
       wrong: [
-        'Mit dem Ostrakismos, einer Verbannung ohne Gerichtsverfahren',
-        'Mit dem Veto eines Volkstribuns in der Versammlung',
-        'Mit einer Beschwerde beim König von Athen',
+        'Durch Vererbung vom Vater auf den Sohn',
+        'Durch Ernennung durch einen König',
+        'Durch Kauf für viel Geld',
       ],
     },
   ]
@@ -1168,10 +1171,10 @@ function ohneMc2(rng: Rng) {
     choices: shuffleChoices(rng, [it.correct, ...it.wrong], it.correct),
     correct: it.correct,
     solution: it.correct,
-    explanation: 'Institutionen und rechtliche Kontrolle in der Demokratie.',
+    explanation: 'Ämter, Gremien und abhängige Gruppen im Vergleich.',
     fachwissen: TOPIC_FW.ohne,
-    dedupeKey: `ge:k5:ohne:mc2:${it.q.slice(0, 40)}`,
-    contentIds: [`ge:k5:ohne:mc2:${it.q.slice(0, 40)}`],
+    dedupeKey: `ge:k5:ohne:mc2:${it.key ?? it.q.slice(0, 40)}`,
+    contentIds: [`ge:k5:ohne:mc2:${it.key ?? it.q.slice(0, 40)}`],
   })
 }
 
@@ -1322,10 +1325,10 @@ function resSort(rng: Rng) {
     'Ernte füllt Speicher für schlechte Jahre',
   ]
   return sortChronologyTask(rng, {
-    question: 'Ordne typischen Jahresablauf am Fluss (ägyptisch/mesopotamisch).',
+    question: 'Ordne den typischen Jahresablauf am Nil.',
     labels,
     solution: labels.join(' → '),
-    explanation: 'Wasser → Ackerbau → Vorrat — der Zyklus früher Hochkulturen.',
+    explanation: 'Wasser → Ackerbau → Vorrat — der Jahreslauf im alten Ägypten.',
     fachwissen: TOPIC_FW.ressourcen,
     dedupeKey: 'ge:k5:res:sort',
     contentIds: ['ge:k5:res:sort'],
@@ -1525,7 +1528,7 @@ function landCause2(rng: Rng) {
     question: 'Weitere Ursache und Folge beim Landschaftswandel.',
     pairs: [
       { cause: 'Terrassenbau am Hang', effect: 'Erosion wird gebremst, Acker möglich' },
-      { cause: 'Deichbau an Flüssen', effect: 'Siedlungen und Felder vor Hochwasser schützen' },
+      { cause: 'Deichbau an Flüssen', effect: 'Siedlungen und Felder sind vor Hochwasser geschützt' },
       { cause: 'Eisenpflug statt Holzpflug', effect: 'Härtere Böden lassen sich besser bearbeiten' },
     ],
     distractorEffects: ['Felder brauchen kein Wasser mehr'],

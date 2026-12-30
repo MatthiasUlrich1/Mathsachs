@@ -58,7 +58,7 @@ const einheitFreiheit: BioBank = {
       ['Weil Deutschland seit 1815 ein Nationalstaat war', 'Weil Napoleon noch immer über Deutschland herrschte', 'Weil das Alte Reich damals noch fortbestand'],
       'Zersplitterung und Nationalidee prägten die Epoche.',
       'Nach 1815 bestand der Deutsche Bund aus vielen Einzelstaaten. Für viele Liberale und Nationalgesinnte war das ein Hindernis für politische Mitbestimmung und wirtschaftliche Entwicklung. Darum wurden Einheit und Freiheit häufig zusammen gedacht.',
-      'Die Frage nach Einheit entstand vor dem Hintergrund vieler deutschen ___.',
+      'Die Frage nach Einheit entstand vor dem Hintergrund vieler deutscher ___.',
       ['Einzelstaaten', 'Staaten'],
     ),
     fact(
@@ -141,6 +141,7 @@ const einheitFreiheit: BioBank = {
       'Nationalstaat unter preußischer Führung',
       'Die Reichsgründung erfüllte die Einheitsfrage, aber nicht alle liberalen Freiheitsforderungen. Darin liegt ihre Ambivalenz.',
     ),
+    pair('p4', 'Deutscher Bund', 'Zusammenschluss vieler Einzelstaaten ab 1815', 'Er entstand auf dem Wiener Kongress. Ein Nationalstaat mit gemeinsamem Parlament war er nicht.'),
   ],
   trueFalse: [
     tf(
@@ -241,7 +242,7 @@ const industrialisierung: BioBank = {
       'kohle',
       'Warum spielte Kohle in der Industrialisierung eine zentrale Rolle?',
       'Sie lieferte Energie für Maschinen und Bahnen',
-      ['Sie diente als Rohstoff für die Baumwollstoffe', 'Sie wurde als Metall für Schienen verwendet', 'Sie trieb die ersten Verbrennungsmotoren an'],
+      ['Sie diente als Rohstoff für die Baumwollstoffe', 'Sie wurde als Metall für Schienen verwendet', 'Sie wurde fast nur zum Heizen von Wohnungen genutzt'],
       'Energiequellen sind Grundlagen wirtschaftlicher Umbrüche.',
       'Kohle war im 19. Jahrhundert einer der wichtigsten Energieträger. Sie trieb Dampfmaschinen an und versorgte Bergbau, Hüttenwesen und Eisenbahn. Ohne Kohle wäre die Industrialisierung in vielen Regionen kaum denkbar gewesen.',
       'Kohle war ein zentraler ___ der Industrialisierung.',
@@ -267,6 +268,7 @@ const industrialisierung: BioBank = {
       'Organisation zur Vertretung von Arbeiterinteressen',
       'Gewerkschaften sollten die Verhandlungsmacht von Arbeitern stärken. Sie wurden zu wichtigen Akteuren moderner Industriegesellschaften.',
     ),
+    pair('p4', 'Fabrik', 'Betrieb, in dem viele Menschen an Maschinen arbeiten', 'Rohstoffe, Antrieb und Arbeitskräfte waren an einem Ort vereint. Feste Zeiten bestimmten den Arbeitstag.'),
   ],
   trueFalse: [
     tf(
@@ -328,7 +330,7 @@ const kinderarbeit: BioBank = {
       'kritik',
       'Warum wurde Kinderarbeit im 19. Jahrhundert zunehmend kritisiert?',
       'Weil sie Gesundheit und Bildung gefährdete',
-      ['Weil sie die Gewinne der Besitzer schmälerte', 'Weil sie die Armee ohne Rekruten ließ', 'Weil die Kinder höhere Löhne bekamen'],
+      ['Weil sie die Gewinne der Besitzer schmälerte', 'Weil die Kinder den Maschinen schadeten', 'Weil die Kinder höhere Löhne bekamen'],
       'Moralische und soziale Kritik wuchs mit der Industrialisierung.',
       'Mit der Zeit kritisierten Ärzte, Lehrer, Geistliche und Politiker die Folgen der Kinderarbeit schärfer. Man sah, dass Kinder Schutz brauchten und nicht bloß billige Arbeitskräfte waren. Daraus entstanden Forderungen nach Gesetzen und Schulpflicht.',
       'Kinderarbeit wurde kritisiert, weil sie Gesundheit und ___ gefährdete.',
@@ -384,6 +386,7 @@ const kinderarbeit: BioBank = {
       'Verbindlicher Unterricht statt dauernder Kinderarbeit',
       'Schulpflicht stärkte Bildungschancen und begrenzte Kinderarbeit. Sie war ein wichtiger Schritt im Wandel des Kindheitsbildes.',
     ),
+    pair('p4', 'Heimarbeit', 'Lohnarbeit in der eigenen Wohnung, oft für Verleger', 'Ganze Familien spannen, webten oder fertigten Spielzeug. Kinder halfen dabei häufig schon sehr früh.'),
   ],
   trueFalse: [
     tf(
@@ -391,7 +394,7 @@ const kinderarbeit: BioBank = {
       'Kinderarbeit war im 19. Jahrhundert vor allem deshalb unproblematisch, weil sie Bildung und Gesundheit der Kinder förderte.',
       false,
       'Gerade Gesundheitsschäden und fehlende Bildung machten Kinderarbeit zum sozialen Problem.',
-      'Kinderarbeit stand meist mit Armut und mangelndem Schutz zusammen. Lange Arbeitszeiten und gefährliche Tätigkeiten schadeten Gesundheit und Schulbesuch. Deshalb wurde sie zum Kernproblem der sozialen Frage.',
+      'Kinderarbeit hing meist mit Armut und mangelndem Schutz zusammen. Lange Arbeitszeiten und gefährliche Tätigkeiten schadeten Gesundheit und Schulbesuch. Deshalb wurde sie zum Kernproblem der sozialen Frage.',
     ),
   ],
 }
@@ -501,6 +504,7 @@ const nationalismusWk1: BioBank = {
       'Verflechtung von Staaten in militärischen Lagern',
       'Bündnisse sollten Sicherheit schaffen, steigerten aber zugleich die Eskalationsgefahr. Ein lokaler Konflikt konnte so viele Mächte erfassen.',
     ),
+    pair('p4', 'Mobilmachung', 'Versetzen der Streitkräfte in Kriegsbereitschaft', 'Reservisten wurden einberufen und Züge für Truppen bereitgestellt. Im Sommer 1914 erhöhte das den Zeitdruck.'),
   ],
   trueFalse: [
     tf(
@@ -571,7 +575,7 @@ const kriegstechnik: BioBank = {
     fact(
       'stacheldraht',
       'Warum war Stacheldraht militärisch so wirksam?',
-      'Er hielt Angreifer im feindlichen Feuer fest',
+      'Er hielt Angreifer im Feuer der Verteidiger fest',
       ['Er schützte die Soldaten sicher vor Granaten', 'Er hielt Giftgas von den eigenen Gräben fern', 'Er ermöglichte den Panzern rascheres Fahren'],
       'Kleine technische Mittel konnten große Wirkung entfalten.',
       'Stacheldraht war billig, einfach und im Stellungskrieg äußerst wirksam. Er hielt Angreifer auf und machte sie zu leichten Zielen. Gerade das Zusammenspiel scheinbar einfacher und moderner Waffen prägte die Fronten.',
@@ -618,6 +622,7 @@ const kriegstechnik: BioBank = {
       'Gepanzertes Fahrzeug zum Durchbrechen von Fronten',
       'Panzer sollten helfen, Gräben und Maschinengewehrstellungen zu überwinden. Damit veränderten sie die Kriegsführung langfristig.',
     ),
+    pair('p4', 'U-Boot', 'Kriegsschiff, das unter Wasser angreifen kann', 'Deutschland setzte es gegen Handelsschiffe ein. Der uneingeschränkte Einsatz trug 1917 zum Kriegseintritt der USA bei.'),
   ],
   trueFalse: [
     tf(
@@ -653,7 +658,7 @@ const massenmedien: BioBank = {
       'Bildsprache war für Massenmobilisierung besonders wirksam.',
       'Plakate erreichten viele Menschen im öffentlichen Raum. Mit Farben, Symbolen und kurzen Slogans konnten sie Gefühle ansprechen und Feindbilder zuspitzen. Gerade im Krieg war diese einfache Wirkung politisch sehr nützlich.',
       'Plakate waren wirksam, weil sie Botschaften schnell und ___ vermittelten.',
-      ['sichtbar', 'zugespitzt'],
+      ['einfach', 'verständlich', 'zugespitzt'],
     ),
     fact(
       'zensur',
@@ -673,7 +678,7 @@ const massenmedien: BioBank = {
       'Feindbilder vereinfachen und verschärfen Konflikte.',
       'Kriegspropaganda arbeitet häufig mit vereinfachten Bildern vom Feind. Der Gegner erscheint als Bedrohung, Barbarei oder moralisch minderwertig. Solche Bilder erleichtern Mobilisierung, erschweren aber Verständigung und Frieden.',
       'Feindbilder sollten den Gegner ___ und die eigene Seite einen.',
-      ['entmenschlichen'],
+      ['abwerten', 'herabsetzen', 'entmenschlichen'],
     ),
     fact(
       'heimatfront',
@@ -692,7 +697,7 @@ const massenmedien: BioBank = {
       ['Sie berichtete frei von jedem Einfluss des Staates', 'Sie stellte für die Kriegsdauer ihr Erscheinen ein', 'Sie durfte die Regierung offen und scharf angreifen'],
       'Presse blieb wichtig, aber nicht neutral.',
       'Zeitungen waren das wichtigste Massenmedium ihrer Zeit. Im Krieg berichteten sie über Front, Heimat und Politik, standen aber vielfach unter Einfluss von Staat und Militär. Dadurch vermischten sich Information, Auswahl und politische Lenkung.',
-      'Die Presse verbreitete Nachrichten, stand aber oft unter ___ und Propaganda.',
+      'Die Presse verbreitete Nachrichten, stand aber oft unter staatlicher ___.',
       ['Zensur'],
     ),
     fact(
@@ -735,6 +740,7 @@ const massenmedien: BioBank = {
       'Zivilbevölkerung als wichtiger Teil der Kriegsanstrengung',
       'Heimatfront meint Arbeit, Versorgung und Durchhaltebereitschaft der Bevölkerung. Deshalb wurde auch sie gezielt propagandistisch angesprochen.',
     ),
+    pair('p4', 'Flugblatt', 'Einzelnes gedrucktes Blatt, das auch über den Fronten abgeworfen wurde', 'Damit wollte man gegnerische Soldaten entmutigen. Flugzeuge und Ballons brachten die Blätter hinüber.'),
   ],
   trueFalse: [
     tf(

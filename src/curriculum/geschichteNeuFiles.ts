@@ -10,11 +10,11 @@
  *   ]
  *
  * Schlüssel im Record:
- *   - `<parentId>__neu`  = Kopie eines bestehenden Themas (steht im Pack direkt hinter dem Parent).
+ *   - `<parentId>__neu`  = Kopie eines bestehenden Themas.
  *   - `<leereThemaId>`   = füllt ein leeres Thema unter seiner eigenen ID.
- * Beides bleibt `neu: true` / `released: false` (nur Prüfer/Entwickler).
+ * Seit 30.12.2026 (Nutzer-Freigabe) ist beides freigegeben: Kopien werden in den Parent gemischt, Füllungen sind reguläre Themen.
  *
- * Freigegebene Themen und Themen mit eigener Bank dürfen NICHT als Schlüssel auftauchen
+ * Themen mit eigenem Alt-Generator dürfen nicht unter ihrer eigenen ID als Schlüssel auftauchen
  * (Guard: geschichteNeuQuality.test.ts). Diese Datei darf keine Pack-/Topic-Module importieren
  * (Zyklusgefahr), nur die Content-Dateien.
  */

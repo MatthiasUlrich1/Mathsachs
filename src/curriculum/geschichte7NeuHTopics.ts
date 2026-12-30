@@ -315,7 +315,7 @@ const NEUZEIT = topic('neuzeit', 'Frühe Neuzeit', [
   ],
   [
     'quellen-arten',
-    'Für die Zeit um 1500 gibt es viele Zeugnisse. Jede Art verrät etwas anderes.',
+    'Für die Zeit um 1500 gibt es viele Zeugnisse. Jede Art verrät etwas anderes. Zusammen ergeben sie ein genaueres Bild der Zeit.',
     match(
       'Ordne jedem Zeugnis seine Art zu.',
       [
@@ -1207,7 +1207,7 @@ const ENTDECKUNGEN = topic('entdeckungen', 'Christoph Kolumbus', [
   ],
   [
     'rueckwirkung',
-    'Die Fahrten veränderten auch Europa. Neue Waren und viel Edelmetall kamen an.',
+    'Die Fahrten veränderten auch Europa. Neue Waren und viel Edelmetall kamen an. Auch Häfen und Handelswege gewannen oder verloren an Bedeutung.',
     cause(
       'Ordne jeder Ursache ihre Folge zu.',
       [
@@ -1800,7 +1800,7 @@ const LEGITIMATION = topic('legitimation', 'Gottesgnadentum', [
   ],
   [
     'augustus-wirklichkeit',
-    'Augustus gebot über das Heer und große Geldmittel. Der Senat blieb bestehen.',
+    'Augustus gebot über das Heer und große Geldmittel. Der Senat blieb bestehen. Seine Herrschaftsform nennen wir heute Prinzipat.',
     source({
       mode: 'text',
       question: 'Ein erfundener Lehrbuchtext über Augustus: Was ist sein Anspruch, was die Wirklichkeit?',

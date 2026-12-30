@@ -1,5 +1,249 @@
 [
  {
+  "id": "ge-k5-lb1-orientierung",
+  "title": "Orientierung – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zeitstrahl",
+   "Quellen"
+  ]
+ },
+ {
+  "id": "ge-k5-lb1-quellen",
+  "title": "Quellen und Quellenkritik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Primärquelle",
+   "Quellenkritik"
+  ]
+ },
+ {
+  "id": "ge-k5-lb1-zeitrechnung",
+  "title": "Zeitrechnung und Chronologie",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zeitstrahl",
+   "Epoche",
+   "v. Chr."
+  ]
+ },
+ {
+  "id": "ge-k5-lb1-archaologie-sachsen",
+  "title": "Regionalgeschichte: Archäologische Funde in Sachsen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Archäologie",
+   "Sachsen",
+   "Funde",
+   "Regionalgeschichte"
+  ]
+ },
+ {
+  "id": "ge-k5-lb2-steinzeit-hochkultur",
+  "title": "Steinzeit zur Hochkultur – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Steinzeit",
+   "Hochkultur",
+   "Zusammenleben"
+  ]
+ },
+ {
+  "id": "ge-k5-lb2-steinzeit",
+  "title": "Steinzeit und Sesshaftigkeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Altsteinzeit",
+   "Jungsteinzeit",
+   "Sesshaftigkeit"
+  ]
+ },
+ {
+  "id": "ge-k5-lb2-aegypten",
+  "title": "Ägypten als Hochkultur",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Nil",
+   "Pharao",
+   "Hieroglyphen"
+  ]
+ },
+ {
+  "id": "ge-k5-lb2-metallzeit",
+  "title": "Metallzeit und frühe Hochkulturen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bronze",
+   "Mesopotamien",
+   "Keilschrift"
+  ]
+ },
+ {
+  "id": "ge-k5-lb2-jetztmensch",
+  "title": "Entwicklungsstufen zum Jetztmenschen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Evolution",
+   "Jetztmensch",
+   "Homo sapiens",
+   "Steinzeit"
+  ]
+ },
+ {
+  "id": "ge-k5-lb2-gesellschaftspyramide",
+  "title": "Ägypten: Gesellschaftspyramide und Schriftlichkeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gesellschaftspyramide",
+   "Pharao",
+   "Beamte",
+   "Hieroglyphen",
+   "Pyramiden"
+  ]
+ },
+ {
+  "id": "ge-k5-lb3-griechenland",
+  "title": "Antikes Griechenland – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Griechenland",
+   "Antike",
+   "Götterwelt"
+  ]
+ },
+ {
+  "id": "ge-k5-lb3-polis",
+  "title": "Die griechische Polis",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Polis",
+   "Stadtstaat",
+   "Bürger",
+   "Agora",
+   "Autonomie"
+  ]
+ },
+ {
+  "id": "ge-k5-lb3-athen",
+  "title": "Athen und attische Demokratie",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Volksversammlung",
+   "Scherbengericht",
+   "Bürgerrecht"
+  ]
+ },
+ {
+  "id": "ge-k5-lb3-sparta",
+  "title": "Sparta als Militärstaat",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Spartiaten",
+   "Heloten",
+   "Militärstaat"
+  ]
+ },
+ {
+  "id": "ge-k5-lb3-kultur",
+  "title": "Götterwelt, Spiele und Kultur",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Götter",
+   "Olympia",
+   "Tempel"
+  ]
+ },
+ {
+  "id": "ge-k5-lb3-ohne-mitbestimmung",
+  "title": "Attische Demokratie: Gruppen ohne Mitbestimmung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Sklaven",
+   "Frauen",
+   "Metöken",
+   "Bürgerrecht",
+   "Demokratie"
+  ]
+ },
+ {
+  "id": "ge-k5-lb4-mensch-natur",
+  "title": "Längsschnitt: Mensch und Natur",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Mensch",
+   "Natur"
+  ]
+ },
+ {
+  "id": "ge-k5-lb4-ressourcen",
+  "title": "Ressourcen: Wasser, Boden, Ernährung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wasser",
+   "Boden",
+   "Ressource"
+  ]
+ },
+ {
+  "id": "ge-k5-lb4-landschaft",
+  "title": "Landschaftswandel: Rodung und Nutzung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Rodung",
+   "Erosion",
+   "Technik"
+  ]
+ },
+ {
+  "id": "ge-k5-lbw-hellenismus-alexander",
+  "title": "Hellenismus – Alexander „der Große“?",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Hellenismus",
+   "Alexander"
+  ]
+ },
+ {
+  "id": "ge-k5-lbw-hellenismus-alexandria",
+  "title": "Hellenismus – Alexandria als Begegnungsstätte",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Hellenismus",
+   "Alexandria"
+  ]
+ },
+ {
+  "id": "ge-k5-lbw-hellenismus-geschichten",
+  "title": "Hellenismus – Geschichten und Geschichte um Alexander",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Hellenismus",
+   "Alexander"
+  ]
+ },
+ {
   "id": "ge-k6-lb1-jahreszahlen",
   "title": "Jahreszahlen (nur LB1)",
   "released": true,
@@ -95,6 +339,45 @@
    "Latein",
    "Recht",
    "Straßen"
+  ]
+ },
+ {
+  "id": "ge-k6-lb1-caesar-augustus",
+  "title": "Vom Volk und Senat zur Alleinherrschaft: Caesar und Augustus",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Caesar",
+   "Augustus",
+   "Republik",
+   "Prinzipat",
+   "Senat"
+  ]
+ },
+ {
+  "id": "ge-k6-lb1-kaiserzeit-gesellschaft",
+  "title": "Römische Gesellschaft in der Kaiserzeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Sklaven",
+   "Insula",
+   "Alltag",
+   "Wohlstand",
+   "Gesellschaft"
+  ]
+ },
+ {
+  "id": "ge-k6-lb1-germanen",
+  "title": "Römer und Germanen: Konflikt und Prägung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Germanen",
+   "Teutoburger Wald",
+   "Limes",
+   "Lehnwörter",
+   "Kulturkontakt"
   ]
  },
  {
@@ -363,6 +646,50 @@
   ]
  },
  {
+  "id": "ge-k6-lb4-polis",
+  "title": "Erziehung in der griechischen Polis",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Polis",
+   "Bürgerrecht",
+   "Pflichten"
+  ]
+ },
+ {
+  "id": "ge-k6-lb4-rom",
+  "title": "Erziehung im alten Rom",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Rom",
+   "Bürgerrecht",
+   "Rechtsstatus"
+  ]
+ },
+ {
+  "id": "ge-k6-lb4-stadt",
+  "title": "Erziehung in der mittelalterlichen Stadt",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Stadt",
+   "Stadtluft",
+   "Zunft"
+  ]
+ },
+ {
+  "id": "ge-k6-lb4-vergleich",
+  "title": "Erziehung im Epochenvergleich",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Vergleich",
+   "Wandel",
+   "Erziehung"
+  ]
+ },
+ {
   "id": "ge-k6-lbw-besiedlung",
   "title": "Regionalgeschichte – Besiedlung Sachsens",
   "released": true,
@@ -390,6 +717,2819 @@
   "keywords": [
    "Sachsen",
    "Identität"
+  ]
+ },
+ {
+  "id": "ge-k7-lb1-neuzeit",
+  "title": "Aufbruch in die Neuzeit – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Neuzeit",
+   "Menschenbild"
+  ]
+ },
+ {
+  "id": "ge-k7-lb1-renaissance",
+  "title": "Renaissance und Humanismus",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Renaissance",
+   "Humanismus",
+   "Buchdruck"
+  ]
+ },
+ {
+  "id": "ge-k7-lb1-entdeckungen",
+  "title": "Entdeckungsfahrten und globale Verflechtung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "1492",
+   "Kolumbus",
+   "Kolonialisierung"
+  ]
+ },
+ {
+  "id": "ge-k7-lb1-reformation-krieg",
+  "title": "Reformation und Dreißigjähriger Krieg",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Luther",
+   "Glaubensspaltung",
+   "Dreißigjähriger Krieg"
+  ]
+ },
+ {
+  "id": "ge-k7-lb1-amerika-hochkultur",
+  "title": "Kulturbegegnung in Amerika: Eroberung und Folgen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Konquista",
+   "Hochkultur",
+   "Indigene",
+   "Europäisierung",
+   "Kolonialismus"
+  ]
+ },
+ {
+  "id": "ge-k7-lb1-erfindungen-weltbild",
+  "title": "Erfindungen und neues Weltbild in der Frühen Neuzeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Buchdruck",
+   "Kompass",
+   "Feuerwaffen",
+   "Weltbild",
+   "Entdeckungen"
+  ]
+ },
+ {
+  "id": "ge-k7-lb1-humanismus",
+  "title": "Humanismus und Bildung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "humanismus",
+   "lb1"
+  ]
+ },
+ {
+  "id": "ge-k7-lb2-absolutismus",
+  "title": "Absolutismus und Aufklärung – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Absolutismus",
+   "Aufklärung"
+  ]
+ },
+ {
+  "id": "ge-k7-lb2-absolutismus-frankreich",
+  "title": "Absolutismus in Frankreich (Ludwig XIV.)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Ludwig XIV.",
+   "Versailles",
+   "Merkantilismus"
+  ]
+ },
+ {
+  "id": "ge-k7-lb2-aufklaerung",
+  "title": "Aufklärung: Vernunft und Kritik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Vernunft",
+   "Gewaltenteilung",
+   "Toleranz"
+  ]
+ },
+ {
+  "id": "ge-k7-lb2-preussen-sachsen",
+  "title": "Preußen und Sachsen im Absolutismus",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Friedrich II.",
+   "August der Starke",
+   "Barock"
+  ]
+ },
+ {
+  "id": "ge-k7-lb2-august-barock",
+  "title": "Sachsen unter August dem Starken: Barock und Herrschaft",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "August der Starke",
+   "Barock",
+   "Dresden",
+   "Repräsentation",
+   "Sachsen"
+  ]
+ },
+ {
+  "id": "ge-k7-lb2-machtstuetzzen",
+  "title": "Machtstützen absolutistischer Herrschaft",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "machtstuetzzen",
+   "lb2"
+  ]
+ },
+ {
+  "id": "ge-k7-lb3-alleinherrschaft",
+  "title": "Beschränkung der Alleinherrschaft – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Herrschaft",
+   "Verfassung"
+  ]
+ },
+ {
+  "id": "ge-k7-lb3-england",
+  "title": "England: Parlament und Bill of Rights",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Magna Carta",
+   "Parlament",
+   "Bill of Rights"
+  ]
+ },
+ {
+  "id": "ge-k7-lb3-usa",
+  "title": "USA: Unabhängigkeit und Verfassung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Unabhängigkeitserklärung",
+   "Verfassung",
+   "Zustimmung"
+  ]
+ },
+ {
+  "id": "ge-k7-lb3-franzoesische-revolution",
+  "title": "Französische Revolution",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "1789",
+   "Volkssouveränität",
+   "Bürgerrechte"
+  ]
+ },
+ {
+  "id": "ge-k7-lb3-napoleon",
+  "title": "Napoleon und das Ende der Revolution",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Napoleon",
+   "Kaisertum",
+   "Europa"
+  ]
+ },
+ {
+  "id": "ge-k7-lb3-karikatur",
+  "title": "Quellenart Karikatur",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Karikatur",
+   "Satire",
+   "Quellenkritik",
+   "Bildquelle",
+   "Meinung"
+  ]
+ },
+ {
+  "id": "ge-k7-lb3-konstitutionelle-monarchie",
+  "title": "Konstitutionelle Monarchie",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Konstitution",
+   "Monarchie",
+   "Verfassung",
+   "Parlament",
+   "Gewaltenteilung"
+  ]
+ },
+ {
+  "id": "ge-k7-lb3-usa-mitwirkung",
+  "title": "Mitwirkung des Volkes in der USA-Gründung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "usa mitwirkung",
+   "lb3"
+  ]
+ },
+ {
+  "id": "ge-k7-lb4-legitimation",
+  "title": "Längsschnitt: Legitimation von Herrschaft",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Herrschaft",
+   "Legitimation"
+  ]
+ },
+ {
+  "id": "ge-k7-lb4-gottesgnade",
+  "title": "Gottesgnadentum und religiöse Begründung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gottesgnadentum",
+   "Absolutismus"
+  ]
+ },
+ {
+  "id": "ge-k7-lb4-verfassung",
+  "title": "Verfassung und Volkssouveränität",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Verfassung",
+   "Volkssouveränität"
+  ]
+ },
+ {
+  "id": "ge-k7-lbw-reformation-gerechtigkeit",
+  "title": "Reformation und Anspruch auf soziale Gerechtigkeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Reformation"
+  ]
+ },
+ {
+  "id": "ge-k7-lbw-reformation-sachsen",
+  "title": "Sachsen – ein Kernland der Reformation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Reformation",
+   "Sachsen"
+  ]
+ },
+ {
+  "id": "ge-k7-lbw-reformation-katholisch",
+  "title": "Reformation und katholische Reform",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Reformation",
+   "katholisch"
+  ]
+ },
+ {
+  "id": "ge-k8-lb1-einheit-freiheit",
+  "title": "Einheit und Freiheit – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bürgertum",
+   "Einheit",
+   "Freiheit"
+  ]
+ },
+ {
+  "id": "ge-k8-lb1-napoleon-wiener",
+  "title": "Napoleon, Wiener Kongress und Deutscher Bund",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wiener Kongress",
+   "Napoleon",
+   "Deutscher Bund"
+  ]
+ },
+ {
+  "id": "ge-k8-lb1-vormaerz-1848",
+  "title": "Vormärz und Revolution 1848/49",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Vormärz",
+   "1848",
+   "Paulskirche"
+  ]
+ },
+ {
+  "id": "ge-k8-lb1-kaiserreich",
+  "title": "Reichsgründung und Kaiserreich",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bismarck",
+   "1871",
+   "Verfassung"
+  ]
+ },
+ {
+  "id": "ge-k8-lb1-ideologien",
+  "title": "Nationalismus, Liberalismus, Konservatismus",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Nationalismus",
+   "Liberalismus",
+   "Konservatismus",
+   "Ideologie",
+   "Vormärz"
+  ]
+ },
+ {
+  "id": "ge-k8-lb1-quellen-lied-denkmal",
+  "title": "Quellen: politisches Lied, Lyrik und Denkmal",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "politisches Lied",
+   "Lyrik",
+   "Denkmal",
+   "Geschichtskultur",
+   "Erinnerung"
+  ]
+ },
+ {
+  "id": "ge-k8-lb1-reichseinigung",
+  "title": "Reichseinigungskriege und Nationalstaat",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "reichseinigung",
+   "lb1"
+  ]
+ },
+ {
+  "id": "ge-k8-lb1-reichsfeinde",
+  "title": "Umgang mit „Reichsfeinden“",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "reichsfeinde",
+   "lb1"
+  ]
+ },
+ {
+  "id": "ge-k8-lb2-industrialisierung",
+  "title": "Industrialisierung – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Industrialisierung",
+   "Fortschritt"
+  ]
+ },
+ {
+  "id": "ge-k8-lb2-england",
+  "title": "England als Pionier der Industriellen Revolution",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "England",
+   "Dampfmaschine",
+   "Fabrik"
+  ]
+ },
+ {
+  "id": "ge-k8-lb2-deutschland",
+  "title": "Industrialisierung in Deutschland",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zollverein",
+   "Eisenbahn",
+   "Hochindustrialisierung"
+  ]
+ },
+ {
+  "id": "ge-k8-lb2-folgen",
+  "title": "Soziale Folgen: Stadt, Arbeit, Umwelt",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Verstädterung",
+   "Migration",
+   "Soziale Frage"
+  ]
+ },
+ {
+  "id": "ge-k8-lb2-vorindustrie",
+  "title": "Vorindustrieller Wandel: Handwerk und Merkantilismus",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Handwerk",
+   "Merkantilismus",
+   "Zünfte",
+   "Wirtschaft",
+   "Industrialisierung"
+  ]
+ },
+ {
+  "id": "ge-k8-lb2-soziale-frage",
+  "title": "Soziale Frage und Lösungsansätze",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "soziale frage",
+   "lb2"
+  ]
+ },
+ {
+  "id": "ge-k8-lbw-alltag-industrie",
+  "title": "Alltag in der Industriegesellschaft",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "alltag industrie"
+  ]
+ },
+ {
+  "id": "ge-k8-lbw-migration",
+  "title": "Migration im 19. Jahrhundert",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "migration"
+  ]
+ },
+ {
+  "id": "ge-k8-lbw-technikfolgen",
+  "title": "Technikfolgen und Fortschrittsdebatte",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "technikfolgen"
+  ]
+ },
+ {
+  "id": "ge-k8-lb3-kinderarbeit",
+  "title": "Längsschnitt: Industrialisierung und Kinderarbeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kinderarbeit",
+   "Industrialisierung"
+  ]
+ },
+ {
+  "id": "ge-k8-lb3-schutzgesetze",
+  "title": "Kinderschutz und Fabrikgesetze",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fabrikgesetz",
+   "Arbeitsschutz"
+  ]
+ },
+ {
+  "id": "ge-k8-lb3-schule",
+  "title": "Schulpflicht und Ende der Kinderarbeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Schulpflicht",
+   "Bildung"
+  ]
+ },
+ {
+  "id": "ge-k8-lb4-nationalismus-wk1",
+  "title": "Nationalismus und Erster Weltkrieg – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Nationalismus",
+   "Erster Weltkrieg"
+  ]
+ },
+ {
+  "id": "ge-k8-lb4-imperialismus",
+  "title": "Imperialismus und Kolonialpolitik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Imperialismus",
+   "Kolonialismus",
+   "Großmächte"
+  ]
+ },
+ {
+  "id": "ge-k8-lb4-buendnisse",
+  "title": "Bündnispolitik und Wettrüsten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bismarck",
+   "Bündnisse",
+   "Militarismus"
+  ]
+ },
+ {
+  "id": "ge-k8-lb4-ursachen-wk1",
+  "title": "Ursachen und Kriegsschuldfrage 1914",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Julikrise",
+   "Kriegsschuld",
+   "1914"
+  ]
+ },
+ {
+  "id": "ge-k8-lb4-kriegsverlauf-wk1",
+  "title": "Erster Weltkrieg: Verlauf 1914–1918",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Weltkrieg",
+   "Stellungskrieg",
+   "Materialschlacht",
+   "Heimatfront",
+   "1918"
+  ]
+ },
+ {
+  "id": "ge-k8-lb4-wettruesten",
+  "title": "Wettrüsten und Militarismus vor 1914",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "wettruesten",
+   "lb4"
+  ]
+ },
+ {
+  "id": "ge-k8-lbw-kriegstechnik",
+  "title": "Neue Dimension von Krieg – Kriegsführung und Kriegstechnik im Ersten Weltkrieg",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Erster Weltkrieg",
+   "Kriegstechnik"
+  ]
+ },
+ {
+  "id": "ge-k8-lbw-alltag",
+  "title": "Neue Dimension von Krieg – Alltag im Ersten Weltkrieg",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Heimatfront",
+   "Feldpost",
+   "Alltag"
+  ]
+ },
+ {
+  "id": "ge-k8-lbw-massenmedien",
+  "title": "Neue Dimension von Krieg – Moderne Massenmedien im Ersten Weltkrieg",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Erster Weltkrieg",
+   "Medien",
+   "Propaganda"
+  ]
+ },
+ {
+  "id": "ge-k9-lb1-nach-wk1",
+  "title": "Nach dem Ersten Weltkrieg – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Versailles",
+   "Zwischenkriegszeit"
+  ]
+ },
+ {
+  "id": "ge-k9-lb1-versailles",
+  "title": "Versailler Vertrag und Nachkriegsordnung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Versailles",
+   "Reparationen",
+   "Völkerbund"
+  ]
+ },
+ {
+  "id": "ge-k9-lb1-europa-ordnung",
+  "title": "Neue Staaten und gesellschaftliche Umbrüche",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Selbstbestimmung",
+   "Sowjetrussland",
+   "Nachkriegsordnung"
+  ]
+ },
+ {
+  "id": "ge-k9-lb1-oktober-stalin",
+  "title": "Oktoberrevolution und Stalinismus",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Oktoberrevolution",
+   "Lenin",
+   "Stalinismus",
+   "Sowjetunion",
+   "Diktatur"
+  ]
+ },
+ {
+  "id": "ge-k9-lb1-novemberrevolution",
+  "title": "Novemberrevolution und Weimarer Verfassung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Novemberrevolution",
+   "Weimarer Verfassung",
+   "Republik",
+   "1918",
+   "Räte"
+  ]
+ },
+ {
+  "id": "ge-k9-lb2-demokratie-diktatur",
+  "title": "Von der Demokratie zur Diktatur – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Weimar",
+   "Diktatur"
+  ]
+ },
+ {
+  "id": "ge-k9-lb2-weimar",
+  "title": "Weimarer Republik: Chancen und Krisen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Weimar",
+   "Verfassung",
+   "Inflation"
+  ]
+ },
+ {
+  "id": "ge-k9-lb2-aufstieg-ns",
+  "title": "Aufstieg der Nationalsozialisten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "NSDAP",
+   "Weltwirtschaftskrise",
+   "Machtübertragung"
+  ]
+ },
+ {
+  "id": "ge-k9-lb2-putsche-krisen",
+  "title": "Weimar: Putschversuche und Selbstbehauptung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kapp-Putsch",
+   "Hitler-Putsch",
+   "Krise",
+   "Republikschutz",
+   "Weimar"
+  ]
+ },
+ {
+  "id": "ge-k9-lb2-wahlverhalten",
+  "title": "Wahlverhalten und Statistik in der Weimarer Zeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "wahlverhalten",
+   "lb2"
+  ]
+ },
+ {
+  "id": "ge-k9-lb2-praesidial",
+  "title": "Präsidialkabinette und Machtverlagerung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "praesidial",
+   "lb2"
+  ]
+ },
+ {
+  "id": "ge-k9-lb2-ernennung",
+  "title": "Ernennung Hitlers und Ermächtigung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "ernennung",
+   "lb2"
+  ]
+ },
+ {
+  "id": "ge-k9-lb2-gleichschaltung",
+  "title": "Gleichschaltung der Gesellschaft",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "gleichschaltung",
+   "lb2"
+  ]
+ },
+ {
+  "id": "ge-k9-lb2-terror-beginn",
+  "title": "Beginn von Terror und Ausgrenzung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "terror beginn",
+   "lb2"
+  ]
+ },
+ {
+  "id": "ge-k9-lb3-ns-diktatur",
+  "title": "NS-Diktatur – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Nationalsozialismus",
+   "Terror"
+  ]
+ },
+ {
+  "id": "ge-k9-lb3-terror",
+  "title": "Gleichschaltung, Terror und Verfolgung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gleichschaltung",
+   "Gestapo",
+   "Konzentrationslager"
+  ]
+ },
+ {
+  "id": "ge-k9-lb3-holocaust",
+  "title": "Holocaust und Völkermord",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Holocaust",
+   "Shoah",
+   "Erinnerung"
+  ]
+ },
+ {
+  "id": "ge-k9-lb3-widerstand",
+  "title": "Widerstand in der Diktatur",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Widerstand",
+   "Opposition",
+   "Zivilcourage"
+  ]
+ },
+ {
+  "id": "ge-k9-lbw-gedenkstaette",
+  "title": "Gedenkstättenarbeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "gedenkstaette"
+  ]
+ },
+ {
+  "id": "ge-k9-lbw-widerstand-formen",
+  "title": "Formen des Widerstands",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "widerstand formen"
+  ]
+ },
+ {
+  "id": "ge-k9-lbw-alltag-ns",
+  "title": "Alltag im Nationalsozialismus",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "alltag ns"
+  ]
+ },
+ {
+  "id": "ge-k9-lb3-krieg-verlauf",
+  "title": "Zweiter Weltkrieg: Verlauf und Vernichtungskrieg im Osten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zweiter Weltkrieg",
+   "Kriegsphasen",
+   "Vernichtungskrieg"
+  ]
+ },
+ {
+  "id": "ge-k9-lb3-krieg-folgen",
+  "title": "Kriegsfolgen: Bombenkrieg, Kriegsgefangene, Flucht und Vertreibung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bombenkrieg",
+   "Kriegsgefangene",
+   "Flucht",
+   "Vertreibung"
+  ]
+ },
+ {
+  "id": "ge-k9-lb3-volksgemeinschaft",
+  "title": "Ideologie der „Volksgemeinschaft“",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "volksgemeinschaft",
+   "lb3"
+  ]
+ },
+ {
+  "id": "ge-k9-lb4-aussenpolitik",
+  "title": "Deutsche Außenpolitik – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Außenpolitik",
+   "Längsschnitt"
+  ]
+ },
+ {
+  "id": "ge-k9-lb4-ausgleich",
+  "title": "Ausgleichspolitik und Revision",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Locarno",
+   "Rapallo",
+   "Revision"
+  ]
+ },
+ {
+  "id": "ge-k9-lb4-aggression",
+  "title": "Aggressive Expansion der NS-Zeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Appeasement",
+   "Expansion",
+   "Kriegsbeginn"
+  ]
+ },
+ {
+  "id": "ge-k9-lb4-aussen-phasen",
+  "title": "Phasen deutscher Außenpolitik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "aussen phasen",
+   "lb4"
+  ]
+ },
+ {
+  "id": "ge-k9-lbw-justiz",
+  "title": "Justiz und Rechtsprechung in der Weimarer Republik und im Nationalsozialismus",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Justiz",
+   "Weimar",
+   "NS"
+  ]
+ },
+ {
+  "id": "ge-k9-lbw-frauen",
+  "title": "Gesellschaftliche Situation von Frauen in der Weimarer Republik und im Nationalsozialismus",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Frauen",
+   "Weimar",
+   "NS"
+  ]
+ },
+ {
+  "id": "ge-k9-lbw-kultur",
+  "title": "Kunst und Kultur in der Weimarer Republik und im Nationalsozialismus",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kultur",
+   "Weimar",
+   "NS"
+  ]
+ },
+ {
+  "id": "ge-k10-lb1-usa-udssr",
+  "title": "USA und UdSSR – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "USA",
+   "UdSSR",
+   "Kalter Krieg"
+  ]
+ },
+ {
+  "id": "ge-k10-lb1-allianz-bruch",
+  "title": "Kriegsallianz und Bruch der Sieger",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Allianz",
+   "Jalta",
+   "Potsdam"
+  ]
+ },
+ {
+  "id": "ge-k10-lb1-kaltkrieg-phasen",
+  "title": "Phasen des Kalten Krieges",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Eindämmung",
+   "Kubakrise",
+   "Entspannung"
+  ]
+ },
+ {
+  "id": "ge-k10-lb1-feindbilder",
+  "title": "Ideologische Feindbilder USA–UdSSR",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "feindbilder",
+   "lb1"
+  ]
+ },
+ {
+  "id": "ge-k10-lb1-potsdam",
+  "title": "Potsdamer Konferenz und Nachkriegsordnung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "potsdam",
+   "lb1"
+  ]
+ },
+ {
+  "id": "ge-k10-lb1-blockbildung",
+  "title": "Blockbildung und Bündnisse",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "blockbildung",
+   "lb1"
+  ]
+ },
+ {
+  "id": "ge-k10-lb1-stellvertreter",
+  "title": "Stellvertreterkonflikte im Kalten Krieg",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "stellvertreter",
+   "lb1"
+  ]
+ },
+ {
+  "id": "ge-k10-lb2-ost-west",
+  "title": "Ost-West-Konflikt und Deutschland – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Ost-West-Konflikt",
+   "Teilung"
+  ]
+ },
+ {
+  "id": "ge-k10-lb2-teilung",
+  "title": "Teilung Deutschlands und Berlins",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Besatzungszonen",
+   "Berlin-Blockade",
+   "Mauerbau"
+  ]
+ },
+ {
+  "id": "ge-k10-lb2-zwei-staaten",
+  "title": "Zwei deutsche Staaten im Systemkonflikt",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "BRD",
+   "DDR",
+   "Hallstein-Doktrin"
+  ]
+ },
+ {
+  "id": "ge-k10-lb2-deutsche-frage",
+  "title": "Deutsche Frage und Ostpolitik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Ostpolitik",
+   "Grundlagenvertrag",
+   "Entspannung"
+  ]
+ },
+ {
+  "id": "ge-k10-lbw-alltag-ddr",
+  "title": "Alltag in der DDR",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "alltag ddr"
+  ]
+ },
+ {
+  "id": "ge-k10-lbw-opposition",
+  "title": "Opposition und Bürgerrecht",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "opposition"
+  ]
+ },
+ {
+  "id": "ge-k10-lbw-erinnerung-teilung",
+  "title": "Erinnerung an die Teilung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "erinnerung teilung"
+  ]
+ },
+ {
+  "id": "ge-k10-lb2-nachkriegs-1945",
+  "title": "Nachkriegsordnung 1945–55: Entnazifizierung und Neubeginn",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Entnazifizierung",
+   "Bodenreform",
+   "Speziallager",
+   "Besatzung",
+   "Neubeginn"
+  ]
+ },
+ {
+  "id": "ge-k10-lb2-sachsen-sbz",
+  "title": "Sachsen in der SBZ",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "sachsen sbz",
+   "lb2"
+  ]
+ },
+ {
+  "id": "ge-k10-lb2-doppelstaat",
+  "title": "Gründung der beiden deutschen Staaten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "doppelstaat",
+   "lb2"
+  ]
+ },
+ {
+  "id": "ge-k10-lb2-integration-west-ost",
+  "title": "West- und Ostintegration",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "integration west ost",
+   "lb2"
+  ]
+ },
+ {
+  "id": "ge-k10-lb2-mauer",
+  "title": "Mauerbau und deutsch-deutsche Grenze",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "mauer",
+   "lb2"
+  ]
+ },
+ {
+  "id": "ge-k10-lb3-wandel-europa",
+  "title": "Wandlungsprozesse in Europa – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Europa",
+   "Revolution"
+  ]
+ },
+ {
+  "id": "ge-k10-lb3-osteuropa-1989",
+  "title": "Umwälzungen in Mittel- und Osteuropa 1989/90",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "1989",
+   "Systemwechsel",
+   "Sowjetunion"
+  ]
+ },
+ {
+  "id": "ge-k10-lb3-einigung",
+  "title": "Deutsche Einheit und europäische Integration",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wiedervereinigung",
+   "EU",
+   "Zwei-plus-Vier"
+  ]
+ },
+ {
+  "id": "ge-k10-lb3-glasnost-perestroika",
+  "title": "Glasnost und Perestroika",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Glasnost",
+   "Perestroika",
+   "Gorbatschow",
+   "Reform",
+   "1989"
+  ]
+ },
+ {
+  "id": "ge-k10-lb3-europarat-einigung",
+  "title": "Europäische Einigung: Motive und Institutionen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Europarat",
+   "EG",
+   "EU",
+   "Einigung",
+   "Integration"
+  ]
+ },
+ {
+  "id": "ge-k10-lb3-transformation",
+  "title": "Transformation nach 1989/90",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "transformation",
+   "lb3"
+  ]
+ },
+ {
+  "id": "ge-k10-lbw-50er",
+  "title": "Alltagserfahrungen und Mentalitäten in beiden deutschen Staaten in den 50er Jahren",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Alltag",
+   "50er"
+  ]
+ },
+ {
+  "id": "ge-k10-lbw-70er",
+  "title": "Alltagserfahrungen und Mentalitäten in beiden deutschen Staaten in den 70er Jahren",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Alltag",
+   "70er"
+  ]
+ },
+ {
+  "id": "ge-k10-lbw-friedliche-revolution",
+  "title": "Alltagserfahrungen zur Zeit der Friedlichen Revolution und im geeinten Deutschland",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Friedliche Revolution",
+   "Wiedervereinigung"
+  ]
+ },
+ {
+  "id": "ge-gk-lb1-moderne-gesellschaft",
+  "title": "Moderne Gesellschaft – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gesellschaft",
+   "Wirtschaft",
+   "Politik"
+  ]
+ },
+ {
+  "id": "ge-gk-lb1-wirtschaft",
+  "title": "Wirtschaftlicher Wandel und soziale Frage",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Industrialisierung",
+   "Soziale Frage",
+   "Kapitalismus"
+  ]
+ },
+ {
+  "id": "ge-gk-lb1-politik-partizipation",
+  "title": "Politische Partizipation und Verfassung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Verfassung",
+   "Partizipation",
+   "Rechtsstaat"
+  ]
+ },
+ {
+  "id": "ge-gk-lb1-aufklaerung-staat",
+  "title": "England als Vorreiter der Industrialisierung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "England",
+   "Industrialisierung",
+   "Vorreiter"
+  ]
+ },
+ {
+  "id": "ge-gk-lb1-revolutionen",
+  "title": "Revolution 1848/49: konservative und liberale Kräfte",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Revolution 1848",
+   "Liberale",
+   "Konservative"
+  ]
+ },
+ {
+  "id": "ge-gk-lb1-buergertum",
+  "title": "Nation, Militarismus, Festkultur",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Nation",
+   "Militarismus",
+   "Denkmal",
+   "Verein"
+  ]
+ },
+ {
+  "id": "ge-gk-lb1-verfassungsstaat",
+  "title": "Verfassungsstaatliche Ordnung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "verfassungsstaat",
+   "lb1"
+  ]
+ },
+ {
+  "id": "ge-gk-lb1-wirtschaft-wandel",
+  "title": "Wirtschaftlicher Wandel um 1800",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "wirtschaft wandel",
+   "lb1"
+  ]
+ },
+ {
+  "id": "ge-gk-lb1-sozialstruktur",
+  "title": "Soziale Frage und Lösungsansätze",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Soziale Frage",
+   "Staat",
+   "Kirchen",
+   "Unternehmer"
+  ]
+ },
+ {
+  "id": "ge-gk-lb1-geschlecht-recht",
+  "title": "Industrialisierung in Sachsen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Sachsen",
+   "Industrialisierung"
+  ]
+ },
+ {
+  "id": "ge-gk-lb1-quellen-aufklaerung",
+  "title": "Arbeiterbewegung, Parteien, Gewerkschaften",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Arbeiterbewegung",
+   "Parteien",
+   "Gewerkschaften"
+  ]
+ },
+ {
+  "id": "ge-gk-lb2-demokratie-diktatur-1",
+  "title": "Demokratie und Diktatur I – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Demokratie",
+   "Diktatur"
+  ]
+ },
+ {
+  "id": "ge-gk-lb2-weimar-versagen",
+  "title": "Weimar: Chancen, Krisen, Scheitern",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Weimar",
+   "Krise",
+   "Machtübertragung"
+  ]
+ },
+ {
+  "id": "ge-gk-lb2-ns-herrschaft",
+  "title": "NS-Herrschaft: Ideologie und Praxis",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Nationalsozialismus",
+   "Ideologie",
+   "Terror"
+  ]
+ },
+ {
+  "id": "ge-gk-lb2-parteien-weimar",
+  "title": "Weimar: Parteien, Wählerschaft und antidemokratische Gesinnung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Parteien",
+   "Wählerschaft",
+   "Antidemokratisch",
+   "Weimar",
+   "Polarisierung"
+  ]
+ },
+ {
+  "id": "ge-gk-lb2-demokratie-modelle",
+  "title": "Demokratiemodelle im Vergleich",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "demokratie modelle",
+   "lb2"
+  ]
+ },
+ {
+  "id": "ge-gk-lb2-diktatur-merkmale",
+  "title": "Merkmale moderner Diktaturen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "diktatur merkmale",
+   "lb2"
+  ]
+ },
+ {
+  "id": "ge-gk-lb2-weimar-krisen",
+  "title": "Krisen der Weimarer Demokratie",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "weimar krisen",
+   "lb2"
+  ]
+ },
+ {
+  "id": "ge-gk-lb2-widerstand-ethik",
+  "title": "Widerstand und ethische Urteile",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "widerstand ethik",
+   "lb2"
+  ]
+ },
+ {
+  "id": "ge-gk-lb2-propaganda-medien",
+  "title": "Propaganda und Medien",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "propaganda medien",
+   "lb2"
+  ]
+ },
+ {
+  "id": "ge-gk-lb2-opfergruppen",
+  "title": "Verfolgte Gruppen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "opfergruppen",
+   "lb2"
+  ]
+ },
+ {
+  "id": "ge-gk-lb2-justiz-unrecht",
+  "title": "Justiz und Unrecht in Diktaturen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Justiz",
+   "Unrecht",
+   "Diktatur"
+  ]
+ },
+ {
+  "id": "ge-gk-lb3-demokratie-diktatur-2",
+  "title": "Demokratie und Diktatur II – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Demokratie",
+   "Diktatur"
+  ]
+ },
+ {
+  "id": "ge-gk-lb3-brd-demokratie",
+  "title": "Demokratieaufbau in der Bundesrepublik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Grundgesetz",
+   "Parlamentarismus",
+   "Rechtsstaat"
+  ]
+ },
+ {
+  "id": "ge-gk-lb3-ddr-diktatur",
+  "title": "SED-Diktatur und deutsche Teilung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "DDR",
+   "SED",
+   "Stasi"
+  ]
+ },
+ {
+  "id": "ge-gk-lb3-ddr-staat",
+  "title": "Herrschaft in der DDR: Krisen 1953 und 1961",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "17. Juni 1953",
+   "Mauerbau",
+   "DDR"
+  ]
+ },
+ {
+  "id": "ge-gk-lb3-vergleich-diktaturen",
+  "title": "Demokratie und Diktatur im Vergleich",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "vergleich diktaturen",
+   "lb3"
+  ]
+ },
+ {
+  "id": "ge-gk-lb3-alltag-unfreiheit",
+  "title": "Alltag unter Unfreiheit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "alltag unfreiheit",
+   "lb3"
+  ]
+ },
+ {
+  "id": "ge-gk-lb3-sicherheitsorgane",
+  "title": "Sicherheitsorgane und Überwachung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "sicherheitsorgane",
+   "lb3"
+  ]
+ },
+ {
+  "id": "ge-gk-lb3-wirtschaft-plan",
+  "title": "Planwirtschaft und Mangel",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "wirtschaft plan",
+   "lb3"
+  ]
+ },
+ {
+  "id": "ge-gk-lb3-opposition-ost",
+  "title": "Opposition im Osten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "opposition ost",
+   "lb3"
+  ]
+ },
+ {
+  "id": "ge-gk-lb3-quellen-diktatur",
+  "title": "Bundesrepublik: Rechtsstaat und Kritik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Rechtsstaat",
+   "APO",
+   "RAF",
+   "Kritik"
+  ]
+ },
+ {
+  "id": "ge-gk-lb4-frieden",
+  "title": "Herausforderung Frieden – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Frieden"
+  ]
+ },
+ {
+  "id": "ge-gk-lb4-kollektive-sicherheit",
+  "title": "Kollektive Sicherheit und Institutionen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "UNO",
+   "Völkerbund",
+   "Sicherheitsarchitektur"
+  ]
+ },
+ {
+  "id": "ge-gk-lb4-kaltkrieg-frieden",
+  "title": "Friedenssicherung im Kalten Krieg",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Abschreckung",
+   "Entspannung",
+   "Abrüstung"
+  ]
+ },
+ {
+  "id": "ge-gk-lb4-kriegsursachen",
+  "title": "Kriegsursachen analysieren",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "kriegsursachen",
+   "lb4"
+  ]
+ },
+ {
+  "id": "ge-gk-lb4-friedensordnungen",
+  "title": "Friedensordnungen nach Kriegen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "friedensordnungen",
+   "lb4"
+  ]
+ },
+ {
+  "id": "ge-gk-lb4-uno-system",
+  "title": "UNO und kollektive Sicherheit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "uno system",
+   "lb4"
+  ]
+ },
+ {
+  "id": "ge-gk-lb4-abrüstung",
+  "title": "Abrüstung und Rüstungskontrolle",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "abrüstung",
+   "lb4"
+  ]
+ },
+ {
+  "id": "ge-gk-lb4-aktuelle-konflikte",
+  "title": "Europäische Integration und Westbindung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Westintegration",
+   "EGKS",
+   "Europäische Union"
+  ]
+ },
+ {
+  "id": "ge-gk-lbw-rezeptions-person",
+  "title": "Geschichtskultur – Rezeptionsgeschichte einer Person oder eines Ereignisses",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Geschichtskultur",
+   "Rezeption"
+  ]
+ },
+ {
+  "id": "ge-gk-lbw-rezeptions-wk1",
+  "title": "Geschichtskultur – Rezeptionsgeschichte am Beispiel des Ersten Weltkrieges",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Geschichtskultur",
+   "Erster Weltkrieg"
+  ]
+ },
+ {
+  "id": "ge-gk-lbw-rezeptions-wk2",
+  "title": "Geschichtskultur – Rezeptionsgeschichte am Beispiel des Zweiten Weltkrieges",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Geschichtskultur",
+   "Zweiter Weltkrieg"
+  ]
+ },
+ {
+  "id": "ge-gk-lbw-nation",
+  "title": "Nationales Selbstverständnis – Die Frage nach der Nation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Nation",
+   "Identität"
+  ]
+ },
+ {
+  "id": "ge-gk-lbw-mythen",
+  "title": "Nationales Selbstverständnis – Die Wirkung von Mythen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Mythos",
+   "Nation"
+  ]
+ },
+ {
+  "id": "ge-gk-lbw-feindbilder",
+  "title": "Nationales Selbstverständnis – Die Bedeutung von Feindbildern",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Feindbild",
+   "Nation"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-ordnung-partizipation",
+  "title": "Ordnung und Partizipation – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Partizipation",
+   "Ordnung"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-ordnungen",
+  "title": "Politische Ordnungsmodelle im Vergleich",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Monarchie",
+   "Republik",
+   "Diktatur"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-partizipation",
+  "title": "Wege und Grenzen politischer Teilhabe",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wahlrecht",
+   "Protest",
+   "Zivilgesellschaft"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-aufklaerung-ideen",
+  "title": "Aufklärungsphilosophie: Staatsideen und Revolution",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Montesquieu",
+   "Rousseau",
+   "Menschenrechte",
+   "Gewaltenteilung",
+   "Aufklärung"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-theorie",
+  "title": "Französische Revolution 1789–1791: Menschenrechte und konstitutionelle Monarchie",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Französische Revolution",
+   "Menschenrechte",
+   "konstitutionelle Monarchie"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-fallstudie-1",
+  "title": "Republik und Terreur 1792–1799",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Terreur",
+   "Republik",
+   "Direktorium"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-ideen",
+  "title": "Liberalismus, Nationalismus, Konservatismus 1815–1848",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Liberalismus",
+   "Nationalismus",
+   "Konservatismus",
+   "Vormärz"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-akteure",
+  "title": "Revolution 1848/49: Bürgertum, Volk und Fürsten",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Revolution 1848",
+   "Bürgertum",
+   "Fürsten"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-recht",
+  "title": "Die Paulskirchenverfassung von 1849",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Paulskirche",
+   "Verfassung 1849",
+   "Grundrechte"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-vergleich",
+  "title": "Verfassungskonflikt und Reichseinigung 1862–1871: „Einheit vor Freiheit“",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Verfassungskonflikt",
+   "Reichseinigung",
+   "Indemnität"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-strukturen",
+  "title": "Die Reichsverfassung von 1871",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Reichsverfassung 1871",
+   "Bundesrat",
+   "Reichstag"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-religion",
+  "title": "Bismarcks Innenpolitik: Kulturkampf und Sozialistengesetz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kulturkampf",
+   "Sozialistengesetz",
+   "Bismarck"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-kultur",
+  "title": "Nation und Militarismus im Kaiserreich",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Nation",
+   "Militarismus",
+   "Kaiserreich"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-zaesur",
+  "title": "Novemberrevolution 1918/19: Räte oder Parlament?",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Novemberrevolution",
+   "Räte",
+   "Parlament"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-urteil",
+  "title": "Die Weimarer Reichsverfassung: demokratisch und obrigkeitsstaatlich",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Weimarer Reichsverfassung",
+   "Artikel 48"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-regional",
+  "title": "1923: Hitlerputsch und Reichsexekution gegen Sachsen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Hitlerputsch",
+   "Reichsexekution",
+   "Sachsen 1923"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-methoden",
+  "title": "Endphase von Weimar und Erklärungen des Scheiterns",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Ende der Weimarer Republik",
+   "Präsidialkabinette",
+   "Forschungsansätze"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-quellen",
+  "title": "1933/34: Gleichschaltung und Herrschaftsstruktur des NS-Staats",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gleichschaltung",
+   "Führerstaat",
+   "Polykratie",
+   "Doppelstaat"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-medien",
+  "title": "NS-Propaganda und Selbstdarstellung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "NS-Propaganda",
+   "Plakat",
+   "Film"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-wirtschaft",
+  "title": "Warum Zustimmung? NS-Sozial-, Wirtschafts- und Revisionspolitik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zustimmung",
+   "NS-Sozialpolitik",
+   "Revisionspolitik"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-gewalt",
+  "title": "NS-Terror: Gestapo, Lager, Volksgerichtshof, „Euthanasie“",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gestapo",
+   "Konzentrationslager",
+   "Volksgerichtshof",
+   "Pirna-Sonnenstein"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-migration",
+  "title": "Entrechtung der Juden und Holocaust",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Entrechtung",
+   "Holocaust",
+   "Shoah"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-widerstand",
+  "title": "Verweigerung und Widerstand im NS-Staat",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Widerstand",
+   "Verweigerung",
+   "NS-Staat"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-bildung",
+  "title": "Das Grundgesetz 1948/49: Entstehung und Legitimation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Grundgesetz",
+   "Parlamentarischer Rat",
+   "Legitimation"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-alltag",
+  "title": "Opposition in der Ära Adenauer und Wiederbewaffnung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Adenauer",
+   "Opposition",
+   "Wiederbewaffnung"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-erinnerung",
+  "title": "„Spiegel“-Affäre, APO und 1968",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Spiegel-Affäre",
+   "APO",
+   "1968"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-geschlecht",
+  "title": "Demokratie unter Druck: RAF, Rechtsradikalismus, neue Kräfte („Die Grünen“)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "RAF",
+   "Rechtsradikalismus",
+   "Die Grünen"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-macht",
+  "title": "DDR-Gründung 1948/49: Legitimation und Herrschaftsanspruch der SED",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "DDR-Gründung",
+   "SED",
+   "Verfassung 1949"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-technik",
+  "title": "SED-Herrschaft und Ministerium für Staatssicherheit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "SED",
+   "Staatssicherheit",
+   "MfS"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-fallstudie-2",
+  "title": "17. Juni 1953, Mauerbau und die Haltung der Bevölkerung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "17. Juni 1953",
+   "Mauerbau",
+   "DDR"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-kontinuitaet",
+  "title": "Systemkrise, Opposition und Friedliche Revolution",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Friedliche Revolution",
+   "Opposition",
+   "1989"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb1-international",
+  "title": "Diktaturen vergleichen: NS, Stalinismus, DDR",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Diktaturvergleich",
+   "Stalinismus",
+   "Totalitarismus"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb2-industriegesellschaft",
+  "title": "Industriegesellschaft – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Industrialisierung",
+   "International"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb2-industrialisierung",
+  "title": "Industrialisierung als globaler Prozess",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Fabriksystem",
+   "Technologie",
+   "Weltmarkt"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb2-folgen",
+  "title": "Soziale und politische Folgen der Industrialisierung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Arbeiterbewegung",
+   "Migration",
+   "Imperialismus"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb2-vorindustriell-merkmale",
+  "title": "Vorindustrielle Gesellschaft: Merkmale und Umbau",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Gutswirtschaft",
+   "Zünfte",
+   "Feudallasten",
+   "Vorindustriell",
+   "Sozialstruktur"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb2-fallstudie-1",
+  "title": "Pionierland England: Faktoren, Leitsektoren, Träger",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "England",
+   "Industrialisierung",
+   "Leitsektoren"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb2-strukturen",
+  "title": "Deutschlands später Start: Reformen, Zollverein, Pionierland Sachsen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zollverein",
+   "Reformen",
+   "Sachsen"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb2-wirtschaft",
+  "title": "Vom Take-off zum Fließband: Deutschland bis in die 1920er Jahre",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Take-off",
+   "Fließband",
+   "Massenproduktion"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb2-quellen",
+  "title": "Bevölkerung, Verkehr, Umwelt, Zeitgefühl",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bevölkerung",
+   "Verkehr",
+   "Umwelt",
+   "Zeitgefühl"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb2-alltag",
+  "title": "Arbeiterschaft: Arbeit, Wohnen, Familie",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Arbeiterschaft",
+   "Wohnen",
+   "Familie"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb2-ideen",
+  "title": "Karl Marx: Analyse, Klassenkampf, Gesellschaftsentwurf",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Karl Marx",
+   "Klassenkampf"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb2-religion",
+  "title": "Soziale Frage: Antworten von Kirchen und Unternehmern",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Soziale Frage",
+   "Kirchen",
+   "Unternehmer"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb2-recht",
+  "title": "Soziale Frage: der Staat (Sozialgesetze bis in die 1920er)",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Soziale Frage",
+   "Sozialgesetze",
+   "Staat"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb2-akteure",
+  "title": "Arbeiterbewegung: Parteien und Gewerkschaften",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Arbeiterbewegung",
+   "Parteien",
+   "Gewerkschaften"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb2-vergleich",
+  "title": "USA: Pionierzeit und 1920er – Land der „unbegrenzten Möglichkeiten“?",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "USA",
+   "Frontier",
+   "1920er Jahre"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb2-fallstudie-2",
+  "title": "UdSSR: Industrialisierung unter staatlicher Lenkung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "UdSSR",
+   "Planwirtschaft",
+   "Stalin"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb2-theorie",
+  "title": "Weltwirtschaftskrise: Deflationspolitik und New Deal",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Weltwirtschaftskrise",
+   "Deflationspolitik",
+   "New Deal"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb2-erinnerung",
+  "title": "Wirtschaftswunder und Soziale Marktwirtschaft",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wirtschaftswunder",
+   "Soziale Marktwirtschaft"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb2-gewalt",
+  "title": "Die 1970er: Ölkrise und Strukturwandel",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Ölkrise",
+   "Strukturwandel",
+   "1970er"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb2-medien",
+  "title": "DDR: Wirtschafts- und Sozialpolitik zwischen Plan und Wirklichkeit",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "DDR",
+   "Planwirtschaft",
+   "Sozialpolitik"
+  ]
+ },
+ {
+  "id": "ge-lk11-lb2-geschlecht",
+  "title": "Postindustrielle Gesellschaft und digitale Revolution",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "postindustrielle Gesellschaft",
+   "digitale Revolution"
+  ]
+ },
+ {
+  "id": "ge-lk11-lbw-frauen",
+  "title": "Politische Partizipation von Frauen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Frauen",
+   "Partizipation"
+  ]
+ },
+ {
+  "id": "ge-lk11-lbw-juden",
+  "title": "Politische Partizipation von Juden zwischen Ausgrenzung und Integration",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Juden",
+   "Partizipation"
+  ]
+ },
+ {
+  "id": "ge-lk11-lbw-usa",
+  "title": "Politische Partizipation in den USA",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "USA",
+   "Partizipation",
+   "Wahlrecht",
+   "Bürgerrechtsbewegung"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-frieden",
+  "title": "Herausforderung Frieden – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Frieden"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-kriegsursachen",
+  "title": "Kriegsursachen und Friedensordnungen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kriegsursachen",
+   "Friedensvertrag",
+   "Sicherheit"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-institutionen",
+  "title": "Internationale Institutionen und Konfliktlösung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "UNO",
+   "Diplomatie",
+   "Abrüstung"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-ideen",
+  "title": "1792: Revolution gegen monarchisches Prinzip",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Revolutionskrieg 1792",
+   "monarchisches Prinzip"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-macht",
+  "title": "Napoleon und Preußen 1806/07",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Napoleon",
+   "Preußen",
+   "Tilsit"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-zaesur",
+  "title": "Preußische Reformen und Befreiungskriege",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Preußische Reformen",
+   "Befreiungskriege"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-strukturen",
+  "title": "Wiener Kongress: Friedensordnung durch Ausgleich",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Wiener Kongress",
+   "Pentarchie",
+   "Deutscher Bund"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-akteure",
+  "title": "Bismarcks Bündnisse und die Berliner Konferenz",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Bismarck",
+   "Bündnissystem",
+   "Berliner Konferenz"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-fallstudie-1",
+  "title": "Wege in den Ersten Weltkrieg: Imperialismus und Nationalismus",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Erster Weltkrieg",
+   "Imperialismus",
+   "Nationalismus"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-methoden",
+  "title": "Julikrise 1914 und die Kriegsschuldkontroverse",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Julikrise",
+   "Kriegsschuld",
+   "Kontroverse"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-gewalt",
+  "title": "Totaler Krieg: Kriegführung und Waffentechnik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "totaler Krieg",
+   "Waffentechnik",
+   "Weltkriege"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-medien",
+  "title": "Krieg um die Köpfe: Propaganda in beiden Weltkriegen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Propaganda",
+   "Weltkriege"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-alltag",
+  "title": "Heimatfront: Hunger, Bombenkrieg, Dresden, Vertreibung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Heimatfront",
+   "Bombenkrieg",
+   "Vertreibung"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-recht",
+  "title": "Die Pariser Friedensordnung 1919/20: Machtfrieden",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Versailles",
+   "Pariser Friedensordnung"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-fallstudie-2",
+  "title": "Wege in den Zweiten Weltkrieg",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zweiter Weltkrieg",
+   "Außenpolitik",
+   "Ideologie"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-urteil",
+  "title": "Appeasement: Nachgeben gegenüber dem Aggressor?",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Appeasement",
+   "Münchener Abkommen"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-regional",
+  "title": "Vernichtungskrieg und Besatzung in Polen und der Sowjetunion",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Vernichtungskrieg",
+   "Besatzung",
+   "Polen",
+   "Sowjetunion"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-vergleich",
+  "title": "Potsdam 1945: Nachkriegsordnung in der Konfrontation",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Potsdamer Konferenz",
+   "Nachkriegsordnung"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-theorie",
+  "title": "Kubakrise und „Gleichgewicht des Schreckens“",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kubakrise",
+   "Abschreckung"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-international",
+  "title": "Westintegration und deutsch-französische Aussöhnung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Westintegration",
+   "deutsch-französische Aussöhnung"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-wirtschaft",
+  "title": "Europäische Integration: von der EGKS zur EU",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "EGKS",
+   "Europäische Union",
+   "Integration"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-quellen",
+  "title": "Neue Ostpolitik: Ostverträge und innerdeutsche Verträge",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Neue Ostpolitik",
+   "Ostverträge",
+   "Grundlagenvertrag"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-erinnerung",
+  "title": "KSZE und die Schlussakte von Helsinki",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "KSZE",
+   "Helsinki"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-religion",
+  "title": "Friedensbewegungen: „Schwerter zu Pflugscharen“ und Nachrüstungsprotest",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Friedensbewegung",
+   "Schwerter zu Pflugscharen",
+   "Nachrüstung"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-kontinuitaet",
+  "title": "Zwei-plus-Vier: Ende der Nachkriegsordnung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Zwei-plus-Vier",
+   "Nachkriegsordnung"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb1-geschlecht",
+  "title": "Konflikte heute: Staaten, NGOs, Privatleute",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Konflikte heute",
+   "NGOs",
+   "Staaten"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb2-geschichtskultur",
+  "title": "Geschichtskultur – Überblick",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Geschichtskultur",
+   "Identität"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb2-erinnerung",
+  "title": "Erinnerungskultur und öffentliche Geschichte",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Erinnerung",
+   "Denkmal",
+   "Gedenken"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb2-identitaet",
+  "title": "Historische Identitätsbildung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Identität",
+   "Narrative",
+   "Geschichtspolitik"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb2-instrumentalisierung",
+  "title": "Instrumentalisierung von Geschichte",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Instrumentalisierung",
+   "Geschichtspolitik",
+   "Deutung",
+   "Mythos",
+   "Rezeption"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb2-fallstudie-1",
+  "title": "Feindbilder: Deutsche und Polen von Grunwald bis 1945",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Feindbilder",
+   "Deutsche und Polen",
+   "Grunwald"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb2-ideen",
+  "title": "Kulturnation wird Staatsnation: Mythen im Kaiserreich",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kulturnation",
+   "Staatsnation",
+   "Mythen",
+   "Kaiserreich"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb2-fallstudie-2",
+  "title": "Die Dolchstoßlegende",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Dolchstoßlegende",
+   "Mythos"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb2-geschlecht",
+  "title": "Preußenkult im Film",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Preußenkult",
+   "Film"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb2-recht",
+  "title": "Die Nürnberger Prozesse",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Nürnberger Prozesse",
+   "NS-Verbrechen"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb2-strukturen",
+  "title": "Entnazifizierung: individuell und strukturell",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Entnazifizierung",
+   "Besatzungsmächte"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb2-theorie",
+  "title": "Antifaschismus als Staatsdoktrin der DDR",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Antifaschismus",
+   "DDR"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb2-gewalt",
+  "title": "Bundesrepublik: der Umgang mit NS-Verbrechen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "NS-Verbrechen",
+   "Bundesrepublik",
+   "Aufarbeitung"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb2-akteure",
+  "title": "Wie vom Krieg erzählen? Deutungen in der Bundesrepublik",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Kriegserinnerung",
+   "Bundesrepublik",
+   "Deutungen"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb2-quellen",
+  "title": "Das Erbe von 1848 und „Erbe und Tradition“ in der DDR",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "1848",
+   "Erbe und Tradition",
+   "DDR"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb2-alltag",
+  "title": "DDR-Identitäten: verordnet und eigen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "DDR-Identität",
+   "Identifikation"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb2-vergleich",
+  "title": "Entfeindung und Versöhnung: die Oder-Neiße-Grenze",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Oder-Neiße-Grenze",
+   "Versöhnung"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb2-religion",
+  "title": "Europa als Erinnerungsgemeinschaft?",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Europa",
+   "Erinnerungsgemeinschaft"
+  ]
+ },
+ {
+  "id": "ge-lk12-lb2-wirtschaft",
+  "title": "Geschichte in digitalen Medien",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "digitale Medien",
+   "Geschichtsdarstellung"
+  ]
+ },
+ {
+  "id": "ge-lk12-lbw-voelkerrecht",
+  "title": "Völkerrecht und Kriegsführung",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Völkerrecht",
+   "Krieg"
+  ]
+ },
+ {
+  "id": "ge-lk12-lbw-entkolonialisierung",
+  "title": "Entkolonialisierung und Folgekonflikte",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Entkolonialisierung"
+  ]
+ },
+ {
+  "id": "ge-lk12-lbw-terror",
+  "title": "Gewaltanwendung terroristischer Gruppen",
+  "released": true,
+  "tasksPerRound": 10,
+  "keywords": [
+   "Terrorismus"
   ]
  }
 ]

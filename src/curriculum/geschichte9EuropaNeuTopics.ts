@@ -1794,7 +1794,7 @@ const AUSSEN = topic('aussen', 'Deutsche Außenpolitik', [
   ],
   [
     'urteil',
-    'Ein historisches Urteil braucht Kriterien. Wer urteilt, sollte sie offenlegen.',
+    'Ein historisches Urteil braucht Kriterien. Wer urteilt, sollte sie offenlegen. So können andere das Urteil nachvollziehen und prüfen.',
     source({
       mode: 'text',
       question: 'Markiere, was für friedliche Absichten und was für Kriegsgefahr spricht.',
@@ -2140,7 +2140,7 @@ const AGGRESSION = topic('aggression', 'Appeasement-Politik', [
   ],
   [
     'reden-taten',
-    'Die NS-Führung sprach nach außen oft von Frieden. Intern wurde anders geplant.',
+    'Die NS-Führung sprach nach außen oft von Frieden. Intern wurde anders geplant. Überlieferte Niederschriften machen diesen Unterschied sichtbar.',
     source({
       mode: 'text',
       question: 'Markiere, was öffentliche Beteuerung und was geheime Planung war.',

@@ -145,8 +145,7 @@ describe('Geschichte K6 Römische Zivilisation', () => {
     expect(filled.length).toBeGreaterThanOrEqual(8)
     expect(filled.every((t) => t.released !== false)).toBe(true)
     expect(filled.every((t) => !t.outlineOnly)).toBe(true)
-    // Neu-Themen dürfen gefüllt sein, bleiben aber bis zur Freigabe gesperrt.
-    expect(lb1.topics.filter((t) => t.neu).every((t) => t.released === false)).toBe(true)
+    expect(lb1.topics.filter((t) => t.neu || t.released === false)).toEqual([])
     expect(lb1.topics.some((t) => t.id === 'ge-k6-lb1-jahreszahlen')).toBe(true)
     const punisch = lb1.topics.find((t) => t.id === 'ge-k6-lb1-punische-kriege')!
     const task = punisch.generate(createRng(5))

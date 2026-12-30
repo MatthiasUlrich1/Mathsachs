@@ -5,6 +5,7 @@ import { describe, expect, it } from 'vitest'
 import { createRng } from '../lib/rng'
 import { allGeschichteTopicIds } from './geschichteGymTopics'
 import {
+  geschichteBlendSourcesOf,
   isPlayableGeschichteTopic,
   resolveGeschichteGenerate,
 } from './geschichteGenerators'
@@ -14,15 +15,17 @@ import { join } from 'node:path'
 import { bioTextContainsAcceptedTerm, isLehrplanMetaWissen } from './biologieBank'
 import { gapQualityIssues } from './gapQuality'
 import { GESCHICHTE_DENSE_K6_LB23_GENERATORS } from './geschichteDenseK6Lb23'
-import { isPlaceholderNeuTopic } from './placeholderNeuIds'
-import { buildGeschichteGymOfficialGrades } from './geschichteGymTopics'
 import {
   duplicatedSentences,
   GESCHICHTE_FILLER,
   GESCHICHTE_FOREIGN,
   geschichteSentences,
 } from './geschichteNeuQualityCheck'
-import { GESCHICHTE_NEU_GENERATORS } from './geschichteNeuTopics'
+import {
+  GESCHICHTE_NEU_COPY_IDS,
+  GESCHICHTE_NEU_GENERATORS,
+  isGeschichteNeuFill,
+} from './geschichteNeuTopics'
 
 const HARD_META =
   /Prüfung:|Antwort prüfen|Teilpunkte|Groß-\/Kleinschreibung|Karte umdrehen|Tippe „ok“|Übungsaufgaben folgen/i
@@ -36,8 +39,10 @@ const CHRONOLOGY_SPOILER =
 
 describe('Geschichte generators quality', () => {
   const allIds = allGeschichteTopicIds()
-  /** Outline „Neu“ placeholders are structure-only stubs — skip bank quality. */
-  const filledIds = allIds.filter((id) => !isPlaceholderNeuTopic(id))
+  const filledIds = allIds
+  /** Themen (gemischt) plus die rohen `__neu`-Banken, damit diese weiter einzeln geprüft werden. */
+  const bankIds = [...filledIds, ...GESCHICHTE_NEU_COPY_IDS]
+  const bankOf = (id: string) => GESCHICHTE_NEU_GENERATORS[id] ?? resolveGeschichteGenerate(id)!
 
   it('covers every filled Lehrplan topic with a real generator', () => {
     expect(filledIds.length).toBeGreaterThan(50)
@@ -48,8 +53,10 @@ describe('Geschichte generators quality', () => {
   })
 
   it('emits checkable tasks with question-specific Fachwissen (≥80 chars, 2+ sentences)', () => {
-    for (const id of filledIds) {
-      const gen = resolveGeschichteGenerate(id)!
+    // Maßstab der Alt-Banken (>= 80 Zeichen). Die Neu-Banken haben ihren eigenen Maßstab
+    // (>= 2 Sätze, geschichteNeuQuality.test.ts und der 400-Seed-Test unten).
+    for (const id of filledIds.filter((x) => !isGeschichteNeuFill(x))) {
+      const gen = geschichteBlendSourcesOf(id)?.old ?? resolveGeschichteGenerate(id)!
       for (let seed = 0; seed < 4; seed++) {
         const task = gen(createRng(seed * 97 + 3))
         expect(task.question.length, `${id}@${seed}`).toBeGreaterThan(8)
@@ -69,15 +76,12 @@ describe('Geschichte generators quality', () => {
   })
 
   it('kein Biologie-Satz, kein Füllsatz, keine Dopplung in irgendeinem Geschichtsthema (400 Seeds)', () => {
-    const released = new Set(
-      buildGeschichteGymOfficialGrades()
-        .flatMap((g) => g.areas.flatMap((a) => a.topics))
-        .filter((t) => t.released === true)
-        .map((t) => t.id),
-    )
+    // Schon vor dem 30.12.2026 freigegeben: die 36 K6-Themen mit eigenem Generator.
+    const released = new Set(filledIds.filter((id) => id.startsWith('ge-k6-') && !isGeschichteNeuFill(id)))
+    expect(released.size).toBe(36)
     const problems = new Set<string>()
-    for (const id of new Set([...filledIds, ...Object.keys(GESCHICHTE_NEU_GENERATORS)])) {
-      const gen = resolveGeschichteGenerate(id)!
+    for (const id of bankIds) {
+      const gen = bankOf(id)
       for (let seed = 1; seed <= 400; seed++) {
         const task = gen(createRng(seed))
         const fw = task.fachwissen?.text?.trim() ?? ''
@@ -125,9 +129,8 @@ describe('Geschichte generators quality', () => {
   it('cloze/gap answers never appear in gap text or question stem', () => {
     let sawCloze = 0
     // Gaps are intentionally rare in bankGenerate; sample more seeds.
-    for (const id of filledIds) {
-      const gen = resolveGeschichteGenerate(id)
-      if (!gen) continue
+    for (const id of bankIds) {
+      const gen = bankOf(id)
       for (let seed = 0; seed < 40; seed++) {
         const task = gen(createRng(seed * 53 + 17))
         if (task.interactive?.type !== 'clozeMulti') continue

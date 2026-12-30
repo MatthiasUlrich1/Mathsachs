@@ -1271,7 +1271,7 @@ const FOLGEN = topic('folgen', 'Soziale Frage', [
   ],
   [
     'quelle-engels',
-    'Ein Bericht über Not braucht Prüfung. Wer schreibt, verfolgt oft ein Ziel.',
+    'Ein Bericht über Not braucht Prüfung. Wer schreibt, verfolgt oft ein Ziel. Trotzdem kann ein parteiischer Text wertvolle Angaben enthalten.',
     multi(
       'Friedrich Engels schrieb 1845 über die Lage der Arbeiter in England. Was sollte man bei der Nutzung des Buches bedenken? Wähle alle zutreffenden.',
       ['Er wollte Missstände anprangern und für Veränderung werben', 'Er war selbst Sohn eines Textilfabrikanten', 'Eigene Beobachtungen und Deutungen sind zu trennen'],
@@ -1616,7 +1616,7 @@ const KINDERARBEIT = topic('kinderarbeit', 'Kinderarbeit im Längsschnitt', [
   ],
   [
     'bentley-stunden',
-    'Lange Arbeitstage waren für viele Fabrikkinder üblich. Pausen waren kurz.',
+    'Lange Arbeitstage waren für viele Fabrikkinder üblich. Pausen waren kurz. Elizabeth Bentley sagte 1832 vor einem Ausschuss des britischen Parlaments aus.',
     num(
       'Elizabeth Bentley sagte, sie habe von 5 Uhr morgens bis 9 Uhr abends gearbeitet. Wie viele Stunden lagen dazwischen?',
       16,
@@ -2391,7 +2391,7 @@ const ALLTAG = topic('alltag-industrie', 'Alltag um 1900', [
   ],
   [
     'begriffe',
-    'Die neuen Dinge hatten eigene Namen. Sie gehören zum Bild der Großstadt.',
+    'Die neuen Dinge hatten eigene Namen. Sie gehören zum Bild der Großstadt. Um 1900 lebten in Berlin schon fast zwei Millionen Menschen.',
     match(
       'Ordne jedem Begriff die Beschreibung zu.',
       [
@@ -2559,7 +2559,7 @@ const MIGRATION = topic('migration', 'Migration', [
   ],
   [
     'ruhr-rechnen',
-    'Auch einzelne Orte wurden rasch zu Städten. Bergwerke zogen Arbeitskräfte an.',
+    'Auch einzelne Orte wurden rasch zu Städten. Bergwerke zogen Arbeitskräfte an. Viele der Zugewanderten kamen aus den östlichen Provinzen Preußens.',
     num(
       'Das Ruhrgebiet hatte 1871 rund 536 000, 1910 rund 3 000 000 Einwohner. Wie viele Tausend Menschen kamen hinzu?',
       2464,
@@ -2842,7 +2842,7 @@ const TECHNIK = topic('technikfolgen', 'Technikfolgen', [
   ],
   [
     'chancen',
-    'Technik bringt Chancen und Risiken. Ein Urteil nennt beides.',
+    'Technik bringt Chancen und Risiken. Ein Urteil nennt beides. Es hilft auch zu fragen, wer den Nutzen hat und wer die Last trägt.',
     classify(
       'Chance oder Risiko?',
       ['Chance', 'Risiko'],
@@ -2893,7 +2893,7 @@ const TECHNIK = topic('technikfolgen', 'Technikfolgen', [
   ],
   [
     'ursache',
-    'Technik wirkt auf Umwelt und Gesundheit. Manche Folgen zeigen sich erst später.',
+    'Technik wirkt auf Umwelt und Gesundheit. Manche Folgen zeigen sich erst später. Oft waren zuerst die Menschen in der Nachbarschaft betroffen.',
     cause(
       'Verbinde jede Technik mit ihrer Folge.',
       [

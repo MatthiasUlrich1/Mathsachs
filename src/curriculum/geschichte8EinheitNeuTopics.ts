@@ -1642,7 +1642,7 @@ const KAISERREICH = topic('kaiserreich', 'Deutsches Kaiserreich', [
   ],
   [
     'militaer',
-    'Im Kaiserreich genoss das Militär hohes Ansehen. Das zeigte sich im Alltag.',
+    'Im Kaiserreich genoss das Militär hohes Ansehen. Das zeigte sich im Alltag. Uniformen, Paraden und Kriegervereine waren weit verbreitet.',
     cause(
       'Verbinde jede Ursache mit ihrer Folge.',
       [

@@ -235,7 +235,7 @@ const QUELLEN = bank('quellen', 'Quelle (Geschichtswissenschaft)', [
       solution: 'Ursache des Feuers und Tiere sind unbekannt', explanation: 'Der Schreiber sagt selbst, was er nicht weiß.' })],
   ['reihenfolge', 'Quellenarbeit folgt einer Reihenfolge. Zuerst bestimmt man, was man vor sich hat, erst danach deutet man den Inhalt.',
     sort('Du untersuchst einen alten Brief. Ordne die Schritte.', ['Feststellen, wer wann an wen schrieb', 'Den Inhalt in eigenen Worten wiedergeben', 'Die Absicht des Schreibers prüfen', 'Ein eigenes Urteil formulieren'], 'Erst Herkunft, dann Inhalt, dann Kritik und Urteil.')],
-  ['staerke', 'Jede Quellenart hat ihre Stärke. Deshalb nutzt man sie gemeinsam.',
+  ['staerke', 'Jede Quellenart hat ihre Stärken und ihre Grenzen. Forschende nutzen deshalb mehrere Arten gemeinsam und vergleichen, was sie erfahren.',
     cause('Welche Quelle beantwortet welche Frage gut? Ordne zu.', [['Alter Kochtopf', 'Woraus man damals Gefäße machte'], ['Tagebuch', 'Was eine Person erlebte und fühlte'], ['Alte Stadtkarte', 'Wo früher Straßen verliefen'], ['Gemälde eines Marktes', 'Wie ein Maler das Markttreiben sah']], 'Jede Quelle zeigt einen anderen Ausschnitt.', ['Quelle', 'Sie zeigt'])],
   ['bild-kritisch', 'Bilder wirken wie ein Blick in die Vergangenheit. Der Maler wählt jedoch aus, was er zeigt und was er weglässt.',
     mc('Warum darf man ein altes Gemälde nicht einfach wie ein Foto lesen?', 'Der Maler wählte aus und wollte etwas zeigen', ['Die Farben alter Bilder sind nach einem Jahr weg', 'Auf Gemälden sind niemals echte Menschen zu sehen', 'Gemälde stammen immer erst aus unserer heutigen Zeit'],

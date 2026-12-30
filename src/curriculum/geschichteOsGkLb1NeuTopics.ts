@@ -2446,7 +2446,7 @@ const FEST = topic('fest', 'Sedantag', [
   ],
   [
     'integration',
-    'Feste können verbinden und ausgrenzen. Beides kann gleichzeitig geschehen.',
+    'Feste können verbinden und ausgrenzen. Beides kann gleichzeitig geschehen. Entscheidend ist, wer mitfeiert und wer fernbleibt.',
     mc(
       'Kaiserreich: Schulen und Kriegervereine feiern Sedan, viele Katholiken und Sozialdemokraten halten Abstand. Welches Urteil ist gedeckt?',
       'Das Fest stiftete Zusammenhalt für viele, aber nicht für die ganze Nation',

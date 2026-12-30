@@ -8,7 +8,7 @@ laufende Prüfung der Vollständigkeit (alle Lernbereiche/Themen des Lehrplans a
 
 | Pack | Fächer | Klassen | Themen | freigegeben | neu/gesperrt |
 |---|---|---|---|---|---|
-| gym-sachsen-geschichte | Geschichte | K5–K12 (9 Stufen) | 332 | 36 (K6) | 7 (K5) |
+| gym-sachsen-geschichte | Geschichte | K5–K12 (9 Stufen) | 328 | 328 (alle, 30.12.2026) | 0 |
 | gym-sachsen-biologie | Biologie | K5–K12 (10 Stufen) | 340 | 54 | 0 |
 | gym-sachsen-physik | Physik | K6–K12 (9 Stufen) | 399 | 63 | 0 |
 | gym-sachsen (Mathe) | Mathematik | K5–K12 (7 Stufen) | 166 | 10 | 0 |
@@ -17,7 +17,7 @@ laufende Prüfung der Vollständigkeit (alle Lernbereiche/Themen des Lehrplans a
 | oberschule-sachsen-rs | Mathematik | K5–K10 | 247 | 0 | 0 |
 | sekundarschule-sachsen-anhalt-hs | Mathematik | K5–K9 | 134 | 0 | 0 |
 | sekundarschule-sachsen-anhalt-rs | Mathematik | K5–K10 | 154 | 0 | 0 |
-| **Summe** | | | **2153** | 163 | 7 |
+| **Summe** | | | **2149** | 455 | 0 |
 
 ## 2) Reihenfolge (Abarbeitung)
 
@@ -77,6 +77,9 @@ g) Weiter:  Zum nächsten Thema / zur nächsten Klasse.
 | 9 | Geschichte LK 12 | 47 | offen | |
 | 10 | Biologie K5 … | | offen | |
 | … | | | | |
+
+**Geschichte Gym Sachsen (30.12.2026):** Alle 328 Themen K5–LK12 durch den Nutzer freigegeben (Paket 2.0.0);
+155 `__neu`-Banken in die Hauptthemen gemischt, 173 gefüllte Themen. Die Zeilen 1–9 oben zeigen den Stand davor.
 
 ## 6) Bekannte Muster aus dem K5-Audit (Transfer-Checkliste)
 

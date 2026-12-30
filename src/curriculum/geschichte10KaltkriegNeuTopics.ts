@@ -821,7 +821,7 @@ const BLOCKBILDUNG = topic('block', 'Kalter Krieg', [
   ],
   [
     'bereiche',
-    'Die Blöcke wurden auf mehreren Ebenen verbunden. Die Ebenen ergänzten sich.',
+    'Die Blöcke wurden auf mehreren Ebenen verbunden. Die Ebenen ergänzten sich. So entstanden bis Mitte der 1950er Jahre zwei fest gefügte Lager.',
     classify(
       'Politisch, militärisch oder wirtschaftlich? Ordne zu.',
       ['Politisch', 'Militärisch', 'Wirtschaftlich'],

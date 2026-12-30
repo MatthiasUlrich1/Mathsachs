@@ -166,7 +166,7 @@ const STAENDE = topic('staende', 'Ständeordnung', [
   ],
   [
     'modell-grenzen',
-    'Ein Modell vereinfacht. Es kann nicht jeden Menschen und jede Gruppe erfassen.',
+    'Ein Modell vereinfacht. Es kann nicht jeden Menschen und jede Gruppe erfassen. Es zeigt zudem vor allem die Sicht der Geistlichen.',
     multi(
       'Wen erfasst das Modell „Beten, Kämpfen, Arbeiten“ nur schlecht? Wähle zwei.',
       ['Kaufleute und Handwerker in den Städten', 'Frauen mit sehr verschiedenem Leben'],
@@ -687,7 +687,7 @@ const BURG = topic('burg-ritter', 'Burg', [
   ],
   [
     'burg-funktion',
-    'Burgen waren mehr als Wehrbauten. Von ihnen aus wurde auch Herrschaft ausgeübt.',
+    'Burgen waren mehr als Wehrbauten. Von ihnen aus wurde auch Herrschaft ausgeübt. Viele lagen auf Höhen oder waren von Wasser umgeben.',
     classify(
       'Welche Aufgabe der Burg zeigt das Beispiel?',
       ['Schutz', 'Wohnen', 'Herrschaft'],
@@ -815,7 +815,7 @@ const FROEMMIGKEIT = topic('froemmigkeit', 'Kirchenjahr', [
   ],
   [
     'stiftung',
-    'Wer viel besaß, konnte der Kirche etwas schenken. Dafür erwartete er Gebete.',
+    'Wer viel besaß, konnte der Kirche etwas schenken. Dafür erwartete er Gebete. Viele Menschen sorgten sich um ihr Seelenheil nach dem Tod.',
     source({
       mode: 'text',
       question: 'Eine erfundene Stiftungsurkunde: Was ist die Gabe, was die Gegenleistung?',
@@ -1123,7 +1123,7 @@ const KLOESTER = topic('kloester', 'Kloster', [
   ],
   [
     'frauenkloster',
-    'Nicht nur Männer lebten im Kloster. Für manche Frauen bot es Bildung und Ämter.',
+    'Nicht nur Männer lebten im Kloster. Für manche Frauen bot es Bildung und Ämter. Viele von ihnen stammten aus adligen Familien.',
     classify(
       'Was bot ein Frauenkloster, was nicht?',
       ['Möglich im Frauenkloster', 'Nicht möglich'],
@@ -1252,7 +1252,7 @@ const BESIEDLUNG = topic('besiedlung', 'Ostsiedlung', [
   ],
   [
     'lokator',
-    'Die Siedlungen wurden oft von Werbern organisiert. Man nennt sie Lokatoren.',
+    'Die Siedlungen wurden oft von Werbern organisiert. Man nennt sie Lokatoren. Sie handelten im Auftrag eines Grundherrn.',
     multi(
       'Was tat ein Lokator? Wähle zwei.',
       ['Siedler werben und Land verteilen', 'Später oft als Dorfrichter (Schulze) wirken'],
@@ -1661,7 +1661,7 @@ const SELBSTVERSTAENDNIS = topic('selbstverstaendnis', 'Sachsen', [
   ],
   [
     'feste',
-    'Feste machen eine Gegend bekannt und verbinden Menschen. Einige sind sehr alt.',
+    'Feste machen eine Gegend bekannt und verbinden Menschen. Einige sind sehr alt. Wann ein Fest zum ersten Mal belegt ist, verraten oft Urkunden.',
     mc(
       'Der Dresdner Striezelmarkt wird 1434 erstmals genannt. Was ist er?',
       'Ein Weihnachtsmarkt mit langer Tradition',

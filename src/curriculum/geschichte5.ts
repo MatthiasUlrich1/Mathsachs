@@ -86,7 +86,7 @@ const orientierung: BioBank = {
         "Von Christus — Jahre zu Christi Lebzeiten",
         "Vor Chronik — Jahre ohne schriftliche Berichte"
       ],
-      "explanation": "„v.",
+      "explanation": "„v. Chr.“ heißt „vor Christus“: Man zählt die Jahre vor Christi Geburt rückwärts.",
       "wissen": "„v. Chr.“ zählt Jahre vor Beginn der christlichen Zeitrechnung rückwärts. „n. Chr.“ zählt vorwärts. Antike Daten sind oft Schätzungen oder Traditionen.",
       "gap": "___ bedeutet Jahre vor der christlichen Zeitrechnung.",
       "gapAccepted": [
@@ -115,12 +115,12 @@ const orientierung: BioBank = {
       "prompt": "Warum sind mündliche Überlieferungen vorsichtig zu nutzen?",
       "answer": "Weil sie sich beim Weitererzählen verändern können",
       "wrong": [
-        "Weil sie erst nachträglich aufgeschrieben wirken",
+        "Weil man sie erst seit Kurzem weitererzählt",
         "Weil sie nur von Gelehrten weitergegeben werden",
         "Weil sie stets frei erfundene Märchen enthalten"
       ],
-      "explanation": "Sagen können Kernwahrheiten enthalten, verändern sich aber oft.",
-      "wissen": "Sagen können Kernwahrheiten enthalten, verändern sich aber oft. Historiker vergleichen sie mit anderen Quellen. Mythos und Geschichte werden unterschieden.",
+      "explanation": "Sagen können einen wahren Kern haben, verändern sich beim Weitererzählen aber oft.",
+      "wissen": "Sagen können einen wahren Kern haben, verändern sich aber oft. Historiker vergleichen sie mit anderen Quellen. Mythos und Geschichte werden unterschieden.",
       "gap": "Mündliche Überlieferung kann sich beim ___ verändern.",
       "gapAccepted": [
         "Weitererzählen",
@@ -132,7 +132,7 @@ const orientierung: BioBank = {
       "prompt": "Warum können Berichte zum selben Ereignis differieren?",
       "answer": "Weil Verfasser unterschiedliche Standpunkte haben",
       "wrong": [
-        "Weil nur einer von ihnen die Wahrheit kennen darf",
+        "Weil immer nur einer von ihnen die Wahrheit kennt",
         "Weil jeder Bericht in einem anderen Jahr spielt",
         "Weil Ereignisse sich beim Aufschreiben ändern"
       ],
@@ -543,7 +543,7 @@ const griechenland: BioBank = {
         "Theaterspiele in Delphi zu Ehren des Dionysos"
       ],
       "explanation": "In Olympia fanden Wettkämpfe zu Ehren des Zeus statt.",
-      "wissen": "In Olympia fanden Wettkämpfe zu Ehren des Zeus statt. Oft galt ein Gottesfriede. Sie verbanden Kult und Konkurrenz.",
+      "wissen": "In Olympia fanden Wettkämpfe zu Ehren des Zeus statt. Teilnehmen durften nur freie griechische Männer und Jungen. Für die An- und Abreise galt ein Waffenstillstand.",
       "gap": "Die Spiele in Olympia ehrten ___.",
       "gapAccepted": [
         "Zeus"
@@ -574,7 +574,7 @@ const griechenland: BioBank = {
         "Die Griechen eroberten Persien unter Alexander",
         "Die Griechen stritten mit Rom um Sizilien"
       ],
-      "explanation": "Im 5.",
+      "explanation": "In den Perserkriegen (5. Jh. v. Chr.) wehrten griechische Stadtstaaten die Angriffe des Perserreichs ab.",
       "wissen": "Im 5. Jh. v. Chr. griff Persien an; Marathon und Salamis sind Stationen. Der Widerstand festigte Selbstbewusstsein. Danach stieg Athens Einfluss.",
       "gap": "Bei Marathon kämpften Griechen gegen ___.",
       "gapAccepted": [
@@ -730,7 +730,7 @@ const menschNatur: BioBank = {
       "wrong": [
         "Ackerbau ganz ohne Wasser und Arbeit",
         "Regen über den Feldern zu erzeugen",
-        "Jagd auf Fische weit im Landesinneren"
+        "Fischfang mitten in der Wüste"
       ],
       "explanation": "Kanäle leiten Wasser auf Felder.",
       "wissen": "Kanäle leiten Wasser auf Felder. Das erfordert Organisation. In Mesopotamien und Ägypten war Bewässerung zentral.",
@@ -847,7 +847,7 @@ const menschNatur: BioBank = {
         "Ernte und Einlagerung in Speicher"
       ],
       "explanation": "Überschwemmung → Schlamm → Aussaat → Ernte — der ägyptische Rhythmus.",
-      "wissen": "Der Nil bestimmte den Kalender. Priester berechneten den Anstieg. Staat organisierte Vorrat."
+      "wissen": "Der Nil bestimmte den Kalender. Man beobachtete und maß, wie hoch das Wasser stieg. Der Staat sorgte für Vorräte."
     }
   ],
   "multis": [
@@ -879,7 +879,7 @@ const menschNatur: BioBank = {
         "concept": "ge:k5:mn:c2",
         "cause": "Rodung großer Waldgebiete",
         "effect": "Bodenabtrag durch Wind und Regen steigt",
-        "wissen": "Ohne Wurzeln und Kronen schützen, wird Oberboden abgetragen. Erosion folgt oft auf Rodung."
+        "wissen": "Ohne den Schutz von Wurzeln und Baumkronen wird der Oberboden abgetragen. Erosion folgt oft auf Rodung."
       },
       {
         "concept": "ge:k5:mn:c3",
@@ -900,7 +900,7 @@ const menschNatur: BioBank = {
       "question": "Was beschreibt dieser Text über das alte Ägypten?",
       "sourceText": "Der Nil steigt jedes Jahr, überflutet die Felder und hinterlässt schwarzen Schlamm, der fruchtbarer ist als jeder Dünger.",
       "sourceLabel": "Beispieltext, angelehnt an Herodot (5. Jh. v. Chr.)",
-      "sourceKind": "antike Quelle",
+      "sourceKind": "Beispieltext",
       "attribution": "erfundener Beispieltext, kein wörtliches Zitat",
       "correct": "Die jährliche Nilüberschwemmung düngte die Äcker natürlich.",
       "wrong": [
@@ -908,7 +908,7 @@ const menschNatur: BioBank = {
         "Die Bauern düngten die Äcker nur mit Mist der Tiere.",
         "Der Schlamm der Flut schadete den Pflanzen auf den Äckern."
       ],
-      "explanation": "Herodot nannte Ägypten ‚Geschenk des Nils‘ — die Überschwemmung sicherte den Ertrag.",
+      "explanation": "Der Grieche Herodot nannte Ägypten ein Geschenk des Flusses — die Nilflut sicherte die Ernte.",
       "wissen": "Antike Autoren wie Herodot sind wichtige Quellen für Umweltgeschichte. Ihre Berichte sind aber selektiv."
     }
   ]
@@ -928,7 +928,7 @@ const alexander: BioBank = {
         "König von Sparta, der gegen Athen Krieg führte",
         "Feldherr Roms, der Karthago und Gallien eroberte"
       ],
-      "explanation": "Alexander III.",
+      "explanation": "Alexander III. war König von Makedonien und eroberte ein riesiges Reich.",
       "wissen": "Alexander III. (356–323 v. Chr.) eroberte das Perserreich. Sein Reich reichte bis nach Indien. Nach seinem Tod zerfiel es unter den Diadochen.",
       "gap": "Alexander war König von ___.",
       "gapAccepted": [
@@ -1024,7 +1024,7 @@ const alexander: BioBank = {
       "concept": "ge:k5:al:p1",
       "term": "Makedonien",
       "meaning": "Ausgangsland",
-      "wissen": "Philipp II. einte vieles vor Alexander."
+      "wissen": "Alexanders Vater Philipp II. hatte schon große Teile Griechenlands unter seine Führung gebracht."
     },
     {
       "concept": "ge:k5:al:p2",
@@ -1048,7 +1048,7 @@ const alexander: BioBank = {
       "concept": "ge:k5:al:p5",
       "term": "Gaugamela",
       "meaning": "Entscheidende Schlacht 331 v. Chr.",
-      "wissen": "Ende der achämenidischen Herrschaft."
+      "wissen": "Der Perserkönig Dareios III. wurde entscheidend besiegt und floh."
     },
     {
       "concept": "ge:k5:al:p6",
@@ -1085,14 +1085,14 @@ const alexander: BioBank = {
       "concept": "ge:k5:al:s1",
       "question": "Ordne die Hauptstationen von Alexanders Zug (ältestes zuerst).",
       "labels": [
-        "Übergang nach Kleinasien (334 v. Chr.)",
-        "Schlacht bei Issos (333 v. Chr.)",
-        "Eroberung Ägyptens, Gründung Alexandria (332/331 v. Chr.)",
-        "Schlacht bei Gaugamela (331 v. Chr.)",
-        "Vorstoß bis zum Indus (327–325 v. Chr.)"
+        "Übergang nach Kleinasien",
+        "Schlacht bei Issos",
+        "Eroberung Ägyptens, Gründung Alexandrias",
+        "Schlacht bei Gaugamela",
+        "Vorstoß bis zum Indus"
       ],
       "explanation": "Kleinasien → Syrien/Phönizien → Ägypten → Mesopotamien/Persien → Indus.",
-      "wissen": "Der Zug dauerte ca. 10 Jahre. Logistik, Belagerungen und Gründung hellenistischer Städte prägten den Weg."
+      "wissen": "Der Zug begann 334 v. Chr. und dauerte rund zehn Jahre. Logistik, Belagerungen und Gründung hellenistischer Städte prägten den Weg."
     }
   ],
   "multis": [
@@ -1145,15 +1145,15 @@ const alexander: BioBank = {
       "question": "Was berichtet dieser Text über Alexanders Tod?",
       "sourceText": "Alexander starb im Palast des Nebukadnezar in Babylon, nachdem er zehn Tage gefiebert hatte. Er war 32 Jahre alt.",
       "sourceLabel": "Beispieltext, angelehnt an Arrian (2. Jh. n. Chr.)",
-      "sourceKind": "antike Quelle",
+      "sourceKind": "Beispieltext",
       "attribution": "erfundener Beispieltext, kein wörtliches Zitat",
-      "correct": "Alexander starb 323 v. Chr. in Babylon mit 32 Jahren an Fieber.",
+      "correct": "Alexander starb 323 v. Chr. mit 32 Jahren in Babylon nach Fieber.",
       "wrong": [
         "Alexander fiel 323 v. Chr. in Babylon mit 32 Jahren im Kampf.",
         "Alexander starb im hohen Alter friedlich in seiner Heimat Makedonien.",
         "Alexander nahm sich 323 v. Chr. in Babylon selbst mit Gift das Leben."
       ],
-      "explanation": "Arrian nutzte zeitgenössische Hofberichte (Ptolemaios, Aristobulos). Die Todesursache bleibt unklar (Fieber, Gift, Krankheit).",
+      "explanation": "Arrian stützte sich auf die verlorenen Berichte von Ptolemaios und Aristobulos, die Alexander begleitet hatten. Woran Alexander starb, ist bis heute unklar.",
       "wissen": "Antike Biografien (Arrian, Plutarch, Curtius Rufus) basieren auf früheren, teils verlorenen Quellen. Erst der Vergleich mehrerer Berichte zeigt, wo sie voneinander abweichen."
     }
   ]
@@ -1173,7 +1173,7 @@ const alexandria: BioBank = {
         "König Philipp II.",
         "Kaiser Augustus"
       ],
-      "explanation": "Alexander gründete 331 v.",
+      "explanation": "Alexander gründete die Stadt 331 v. Chr. und gab ihr seinen Namen.",
       "wissen": "Alexander gründete 331 v. Chr. Alexandria. Die Stadt wurde hellenistisches Zentrum. Der Hafen förderte Handel.",
       "gap": "Alexandria gründete ___.",
       "gapAccepted": [
@@ -1242,7 +1242,7 @@ const alexandria: BioBank = {
         "Die Achämeniden"
       ],
       "explanation": "Nachfolger des Generals Ptolemaios regierten Ägypten.",
-      "wissen": "Nachfolger des Generals Ptolemaios regierten Ägypten. Kleopatra VII. war die letzte bekannte Herrscherin. Danach wurde Ägypten römisch.",
+      "wissen": "Nachfolger des Generals Ptolemaios regierten Ägypten. Kleopatra VII. war die letzte bedeutende Herrscherin dieser Familie. Danach wurde Ägypten römisch.",
       "gap": "Hellenistisches Ägypten regierten die ___.",
       "gapAccepted": [
         "Ptolemäer"
@@ -1272,18 +1272,18 @@ const alexandria: BioBank = {
       "concept": "ge:k5:ax:p4",
       "term": "Museion",
       "meaning": "Forschungsinstitut bei der Bibliothek",
-      "wissen": "Gelehrte lebten und arbeiteten dort staatlich finanziert."
+      "wissen": "Gelehrte lebten und arbeiteten dort auf Kosten des Königs."
     },
     {
       "concept": "ge:k5:ax:p5",
       "term": "Kleopatra VII.",
-      "meaning": "Letzte Ptolemäerin, verbündet mit Caesar/Antonius",
+      "meaning": "Letzte Königin der Ptolemäer, verbündet mit Caesar und Antonius",
       "wissen": "Nach ihrem Tod 30 v. Chr. wurde Ägypten römische Provinz."
     },
     {
       "concept": "ge:k5:ax:p6",
       "term": "Hafen (Großer Hafen / Eunostos)",
-      "meaning": "Verbindung Mittelmeer – Nil – Rotes Meer",
+      "meaning": "Umschlagplatz zwischen Mittelmeer und Nil",
       "wissen": "Getreideexporte ernährten später Rom. Handel mit Indien, Arabien."
     }
   ],
@@ -1299,12 +1299,12 @@ const alexandria: BioBank = {
       "concept": "ge:k5:ax:t2",
       "statement": "Die Bibliothek von Alexandria brannte einmal komplett ab und war für immer weg.",
       "correct": false,
-      "explanation": "Mehrere Brände/Verluste über Jahrhunderte; Ende unklar (Brand unter Caesar 48 v. Chr., Zerstörung der Tochterbibliothek im Serapeum wohl 391 n. Chr.; die Verbrennung durch die Araber gilt als spätere Legende).",
+      "explanation": "Mehrere Brände/Verluste über Jahrhunderte; Ende unklar (umstrittene Schäden beim Brand unter Caesar 48 v. Chr., Zerstörung des Serapeums mit der Tochterbibliothek um 391 n. Chr.; die Verbrennung durch die Araber gilt als spätere Legende).",
       "wissen": "Der Mythos vom einen großen Brand vereinfacht. Bestand und Verluste streuten über Jahrhunderte."
     },
     {
       "concept": "ge:k5:ax:t3",
-      "statement": "Die Ptolemäer waren eine ägyptische Pharaonendynastie.",
+      "statement": "Die Ptolemäer stammten aus einer alten ägyptischen Familie.",
       "correct": false,
       "explanation": "Sie waren makedonisch-griechischer Herkunft, regierten aber als Pharaonen.",
       "wissen": "Ptolemaios I. (General Alexanders) gründete die Dynastie. Sie übernahmen ägyptische Titel und Kulte."
@@ -1315,10 +1315,10 @@ const alexandria: BioBank = {
       "concept": "ge:k5:ax:s1",
       "question": "Ordne Entwicklung Alexandria (ältestes zuerst).",
       "labels": [
-        "Gründung durch Alexander (331 v. Chr.)",
+        "Gründung durch Alexander",
         "Ausbau unter Ptolemäern: Bibliothek, Museion, Pharos",
         "Blüte als Handels- und Wissenschaftsmetropole",
-        "Ende der Ptolemäer, Ägypten wird römisch (30 v. Chr.)"
+        "Ende der Ptolemäer, Ägypten wird römisch"
       ],
       "explanation": "Gründung → hellenistischer Ausbau → Blüte → römische Übernahme.",
       "wissen": "Ptolemäer machten Alexandria zur Hauptstadt. Getreide, Papyrus, Wissenschaft prägten die Stadt."
@@ -1346,8 +1346,8 @@ const alexandria: BioBank = {
     {
       "concept": "ge:k5:ax:c1",
       "cause": "Lage am Nil-Delta mit zwei Häfen",
-      "effect": "Kontrolle des Getreidehandels und Seehandelsrouten",
-      "wissen": "Zwei Häfen (Großer Hafen, Eunostos) verbanden Nil, Mittelmeer, Rotes Meer. Getreide, Papyrus, Gewürze flossen durch Alexandria."
+      "effect": "Kontrolle über Getreidehandel und Seewege",
+      "wissen": "Zwei Seehäfen lagen am Mittelmeer, ein weiterer Hafen am Mareotis-See war mit dem Nil verbunden. Getreide, Papyrus und Gewürze wurden hier umgeschlagen."
     },
     {
       "concept": "ge:k5:ax:c2",
@@ -1374,9 +1374,9 @@ const alexandria: BioBank = {
       "question": "Was beschreibt dieser Text über den Hafen von Alexandria?",
       "sourceText": "Der Hafen ist so groß, dass er die größte Flotte aufnehmen kann; der Pharos leuchtet weit hinaus und weist den Schiffen den Weg.",
       "sourceLabel": "Beispieltext, angelehnt an Strabon (um Christi Geburt)",
-      "sourceKind": "antike Quelle",
+      "sourceKind": "Beispieltext",
       "attribution": "erfundener Beispieltext, kein wörtliches Zitat",
-      "correct": "Der Hafen war riesig und der Leuchtturm (Pharos) ein berühmtes Weltwunder.",
+      "correct": "Der Hafen war riesig, und der Pharos wies den Schiffen den Weg.",
       "wrong": [
         "Der Hafen war winzig und nur für die Boote der Fischer geeignet.",
         "Der Hafen war groß, aber ohne Leuchtturm und nachts gesperrt.",
@@ -1396,14 +1396,14 @@ const alexGeschichten: BioBank = {
     {
       "concept": "ge:k5:ag:sage",
       "prompt": "Warum vermischen sich bei Alexander Geschichte und Legende?",
-      "answer": "Autoren stilisierten Heldentaten",
+      "answer": "Weil Autoren seine Taten ausschmückten",
       "wrong": [
         "Weil über sein Leben gar nichts überliefert ist",
         "Weil er alle Berichte eigenhändig verbrennen ließ",
         "Weil seine Taten erst im Mittelalter geschahen"
       ],
-      "explanation": "Berichte stammen von späteren Autoren und sind teils panegyrisch.",
-      "wissen": "Berichte stammen von späteren Autoren und sind teils panegyrisch. Wundererzählungen wuchsen an. Quellenkritik trennt Plausibles von Ausschmückung.",
+      "explanation": "Viele Berichte stammen von späteren Autoren, die Alexander als Helden feiern.",
+      "wissen": "Viele Berichte stammen von späteren Autoren und loben Alexander übermäßig. Wundererzählungen wuchsen an. Quellenkritik trennt Plausibles von Ausschmückung.",
       "gap": "Berichte über Alexander sind oft ___.",
       "gapAccepted": [
         "stilisiert",
@@ -1446,7 +1446,7 @@ const alexGeschichten: BioBank = {
     },
     {
       "concept": "ge:k5:ag:krit",
-      "prompt": "Was sollten Schüler bei Heldengeschichten prüfen?",
+      "prompt": "Was solltest du bei Heldengeschichten prüfen?",
       "answer": "Ob sie Macht verherrlichen und Opfer ausblenden",
       "wrong": [
         "Ob der Held alle Schlachten gewonnen hat",
@@ -1463,19 +1463,19 @@ const alexGeschichten: BioBank = {
     },
     {
       "concept": "ge:k5:ag:qu",
-      "prompt": "Warum gibt es keine Autobiografie Alexanders?",
-      "answer": "Erhaltene Berichte stammen von späteren Autoren",
+      "prompt": "Woher wissen wir von Alexanders Leben, obwohl er keine Lebensgeschichte hinterließ?",
+      "answer": "Aus Berichten, die spätere Autoren schrieben",
       "wrong": [
-        "Weil man damals noch keine Schrift kannte",
-        "Weil er selbst weder lesen noch schreiben konnte",
-        "Weil die Perser alle seine Bücher verbrannten"
+        "Aus einem Tagebuch, das er selbst schrieb",
+        "Aus Schulbüchern, die zu seiner Zeit entstanden",
+        "Nur aus Sagen, die nie aufgeschrieben wurden"
       ],
-      "explanation": "Zeitgenössische Hofberichte sind verloren.",
-      "wissen": "Zeitgenössische Hofberichte sind verloren. Spätere Historiker erhöhen Unsicherheit. Vergleich mehrerer Traditionen ist nötig.",
-      "gap": "Berichte über Alexander sind meist ___.",
+      "explanation": "Die Berichte seiner Begleiter sind verloren. Erhalten sind Werke späterer Autoren.",
+      "wissen": "Die Berichte von Alexanders Begleitern sind verloren. Autoren, die Jahrhunderte später lebten, haben sie benutzt. Deshalb muss man mehrere Berichte vergleichen.",
+      "gap": "Die erhaltenen Berichte über Alexander stammen von ___ Autoren.",
       "gapAccepted": [
-        "später",
-        "nicht autobiografisch"
+        "späteren",
+        "spätere"
       ]
     }
   ],
@@ -1501,20 +1501,20 @@ const alexGeschichten: BioBank = {
     {
       "concept": "ge:k5:ag:p4",
       "term": "Bukephalos",
-      "meaning": "Pferd Alexanders, nur er konnte es reiten",
-      "wissen": "Symbol für Beherrschung des Wilden. Stadt Bukephala benannt danach."
+      "meaning": "Pferd Alexanders, das er als Junge zähmte",
+      "wissen": "Der Sage nach konnte zuerst nur er es bändigen. Die Stadt Bukephala wurde nach dem Pferd benannt."
     },
     {
       "concept": "ge:k5:ag:p5",
       "term": "Hephaistion",
-      "meaning": "Gefährte und möglicher Geliebter Alexanders",
-      "wissen": "Sein Tod 324 v. Chr. traf Alexander schwer. Staatstrauer angeordnet."
+      "meaning": "Alexanders engster Freund und Feldherr",
+      "wissen": "Sein Tod 324 v. Chr. traf Alexander schwer. Er ordnete große Trauerfeiern an."
     },
     {
       "concept": "ge:k5:ag:p6",
       "term": "Roxane",
-      "meaning": "Baktrische Prinzessin, Alexanders Frau",
-      "wissen": "Heirat 327 v. Chr. als Politik. Sohn Alexander IV. nachgeboren, später ermordet."
+      "meaning": "Adlige aus Baktrien, Alexanders Frau",
+      "wissen": "Die Hochzeit fand 327 v. Chr. statt. Ihr Sohn Alexander IV. wurde erst nach dem Tod des Vaters geboren und später ermordet."
     }
   ],
   "trueFalse": [
@@ -1527,17 +1527,17 @@ const alexGeschichten: BioBank = {
     },
     {
       "concept": "ge:k5:ag:t2",
-      "statement": "Der gordische Knoten wurde von Alexander mit dem Schwert durchhauen.",
+      "statement": "In der bekanntesten Fassung der Sage durchschlägt Alexander den gordischen Knoten mit dem Schwert.",
       "correct": true,
       "explanation": "Die Sage: er löst das Problem durch entschlossene Tat.",
-      "wissen": "Varianten: durchhauen oder den Stift ziehen. Beide stilisieren Entschlossenheit. Historisch nicht belegbar."
+      "wissen": "Nach einer anderen Fassung, die auf Aristobulos zurückgeht, zog er einen Pflock aus der Deichsel. Was wirklich geschah, ist unsicher."
     },
     {
       "concept": "ge:k5:ag:t3",
-      "statement": "Alexander heiratete Roxane aus Liebe, nicht aus politischer Berechnung.",
+      "statement": "Die Heirat mit Roxane hatte für Alexanders Herrschaft keinerlei Bedeutung.",
       "correct": false,
-      "explanation": "Die Heirat 327 v. Chr. band baktrische Eliten an das Reich.",
-      "wissen": "Herrscherheiraten waren Politik. Roxane war Tochter des Oxyartes. Alexander IV. starb als Kind in Gefangenschaft."
+      "explanation": "Antike Autoren erzählen von Liebe. Zugleich band die Ehe mächtige Familien aus Baktrien an Alexander.",
+      "wissen": "Herrscherheiraten waren oft auch Politik. Roxane war die Tochter des Oxyartes. Ihr Sohn wurde als Kind ermordet."
     }
   ],
   "sorts": [
@@ -1545,28 +1545,28 @@ const alexGeschichten: BioBank = {
       "concept": "ge:k5:ag:s1",
       "question": "Ordne die Überlieferungsschichten (ältestes zuerst).",
       "labels": [
-        "Zeitgenössische Hofberichte (Ptolemaios, Aristobulos) — verloren",
-        "Alexanderroman (Pseudo-Kallisthenes, 3. Jh. n. Chr.) — legendenhaft",
-        "Arrian / Plutarch (2. Jh. n. Chr.) — nutzen frühe Quellen kritisch",
-        "Mittelalterliche Bearbeitungen (z. B. Alexanderlied) — christlich überformt"
+        "Berichte von Alexanders Begleitern (heute verloren)",
+        "Werke der Geschichtsschreiber Plutarch und Arrian",
+        "Der griechische Alexanderroman voller Wundergeschichten",
+        "Das deutsche Alexanderlied eines Geistlichen"
       ],
-      "explanation": "Nah an der Zeit → spätere Sammler → antike Historiker → mittelalterliche Dichtung.",
-      "wissen": "Keine Autobiografie erhalten. Arrian gilt als beste Quelle, da er Ptolemaios/Aristobulos folgte. Legenden wuchsen stetig."
+      "explanation": "Zuerst berichteten Begleiter, Jahrhunderte später Plutarch und Arrian, dann entstand der Roman in seiner überlieferten Form, im Mittelalter das Alexanderlied.",
+      "wissen": "Keine Autobiografie erhalten. Arrian gilt als besonders verlässlich, da er Ptolemaios und Aristobulos folgte. Einzelne Stoffe des Romans sind älter als seine überlieferte Fassung."
     }
   ],
   "multis": [
     {
       "concept": "ge:k5:ag:m1",
-      "question": "Welche drei Legenden ranken sich um Alexander?",
+      "question": "Welche drei berühmten Geschichten werden über Alexander erzählt?",
       "correct": [
         "Das Lösen des gordischen Knotens",
         "Der Besuch beim Orakel von Siwa",
         "Die Zähmung des Pferdes Bukephalos"
       ],
       "wrong": [
-        "Er erfand den Buchdruck mit beweglichen Lettern.",
-        "Er ließ die Chinesische Mauer bauen.",
-        "Er flog auf einem Drachen bis zum Mond."
+        "Die Überquerung der Alpen mit Kriegselefanten",
+        "Die Überschreitung des Flusses Rubikon",
+        "Die Rettung als Säugling durch eine Wölfin"
       ],
       "explanation": "Knoten, Siwa, Bukephalos — klassische Alexanderlegenden.",
       "wissen": "Diese Episoden dienen Herrscherideologie: Entschlossenheit, göttliche Abstammung, Beherrschung der Natur. Antike Autoren wie Plutarch überliefern sie mit unterschiedlicher Ausschmückung."
@@ -1577,12 +1577,12 @@ const alexGeschichten: BioBank = {
       "concept": "ge:k5:ag:c1",
       "cause": "Fehlende zeitgenössische Autobiografie",
       "effect": "Abhängigkeit von späteren, teils legendenhaften Berichten",
-      "wissen": "Keine Selbstzeugnisse Alexanders erhalten. Hofberichte (Ptolemaios, Aristobulos) sind verloren. Spätere Autoren (Arrian, Plutarch, Curtius) nutzen diese zweitrangig."
+      "wissen": "Eine eigene Lebensbeschreibung Alexanders gibt es nicht. Die Berichte seiner Begleiter sind verloren. Wir kennen sie nur durch spätere Autoren wie Arrian, Plutarch und Curtius."
     },
     {
       "concept": "ge:k5:ag:c2",
       "cause": "Herrscherideologie (göttliche Abstammung, Unbesiegbarkeit)",
-      "effect": "Legendenbildung: Siwa, Knoten, Bukephalos, Unverwundbarkeit",
+      "effect": "Legendenbildung: Siwa, Knoten, Bukephalos",
       "wissen": "Alexander nutzte Mythos politisch. Siwa-Besuch stilisierte göttliche Abstammung. Knoten und Bukephalos zeigen 'Herrscher über Natur/Götter'."
     },
     {
@@ -1604,7 +1604,7 @@ const alexGeschichten: BioBank = {
       "question": "Was sagt dieser Text über Alexanders Tod?",
       "sourceText": "Manche sagen, er sei an einer Krankheit gestorben; andere, er sei vergiftet worden. Die Ärzte aber gaben keine klare Auskunft.",
       "sourceLabel": "Beispieltext, angelehnt an Plutarch (um 100 n. Chr.)",
-      "sourceKind": "antike Quelle",
+      "sourceKind": "Beispieltext",
       "attribution": "erfundener Beispieltext, kein wörtliches Zitat",
       "correct": "Krankheit und Gift werden genannt, sicher ist keines.",
       "wrong": [

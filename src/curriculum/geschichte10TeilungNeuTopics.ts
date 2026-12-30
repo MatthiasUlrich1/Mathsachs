@@ -1024,7 +1024,7 @@ const TEILUNG = topic('teilung', 'Berlin-Blockade', [
   ],
   [
     'folge',
-    'Die Blockade endete ohne Krieg. Dennoch blieben ihre Folgen lange spürbar.',
+    'Die Blockade endete ohne Krieg. Dennoch blieben ihre Folgen lange spürbar. Sie begann im Juni 1948 und wurde im Mai 1949 aufgehoben.',
     mc(
       'Welche Folge hatte die Berlin-Blockade für das Verhältnis der beiden deutschen Teile?',
       'Die Spaltung vertiefte sich, West-Berlin rückte zum Westen',
@@ -1913,7 +1913,7 @@ const MAUER = topic('mauer', 'Berliner Mauer', [
   ],
   [
     'opfer',
-    'Hinter Zahlen stehen Lebensgeschichten. Einige Namen sind bis heute bekannt.',
+    'Hinter Zahlen stehen Lebensgeschichten. Einige Namen sind bis heute bekannt. An der Bernauer Straße erinnert eine Gedenkstätte an die Toten der Mauer.',
     match(
       'Ordne jedem Namen die Angabe zu.',
       [
@@ -1977,7 +1977,7 @@ const MAUER = topic('mauer', 'Berliner Mauer', [
   ],
   [
     'karte',
-    'West-Berlin lag wie eine Insel in der DDR. Die Grenze umschloss die Stadt ganz.',
+    'West-Berlin lag wie eine Insel in der DDR. Die Grenze umschloss die Stadt ganz. Berlin war nach dem Krieg unter vier Siegermächten aufgeteilt worden.',
     map({
       mode: 'select',
       map: 'deutschland-1945',

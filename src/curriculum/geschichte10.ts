@@ -69,7 +69,7 @@ const usaUdssr: BioBank = {
       'Drohende Vergeltung sollte einen Angriff verhindern',
       ['Ein Erstschlag sollte den Gegner sicher ausschalten', 'Vollständige Abrüstung sollte Vertrauen schaffen', 'Atomkraft sollte allein friedlich genutzt werden'],
       'Abschreckung beruhte auf der Gefahr gegenseitiger Vernichtung.',
-      'Im Kalten Krieg besaßen beide Supermächte Atomwaffen. Die Vorstellung, dass ein Angriff zur gegenseitigen Vernichtung führen könnte, sollte Krieg verhindern. Diese Logik der Abschreckung hielt Frieden, schuf aber dauernde Angst.',
+      'Im Kalten Krieg besaßen beide Supermächte Atomwaffen. Die Vorstellung, dass ein Angriff zur gegenseitigen Vernichtung führen könnte, sollte Krieg verhindern. Diese Logik der Abschreckung sollte den Frieden sichern, schuf aber dauernde Angst.',
       'Atomare Abschreckung sollte einen Angriff durch die Drohung mit ___ verhindern.',
       ['Gegenvernichtung', 'Gegenreaktion', 'Vernichtung'],
     ),
@@ -132,6 +132,12 @@ const usaUdssr: BioBank = {
       'Entspannungspolitik',
       'Versuch, Konfrontation durch Verhandlungen zu begrenzen',
       'Entspannungspolitik schaffte den Konflikt nicht ab, verringerte aber zeitweise die Eskalationsgefahr. Diplomatie blieb darum entscheidend.',
+    ),
+    pair(
+      'p4',
+      'Warschauer Pakt',
+      'Militärbündnis unter Führung der Sowjetunion',
+      'Der Pakt wurde 1955 gegründet, nachdem die Bundesrepublik der NATO beigetreten war. Er bestand bis 1991.',
     ),
   ],
   trueFalse: [
@@ -250,6 +256,12 @@ const ostWest: BioBank = {
       'Grenzanlage zur Verhinderung von Flucht in den Westen',
       'Die Mauer steht für Abschottung und Unfreiheit. Ihr Fall wurde zum Symbol des Endes der deutschen Teilung.',
     ),
+    pair(
+      'p4',
+      'Luftbrücke',
+      'Versorgung West-Berlins aus der Luft 1948/49',
+      'Die Sowjetunion hatte die Landwege nach West-Berlin gesperrt. Flugzeuge der Westmächte brachten fast ein Jahr lang Lebensmittel und Kohle.',
+    ),
   ],
   trueFalse: [
     tf(
@@ -367,6 +379,12 @@ const wandelEuropa: BioBank = {
       'Tiefer Wandel von Staat, Wirtschaft und Gesellschaft',
       'Transformation meint mehr als Regierungswechsel. Sie umfasst langwierige Umgestaltungen im Alltag und in Institutionen.',
     ),
+    pair(
+      'p4',
+      'Vertrag von Maastricht',
+      'Abkommen zur Gründung der Europäischen Union',
+      'Der Vertrag wurde 1992 unterzeichnet und trat 1993 in Kraft. Er vertiefte die Zusammenarbeit und bereitete die gemeinsame Währung vor.',
+    ),
   ],
   trueFalse: [
     tf(
@@ -397,6 +415,7 @@ const alltag50er: BioBank = {
     pair('p1', 'Wirtschaftswunder', 'Aufschwung und Konsumzuwachs in der BRD', 'Der wirtschaftliche Aufschwung veränderte Wohnen, Konsum und Zukunftserwartungen. Er wurde zu einem prägenden Bild der 1950er Jahre.'),
     pair('p2', 'sozialistischer Aufbau', 'Politisch gelenkter Um- und Aufbau in der DDR', 'In der DDR verbanden sich wirtschaftlicher Aufbau und SED-Herrschaft. Alltag blieb dadurch stärker staatlich geprägt.'),
     pair('p3', 'Mentalitäten', 'Typische Einstellungen und Erwartungen einer Zeit', 'Mentalitäten erklären, warum Menschen auf Wandel nicht nur politisch, sondern auch kulturell reagieren. Sie sind für Alltagsgeschichte zentral.'),
+    pair('p4', 'Halbstarke', 'Auffällige Jugendliche mit eigener Mode und Musik', 'So nannte man in den 1950ern junge Leute, die sich an Rock ’n’ Roll und US-Vorbildern orientierten. Viele Erwachsene sahen darin eine Gefahr für die Ordnung.'),
   ],
   trueFalse: [
     tf('t1', 'Die 1950er Jahre in BRD und DDR lassen sich nur über hohe Politik verstehen, nicht über Alltag, Konsum oder Rollenbilder.', false, 'Gerade Alltagsgeschichte zeigt, wie politische Systeme konkret gelebt und erlebt wurden.', 'Politische Systeme wirken nicht nur in Verfassungen, sondern auch in Wohnen, Konsum, Familie und Jugendkultur. Die 1950er Jahre lassen sich deshalb nur mit Blick auf den Alltag wirklich verstehen. Mentalitäten gehören ausdrücklich dazu.'),
@@ -421,6 +440,7 @@ const alltag70er: BioBank = {
     pair('p1', 'Ostpolitik', 'Annäherung und Entspannung im Verhältnis zum Osten', 'Ostpolitik verband Anerkennung von Realitäten mit dem Versuch, den Kalten Krieg im Alltag zu entschärfen. Sie war ein wichtiger Teil der 1970er Jahre.'),
     pair('p2', 'Ölkrise', 'Wirtschaftliche Erschütterung und Unsicherheit der 1970er', 'Die Ölkrise zeigt, dass die 1970er nicht nur Jahre des Aufbruchs waren. Globale Probleme wirkten direkt in den Alltag hinein.'),
     pair('p3', 'neue soziale Bewegungen', 'Gesellschaftliche Gruppen mit Themen wie Umwelt oder Frauenrechten', 'Diese Bewegungen erweiterten politische Debatten über klassische Parteien hinaus. So veränderte sich auch das Verständnis von Politik.'),
+    pair('p4', 'Einheit von Wirtschafts- und Sozialpolitik', 'Programm der SED unter Honecker ab 1971', 'Die SED versprach mehr Wohnungen, Konsumgüter und Sozialleistungen. Die hohen Ausgaben belasteten die Wirtschaft der DDR zunehmend.'),
   ],
   trueFalse: [
     tf('t1', 'Die 1970er Jahre waren in Deutschland nur eine ruhige Übergangszeit ohne gesellschaftliche Konflikte oder neue politische Themen.', false, 'Gerade Debatten über Ostpolitik, Umwelt, Gleichberechtigung und Krisen prägten die Dekade stark.', 'Die 1970er gelten als Jahrzehnt von Reformen, neuen Bewegungen und zugleich wirtschaftlicher sowie politischer Verunsicherung. Wer sie nur als ruhige Zwischenphase sieht, verfehlt wichtige Entwicklungen des Alltags und der Politik.'),
@@ -432,12 +452,12 @@ const friedlicheRevolution: BioBank = {
   url: 'https://de.wikipedia.org/wiki/Friedliche_Revolution',
   conceptPrefix: 'ge:k10:friedliche-revolution',
   facts: [
-    fact('proteste', 'Warum wuchsen 1989 in der DDR die Proteste?', 'Weil viele Freiheit, Reisen und Reformen wollten', ['Weil die SED kurz zuvor freie Wahlen erlaubt hatte', 'Weil der Bau der Berliner Mauer angekündigt wurde', 'Weil die D-Mark in der DDR abgeschafft werden sollte'], 'Die Proteste richteten sich gegen politische Unfreiheit und Erstarrung.', '1989 wuchs in der DDR der Unmut über fehlende Freiheit, wirtschaftliche Probleme und politische Erstarrung. Viele Menschen wollten reisen, mitbestimmen und offen sprechen können. Daraus entstanden immer größere Proteste.', '1989 forderten viele Menschen Freiheit, Reisefreiheit und politische ___.', ['Reformen']),
+    fact('proteste', 'Warum wuchsen 1989 in der DDR die Proteste?', 'Weil viele Freiheit, Reisen und Reformen wollten', ['Weil die SED kurz zuvor freie Wahlen erlaubt hatte', 'Weil der Bau der Berliner Mauer angekündigt wurde', 'Weil die Sowjetunion ihre Reformpolitik beendet hatte'], 'Die Proteste richteten sich gegen politische Unfreiheit und Erstarrung.', '1989 wuchs in der DDR der Unmut über fehlende Freiheit, wirtschaftliche Probleme und politische Erstarrung. Viele Menschen wollten reisen, mitbestimmen und offen sprechen können. Daraus entstanden immer größere Proteste.', '1989 forderten viele Menschen Freiheit, Reisefreiheit und politische ___.', ['Reformen']),
     fact('montagsdemos', 'Warum wurden die Montagsdemonstrationen so wichtig?', 'Weil sie den Druck der vielen sichtbar machten', ['Weil sie von der SED selbst organisiert wurden', 'Weil dort allein kirchliche Fragen erörtert wurden', 'Weil sie vor allem in Westdeutschland stattfanden'], 'Öffentliche Massenproteste signalisierten den Machtverlust der SED.', 'Die Montagsdemonstrationen wurden zu einem sichtbaren Zeichen des Widerstands gegen die SED-Herrschaft. Immer mehr Menschen gingen friedlich auf die Straße und zeigten, dass Angstbarrieren bröckelten. Das erhöhte den politischen Druck erheblich.', 'Die Montagsdemonstrationen erhöhten den Druck auf das ___.', ['Regime', 'SED-Regime']),
     fact('friedlich', 'Warum spricht man von einer "friedlichen" Revolution?', 'Weil Massenprotest ohne Bürgerkrieg Wandel brachte', ['Weil es nie Festnahmen oder Gewalt gegeben hatte', 'Weil die Regierung selbst den Umsturz plante', 'Weil die Armee die Demonstrationen anführte'], 'Die Gewaltfreiheit war ein zentrales Merkmal des Umbruchs.', 'Die Friedliche Revolution war von großer Spannung begleitet, blieb aber weitgehend gewaltfrei. Viele Menschen setzten bewusst auf Demonstrationen, Gebete und Öffentlichkeit statt auf bewaffnete Auseinandersetzung. Darin liegt ihr historischer Rang.', 'Man spricht von Friedlicher Revolution wegen des weitgehend ___ Verlaufs.', ['gewaltfreien']),
     fact('mauerfall', 'Wie hing der Mauerfall mit der Friedlichen Revolution zusammen?', 'Er folgte aus dem wachsenden Druck auf die SED', ['Er geschah ohne Bezug zu den Protesten im Land', 'Er war schon Monate vorher fest geplant worden', 'Er ging der ersten Demonstration lange voraus'], 'Der Mauerfall war Höhepunkt und Symbol des Umbruchs.', 'Ohne Reformdruck, Ausreisewellen und Demonstrationen wäre der Mauerfall kaum denkbar gewesen. Der 9. November 1989 machte den Zusammenbruch der alten Ordnung sichtbar. Deshalb ist er eng mit der Friedlichen Revolution verbunden.', 'Der Mauerfall war ein sichtbares Ergebnis des Drucks auf die ___-Herrschaft.', ['SED', 'sed']),
     fact('buergerbewegung', 'Welche Rolle spielten Bürgerbewegungen 1989?', 'Sie bündelten Kritik und Forderungen der Opposition', ['Sie verteidigten die führende Rolle der Staatspartei', 'Sie übernahmen sofort allein die Regierungsgewalt', 'Sie wurden von westlichen Regierungen gebildet'], 'Opposition brauchte Organisation und Öffentlichkeit.', 'Bürgerbewegungen wie Neues Forum boten Menschen Möglichkeiten, Kritik zu formulieren und sich zu vernetzen. Sie machten Opposition sichtbarer und politisch wirksamer. Solche Gruppen halfen, Protest in geordnete Forderungen zu übersetzen.', 'Bürgerbewegungen schufen Räume für Opposition und politische ___.', ['Forderungen']),
-    fact('runde-tische', 'Warum waren Runde Tische nach 1989 wichtig?', 'Weil alte Macht und Opposition dort verhandelten', ['Weil dort die Siegermächte über Grenzen berieten', 'Weil dort allein die SED-Führung Beschlüsse fasste', 'Weil dort die Währungsunion unterzeichnet wurde'], 'Transformation brauchte auch Gesprächsforen und Aushandlung.', 'Nach dem Machtverlust der SED mussten neue Regeln und Schritte vereinbart werden. Runde Tische brachten verschiedene Kräfte an einen Tisch, um Übergänge friedlich zu gestalten. Damit wurden Protest und Verhandlung miteinander verbunden.', 'Runde Tische dienten der friedlichen ___ des Übergangs.', ['Aushandlung', 'Regelung']),
+    fact('runde-tische', 'Warum waren die Runden Tische ab Dezember 1989 wichtig?', 'Weil alte Macht und Opposition dort verhandelten', ['Weil dort die Siegermächte über Grenzen berieten', 'Weil dort allein die SED-Führung Beschlüsse fasste', 'Weil dort die Währungsunion unterzeichnet wurde'], 'Transformation brauchte auch Gesprächsforen und Aushandlung.', 'Nach dem Machtverlust der SED mussten neue Regeln und Schritte vereinbart werden. Runde Tische brachten verschiedene Kräfte an einen Tisch, um Übergänge friedlich zu gestalten. Damit wurden Protest und Verhandlung miteinander verbunden.', 'Runde Tische dienten der friedlichen ___ des Übergangs.', ['Aushandlung', 'Regelung']),
     fact('wiedervereinigung', 'Warum gehört die Wiedervereinigung zur Geschichte der Friedlichen Revolution?', 'Weil der Umbruch den Weg zur Einheit öffnete', ['Weil die Einheit schon vor den Protesten bestand', 'Weil die Siegermächte beides 1945 festgelegt hatten', 'Weil die Revolution erst nach 1990 begonnen hat'], 'Revolution und Einheit hängen zusammen, sind aber nicht identisch.', 'Die Friedliche Revolution brachte zunächst den Sturz der SED-Herrschaft. Daraus entwickelte sich in kurzer Zeit auch der Weg zur deutschen Wiedervereinigung. Revolution und Einheit gehören zusammen, meinen aber unterschiedliche Schritte des Umbruchs.', 'Die Revolution von 1989 öffnete den Weg zur staatlichen ___.', ['Einheit', 'Wiedervereinigung']),
     fact('erinnerung', 'Warum ist die Friedliche Revolution ein wichtiger Erinnerungsort der deutschen Geschichte?', 'Weil Bürger friedlich Veränderung erzwangen', ['Weil allein Regierungen den Wandel gestalteten', 'Weil sie zeigt, dass Protest nichts bewirken kann', 'Weil die vier Siegermächte sie angeordnet hatten'], 'Die Ereignisse von 1989 stehen für Mut, Öffentlichkeit und Wandel.', 'Die Friedliche Revolution ist ein zentraler Erinnerungsort, weil sie demokratischen Wandel von unten sichtbar macht. Viele Menschen überwanden Angst und traten öffentlich für Freiheit ein. Darin liegt ihre langfristige Bedeutung für das Selbstverständnis des vereinten Deutschlands.', 'Die Friedliche Revolution erinnert an friedlich erkämpfte politische ___.', ['Veränderung', 'Freiheit']),
   ],
@@ -445,6 +465,7 @@ const friedlicheRevolution: BioBank = {
     pair('p1', 'Montagsdemonstrationen', 'Regelmäßige Massenproteste gegen die SED-Herrschaft', 'Die Montagsdemonstrationen machten Opposition sichtbar und stärkten den Mut vieler Menschen. Sie gehören zu den markantesten Bildern von 1989.'),
     pair('p2', 'Runder Tisch', 'Forum zur Aushandlung des Übergangs nach dem Machtverlust der SED', 'Runde Tische zeigen, dass Wandel nicht nur auf der Straße, sondern auch in Verhandlungen gestaltet wurde. Sie stehen für geordnete Transformation.'),
     pair('p3', 'Mauerfall', 'Symbolischer Durchbruch der deutschen Teilung am 9. November 1989', 'Der Mauerfall verdichtete die Ereignisse von 1989 in einem starken Bild. Er steht für Freiheit, Bewegung und den Zerfall der alten Ordnung.'),
+    pair('p4', 'Neues Forum', 'Im September 1989 gegründete Bürgerbewegung', 'Das Neue Forum forderte einen offenen Dialog über Reformen. Sehr viele Menschen unterzeichneten seinen Gründungsaufruf.'),
   ],
   trueFalse: [
     tf('t1', 'Die Friedliche Revolution zeigt, dass massenhafter, öffentlicher und gewaltfreier Protest politische Systeme verändern kann.', true, 'Gerade diese Erfahrung macht 1989 zu einem Schlüsselmoment deutscher Zeitgeschichte.', 'Die Ereignisse von 1989 zeigen, dass Bürgerinnen und Bürger autoritäre Herrschaft friedlich unter Druck setzen können. Öffentlichkeit, Organisation und Beharrlichkeit waren dafür entscheidend. Darum bleibt die Friedliche Revolution historisch so bedeutsam.'),

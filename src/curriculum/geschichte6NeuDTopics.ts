@@ -665,7 +665,7 @@ const GERMANEN = topic('germanen', 'Germanen', [
   ],
   [
     'arminius',
-    'Arminius war ein Fürst der Cherusker. Er kannte beide Seiten gut.',
+    'Arminius war ein Fürst der Cherusker. Er kannte beide Seiten gut. Er besaß sogar das römische Bürgerrecht.',
     sort(
       'Ordne die Stationen (früheste zuerst).',
       [
@@ -952,7 +952,7 @@ const POLIS = topic('polis', 'Sparta', [
   ],
   [
     'sparta-leben',
-    'Die Erziehung der Spartaner hieß Agoge. Sie dauerte viele Jahre.',
+    'Die Erziehung der Spartaner hieß Agoge. Sie dauerte viele Jahre. Kaum ein anderer griechischer Stadtstaat griff so stark in das Aufwachsen ein.',
     sort(
       'Ordne den Lebensweg eines spartanischen Jungen.',
       [
@@ -1731,7 +1731,7 @@ const VERGLEICH = topic('vergleich', 'Erziehung', [
   ],
   [
     'epochen',
-    'Die Beispiele stammen aus Antike und Mittelalter. Heute gelten andere Regeln.',
+    'Die Beispiele stammen aus Antike und Mittelalter. Heute gelten andere Regeln. In Deutschland müssen heute alle Kinder zur Schule gehen.',
     sort(
       'Ordne die Beispiele nach der Zeit (früheste zuerst).',
       [

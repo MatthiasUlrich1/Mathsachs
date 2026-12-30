@@ -1,7 +1,9 @@
 /**
- * Snapshot-Guard: Die freigegebenen Geschichte-Themen (36, alle Klasse 6) dürfen sich nicht unbemerkt
- * ändern. Aufgaben für feste Seeds und die Gliederungseinträge werden gegen eingecheckte Snapshots
- * verglichen. Stand: Fachwissen bereinigt (Pack 1.12.0).
+ * Snapshot-Guard: Die freigegebenen Geschichte-Themen dürfen sich nicht unbemerkt ändern. Aufgaben für feste Seeds
+ * und die Gliederungseinträge werden gegen eingecheckte Snapshots verglichen.
+ *
+ * Stand 30.12.2026 (Nutzer-Freigabe): Der Snapshot wird bewusst auf ALLE Geschichte-Themen K5–LK12 erweitert
+ * (328 Themen: 155 mit eingemischter `__neu`-Bank, 173 gefüllte Themen).
  *
  * Snapshot nur nach ausdrücklicher Freigabe durch den Nutzer neu erzeugen
  * (`npx vitest run geschichteReleasedGuard -u`).
@@ -11,6 +13,7 @@ import { describe, expect, it } from 'vitest'
 import { createRng } from '../lib/rng'
 import { resolveGeschichteGenerate } from './geschichteGenerators'
 import { buildGymSachsenGeschichtePack } from './geschichteGymPack'
+import { GESCHICHTE_RELEASED_IDS } from './geschichteGymTopics'
 import type { Task } from './types'
 
 const SEEDS = Array.from({ length: 10 }, (_, i) => i + 1)
@@ -53,10 +56,10 @@ function serializeTask(task: Task) {
 }
 
 describe('Geschichte: freigegebene Themen bleiben unverändert', () => {
-  it('36 freigegebene Themen, alle Klasse 6', () => {
-    const ids = releasedTopics().map((t) => t.id)
-    expect(ids.length).toBe(36)
-    expect(ids.every((id) => id.startsWith('ge-k6-'))).toBe(true)
+  it('freigegebene Themen im Pack = GESCHICHTE_RELEASED_IDS (328), keine __neu darunter', () => {
+    const ids = releasedTopics().map((t) => t.id).sort()
+    expect(ids).toEqual([...GESCHICHTE_RELEASED_IDS].sort())
+    expect(ids).toHaveLength(328)
   })
 
   it('Gliederungseinträge (id, title, released, tasksPerRound, keywords)', async () => {

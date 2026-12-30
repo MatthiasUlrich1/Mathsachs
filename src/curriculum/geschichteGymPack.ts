@@ -4,11 +4,11 @@ import {
   type CurriculumPack,
 } from './pack'
 import { buildGeschichteGymOfficialGrades } from './geschichteGymTopics'
-import { withGeschichteNeuTopics } from './geschichteNeuTopics'
 
-/** Gymnasium Sachsen · Geschichte — K6 LB1–LB4 + Wahl freigegeben. */
+/** Gymnasium Sachsen · Geschichte — alle Themen K5–LK12 freigegeben (Nutzer, 30.12.2026); `__neu`-Banken in den Hauptthemen gemischt. */
 export function buildGymSachsenGeschichtePack(): CurriculumPack {
-  const official = withGeschichteNeuTopics(buildGeschichteGymOfficialGrades())
+  // Keine `__neu`-Themen mehr: die Banken stecken in den Generatoren der Parents (geschichteGenerators.ts).
+  const official = buildGeschichteGymOfficialGrades()
   const topics = official.reduce(
     (sum, grade) => sum + grade.areas.reduce((n, area) => n + area.topics.length, 0),
     0,
@@ -19,8 +19,8 @@ export function buildGymSachsenGeschichtePack(): CurriculumPack {
     region: 'Sachsen',
     school: 'Gymnasium',
     subject: 'Geschichte',
-    version: '1.20.0',
-    changelog: `Neu und gesperrt: Aufgabenkopien für den Leistungskurs 12 vollständig. Damit liegen neue Aufgaben für alle Klassen vor. ${topics} Themen.`,
+    version: '2.0.0',
+    changelog: `Alle Themen der Klassen 5 bis 12 freigegeben, neue Aufgaben in die Themen eingefügt. ${topics} Themen.`,
     official,
     extras: [],
   }

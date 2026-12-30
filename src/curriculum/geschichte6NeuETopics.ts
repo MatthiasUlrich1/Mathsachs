@@ -703,7 +703,7 @@ const REICHSBILDUNG = topic('reichsbildung', 'Vertrag von Verdun', [
   ],
   [
     'personen',
-    'Mehrere Herrscher prägten die Zeit nach Karl. Manche Namen ähneln sich.',
+    'Mehrere Herrscher prägten die Zeit nach Karl. Manche Namen ähneln sich. Beinamen helfen, die Herrscher auseinanderzuhalten.',
     match(
       'Ordne jeder Person zu, was zu ihr passt.',
       [

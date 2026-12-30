@@ -1,7 +1,6 @@
 /**
  * Gymnasium Sachsen · Geschichte — Lehrplan-Outline (lplanid=65).
- * K6 LB1–LB4 + Wahl (Mittelalter, Religionen/Kulturen, Bürger, Regional) freigegeben;
- * übrige Klassen: released:false (nur Entwickleransicht).
+ * Seit 30.12.2026 (Nutzer-Freigabe) sind alle Themen K5–LK12 freigegeben (`released` Standard true).
  * Quelle: https://www.schulportal.sachsen.de/lplandb/lehrplan/65
  */
 import { ROM_YEAR_FACT_COUNT } from './geschichte6'
@@ -12,15 +11,14 @@ const topic = (
   id: string,
   title: string,
   keywords?: string[],
-  opts?: { tasksPerRound?: number; released?: boolean; neu?: boolean },
+  opts?: { tasksPerRound?: number; released?: boolean },
 ): PackTopic => ({
   id,
   title,
   pointsPerTask: 10,
   hint: 'Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.',
-  released: opts?.released ?? false,
+  released: opts?.released ?? true,
   tasksPerRound: opts?.tasksPerRound ?? DEFAULT_TASKS_PER_ROUND,
-  ...(opts?.neu ? { neu: true } : {}),
   ...(keywords?.length ? { keywords } : {}),
 })
 
@@ -75,8 +73,7 @@ export function buildGeschichteGymOfficialGrades(): PackGrade[] {
           topic(
             'ge-k5-lb1-archaologie-sachsen',
             'Regionalgeschichte: Archäologische Funde in Sachsen',
-            ['Archäologie', 'Sachsen', 'Funde', 'Regionalgeschichte'],
-            { neu: true, released: false },
+            ['Archäologie', 'Sachsen', 'Funde', 'Regionalgeschichte']
           ),
         ]),
         area('lb2', 'Von der Steinzeit zur Hochkultur – Menschen organisieren ihr Zusammenleben', 12, [
@@ -103,14 +100,12 @@ export function buildGeschichteGymOfficialGrades(): PackGrade[] {
           topic(
             'ge-k5-lb2-jetztmensch',
             'Entwicklungsstufen zum Jetztmenschen',
-            ['Evolution', 'Jetztmensch', 'Homo sapiens', 'Steinzeit'],
-            { neu: true, released: false },
+            ['Evolution', 'Jetztmensch', 'Homo sapiens', 'Steinzeit']
           ),
           topic(
             'ge-k5-lb2-gesellschaftspyramide',
             'Ägypten: Gesellschaftspyramide und Schriftlichkeit',
-            ['Gesellschaftspyramide', 'Pharao', 'Beamte', 'Hieroglyphen', 'Pyramiden'],
-            { neu: true, released: false },
+            ['Gesellschaftspyramide', 'Pharao', 'Beamte', 'Hieroglyphen', 'Pyramiden']
           ),
         ]),
         area('lb3', 'Zusammenleben im antiken Griechenland', 8, [
@@ -119,12 +114,10 @@ export function buildGeschichteGymOfficialGrades(): PackGrade[] {
             'Antike',
             'Götterwelt',
           ]),
-          // Lehrplan K5 LB3: „Polis, Volksversammlung, Scherbengericht“ — Neu bis Freigabe
           topic(
             'ge-k5-lb3-polis',
             'Die griechische Polis',
-            ['Polis', 'Stadtstaat', 'Bürger', 'Agora', 'Autonomie'],
-            { neu: true, released: false },
+            ['Polis', 'Stadtstaat', 'Bürger', 'Agora', 'Autonomie']
           ),
           topic('ge-k5-lb3-athen', 'Athen und attische Demokratie', [
             'Volksversammlung',
@@ -144,8 +137,7 @@ export function buildGeschichteGymOfficialGrades(): PackGrade[] {
           topic(
             'ge-k5-lb3-ohne-mitbestimmung',
             'Attische Demokratie: Gruppen ohne Mitbestimmung',
-            ['Sklaven', 'Frauen', 'Metöken', 'Bürgerrecht', 'Demokratie'],
-            { neu: true, released: false },
+            ['Sklaven', 'Frauen', 'Metöken', 'Bürgerrecht', 'Demokratie']
           ),
         ]),
         area('lb4', 'Längsschnitt: Mensch und Natur', 2, [
@@ -153,14 +145,12 @@ export function buildGeschichteGymOfficialGrades(): PackGrade[] {
           topic(
             'ge-k5-lb4-ressourcen',
             'Ressourcen: Wasser, Boden, Ernährung',
-            ['Wasser', 'Boden', 'Ressource'],
-            { neu: true, released: false },
+            ['Wasser', 'Boden', 'Ressource']
           ),
           topic(
             'ge-k5-lb4-landschaft',
             'Landschaftswandel: Rodung und Nutzung',
-            ['Rodung', 'Erosion', 'Technik'],
-            { neu: true, released: false },
+            ['Rodung', 'Erosion', 'Technik']
           ),
         ]),
         area('lbw', 'Wahlbereiche', undefined, [
@@ -385,7 +375,7 @@ export function buildGeschichteGymOfficialGrades(): PackGrade[] {
             'Bürger',
             'Erziehung',
           ], { tasksPerRound: 10, released: true }),
-          // Neue Unterthemen gesperrt — User gibt frei (Lehrplan: Längsschnitt Polis/Rom/Stadt)
+          // Unterthemen laut Lehrplan: Längsschnitt Polis/Rom/Stadt
           topic('ge-k6-lb4-polis', 'Erziehung in der griechischen Polis', [
             'Polis',
             'Bürgerrecht',
@@ -791,8 +781,8 @@ export function buildGeschichteGymOfficialGrades(): PackGrade[] {
           topic('ge-k9-lbw-gedenkstaette', 'Gedenkstättenarbeit', ['gedenkstaette']),
           topic('ge-k9-lbw-widerstand-formen', 'Formen des Widerstands', ['widerstand formen']),
           topic('ge-k9-lbw-alltag-ns', 'Alltag im Nationalsozialismus', ['alltag ns']),
-          topic('ge-k9-lb3-krieg-verlauf', 'Zweiter Weltkrieg: Verlauf und Vernichtungskrieg im Osten', ['Zweiter Weltkrieg', 'Kriegsphasen', 'Vernichtungskrieg'], { neu: true, released: false }),
-          topic('ge-k9-lb3-krieg-folgen', 'Kriegsfolgen: Bombenkrieg, Kriegsgefangene, Flucht und Vertreibung', ['Bombenkrieg', 'Kriegsgefangene', 'Flucht', 'Vertreibung'], { neu: true, released: false }),
+          topic('ge-k9-lb3-krieg-verlauf', 'Zweiter Weltkrieg: Verlauf und Vernichtungskrieg im Osten', ['Zweiter Weltkrieg', 'Kriegsphasen', 'Vernichtungskrieg']),
+          topic('ge-k9-lb3-krieg-folgen', 'Kriegsfolgen: Bombenkrieg, Kriegsgefangene, Flucht und Vertreibung', ['Bombenkrieg', 'Kriegsgefangene', 'Flucht', 'Vertreibung']),
                   topic('ge-k9-lb3-volksgemeinschaft', 'Ideologie der „Volksgemeinschaft“', ['volksgemeinschaft', 'lb3']),
 ]),
         area('lb4', 'Längsschnitt: Deutsche Außenpolitik zwischen Ausgleich und Konfrontation', 8, [
@@ -1213,7 +1203,7 @@ export function buildGeschichteGymOfficialGrades(): PackGrade[] {
             'Politische Partizipation von Juden zwischen Ausgrenzung und Integration',
             ['Juden', 'Partizipation'],
           ),
-          topic('ge-lk11-lbw-usa', 'Politische Partizipation in den USA', ['USA', 'Partizipation', 'Wahlrecht', 'Bürgerrechtsbewegung'], { neu: true, released: false }),
+          topic('ge-lk11-lbw-usa', 'Politische Partizipation in den USA', ['USA', 'Partizipation', 'Wahlrecht', 'Bürgerrechtsbewegung']),
 ]),
       ],
     ),
@@ -1324,3 +1314,6 @@ export function allGeschichteTopicIds(): string[] {
     g.areas.flatMap((a) => a.topics.map((t) => t.id)),
   )
 }
+
+/** Alle freigegebenen Geschichte-Themen: seit 30.12.2026 (Nutzer-Freigabe) die komplette Gliederung K5–LK12. */
+export const GESCHICHTE_RELEASED_IDS: readonly string[] = allGeschichteTopicIds()
