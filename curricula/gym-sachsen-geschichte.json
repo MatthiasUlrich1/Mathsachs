@@ -4,8 +4,8 @@
   "region": "Sachsen",
   "school": "Gymnasium",
   "subject": "Geschichte",
-  "version": "1.18.0",
-  "changelog": "Neu und gesperrt: Aufgabenkopien für den ganzen Lernbereich 1 des Leistungskurses 11 und drei Wahlthemen. 471 Themen.",
+  "version": "1.19.0",
+  "changelog": "Neu und gesperrt: Aufgabenkopien für den Leistungskurs 11, Lernbereich 2, und den Beginn des Leistungskurses 12. 477 Themen.",
   "official": [
     {
       "id": "geschichte-klasse-5",
@@ -5757,6 +5757,19 @@
               ]
             },
             {
+              "id": "ge-lk11-lb2-industriegesellschaft__neu",
+              "title": "Industriegesellschaft – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Industrialisierung",
+                "International"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-lk11-lb2-industrialisierung",
               "title": "Industrialisierung als globaler Prozess",
               "pointsPerTask": 10,
@@ -5768,6 +5781,20 @@
                 "Technologie",
                 "Weltmarkt"
               ]
+            },
+            {
+              "id": "ge-lk11-lb2-industrialisierung__neu",
+              "title": "Industrialisierung als globaler Prozess · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Fabriksystem",
+                "Technologie",
+                "Weltmarkt"
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb2-folgen",
@@ -5783,6 +5810,20 @@
               ]
             },
             {
+              "id": "ge-lk11-lb2-folgen__neu",
+              "title": "Soziale und politische Folgen der Industrialisierung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Arbeiterbewegung",
+                "Migration",
+                "Imperialismus"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-lk11-lb2-vorindustriell-merkmale",
               "title": "Vorindustrielle Gesellschaft: Merkmale und Umbau",
               "pointsPerTask": 10,
@@ -5795,7 +5836,8 @@
                 "Feudallasten",
                 "Vorindustriell",
                 "Sozialstruktur"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb2-fallstudie-1",
@@ -5808,7 +5850,8 @@
                 "England",
                 "Industrialisierung",
                 "Leitsektoren"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb2-strukturen",
@@ -5821,7 +5864,8 @@
                 "Zollverein",
                 "Reformen",
                 "Sachsen"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb2-wirtschaft",
@@ -5834,7 +5878,8 @@
                 "Take-off",
                 "Fließband",
                 "Massenproduktion"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb2-quellen",
@@ -5848,7 +5893,8 @@
                 "Verkehr",
                 "Umwelt",
                 "Zeitgefühl"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb2-alltag",
@@ -5861,7 +5907,8 @@
                 "Arbeiterschaft",
                 "Wohnen",
                 "Familie"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb2-ideen",
@@ -5873,7 +5920,8 @@
               "keywords": [
                 "Karl Marx",
                 "Klassenkampf"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb2-religion",
@@ -5886,7 +5934,8 @@
                 "Soziale Frage",
                 "Kirchen",
                 "Unternehmer"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb2-recht",
@@ -5899,7 +5948,8 @@
                 "Soziale Frage",
                 "Sozialgesetze",
                 "Staat"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb2-akteure",
@@ -5912,7 +5962,8 @@
                 "Arbeiterbewegung",
                 "Parteien",
                 "Gewerkschaften"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb2-vergleich",
@@ -5925,7 +5976,8 @@
                 "USA",
                 "Frontier",
                 "1920er Jahre"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb2-fallstudie-2",
@@ -5938,7 +5990,8 @@
                 "UdSSR",
                 "Planwirtschaft",
                 "Stalin"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb2-theorie",
@@ -5951,7 +6004,8 @@
                 "Weltwirtschaftskrise",
                 "Deflationspolitik",
                 "New Deal"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb2-erinnerung",
@@ -5963,7 +6017,8 @@
               "keywords": [
                 "Wirtschaftswunder",
                 "Soziale Marktwirtschaft"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb2-gewalt",
@@ -5976,7 +6031,8 @@
                 "Ölkrise",
                 "Strukturwandel",
                 "1970er"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb2-medien",
@@ -5989,7 +6045,8 @@
                 "DDR",
                 "Planwirtschaft",
                 "Sozialpolitik"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk11-lb2-geschlecht",
@@ -6001,7 +6058,8 @@
               "keywords": [
                 "postindustrielle Gesellschaft",
                 "digitale Revolution"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -6107,6 +6165,18 @@
               ]
             },
             {
+              "id": "ge-lk12-lb1-frieden__neu",
+              "title": "Herausforderung Frieden – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Frieden"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-lk12-lb1-kriegsursachen",
               "title": "Kriegsursachen und Friedensordnungen",
               "pointsPerTask": 10,
@@ -6118,6 +6188,20 @@
                 "Friedensvertrag",
                 "Sicherheit"
               ]
+            },
+            {
+              "id": "ge-lk12-lb1-kriegsursachen__neu",
+              "title": "Kriegsursachen und Friedensordnungen · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Kriegsursachen",
+                "Friedensvertrag",
+                "Sicherheit"
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-institutionen",
@@ -6133,6 +6217,20 @@
               ]
             },
             {
+              "id": "ge-lk12-lb1-institutionen__neu",
+              "title": "Internationale Institutionen und Konfliktlösung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "UNO",
+                "Diplomatie",
+                "Abrüstung"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-lk12-lb1-ideen",
               "title": "1792: Revolution gegen monarchisches Prinzip",
               "pointsPerTask": 10,
@@ -6142,7 +6240,8 @@
               "keywords": [
                 "Revolutionskrieg 1792",
                 "monarchisches Prinzip"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-macht",
@@ -6155,7 +6254,8 @@
                 "Napoleon",
                 "Preußen",
                 "Tilsit"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-zaesur",
@@ -6167,7 +6267,8 @@
               "keywords": [
                 "Preußische Reformen",
                 "Befreiungskriege"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-strukturen",
@@ -6180,7 +6281,8 @@
                 "Wiener Kongress",
                 "Pentarchie",
                 "Deutscher Bund"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-akteure",
@@ -6193,7 +6295,8 @@
                 "Bismarck",
                 "Bündnissystem",
                 "Berliner Konferenz"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-fallstudie-1",
@@ -6206,7 +6309,8 @@
                 "Erster Weltkrieg",
                 "Imperialismus",
                 "Nationalismus"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-methoden",
@@ -6219,7 +6323,8 @@
                 "Julikrise",
                 "Kriegsschuld",
                 "Kontroverse"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-gewalt",
@@ -6232,7 +6337,8 @@
                 "totaler Krieg",
                 "Waffentechnik",
                 "Weltkriege"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-medien",
@@ -6244,7 +6350,8 @@
               "keywords": [
                 "Propaganda",
                 "Weltkriege"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-alltag",
@@ -6257,7 +6364,8 @@
                 "Heimatfront",
                 "Bombenkrieg",
                 "Vertreibung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-recht",
@@ -6269,7 +6377,8 @@
               "keywords": [
                 "Versailles",
                 "Pariser Friedensordnung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-fallstudie-2",
@@ -6282,7 +6391,8 @@
                 "Zweiter Weltkrieg",
                 "Außenpolitik",
                 "Ideologie"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-urteil",
@@ -6294,7 +6404,8 @@
               "keywords": [
                 "Appeasement",
                 "Münchener Abkommen"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-regional",
@@ -6308,7 +6419,8 @@
                 "Besatzung",
                 "Polen",
                 "Sowjetunion"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-vergleich",
@@ -6320,7 +6432,8 @@
               "keywords": [
                 "Potsdamer Konferenz",
                 "Nachkriegsordnung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-theorie",
@@ -6332,7 +6445,8 @@
               "keywords": [
                 "Kubakrise",
                 "Abschreckung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-international",
@@ -6702,5 +6816,5 @@
     }
   ],
   "extras": [],
-  "contentHash": "ce576952"
+  "contentHash": "212cfb13"
 }

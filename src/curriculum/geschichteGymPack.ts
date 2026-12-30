@@ -19,8 +19,8 @@ export function buildGymSachsenGeschichtePack(): CurriculumPack {
     region: 'Sachsen',
     school: 'Gymnasium',
     subject: 'Geschichte',
-    version: '1.18.0',
-    changelog: `Neu und gesperrt: Aufgabenkopien für den ganzen Lernbereich 1 des Leistungskurses 11 und drei Wahlthemen. ${topics} Themen.`,
+    version: '1.19.0',
+    changelog: `Neu und gesperrt: Aufgabenkopien für den Leistungskurs 11, Lernbereich 2, und den Beginn des Leistungskurses 12. ${topics} Themen.`,
     official,
     extras: [],
   }

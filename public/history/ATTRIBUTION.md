@@ -413,3 +413,27 @@ Jede Datei in diesem Ordner braucht hier einen Eintrag (Test `src/lib/sourceAnal
 - **Attribution:** Bundesarchiv, Bild 102-00189 / CC-BY-SA 3.0
 - **License:** CC BY-SA 3.0 de, https://creativecommons.org/licenses/by-sa/3.0/de/deed.de
 - **Source:** https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-00189,_Sachsen,_Vorgehen_der_Reichswehr_gegen_Kommunisten.jpg
+
+## ge-os9-watt-maschine.jpg
+
+- **Title:** Balancier-Dampfmaschine vom Watt-Typ, D. Napier & Son 1832, ETSII Madrid (verkleinert)
+- **Author:** Nicolás Pérez
+- **Attribution:** Nicolás Pérez / Wikimedia Commons / CC BY-SA 3.0
+- **License:** CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
+- **Source:** https://commons.wikimedia.org/wiki/File:Maquina_vapor_Watt_ETSIIM.jpg
+
+## ge-os12-hopps-1917.jpg
+
+- **Title:** Destroy this mad brute – Enlist (US-Werbeplakat, 1917, verkleinert)
+- **Author:** Harry Ryle Hopps (1869–1937)
+- **Attribution:** Harry R. Hopps, gemeinfrei, via Wikimedia Commons
+- **License:** Gemeinfrei (Public domain)
+- **Source:** https://commons.wikimedia.org/wiki/File:Harry_R._Hopps,_Destroy_this_mad_brute_Enlist_-_U.S._Army,_03216u_edit.jpg
+
+## ge-os12-u2-san-cristobal.jpg
+
+- **Title:** Luftaufnahme einer Raketenstellung bei San Cristóbal, Kuba, Oktober 1962 (verkleinert)
+- **Author:** US-Luftaufklärung (U-2), Werk der US-Regierung
+- **Attribution:** US-Regierung (Central Intelligence Agency), John F. Kennedy Presidential Library, gemeinfrei, via Wikimedia Commons
+- **License:** Gemeinfrei (Public domain)
+- **Source:** https://commons.wikimedia.org/wiki/File:Cuba_Missiles_Crisis_U-2_photo.jpg

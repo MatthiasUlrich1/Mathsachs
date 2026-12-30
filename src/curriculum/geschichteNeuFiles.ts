@@ -28,6 +28,8 @@ import { GESCHICHTE_7_NEU_J_GENERATORS } from './geschichte7NeuJTopics'
 import { GESCHICHTE_7_NEU_H_GENERATORS } from './geschichte7NeuHTopics'
 import { GESCHICHTE_OS_LK11_LB1A_GENERATORS } from './geschichteOsLk11Lb1aNeuTopics'
 import { GESCHICHTE_OS_LK11_LB1B_GENERATORS } from './geschichteOsLk11Lb1bNeuTopics'
+import { GESCHICHTE_OS_LK12_LB1A_GENERATORS } from './geschichteOsLk12Lb1aNeuTopics'
+import { GESCHICHTE_OS_LK12_LB1B_GENERATORS } from './geschichteOsLk12Lb1bNeuTopics'
 import type { Topic } from './types'
 import { GESCHICHTE_K9_P6_GENERATORS } from './geschichte9DiktaturNeuTopics'
 import { GESCHICHTE_K9_P4_GENERATORS } from './geschichte9EuropaNeuTopics'
@@ -46,6 +48,8 @@ import { GESCHICHTE_OS_GK_LB3_GENERATORS } from './geschichteOsGkLb3NeuTopics'
 import { GESCHICHTE_OS_GK_LB4_GENERATORS } from './geschichteOsGkLb4NeuTopics'
 import { GESCHICHTE_OS_LK11_LB1D_GENERATORS } from './geschichteOsLk11Lb1dNeuTopics'
 import { GESCHICHTE_OS_LK11_LB1C_GENERATORS } from './geschichteOsLk11Lb1cNeuTopics'
+import { GESCHICHTE_OS_LK11_LB2A_GENERATORS } from './geschichteOsLk11Lb2aNeuTopics'
+import { GESCHICHTE_OS_LK11_LB2B_GENERATORS } from './geschichteOsLk11Lb2bNeuTopics'
 
 export interface GeschichteNeuFile {
   /** Kurzname für Testausgaben, z. B. 'K5 Erg A'. Eindeutig. */
@@ -81,4 +85,8 @@ export const GESCHICHTE_NEU_FILES: readonly GeschichteNeuFile[] = [
   { label: 'OS P4', generators: GESCHICHTE_OS_GK_LB4_GENERATORS },
   { label: 'OS P8', generators: GESCHICHTE_OS_LK11_LB1D_GENERATORS },
   { label: 'OS P7', generators: GESCHICHTE_OS_LK11_LB1C_GENERATORS },
+  { label: 'OS P9', generators: GESCHICHTE_OS_LK11_LB2A_GENERATORS },
+  { label: 'OS P10', generators: GESCHICHTE_OS_LK11_LB2B_GENERATORS },
+  { label: 'OS P11', generators: GESCHICHTE_OS_LK12_LB1A_GENERATORS },
+  { label: 'OS P12', generators: GESCHICHTE_OS_LK12_LB1B_GENERATORS },
 ]
