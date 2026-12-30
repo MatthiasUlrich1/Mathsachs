@@ -10,7 +10,7 @@ der [Semantischen Versionierung](https://semver.org/lang/de/).
 ## [Unreleased]
 
 ### Hinzugefügt
-- Geschichte Gymnasium Sachsen: neue, noch gesperrte Aufgaben für Klasse 5 bis 10, den Grundkurs 11/12, den Leistungskurs 11 und den Beginn des Leistungskurses 12 mit Karten, Zeitstrahlen, Quellenarbeit, Verfassungsschemata und frei lizenzierten Bildern (Paket 1.19.0).
+- Geschichte Gymnasium Sachsen: neue, noch gesperrte Aufgaben für Klasse 5 bis 10, den Grundkurs 11/12 und den Leistungskurs 11/12 mit Karten, Zeitstrahlen, Quellenarbeit, Verfassungsschemata und frei lizenzierten Bildern (Paket 1.20.0).
 - Vier neue Interaktionen: Zeitstrahl, Quellenwerkstatt, Geschichtskarte, Verfassungsschema.
 
 ### Geändert

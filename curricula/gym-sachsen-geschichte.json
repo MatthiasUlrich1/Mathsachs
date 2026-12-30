@@ -4,8 +4,8 @@
   "region": "Sachsen",
   "school": "Gymnasium",
   "subject": "Geschichte",
-  "version": "1.19.0",
-  "changelog": "Neu und gesperrt: Aufgabenkopien für den Leistungskurs 11, Lernbereich 2, und den Beginn des Leistungskurses 12. 477 Themen.",
+  "version": "1.20.0",
+  "changelog": "Neu und gesperrt: Aufgabenkopien für den Leistungskurs 12 vollständig. Damit liegen neue Aufgaben für alle Klassen vor. 483 Themen.",
   "official": [
     {
       "id": "geschichte-klasse-5",
@@ -6458,7 +6458,8 @@
               "keywords": [
                 "Westintegration",
                 "deutsch-französische Aussöhnung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-wirtschaft",
@@ -6471,7 +6472,8 @@
                 "EGKS",
                 "Europäische Union",
                 "Integration"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-quellen",
@@ -6484,7 +6486,8 @@
                 "Neue Ostpolitik",
                 "Ostverträge",
                 "Grundlagenvertrag"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-erinnerung",
@@ -6496,7 +6499,8 @@
               "keywords": [
                 "KSZE",
                 "Helsinki"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-religion",
@@ -6509,7 +6513,8 @@
                 "Friedensbewegung",
                 "Schwerter zu Pflugscharen",
                 "Nachrüstung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-kontinuitaet",
@@ -6521,7 +6526,8 @@
               "keywords": [
                 "Zwei-plus-Vier",
                 "Nachkriegsordnung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb1-geschlecht",
@@ -6534,7 +6540,8 @@
                 "Konflikte heute",
                 "NGOs",
                 "Staaten"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -6556,6 +6563,19 @@
               ]
             },
             {
+              "id": "ge-lk12-lb2-geschichtskultur__neu",
+              "title": "Geschichtskultur – Überblick · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Geschichtskultur",
+                "Identität"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-lk12-lb2-erinnerung",
               "title": "Erinnerungskultur und öffentliche Geschichte",
               "pointsPerTask": 10,
@@ -6567,6 +6587,20 @@
                 "Denkmal",
                 "Gedenken"
               ]
+            },
+            {
+              "id": "ge-lk12-lb2-erinnerung__neu",
+              "title": "Erinnerungskultur und öffentliche Geschichte · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Erinnerung",
+                "Denkmal",
+                "Gedenken"
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb2-identitaet",
@@ -6582,6 +6616,20 @@
               ]
             },
             {
+              "id": "ge-lk12-lb2-identitaet__neu",
+              "title": "Historische Identitätsbildung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Identität",
+                "Narrative",
+                "Geschichtspolitik"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-lk12-lb2-instrumentalisierung",
               "title": "Instrumentalisierung von Geschichte",
               "pointsPerTask": 10,
@@ -6594,7 +6642,8 @@
                 "Deutung",
                 "Mythos",
                 "Rezeption"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb2-fallstudie-1",
@@ -6607,7 +6656,8 @@
                 "Feindbilder",
                 "Deutsche und Polen",
                 "Grunwald"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb2-ideen",
@@ -6621,7 +6671,8 @@
                 "Staatsnation",
                 "Mythen",
                 "Kaiserreich"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb2-fallstudie-2",
@@ -6633,7 +6684,8 @@
               "keywords": [
                 "Dolchstoßlegende",
                 "Mythos"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb2-geschlecht",
@@ -6645,7 +6697,8 @@
               "keywords": [
                 "Preußenkult",
                 "Film"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb2-recht",
@@ -6657,7 +6710,8 @@
               "keywords": [
                 "Nürnberger Prozesse",
                 "NS-Verbrechen"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb2-strukturen",
@@ -6669,7 +6723,8 @@
               "keywords": [
                 "Entnazifizierung",
                 "Besatzungsmächte"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb2-theorie",
@@ -6681,7 +6736,8 @@
               "keywords": [
                 "Antifaschismus",
                 "DDR"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb2-gewalt",
@@ -6694,7 +6750,8 @@
                 "NS-Verbrechen",
                 "Bundesrepublik",
                 "Aufarbeitung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb2-akteure",
@@ -6707,7 +6764,8 @@
                 "Kriegserinnerung",
                 "Bundesrepublik",
                 "Deutungen"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb2-quellen",
@@ -6720,7 +6778,8 @@
                 "1848",
                 "Erbe und Tradition",
                 "DDR"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb2-alltag",
@@ -6732,7 +6791,8 @@
               "keywords": [
                 "DDR-Identität",
                 "Identifikation"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb2-vergleich",
@@ -6744,7 +6804,8 @@
               "keywords": [
                 "Oder-Neiße-Grenze",
                 "Versöhnung"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb2-religion",
@@ -6756,7 +6817,8 @@
               "keywords": [
                 "Europa",
                 "Erinnerungsgemeinschaft"
-              ]
+              ],
+              "neu": true
             },
             {
               "id": "ge-lk12-lb2-wirtschaft",
@@ -6768,7 +6830,8 @@
               "keywords": [
                 "digitale Medien",
                 "Geschichtsdarstellung"
-              ]
+              ],
+              "neu": true
             }
           ]
         },
@@ -6789,6 +6852,19 @@
               ]
             },
             {
+              "id": "ge-lk12-lbw-voelkerrecht__neu",
+              "title": "Völkerrecht und Kriegsführung · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Völkerrecht",
+                "Krieg"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-lk12-lbw-entkolonialisierung",
               "title": "Entkolonialisierung und Folgekonflikte",
               "pointsPerTask": 10,
@@ -6800,6 +6876,18 @@
               ]
             },
             {
+              "id": "ge-lk12-lbw-entkolonialisierung__neu",
+              "title": "Entkolonialisierung und Folgekonflikte · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Entkolonialisierung"
+              ],
+              "neu": true
+            },
+            {
               "id": "ge-lk12-lbw-terror",
               "title": "Gewaltanwendung terroristischer Gruppen",
               "pointsPerTask": 10,
@@ -6809,6 +6897,18 @@
               "keywords": [
                 "Terrorismus"
               ]
+            },
+            {
+              "id": "ge-lk12-lbw-terror__neu",
+              "title": "Gewaltanwendung terroristischer Gruppen · Neu (Prüfung)",
+              "pointsPerTask": 10,
+              "hint": "Tippe oder gib die Antwort ein. Erklärung erscheint nach dem Prüfen.",
+              "released": false,
+              "tasksPerRound": 10,
+              "keywords": [
+                "Terrorismus"
+              ],
+              "neu": true
             }
           ]
         }
@@ -6816,5 +6916,5 @@
     }
   ],
   "extras": [],
-  "contentHash": "212cfb13"
+  "contentHash": "1d185d41"
 }

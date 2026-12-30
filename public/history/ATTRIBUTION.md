@@ -437,3 +437,19 @@ Jede Datei in diesem Ordner braucht hier einen Eintrag (Test `src/lib/sourceAnal
 - **Attribution:** US-Regierung (Central Intelligence Agency), John F. Kennedy Presidential Library, gemeinfrei, via Wikimedia Commons
 - **License:** Gemeinfrei (Public domain)
 - **Source:** https://commons.wikimedia.org/wiki/File:Cuba_Missiles_Crisis_U-2_photo.jpg
+
+## ge-os14-niederwalddenkmal.jpg
+
+- **Title:** Niederwalddenkmal bei Rüdesheim am Rhein, 2018 (Bearbeitung: auf das Denkmal zugeschnitten und verkleinert; Bearbeitung steht ebenfalls unter CC BY-SA 3.0)
+- **Author:** Kreuzschnabel
+- **Attribution:** Kreuzschnabel / Wikimedia Commons / CC BY-SA 3.0
+- **License:** CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
+- **Source:** https://commons.wikimedia.org/wiki/File:2018_Niederwalddenkmal_symmetric_ks01.jpg
+
+## ge-os14-nuernberg-anklagebank.jpg
+
+- **Title:** Angeklagte im Nürnberger Hauptkriegsverbrecherprozess, 1945/46 (verkleinert)
+- **Author:** US Army Signal Corps, Werk der US-Regierung
+- **Attribution:** US Army Signal Corps, gemeinfrei, via Wikimedia Commons
+- **License:** Gemeinfrei (Public domain)
+- **Source:** https://commons.wikimedia.org/wiki/File:Nuremberg_Trials_defendants_in_the_dock_1945.jpeg

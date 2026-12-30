@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T12:09:20.648Z",
+  "updatedAt": "2026-12-30T13:00:03.549Z",
   "packs": [
     {
       "id": "gym-sachsen",
@@ -29,10 +29,10 @@
       "region": "Sachsen",
       "school": "Gymnasium",
       "subject": "Geschichte",
-      "version": "1.19.0",
+      "version": "1.20.0",
       "url": "https://raw.githubusercontent.com/MatthiasUlrich1/Mathsachs/main/curricula/gym-sachsen-geschichte.json",
-      "size": 246021,
-      "changelog": "Neu und gesperrt: Aufgabenkopien für den Leistungskurs 11, Lernbereich 2, und den Beginn des Leistungskurses 12. 477 Themen."
+      "size": 249589,
+      "changelog": "Neu und gesperrt: Aufgabenkopien für den Leistungskurs 12 vollständig. Damit liegen neue Aufgaben für alle Klassen vor. 483 Themen."
     },
     {
       "id": "gym-sachsen-biologie",
