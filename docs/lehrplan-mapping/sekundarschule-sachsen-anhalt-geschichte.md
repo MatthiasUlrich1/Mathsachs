@@ -2,7 +2,7 @@
 
 Nur Auswertung und Gliederungsdaten (`src/curriculum/geschichteLehrplanDataSks.ts`), keine Aufgaben, keine Pack-Verdrahtung. Master = Gymnasium Sachsen Geschichte Klasse 5–10 (Paket 2.0.0), ohne Oberstufen-Themen. Schreibweise `Klassen-ID:Themen-ID`; `sources: []` = Platzhalter.
 
-**Nachtrag 30.12.2026:** Alle als „Lücke“ gezählten Themen haben jetzt eigene Ergänzungsaufgaben (`geschichteErg*.ts`). Diese sind bis zur Freigabe durch den Nutzer gesperrt (`GESCHICHTE_ERG_RELEASED_IDS`). Die Spalte „Lücken“ in den Übersichten nennt den Stand vor der Ergänzung.
+**Nachtrag 30.12.2026:** Alle als „Lücke“ gezählten Themen haben jetzt eigene Ergänzungsaufgaben (`geschichteErg*.ts`). Der Nutzer hat sie am 31.12.2026 freigegeben (`GESCHICHTE_ERG_RELEASED_IDS`). Die Spalte „Lücken“ in den Übersichten nennt den Stand vor der Ergänzung.
 
 ## 1. Quelle und Prüfstatus
 

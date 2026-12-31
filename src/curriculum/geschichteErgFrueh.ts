@@ -1,4 +1,4 @@
-/** Geschichte-Ergänzungspool, Gruppe „Frühzeit, Antike, Grundlagen“ (10 Themen, noch gesperrt). */
+/** Geschichte-Ergänzungspool, Gruppe „Frühzeit, Antike, Grundlagen“ (10 Themen, freigegeben 31.12.2026). */
 import type { GeschichteErgTopic } from './geschichteErgaenzung'
 import { GESCHICHTE_ERG_FRUEH_TEIL1 } from './geschichteErgFruehTeil1'
 import { GESCHICHTE_ERG_FRUEH_TEIL2 } from './geschichteErgFruehTeil2'

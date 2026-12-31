@@ -5,8 +5,8 @@
   "school": "Oberschule",
   "subject": "Geschichte",
   "version": "1.0.0",
-  "changelog": "Klassen 5–10 (Realschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben (noch nicht freigegeben).",
-  "contentHash": "8755ca22",
+  "changelog": "Klassen 5–10 (Realschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben.",
+  "contentHash": "c4887fee",
   "official": [
     {
       "id": "os-rs-geschichte-klasse-5",
@@ -184,8 +184,7 @@
                 "Troja",
                 "Sachquelle"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -375,8 +374,7 @@
                 "Stadtherr",
                 "Hanse"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             },
             {
               "id": "os-ge-rs-k6-lb3-minderheiten",
@@ -462,8 +460,7 @@
                 "Freie",
                 "Antike"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             },
             {
               "id": "os-ge-rs-k6-lb5-bauern-mittelalter",
@@ -487,8 +484,7 @@
                 "Verfolgung",
                 "Kinderarbeit"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             },
             {
               "id": "os-ge-rs-k6-lb5-aufbegehren",
@@ -500,8 +496,7 @@
                 "Bauernkrieg",
                 "Aufstand"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -593,8 +588,7 @@
                 "Dreieckshandel",
                 "Kolonien"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             },
             {
               "id": "os-ge-rs-k7-lb1-oekologie",
@@ -606,8 +600,7 @@
                 "Seuchen",
                 "Austausch"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -779,8 +772,7 @@
                 "Cholera",
                 "Robert Koch"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             },
             {
               "id": "os-ge-rs-k7-lb5-industrialisierung",
@@ -908,8 +900,7 @@
                 "Kunst",
                 "Antikriegsbewegung"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -983,8 +974,7 @@
                 "Kollektivierung",
                 "Gulag"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             },
             {
               "id": "os-ge-rs-k8-lb3-mitbestimmung",
@@ -1099,8 +1089,7 @@
                 "Olympia 1936",
                 "Film"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -1131,8 +1120,7 @@
                 "Zwangsarbeit",
                 "Bombenkrieg"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             },
             {
               "id": "os-ge-rs-k8-lb5-aufarbeitung",
@@ -1144,8 +1132,7 @@
                 "Den Haag",
                 "Menschenrechte"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -1346,8 +1333,7 @@
                 "Terror",
                 "American Way of Life"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -1366,8 +1352,7 @@
                 "Vereinte Nationen",
                 "Friedensmission"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -1434,8 +1419,7 @@
                 "Geschlechterrollen",
                 "Bildungswege"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             },
             {
               "id": "os-ge-rs-k10-lb1-identitaet",
@@ -1447,8 +1431,7 @@
                 "Junge Gemeinde",
                 "Zeitzeugen"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -1491,8 +1474,7 @@
                 "Asyl",
                 "Integration"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -1511,8 +1493,7 @@
                 "Urteil",
                 "Perspektiven"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             },
             {
               "id": "os-ge-rs-k10-lb3-film-darstellung",
@@ -1524,8 +1505,7 @@
                 "Dokumentarfilm",
                 "Dekonstruktion"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -1544,8 +1524,7 @@
                 "Fälschung",
                 "Fake News"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             },
             {
               "id": "os-ge-rs-k10-lb4-konstrukt",
@@ -1557,8 +1536,7 @@
                 "Deutung",
                 "Perspektive"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },

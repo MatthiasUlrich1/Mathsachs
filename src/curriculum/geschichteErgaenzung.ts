@@ -8,8 +8,9 @@
  * `GESCHICHTE_ERG_GROUPS` eingetragen und dann in `geschichteLehrplanData{Os,GymSt,Sks}.ts` als Quelle
  * `geschichte-erg:<id>` in das Mapping einer Luecke (Platzhalter) gesetzt.
  *
- * Sperre: `GESCHICHTE_ERG_RELEASED_IDS` ist leer, bis der Nutzer ausdruecklich freigibt. Bis dahin sind reine
- * Erg-Themen `neu: true` / `released: false` (nur Pruefer/Entwickler) und werden in Mischthemen nicht eingemischt.
+ * Freigabe: alle 65 Themen sind seit 31.12.2026 vom Nutzer freigegeben (`GESCHICHTE_ERG_RELEASED_IDS`). Die Liste ist
+ * bewusst ausgeschrieben: Kuenftige Erg-Themen bleiben gesperrt (`neu: true` / `released: false`, nur Pruefer/Entwickler;
+ * in Mischthemen nicht eingemischt), bis sie hier nach ausdruecklicher Freigabe eingetragen werden.
  */
 import { GESCHICHTE_ERG_FRUEH_TOPICS } from './geschichteErgFrueh'
 import { GESCHICHTE_ERG_MITTELALTER_TOPICS } from './geschichteErgMittelalter'
@@ -45,8 +46,74 @@ export const GESCHICHTE_ERG_TOPICS: readonly GeschichteErgTopic[] = GESCHICHTE_E
 
 const BY_ID: ReadonlyMap<string, GeschichteErgTopic> = new Map(GESCHICHTE_ERG_TOPICS.map((t) => [t.id, t]))
 
-/** Vom Nutzer freigegebene Erg-IDs. Noch keine Freigabe: leer. */
-export const GESCHICHTE_ERG_RELEASED_IDS: ReadonlySet<string> = new Set<string>()
+/** Vom Nutzer freigegebene Erg-IDs (31.12.2026: alle 65). Neue IDs nur nach ausdruecklicher Freigabe ergaenzen. */
+export const GESCHICHTE_ERG_RELEASED_IDS: ReadonlySet<string> = new Set<string>([
+  'ge-erg-archaeologie',
+  'ge-erg-nebra',
+  'ge-erg-aegypten-bilder',
+  'ge-erg-recherche-datenschutz',
+  'ge-erg-antike-sklaven',
+  'ge-erg-unfreiheit-gegenwart',
+  'ge-erg-aufbegehren',
+  'ge-erg-byzanz',
+  'ge-erg-herrschaftszeichen',
+  'ge-erg-sachzeugnisse',
+  'ge-erg-ottonen',
+  'ge-erg-ottonen-erbe',
+  'ge-erg-sachsenspiegel',
+  'ge-erg-miniaturen',
+  'ge-erg-frauen-mittelalter',
+  'ge-erg-stadtrechte',
+  'ge-erg-staedte-sachsen-anhalt',
+  'ge-erg-romanik',
+  'ge-erg-sklavenhandel',
+  'ge-erg-oekologie-austausch',
+  'ge-erg-seuchen-medizin',
+  'ge-erg-reformation-medien',
+  'ge-erg-reformation-region',
+  'ge-erg-barockschloss',
+  'ge-erg-anhalt-dessau',
+  'ge-erg-aufklaerer-region',
+  'ge-erg-frauenrechte-terror',
+  'ge-erg-region-praesentieren',
+  'ge-erg-industrie-region',
+  'ge-erg-sachtexte',
+  'ge-erg-historienbild',
+  'ge-erg-deutsche-kolonien',
+  'ge-erg-spuren-19-jahrhundert',
+  'ge-erg-expressionismus',
+  'ge-erg-kriegerdenkmale',
+  'ge-erg-sowjetunion',
+  'ge-erg-propaganda',
+  'ge-erg-ns-mythen',
+  'ge-erg-kriegsverbrechen',
+  'ge-erg-strafprozesse',
+  'ge-erg-ns-gedenken-region',
+  'ge-erg-dokumentation',
+  'ge-erg-stalin-terror',
+  'ge-erg-weitere-opfer',
+  'ge-erg-uno-1945',
+  'ge-erg-wettruesten',
+  'ge-erg-nachkriegsgesellschaft',
+  'ge-erg-juni-1953',
+  'ge-erg-runder-tisch',
+  'ge-erg-ddr-aufarbeitung',
+  'ge-erg-zeitzeugen',
+  'ge-erg-ausstellung',
+  'ge-erg-jugend-schule',
+  'ge-erg-jugend-identitaet',
+  'ge-erg-migration-heute',
+  'ge-erg-usa-europa',
+  'ge-erg-konflikt-heute',
+  'ge-erg-geschichtskultur',
+  'ge-erg-persoenlichkeit',
+  'ge-erg-manipulation',
+  'ge-erg-konstrukt',
+  'ge-erg-altes-reich-1800',
+  'ge-erg-gruenderkrise',
+  'ge-erg-usa-industrialisierung',
+  'ge-erg-usa-deutschland',
+])
 
 export const isGeschichteErgSource = (ref: string): boolean => ref.startsWith(`${GESCHICHTE_ERG_SOURCE_PREFIX}:`)
 export const getGeschichteErgTopic = (id: string): GeschichteErgTopic | undefined => BY_ID.get(id)

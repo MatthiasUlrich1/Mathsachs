@@ -275,13 +275,16 @@ describe('Geschichte-Lehrplan-Packs: Hydrierung und Runden', () => {
   }
 })
 
-describe('Geschichte-Lehrplan-Packs: Ergaenzungspool (noch nicht freigegeben)', () => {
-  it('nichts freigegeben; jede Erg-Quelle der Mappings loest auf', () => {
-    expect(GESCHICHTE_ERG_RELEASED_IDS.size).toBe(0)
+describe('Geschichte-Lehrplan-Packs: Ergaenzungspool (freigegeben)', () => {
+  it('jede Erg-Quelle der Mappings loest auf und ist freigegeben; kein Thema gesperrt', () => {
     const bad: string[] = []
     for (const [id, m] of Object.entries(GESCHICHTE_PACK_TOPIC_MAPPINGS))
       for (const s of m.sources.filter(isGeschichteErgSource))
-        if (!getGeschichteErgTopic(geschichteSourceTopicId(s))) bad.push(`${id}: ${s}`)
+        if (!getGeschichteErgTopic(geschichteSourceTopicId(s)) || !GESCHICHTE_ERG_RELEASED_IDS.has(geschichteSourceTopicId(s)))
+          bad.push(`${id}: ${s}`)
+    for (const pack of built.values())
+      for (const g of pack.official)
+        for (const a of g.areas) for (const t of a.topics) if (t.released !== true || t.neu) bad.push(`${pack.id}: ${t.id} gesperrt`)
     expect(bad).toEqual([])
   })
 })

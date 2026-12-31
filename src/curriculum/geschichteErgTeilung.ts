@@ -1,5 +1,5 @@
 /**
- * Geschichte-Ergänzungspool, Gruppe „teilung“: nach 1945, geteiltes Deutschland, Migration (11 Themen, gesperrt).
+ * Geschichte-Ergänzungspool, Gruppe „teilung“: nach 1945, geteiltes Deutschland, Migration (11 Themen, freigegeben 31.12.2026).
  * Belege: docs/lehrplan-mapping/geschichte-belege-erg-teilung.md.
  */
 import type { GeschichteErgTopic } from './geschichteErgaenzung'

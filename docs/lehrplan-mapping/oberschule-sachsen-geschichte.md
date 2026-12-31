@@ -2,7 +2,7 @@
 
 Datendatei: `src/curriculum/geschichteLehrplanDataOs.ts`. Noch keine Aufgaben, keine Pack-Verdrahtung.
 
-**Nachtrag 30.12.2026:** Alle als „Lücke“ gezählten Themen haben jetzt eigene Ergänzungsaufgaben (`geschichteErg*.ts`). Diese sind bis zur Freigabe durch den Nutzer gesperrt (`GESCHICHTE_ERG_RELEASED_IDS`). Die Spalte „Lücken“ in den Übersichten nennt den Stand vor der Ergänzung.
+**Nachtrag 30.12.2026:** Alle als „Lücke“ gezählten Themen haben jetzt eigene Ergänzungsaufgaben (`geschichteErg*.ts`). Der Nutzer hat sie am 31.12.2026 freigegeben (`GESCHICHTE_ERG_RELEASED_IDS`). Die Spalte „Lücken“ in den Übersichten nennt den Stand vor der Ergänzung.
 
 ## Quelle und Fassung
 

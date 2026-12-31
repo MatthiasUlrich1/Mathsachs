@@ -31,8 +31,9 @@ describe('Geschichte-Ergaenzungspool: Registry', () => {
     }
   })
 
-  it('noch keine Freigabe; Quellpraefix geschichte-erg', () => {
-    expect(GESCHICHTE_ERG_RELEASED_IDS.size).toBe(0)
+  it('alle 65 Themen freigegeben (Nutzer, 31.12.2026); Quellpraefix geschichte-erg', () => {
+    expect(GESCHICHTE_ERG_TOPICS).toHaveLength(65)
+    expect([...GESCHICHTE_ERG_RELEASED_IDS].sort()).toEqual(GESCHICHTE_ERG_TOPICS.map((t) => t.id).sort())
     expect(isGeschichteErgSource('geschichte-erg:ge-erg-x')).toBe(true)
     expect(isGeschichteErgSource('geschichte-klasse-5:ge-k5-lb1-quellen')).toBe(false)
   })

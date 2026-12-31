@@ -2,7 +2,7 @@
 
 > Stand 30.12.2026: Gliederung + Zuordnung auf den Master „Gymnasium Sachsen · Geschichte“. Keine Aufgaben, keine Pack-Verdrahtung. Maschinenlesbar: `src/curriculum/geschichteLehrplanDataGymSt.ts` (`GYM_ST_GESCHICHTE_GRADES`, `GYM_ST_GESCHICHTE_MAPPINGS`).
 
-**Nachtrag 30.12.2026:** Alle als „Lücke“ gezählten Themen haben jetzt eigene Ergänzungsaufgaben (`geschichteErg*.ts`). Diese sind bis zur Freigabe durch den Nutzer gesperrt (`GESCHICHTE_ERG_RELEASED_IDS`). Die Spalte „Lücken“ in den Übersichten nennt den Stand vor der Ergänzung.
+**Nachtrag 30.12.2026:** Alle als „Lücke“ gezählten Themen haben jetzt eigene Ergänzungsaufgaben (`geschichteErg*.ts`). Der Nutzer hat sie am 31.12.2026 freigegeben (`GESCHICHTE_ERG_RELEASED_IDS`). Die Spalte „Lücken“ in den Übersichten nennt den Stand vor der Ergänzung.
 
 ## 1. Quelle und Prüfstatus
 

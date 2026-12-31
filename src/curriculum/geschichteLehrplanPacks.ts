@@ -1,6 +1,6 @@
 /**
  * Geschichte-Packs für weitere Lehrpläne: nur Gliederung + Zuordnung auf den Master
- * „Gymnasium Sachsen · Geschichte“ (`gym-sachsen-geschichte`), keine eigenen Aufgaben.
+ * „Gymnasium Sachsen · Geschichte“ (`gym-sachsen-geschichte`), dazu eigene Aufgaben aus dem Ergaenzungspool.
  * Aufbau wie `biologieLehrplanPacks.ts`.
  *
  * - Quellen: `geschichte-klasse-N:<topicId>` bzw. `geschichte-jgs-…:<topicId>` (Master-Klasse : Thema-ID).
@@ -198,7 +198,7 @@ export function buildOberschuleHsGeschichtePack(): CurriculumPack {
     lehrplan: 'Lehrplan Oberschule Geschichte',
     grades: OS_HS_GESCHICHTE_GRADES,
     changelog:
-      'Klassen 5–9 (Hauptschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben (noch nicht freigegeben).',
+      'Klassen 5–9 (Hauptschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben.',
   })
 }
 
@@ -212,7 +212,7 @@ export function buildOberschuleRsGeschichtePack(): CurriculumPack {
     lehrplan: 'Lehrplan Oberschule Geschichte',
     grades: OS_RS_GESCHICHTE_GRADES,
     changelog:
-      'Klassen 5–10 (Realschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben (noch nicht freigegeben).',
+      'Klassen 5–10 (Realschulbildungsgang). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben.',
   })
 }
 
@@ -226,7 +226,7 @@ export function buildGymSachsenAnhaltGeschichtePack(): CurriculumPack {
     lehrplan: 'Fachlehrplan Gymnasium Geschichte',
     grades: GYM_ST_GESCHICHTE_GRADES,
     changelog:
-      'Klassen 5/6, 7/8, 9, Jahrgang 10 (Einführungsphase) und Qualifikationsphase (gA/eA). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben (noch nicht freigegeben).',
+      'Klassen 5/6, 7/8, 9, Jahrgang 10 (Einführungsphase) und Qualifikationsphase (gA/eA). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben.',
   })
 }
 
@@ -240,7 +240,7 @@ export function buildSekundarschuleSachsenAnhaltHsGeschichtePack(): CurriculumPa
     lehrplan: 'Fachlehrplan Sekundarschule Geschichte',
     grades: SKS_HS_GESCHICHTE_GRADES,
     changelog:
-      'Klassen 5–9 (HSA). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben (noch nicht freigegeben).',
+      'Klassen 5–9 (HSA). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben.',
   })
 }
 
@@ -254,7 +254,7 @@ export function buildSekundarschuleSachsenAnhaltRsGeschichtePack(): CurriculumPa
     lehrplan: 'Fachlehrplan Sekundarschule Geschichte',
     grades: SKS_RS_GESCHICHTE_GRADES,
     changelog:
-      'Klassen 5–10 (RSA). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben (noch nicht freigegeben).',
+      'Klassen 5–10 (RSA). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben.',
   })
 }
 

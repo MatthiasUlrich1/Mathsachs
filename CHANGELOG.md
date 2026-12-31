@@ -9,8 +9,10 @@ der [Semantischen Versionierung](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+## [0.33.0] – 2026-12-31
+
 ### Hinzugefügt
-- Geschichte für Oberschule Sachsen, Gymnasium und Sekundarschule Sachsen-Anhalt (fünf neue Pakete).
+- Geschichte für Oberschule Sachsen, Gymnasium und Sekundarschule Sachsen-Anhalt (fünf neue Pakete); 65 eigene Ergänzungsthemen für Inhalte ohne Gegenstück am Gymnasium Sachsen.
 - Geschichte Gymnasium Sachsen: Alle Themen der Klassen 5 bis 12 sind freigegeben; neue Aufgaben mit Karten, Zeitstrahlen, Quellenarbeit, Verfassungsschemata und frei lizenzierten Bildern sind in die Themen eingefügt (Paket 2.0.0).
 - Vier neue Interaktionen: Zeitstrahl, Quellenwerkstatt, Geschichtskarte, Verfassungsschema.
 

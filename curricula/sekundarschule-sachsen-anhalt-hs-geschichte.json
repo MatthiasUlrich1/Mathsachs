@@ -5,8 +5,8 @@
   "school": "Sekundarschule",
   "subject": "Geschichte",
   "version": "1.0.0",
-  "changelog": "Klassen 5–9 (HSA). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben (noch nicht freigegeben).",
-  "contentHash": "597c913e",
+  "changelog": "Klassen 5–9 (HSA). Aufgaben aus dem Pool Gymnasium Sachsen · Geschichte; für Lehrplaninhalte ohne Gym-Gegenstück gibt es eigene Ergänzungsaufgaben.",
+  "contentHash": "242ef7f8",
   "official": [
     {
       "id": "sks-hs-geschichte-klasse-5",
@@ -61,8 +61,7 @@
                 "Datenschutz",
                 "digitaler Zeitstrahl"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -106,8 +105,7 @@
                 "Ausgrabung",
                 "Museum"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -152,8 +150,7 @@
                 "Film",
                 "Comic"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -304,8 +301,7 @@
                 "Kaisertum",
                 "Reichskirche"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             },
             {
               "id": "sks-ge-hs-k6-ottonen-mission",
@@ -330,8 +326,7 @@
                 "Landesausbau",
                 "Ottostadt"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -435,8 +430,7 @@
                 "Frauen",
                 "Lebenswelt"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             },
             {
               "id": "sks-ge-hs-k6-spaetmittelalter-sachsenspiegel",
@@ -448,8 +442,7 @@
                 "Eike von Repgow",
                 "Bildquelle"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             },
             {
               "id": "sks-ge-hs-k6-spaetmittelalter-region-romanik",
@@ -461,8 +454,7 @@
                 "Denkmalschutz",
                 "Regionalgeschichte"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -480,8 +472,7 @@
                 "Museum",
                 "Rekonstruktion"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         }
@@ -553,8 +544,7 @@
                 "Geschichtskarte",
                 "Medien"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -622,8 +612,7 @@
                 "Gedenkstätten",
                 "Flugschrift"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -666,8 +655,7 @@
                 "Schloss",
                 "Denkmalschutz"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -698,8 +686,7 @@
                 "Reformen",
                 "UNESCO"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             },
             {
               "id": "sks-ge-hs-k7-aufklaerung-personen",
@@ -712,8 +699,7 @@
                 "Gleim",
                 "Erxleben"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         }
@@ -773,8 +759,7 @@
                 "Robespierre",
                 "Terror"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             },
             {
               "id": "sks-ge-hs-k8-franzoesische-revolution-napoleon",
@@ -911,8 +896,7 @@
                 "Braunkohle",
                 "Industriedenkmal"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -931,8 +915,7 @@
                 "Zitieren",
                 "Urheberrecht"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         }
@@ -1038,8 +1021,7 @@
                 "Gedenken",
                 "Online-Quelle"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -1128,8 +1110,7 @@
                 "Region",
                 "Rechtsextremismus"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         },
@@ -1250,8 +1231,7 @@
                 "Podcast",
                 "Rezension"
               ],
-              "neu": true,
-              "released": false
+              "released": true
             }
           ]
         }
