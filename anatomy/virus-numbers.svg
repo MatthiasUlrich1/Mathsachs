@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="150mm" height="150mm" viewBox="0 0 300 531.3">
+  <defs>
+    <marker id="a" overflow="visible">
+      <path fill="#333345" stroke="#333345" stroke-width=".4pt" d="M1.96 0c0 1.104-.896 2-2 2s-2-.896-2-2 .896-2 2-2 2 .896 2 2z"/>
+    </marker>
+  </defs>
+  <g transform="translate(-200 -274.4)">
+    <g fill="#333345" font-weight="bold" font-size="26.75" font-family="URW Gothic L" text-anchor="end">
+      <text>
+        <tspan x="152.62144" y="481.24243">12</tspan><tspan x="152.2643" y="521.59943">13</tspan><tspan x="152.2643" y="561.59943">14</tspan>
+      </text>
+    </g>
+    <ellipse cx="444.78348" cy="505.25732" fill="#fc0" stroke="#d4aa00" stroke-width="4" transform="rotate(4.708) skewX(-.067)" ry="228.50233" rx="177.5739"/>
+    <ellipse cx="444.46341" cy="504.97638" fill="#eff9f9" stroke="#d4aa00" stroke-width="4" rx="171.25446" ry="221.37735" transform="rotate(4.744) skewX(.006)"/>
+    <path fill="none" stroke="#003380" stroke-width="3" d="M441.56024 432.77265s-88.2339-8.08784-89.8769 22.77427c-1.72748 32.44933 89.60042 1.34427 91.42273 33.84336 1.75007 31.2108-83.8526 10.89126-83.61273 42.15037.2276 29.65913 79.3869 9.11115 79.93744 38.76603.54813 29.52504-80.2684 12.12904-78.0998 41.53504 2.0005 27.1268 76.8878 27.33234 76.8878 27.33234"/>
+    <g fill="#fd5" stroke="#d4aa00" stroke-width="2">
+      <ellipse cx="474.86771" cy="282.62335" rx="39.27805" ry="23.60862" transform="rotate(25.32)"/>
+      <ellipse cx="299.79953" cy="554.00323" ry="23.60862" rx="39.27805"/>
+      <ellipse cx="300.09503" cy="506.66245" rx="39.27805" ry="23.60862"/>
+      <ellipse cx="199.54962" cy="643.078" transform="rotate(-9.34)" rx="39.27805" ry="23.60862"/>
+      <ellipse cx="131.15657" cy="709.14832" transform="rotate(-15.723)" ry="23.60862" rx="39.27805"/>
+      <ellipse cx="-38.48721" cy="768.18671" rx="39.27805" ry="23.60862" transform="rotate(-29.89)"/>
+      <ellipse cx="-634.79712" cy="501.29785" transform="rotate(-81.82)" ry="23.60862" rx="39.27805"/>
+      <ellipse cx="-769.6286" cy="288.84705" rx="39.27805" ry="23.60862" transform="rotate(-103.078)"/>
+      <ellipse cx="-807.5246" cy="19.6422" transform="rotate(-125.827)" ry="23.60862" rx="39.27805"/>
+      <ellipse cx="-744.63629" cy="-238.94411" rx="39.27805" ry="23.60862" transform="rotate(-148.31)"/>
+      <ellipse cx="-671.2619" cy="-343.34457" transform="rotate(-160.655)" ry="23.60862" rx="39.27805"/>
+      <ellipse cx="-564.89862" cy="-441.43268" rx="39.27805" ry="23.60862" transform="rotate(-174.22)"/>
+      <ellipse cx="-434.21756" cy="-517.04968" transform="rotate(171.517)" ry="23.60862" rx="39.27805"/>
+      <ellipse cx="-369.56213" cy="-507.56802" rx="39.27805" ry="23.60862" transform="rotate(166.274)"/>
+      <ellipse cx="114.4051" cy="-561.20599" transform="rotate(120.118)" ry="23.60862" rx="39.27805"/>
+      <ellipse cx="346.99026" cy="-405.28207" rx="39.27805" ry="23.60862" transform="rotate(94.528)"/>
+      <ellipse cx="482.26663" cy="-212.53954" transform="rotate(74.57)" ry="23.60862" rx="39.27805"/>
+    </g>
+    <path fill="none" stroke="#333345" stroke-width="1.5" d="M154.71808 552.36217H299.6963" marker-end="url(#a)"/>
+    <path fill="none" stroke="#333345" stroke-width="1.5" d="M154.7181 512.3622h74.6382" marker-end="url(#a)"/>
+    <path fill="none" stroke="#333345" stroke-width="1.5" d="M154.71808 472.3622h216.8082" marker-end="url(#a)"/>
+  </g>
+</svg>
